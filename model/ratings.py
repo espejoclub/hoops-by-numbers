@@ -19,13 +19,19 @@ import numpy as np
 
 from pipeline.common import parse_iso
 
+# Settings tuned on real data (2025-26 walk-forward + 2026-27 to date), per stat:
+#   hl = half-life in days, lam = pull towards average, prev = weight of last season,
+#   sd = factor on the measured error spread. "margin" is the separate who-wins model.
+_EU = {"pts": {"hl": 90, "lam": 6, "prev": 0.35, "sd": 1.08}, "reb": {"hl": 90, "lam": 10, "prev": 0.2, "sd": 1.08},
+       "ast": {"hl": 90, "lam": 9, "prev": 0.35, "sd": 1.08}, "fg3m": {"hl": 60, "lam": 5, "prev": 1.0, "sd": 1.12},
+       "margin": {"hl": 250, "lam": 8, "prev": 1.0, "sd": 1.10}}
 LEAGUES = {
-    "nba": {"name": "NBA", "half_life": 60, "prev_season_w": 0.35, "b2b": True,
-            "lam": {"pts": 10, "reb": 14, "ast": 14, "fg3m": 12}},
-    "euroliga": {"name": "EuroLeague", "half_life": 90, "prev_season_w": 0.35, "b2b": False,
-                 "lam": {"pts": 6, "reb": 9, "ast": 9, "fg3m": 8}},
-    "acb": {"name": "Liga ACB", "half_life": 90, "prev_season_w": 0.35, "b2b": False,
-            "lam": {"pts": 6, "reb": 9, "ast": 9, "fg3m": 8}},
+    "nba": {"name": "NBA", "b2b": True, "p": {
+        "pts": {"hl": 90, "lam": 10, "prev": 0.2, "sd": 1.08}, "reb": {"hl": 150, "lam": 20, "prev": 1.0, "sd": 1.04},
+        "ast": {"hl": 90, "lam": 5, "prev": 1.0, "sd": 1.12}, "fg3m": {"hl": 150, "lam": 10, "prev": 1.0, "sd": 1.08},
+        "margin": {"hl": 60, "lam": 8, "prev": 0.2, "sd": 0.90}}},
+    "euroliga": {"name": "EuroLeague", "b2b": False, "p": _EU},
+    "acb": {"name": "Liga ACB", "b2b": False, "p": _EU},  # too little ACB history to tune: EuroLeague settings
 }
 
 
@@ -70,6 +76,7 @@ def rest_flags(games: list[dict]) -> dict[tuple[str, str], bool]:
 def fit_stat(games: list[dict], stat: str, league: str, ref: datetime, current_season: str,
              rest: dict | None = None) -> Fit | None:
     cfg = LEAGUES[league]
+    S = cfg["p"][stat]
     rows = [g for g in games if g.get("status") == "final" and g.get("box") and g.get("date")
             and parse_iso(g["date"]) < ref
             and g["box"]["home"].get(stat) is not None and g["box"]["away"].get(stat) is not None]
@@ -84,9 +91,9 @@ def fit_stat(games: list[dict], stat: str, league: str, ref: datetime, current_s
     use_rest = cfg["b2b"] and rest is not None
     for g in rows:
         age = (ref - parse_iso(g["date"])).total_seconds() / 86400
-        wt = 0.5 ** (age / cfg["half_life"])
+        wt = 0.5 ** (age / S["hl"])
         if g.get("season") != current_season:
-            wt *= cfg["prev_season_w"]
+            wt *= S["prev"]
         for side, opp, h in (("home", "away", 1.0), ("away", "home", 0.0)):
             r = np.zeros(P)
             r[0] = 1.0
@@ -101,7 +108,7 @@ def fit_stat(games: list[dict], stat: str, league: str, ref: datetime, current_s
             w.append(wt)
     X, y, w = np.array(X), np.array(y), np.array(w)
     lam = np.zeros(P)
-    lam[4:] = cfg["lam"][stat]
+    lam[4:] = S["lam"]
     if not use_rest:
         lam[2:4] = 1e6  # switch the rest terms off
     A = X.T @ (X * w[:, None]) + np.diag(lam)
@@ -121,16 +128,17 @@ def fit_stat(games: list[dict], stat: str, league: str, ref: datetime, current_s
                sd_team=sd, n_games=len(rows))
 
 
-def game_spread(games: list[dict], fits: dict, ref: datetime, current_season: str, rest: dict | None) -> dict:
+def game_spread(games: list[dict], fits: dict, ref: datetime, current_season: str, rest: dict | None, league: str = "nba") -> dict:
     """Standard deviation of the margin and of each stat's total, from this season's in-sample errors.
 
-    Inflated by 8% because in-sample errors understate out-of-sample ones."""
+    Each is multiplied by the league's tuned factor, because in-sample errors understate real ones."""
     out = {}
     rows = [g for g in games if g.get("status") == "final" and g.get("box") and g.get("season") == current_season
             and parse_iso(g["date"]) < ref]
     for stat, f in fits.items():
         if not f:
             continue
+        k = LEAGUES[league]["p"][stat]["sd"]
         m_err, t_err = [], []
         for g in rows:
             hv, av = g["box"]["home"].get(stat), g["box"]["away"].get(stat)
@@ -142,7 +150,58 @@ def game_spread(games: list[dict], fits: dict, ref: datetime, current_season: st
             m_err.append((hv - av) - (eh - ea))
             t_err.append((hv + av) - (eh + ea))
         if len(m_err) >= 20:
-            out[stat] = {"margin": 1.08 * float(np.std(m_err)), "total": 1.08 * float(np.std(t_err))}
+            out[stat] = {"margin": k * float(np.std(m_err)), "total": k * float(np.std(t_err))}
         else:  # early season: assume independent team errors
-            out[stat] = {"margin": 1.08 * f.sd_team * 2 ** 0.5, "total": 1.08 * f.sd_team * 2 ** 0.5}
+            out[stat] = {"margin": k * f.sd_team * 2 ** 0.5, "total": k * f.sd_team * 2 ** 0.5}
     return out
+
+
+@dataclass
+class MarginFit:
+    home: float
+    rest: float
+    r: dict
+    sd: float
+    n_games: int
+
+    def expect(self, home: str, away: str, home_b2b: bool = False, away_b2b: bool = False) -> float:
+        return self.home + self.r.get(home, 0.0) - self.r.get(away, 0.0) + self.rest * (int(home_b2b) - int(away_b2b))
+
+
+def fit_margin(games: list[dict], league: str, ref: datetime, current_season: str, rest: dict | None = None) -> MarginFit | None:
+    """Who-wins model: home margin = home court + rating(home) - rating(away) (+ back-to-back difference).
+    It gets its own settings because picking winners works best with less pull towards average
+    than predicting totals does."""
+    cfg = LEAGUES[league]
+    P = cfg["p"]["margin"]
+    rows = [g for g in games if g.get("status") == "final" and g.get("score") and g.get("date") and parse_iso(g["date"]) < ref]
+    if len(rows) < 8:
+        return None
+    teams = sorted({g[s]["id"] for g in rows for s in ("home", "away")})
+    ti = {t: i for i, t in enumerate(teams)}
+    n = len(teams)
+    use_rest = cfg["b2b"] and rest is not None
+    X = np.zeros((len(rows), 2 + n))
+    y = np.zeros(len(rows))
+    w = np.zeros(len(rows))
+    for i, g in enumerate(rows):
+        age = (ref - parse_iso(g["date"])).total_seconds() / 86400
+        w[i] = 0.5 ** (age / P["hl"]) * (1.0 if g.get("season") == current_season else P["prev"])
+        X[i, 0] = 1.0
+        if use_rest:
+            X[i, 1] = int(bool(rest.get((g["id"], g["home"]["id"])))) - int(bool(rest.get((g["id"], g["away"]["id"]))))
+        X[i, 2 + ti[g["home"]["id"]]] += 1.0
+        X[i, 2 + ti[g["away"]["id"]]] -= 1.0
+        y[i] = g["score"]["home"] - g["score"]["away"]
+    L = np.zeros(2 + n)
+    L[2:] = P["lam"]
+    if not use_rest:
+        L[1] = 1e6
+    b = np.linalg.solve(X.T @ (X * w[:, None]) + np.diag(L), X.T @ (w * y))
+    r = b[2:] - b[2:].mean()
+    res = y - X @ b
+    cur = np.array([g.get("season") == current_season for g in rows])
+    rr, ww = (res[cur], w[cur]) if cur.sum() >= 20 else (res, w)
+    sd = float(np.sqrt(np.average(rr ** 2, weights=ww))) * P["sd"]
+    return MarginFit(home=float(b[0]), rest=float(b[1]) if use_rest else 0.0, r={t: float(r[i]) for t, i in ti.items()},
+                     sd=sd, n_games=len(rows))

@@ -8,7 +8,7 @@ from model.players import player_table, project, team_logs
 from model.ratings import LEAGUES, Fit
 from pipeline.common import STAT_NAMES, STATS, iso, now_utc
 
-MODEL_VERSION = "1.0"
+MODEL_VERSION = "1.1"
 LINE_STEP = {"pts": 5, "reb": 3, "ast": 3, "fg3m": 2}
 CALL_MIN = 0.85  # a call is only shown when its chance is at least 85%
 # rule of thumb for a missing player (part of his production is replaced by team-mates)
@@ -188,11 +188,22 @@ def predict_game(g: dict, games: list[dict], fits: dict, spreads: dict, rest: di
         }
 
     P = stats["pts"]
-    margin = P["home"] - P["away"]
-    p_home = phi(margin / P["sd_margin"]) if P["sd_margin"] else 0.5
+    M = fits.get("margin")
+    if M:
+        # who-wins model; the points split follows it so the score, margin and chance agree
+        margin = M.expect(h, a, b2b["home"], b2b["away"]) + P["out"]["home"] - P["out"]["away"]
+        sd_m = M.sd
+        shift = (margin - (P["home"] - P["away"])) / 2
+        P["home"], P["away"] = round(P["home"] + shift, 1), round(P["away"] - shift, 1)
+        P["margin_adj"] = {"home": round(shift, 2), "away": round(-shift, 2)}
+        P["sd_margin"] = round(sd_m, 2)
+    else:
+        margin = P["home"] - P["away"]
+        sd_m = P["sd_margin"]
+    p_home = phi(margin / sd_m) if sd_m else 0.5
     spread_line = math.floor(abs(margin)) + 0.5
     fav = "home" if margin >= 0 else "away"
-    p_cover = p_over(spread_line, abs(margin), P["sd_margin"])
+    p_cover = p_over(spread_line, abs(margin), sd_m)
 
     # team factor for players: expected number for this game vs the team's season average
     factors = {}
@@ -215,14 +226,14 @@ def predict_game(g: dict, games: list[dict], fits: dict, spreads: dict, rest: di
         "id": g["id"], "league": lg, "date": g["date"], "made_at": iso(ref), "model": MODEL_VERSION,
         "home": g["home"]["id"], "away": g["away"]["id"],
         "win": {"home": round(p_home, 3), "away": round(1 - p_home, 3)},
-        "margin": {"mean": round(margin, 1), "sd": P["sd_margin"]},
+        "margin": {"mean": round(margin, 1), "sd": round(sd_m, 2)},
         "spread": {"fav": fav, "line": spread_line, "p": round(p_cover, 3)},
         "score": {"home": round(P["home"]), "away": round(P["away"])},
         "stats": stats,
         "rest": b2b if LEAGUES[lg]["b2b"] else None,
         "out": out_used,
         "form": {s: form(games, g[s]["id"], g["date"]) for s in ("home", "away")},
-        "fit": {"home_adv": round(fits["pts"].home, 2), "b2b": round(fits["pts"].rest, 2),
+        "fit": {"home_adv": round((M or fits["pts"]).home, 2), "b2b": round((M or fits["pts"]).rest, 2),
                 "n_games": fits["pts"].n_games},
         "players": players,
         "calls": calls,

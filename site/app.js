@@ -219,6 +219,7 @@ function partsTable(s, g) {
   return `<table class="parts"><thead><tr><th></th><th>${esc(g.home.short)}</th><th>${esc(g.away.short)}</th></tr></thead><tbody>
     ${keys.map(k => `<tr><td>${lab[k]}</td><td>${k === "average" ? fx(s.parts.home[k]) : sgn(s.parts.home[k])}</td><td>${k === "average" ? fx(s.parts.away[k]) : sgn(s.parts.away[k])}</td></tr>`).join("")}
     ${(s.out.home || s.out.away) ? `<tr><td>Absences</td><td>${sgn(s.out.home)}</td><td>${sgn(s.out.away)}</td></tr>` : ""}
+    ${s.margin_adj && (Math.abs(s.margin_adj.home) >= 0.05) ? `<tr><td title="The winner model sets the gap between the teams; the points split follows it">Win-model adjustment</td><td>${sgn(s.margin_adj.home)}</td><td>${sgn(s.margin_adj.away)}</td></tr>` : ""}
     <tr class="tot"><td>Expected</td><td>${fx(s.home)}</td><td>${fx(s.away)}</td></tr>
     <tr><td class="sub">Their season average</td><td class="sub">${fx(s.season_avg.home)}</td><td class="sub">${fx(s.season_avg.away)}</td></tr></tbody></table>`;
 }

@@ -124,16 +124,17 @@ def build(stores: dict, league_state: dict, results: dict, backtests: dict) -> N
             f = fits["pts"]
             for t in table:
                 tid = t["team"]["id"]
+                M = fits.get("margin")
                 ratings.append({"team": t["team"], "att": round(f.att.get(tid, 0), 1), "def": round(f.dfn.get(tid, 0), 1),
-                                "net": round(f.att.get(tid, 0) - f.dfn.get(tid, 0), 1)})
+                                "net": round(M.r.get(tid, 0), 1) if M else round(f.att.get(tid, 0) - f.dfn.get(tid, 0), 1)})
             ratings.sort(key=lambda r: -r["net"])
         upcoming = [g for g in games if g["status"] in ("scheduled", "live") and parse_iso(g["date"]) >= now - timedelta(hours=4)
                     and parse_iso(g["date"]) <= now + timedelta(days=14)]
         recent = [g for g in games if g["status"] == "final" and parse_iso(g["date"]) >= now - timedelta(days=30)]
         lname = LEAGUES[lg]["name"]
         meta["leagues"][lg] = {"name": lname, "season": season, "games": sum(1 for g in games if g["status"] == "final" and g.get("season") == season),
-                               "teams": len(table), "home_adv": round(fits["pts"].home, 1) if fits.get("pts") else None,
-                               "b2b": round(fits["pts"].rest, 1) if fits.get("pts") and LEAGUES[lg]["b2b"] else None,
+                               "teams": len(table), "home_adv": round((fits.get("margin") or fits["pts"]).home, 1) if fits.get("pts") else None,
+                               "b2b": round((fits.get("margin") or fits["pts"]).rest, 1) if fits.get("pts") and LEAGUES[lg]["b2b"] else None,
                                "avg_total": None}
         tot = [g["box"]["home"]["pts"] + g["box"]["away"]["pts"] for g in games
                if g.get("season") == season and g["status"] == "final" and g.get("box") and g["box"]["home"].get("pts") is not None]

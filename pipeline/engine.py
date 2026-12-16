@@ -5,7 +5,7 @@ import math
 from datetime import datetime, timedelta
 
 from model.predict import predict_game
-from model.ratings import LEAGUES, fit_stat, game_spread, rest_flags
+from model.ratings import LEAGUES, fit_margin, fit_stat, game_spread, rest_flags
 from pipeline.common import DATA, STATS, iso, log, now_utc, parse_iso, read_json, season_label, current_season_start, write_json
 
 PREDICT_DAYS = 14
@@ -18,7 +18,8 @@ def pred_path(league, gid):
 def fit_league(games: list[dict], league: str, ref: datetime, season: str):
     rest = rest_flags(games)
     fits = {k: fit_stat(games, k, league, ref, season, rest) for k in STATS}
-    spreads = game_spread(games, fits, ref, season, rest)
+    spreads = game_spread(games, fits, ref, season, rest, league)
+    fits["margin"] = fit_margin(games, league, ref, season, rest)
     return fits, spreads, rest
 
 
