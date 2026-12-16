@@ -2,22 +2,22 @@
  "id": "el-2026-200",
  "league": "euroliga",
  "date": "2026-12-30T19:45:00Z",
- "made_at": "2026-12-16T23:20:29Z",
+ "made_at": "2026-12-16T23:27:24Z",
  "model": "1.0",
  "home": "el-PRS",
  "away": "el-RED",
  "win": {
-  "home": 0.531,
-  "away": 0.469
+  "home": 0.534,
+  "away": 0.466
  },
  "margin": {
-  "mean": 0.9,
+  "mean": 1.0,
   "sd": 11.6
  },
  "spread": {
   "fav": "home",
-  "line": 0.5,
-  "p": 0.514
+  "line": 1.5,
+  "p": 0.483
  },
  "score": {
   "home": 89,
@@ -25,24 +25,24 @@
  },
  "stats": {
   "pts": {
-   "home": 88.9,
+   "home": 89.0,
    "away": 88.0,
-   "total": 176.9,
-   "sd_total": 18.86,
+   "total": 177.0,
+   "sd_total": 18.88,
    "sd_margin": 11.6,
    "parts": {
     "home": {
-     "average": 85.17,
-     "home": 2.89,
+     "average": 85.21,
+     "home": 2.91,
      "attack": 1.22,
-     "opp_defence": -0.34,
+     "opp_defence": -0.33,
      "fatigue": 0.0
     },
     "away": {
-     "average": 85.17,
+     "average": 85.21,
      "home": 0.0,
      "attack": 1.84,
-     "opp_defence": 0.96,
+     "opp_defence": 0.95,
      "fatigue": 0.0
     }
    },
@@ -57,56 +57,56 @@
    },
    "lines": [
     {
-     "line": 166.5,
-     "over": 0.71
+     "line": 167.5,
+     "over": 0.693
     },
     {
-     "line": 171.5,
-     "over": 0.613
+     "line": 172.5,
+     "over": 0.594
     },
     {
-     "line": 176.5,
-     "over": 0.509
+     "line": 177.5,
+     "over": 0.49
     },
     {
-     "line": 181.5,
-     "over": 0.404
+     "line": 182.5,
+     "over": 0.386
     },
     {
-     "line": 186.5,
-     "over": 0.306
+     "line": 187.5,
+     "over": 0.289
     }
    ],
    "call": {
     "side": "over",
     "line": 156.5,
-    "p": 0.86
+    "p": 0.861
    },
    "why": [
-    "Paris Basketball: 88.9 points expected (their offence produces 1.2 more than average; home court adds +2.9).",
+    "Paris Basketball: 89.0 points expected (their offence produces 1.2 more than average; home court adds +2.9).",
     "Crvena Zvezda Meridianbet Belgrade: 88.0 points expected (their offence produces 1.8 more than average).",
-    "In total, 176.9: 3.4 above a typical game in this league (173.5).",
+    "In total, 177.0: 3.5 above a typical game in this league (173.5).",
     "Call: over 156.5 (86% chance)."
    ]
   },
   "reb": {
-   "home": 38.2,
+   "home": 38.1,
    "away": 38.4,
    "total": 76.5,
-   "sd_total": 8.1,
+   "sd_total": 8.11,
    "sd_margin": 7.36,
    "parts": {
     "home": {
-     "average": 35.62,
-     "home": 0.76,
-     "attack": 1.02,
-     "opp_defence": 0.77,
+     "average": 35.6,
+     "home": 0.75,
+     "attack": 1.03,
+     "opp_defence": 0.76,
      "fatigue": 0.0
     },
     "away": {
-     "average": 35.62,
+     "average": 35.6,
      "home": 0.0,
-     "attack": 0.03,
+     "attack": 0.07,
      "opp_defence": 2.71,
      "fatigue": 0.0
     }
@@ -145,10 +145,10 @@
    "call": {
     "side": "over",
     "line": 67.5,
-    "p": 0.868
+    "p": 0.867
    },
    "why": [
-    "Paris Basketball: 38.2 rebounds expected (their offence produces 1.0 more than average; the opposing defence allows 0.8 more than average; home court adds +0.8).",
+    "Paris Basketball: 38.1 rebounds expected (their offence produces 1.0 more than average; the opposing defence allows 0.8 more than average; home court adds +0.8).",
     "Crvena Zvezda Meridianbet Belgrade: 38.4 rebounds expected (the opposing defence allows 2.7 more than average).",
     "In total, 76.5: 4.5 above a typical game in this league (72.1).",
     "Call: over 67.5 (87% chance)."
@@ -156,23 +156,23 @@
   },
   "ast": {
    "home": 18.1,
-   "away": 19.9,
-   "total": 38.0,
-   "sd_total": 6.03,
-   "sd_margin": 4.96,
+   "away": 20.0,
+   "total": 38.1,
+   "sd_total": 6.04,
+   "sd_margin": 4.97,
    "parts": {
     "home": {
-     "average": 18.7,
+     "average": 18.72,
      "home": 0.66,
-     "attack": 0.04,
+     "attack": 0.02,
      "opp_defence": -1.3,
      "fatigue": 0.0
     },
     "away": {
-     "average": 18.7,
+     "average": 18.72,
      "home": 0.0,
      "attack": 0.56,
-     "opp_defence": 0.67,
+     "opp_defence": 0.68,
      "fatigue": 0.0
     }
    },
@@ -188,34 +188,34 @@
    "lines": [
     {
      "line": 32.5,
-     "over": 0.82
+     "over": 0.822
     },
     {
      "line": 35.5,
-     "over": 0.663
+     "over": 0.665
     },
     {
      "line": 38.5,
-     "over": 0.469
+     "over": 0.472
     },
     {
      "line": 41.5,
-     "over": 0.283
+     "over": 0.285
     },
     {
      "line": 44.5,
-     "over": 0.142
+     "over": 0.143
     }
    ],
    "call": {
     "side": "under",
     "line": 44.5,
-    "p": 0.858
+    "p": 0.857
    },
    "why": [
     "Paris Basketball: 18.1 assists expected (the opposing defence allows 1.3 fewer than average; home court adds +0.7).",
-    "Crvena Zvezda Meridianbet Belgrade: 19.9 assists expected (their offence produces 0.6 more than average; the opposing defence allows 0.7 more than average).",
-    "In total, 38.0: 0.1 below a typical game in this league (38.2).",
+    "Crvena Zvezda Meridianbet Belgrade: 20.0 assists expected (their offence produces 0.6 more than average; the opposing defence allows 0.7 more than average).",
+    "In total, 38.1: 0.1 below a typical game in this league (38.2).",
     "Call: under 44.5 (86% chance)."
    ]
   },
@@ -228,9 +228,9 @@
    "parts": {
     "home": {
      "average": 9.52,
-     "home": 0.51,
-     "attack": 0.87,
-     "opp_defence": 0.19,
+     "home": 0.5,
+     "attack": 0.9,
+     "opp_defence": 0.2,
      "fatigue": 0.0
     },
     "away": {
@@ -253,7 +253,7 @@
    "lines": [
     {
      "line": 17.5,
-     "over": 0.786
+     "over": 0.787
     },
     {
      "line": 19.5,
@@ -261,21 +261,21 @@
     },
     {
      "line": 21.5,
-     "over": 0.466
+     "over": 0.467
     },
     {
      "line": 23.5,
-     "over": 0.3
+     "over": 0.301
     },
     {
      "line": 25.5,
-     "over": 0.167
+     "over": 0.168
     }
    ],
    "call": {
     "side": "over",
     "line": 15.5,
-    "p": 0.891
+    "p": 0.892
    },
    "why": [
     "Paris Basketball: 11.1 threes expected (their offence produces 0.9 more than average; home court adds +0.5).",
@@ -375,9 +375,9 @@
   }
  },
  "fit": {
-  "home_adv": 2.89,
+  "home_adv": 2.91,
   "b2b": 0.0,
-  "n_games": 539
+  "n_games": 572
  },
  "players": {
   "home": [
@@ -1272,25 +1272,25 @@
    "stat": "pts",
    "side": "over",
    "line": 156.5,
-   "p": 0.86
+   "p": 0.861
   },
   {
    "stat": "reb",
    "side": "over",
    "line": 67.5,
-   "p": 0.868
+   "p": 0.867
   },
   {
    "stat": "ast",
    "side": "under",
    "line": 44.5,
-   "p": 0.858
+   "p": 0.857
   },
   {
    "stat": "fg3m",
    "side": "over",
    "line": 15.5,
-   "p": 0.891
+   "p": 0.892
   }
  ]
 }

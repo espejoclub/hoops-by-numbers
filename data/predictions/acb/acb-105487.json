@@ -1,0 +1,1296 @@
+{
+ "id": "acb-105487",
+ "league": "acb",
+ "date": "2026-12-20T18:00:00Z",
+ "made_at": "2026-12-16T23:29:09Z",
+ "model": "1.0",
+ "home": "acb-monbus-obradoiro",
+ "away": "acb-leyma-coruna",
+ "win": {
+  "home": 0.622,
+  "away": 0.378
+ },
+ "margin": {
+  "mean": 4.0,
+  "sd": 12.83
+ },
+ "spread": {
+  "fav": "home",
+  "line": 4.5,
+  "p": 0.484
+ },
+ "score": {
+  "home": 96,
+  "away": 92
+ },
+ "stats": {
+  "pts": {
+   "home": 96.4,
+   "away": 92.4,
+   "total": 188.8,
+   "sd_total": 17.2,
+   "sd_margin": 12.83,
+   "parts": {
+    "home": {
+     "average": 91.27,
+     "home": 2.62,
+     "attack": -2.6,
+     "opp_defence": 5.09,
+     "fatigue": 0.0
+    },
+    "away": {
+     "average": 91.27,
+     "home": 0.0,
+     "attack": -0.04,
+     "opp_defence": 1.17,
+     "fatigue": 0.0
+    }
+   },
+   "out": {
+    "home": 0.0,
+    "away": 0.0
+   },
+   "league_total": 185.2,
+   "season_avg": {
+    "home": 88.5,
+    "away": 92.5
+   },
+   "lines": [
+    {
+     "line": 178.5,
+     "over": 0.725
+    },
+    {
+     "line": 183.5,
+     "over": 0.621
+    },
+    {
+     "line": 188.5,
+     "over": 0.507
+    },
+    {
+     "line": 193.5,
+     "over": 0.392
+    },
+    {
+     "line": 198.5,
+     "over": 0.286
+    }
+   ],
+   "call": {
+    "side": "over",
+    "line": 170.5,
+    "p": 0.856
+   },
+   "why": [
+    "Monbus Obradoiro: 96.4 points expected (their offence produces 2.6 fewer than average; the opposing defence allows 5.1 more than average; home court adds +2.6).",
+    "Leyma Coruña: 92.4 points expected (the opposing defence allows 1.2 more than average).",
+    "In total, 188.8: 3.6 above a typical game in this league (185.2).",
+    "Call: over 170.5 (86% chance)."
+   ]
+  },
+  "reb": {
+   "home": 39.4,
+   "away": 39.4,
+   "total": 78.7,
+   "sd_total": 8.29,
+   "sd_margin": 7.88,
+   "parts": {
+    "home": {
+     "average": 36.83,
+     "home": 0.22,
+     "attack": 1.7,
+     "opp_defence": 0.59,
+     "fatigue": 0.0
+    },
+    "away": {
+     "average": 36.83,
+     "home": 0.0,
+     "attack": 0.69,
+     "opp_defence": 1.87,
+     "fatigue": 0.0
+    }
+   },
+   "out": {
+    "home": 0.0,
+    "away": 0.0
+   },
+   "league_total": 73.7,
+   "season_avg": {
+    "home": 40.4,
+    "away": 37.8
+   },
+   "lines": [
+    {
+     "line": 72.5,
+     "over": 0.774
+    },
+    {
+     "line": 75.5,
+     "over": 0.652
+    },
+    {
+     "line": 78.5,
+     "over": 0.512
+    },
+    {
+     "line": 81.5,
+     "over": 0.37
+    },
+    {
+     "line": 84.5,
+     "over": 0.244
+    }
+   ],
+   "call": {
+    "side": "over",
+    "line": 69.5,
+    "p": 0.867
+   },
+   "why": [
+    "Monbus Obradoiro: 39.4 rebounds expected (their offence produces 1.7 more than average; the opposing defence allows 0.6 more than average; home court adds +0.2).",
+    "Leyma Coruña: 39.4 rebounds expected (their offence produces 0.7 more than average; the opposing defence allows 1.9 more than average).",
+    "In total, 78.7: 5.0 above a typical game in this league (73.7).",
+    "Call: over 69.5 (87% chance)."
+   ]
+  },
+  "ast": {
+   "home": 19.8,
+   "away": 19.6,
+   "total": 39.3,
+   "sd_total": 5.75,
+   "sd_margin": 5.58,
+   "parts": {
+    "home": {
+     "average": 18.38,
+     "home": 0.64,
+     "attack": -0.51,
+     "opp_defence": 1.28,
+     "fatigue": 0.0
+    },
+    "away": {
+     "average": 18.38,
+     "home": 0.0,
+     "attack": -0.19,
+     "opp_defence": 1.36,
+     "fatigue": 0.0
+    }
+   },
+   "out": {
+    "home": 0.0,
+    "away": 0.0
+   },
+   "league_total": 37.3,
+   "season_avg": {
+    "home": 17.9,
+    "away": 18.2
+   },
+   "lines": [
+    {
+     "line": 33.5,
+     "over": 0.845
+    },
+    {
+     "line": 36.5,
+     "over": 0.689
+    },
+    {
+     "line": 39.5,
+     "over": 0.489
+    },
+    {
+     "line": 42.5,
+     "over": 0.291
+    },
+    {
+     "line": 45.5,
+     "over": 0.142
+    }
+   ],
+   "call": {
+    "side": "over",
+    "line": 32.5,
+    "p": 0.883
+   },
+   "why": [
+    "Monbus Obradoiro: 19.8 assists expected (their offence produces 0.5 fewer than average; the opposing defence allows 1.3 more than average; home court adds +0.6).",
+    "Leyma Coruña: 19.6 assists expected (the opposing defence allows 1.4 more than average).",
+    "In total, 39.3: 2.1 above a typical game in this league (37.3).",
+    "Call: over 32.5 (88% chance)."
+   ]
+  },
+  "fg3m": {
+   "home": 10.9,
+   "away": 11.0,
+   "total": 21.9,
+   "sd_total": 4.79,
+   "sd_margin": 4.62,
+   "parts": {
+    "home": {
+     "average": 10.89,
+     "home": -0.15,
+     "attack": -0.91,
+     "opp_defence": 1.06,
+     "fatigue": 0.0
+    },
+    "away": {
+     "average": 10.89,
+     "home": 0.0,
+     "attack": -0.76,
+     "opp_defence": 0.9,
+     "fatigue": 0.0
+    }
+   },
+   "out": {
+    "home": 0.0,
+    "away": 0.0
+   },
+   "league_total": 21.6,
+   "season_avg": {
+    "home": 9.1,
+    "away": 9.2
+   },
+   "lines": [
+    {
+     "line": 17.5,
+     "over": 0.822
+    },
+    {
+     "line": 19.5,
+     "over": 0.693
+    },
+    {
+     "line": 21.5,
+     "over": 0.535
+    },
+    {
+     "line": 23.5,
+     "over": 0.371
+    },
+    {
+     "line": 25.5,
+     "over": 0.228
+    }
+   ],
+   "call": {
+    "side": "over",
+    "line": 16.5,
+    "p": 0.871
+   },
+   "why": [
+    "Monbus Obradoiro: 10.9 threes expected (their offence produces 0.9 fewer than average; the opposing defence allows 1.1 more than average; home court adds -0.2).",
+    "Leyma Coruña: 11.0 threes expected (their offence produces 0.8 fewer than average; the opposing defence allows 0.9 more than average).",
+    "In total, 21.9: 0.3 above a typical game in this league (21.6).",
+    "Call: over 16.5 (87% chance)."
+   ]
+  }
+ },
+ "rest": null,
+ "out": {
+  "home": [],
+  "away": []
+ },
+ "form": {
+  "home": {
+   "str": "LWLLW",
+   "net": -7.0,
+   "games": [
+    {
+     "r": "L",
+     "diff": -25,
+     "opp": "Barça",
+     "home": false,
+     "game": "acb-105444"
+    },
+    {
+     "r": "W",
+     "diff": 10,
+     "opp": "FIATC Girona",
+     "home": true,
+     "game": "acb-105450"
+    },
+    {
+     "r": "L",
+     "diff": -14,
+     "opp": "Surne Bilbao",
+     "home": true,
+     "game": "acb-105457"
+    },
+    {
+     "r": "L",
+     "diff": -9,
+     "opp": "Kosner Baskonia",
+     "home": false,
+     "game": "acb-105466"
+    },
+    {
+     "r": "W",
+     "diff": 3,
+     "opp": "Asisa Joventut",
+     "home": false,
+     "game": "acb-105476"
+    }
+   ]
+  },
+  "away": {
+   "str": "LWLLL",
+   "net": -10.2,
+   "games": [
+    {
+     "r": "L",
+     "diff": -14,
+     "opp": "Valencia Basket",
+     "home": false,
+     "game": "acb-105442"
+    },
+    {
+     "r": "W",
+     "diff": 13,
+     "opp": "iLERNA Lleida",
+     "home": true,
+     "game": "acb-105452"
+    },
+    {
+     "r": "L",
+     "diff": -21,
+     "opp": "Kids&Us Manresa",
+     "home": false,
+     "game": "acb-105459"
+    },
+    {
+     "r": "L",
+     "diff": -21,
+     "opp": "Real Madrid",
+     "home": true,
+     "game": "acb-105467"
+    },
+    {
+     "r": "L",
+     "diff": -8,
+     "opp": "Kosner Baskonia",
+     "home": true,
+     "game": "acb-105480"
+    }
+   ]
+  }
+ },
+ "fit": {
+  "home_adv": 2.62,
+  "b2b": 0.0,
+  "n_games": 108
+ },
+ "players": {
+  "home": [
+   {
+    "id": "acb-pabarcello-acb-monbus-obradoiro",
+    "name": "A. Barcello",
+    "gp": 12,
+    "fg3_pct": 0.408,
+    "min": 26.7,
+    "season": {
+     "pts": 11.3,
+     "reb": 3.5,
+     "ast": 1.8,
+     "fg3m": 1.7,
+     "min": 25.3
+    },
+    "recent": {
+     "pts": 11.7,
+     "reb": 4.1,
+     "ast": 1.7,
+     "fg3m": 1.9,
+     "min": 26.7
+    },
+    "proj": {
+     "pts": 12.6,
+     "reb": 3.8,
+     "ast": 1.9,
+     "fg3m": 2.2
+    },
+    "lines": {
+     "pts": {
+      "line": 12.5,
+      "hits": 4,
+      "n": 10
+     },
+     "reb": {
+      "line": 3.5,
+      "hits": 5,
+      "n": 10
+     },
+     "ast": {
+      "line": 1.5,
+      "hits": 4,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 2.5,
+      "hits": 4,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "acb-pjsoriano-acb-monbus-obradoiro",
+    "name": "J. Soriano",
+    "gp": 12,
+    "fg3_pct": 0.0,
+    "min": 23.8,
+    "season": {
+     "pts": 14.2,
+     "reb": 7.1,
+     "ast": 0.7,
+     "fg3m": 0.0,
+     "min": 24.0
+    },
+    "recent": {
+     "pts": 14.3,
+     "reb": 7.3,
+     "ast": 0.6,
+     "fg3m": 0.0,
+     "min": 23.8
+    },
+    "proj": {
+     "pts": 15.5,
+     "reb": 7.0,
+     "ast": 0.7,
+     "fg3m": 0.0
+    },
+    "lines": {
+     "pts": {
+      "line": 15.5,
+      "hits": 4,
+      "n": 10
+     },
+     "reb": {
+      "line": 7.5,
+      "hits": 5,
+      "n": 10
+     },
+     "ast": {
+      "line": 0.5,
+      "hits": 5,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 0.5,
+      "hits": 0,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "acb-plmeindl-acb-monbus-obradoiro",
+    "name": "L. Meindl",
+    "gp": 12,
+    "fg3_pct": 0.327,
+    "min": 22.7,
+    "season": {
+     "pts": 10.5,
+     "reb": 6.1,
+     "ast": 2.8,
+     "fg3m": 1.4,
+     "min": 23.1
+    },
+    "recent": {
+     "pts": 10.5,
+     "reb": 6.2,
+     "ast": 3.2,
+     "fg3m": 1.3,
+     "min": 22.7
+    },
+    "proj": {
+     "pts": 11.4,
+     "reb": 6.0,
+     "ast": 3.4,
+     "fg3m": 1.6
+    },
+    "lines": {
+     "pts": {
+      "line": 11.5,
+      "hits": 4,
+      "n": 10
+     },
+     "reb": {
+      "line": 6.5,
+      "hits": 6,
+      "n": 10
+     },
+     "ast": {
+      "line": 3.5,
+      "hits": 5,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 1.5,
+      "hits": 3,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "acb-pbchildress-acb-monbus-obradoiro",
+    "name": "B. Childress",
+    "gp": 11,
+    "fg3_pct": 0.323,
+    "min": 24.5,
+    "season": {
+     "pts": 13.2,
+     "reb": 1.9,
+     "ast": 4.5,
+     "fg3m": 1.9,
+     "min": 24.6
+    },
+    "recent": {
+     "pts": 11.6,
+     "reb": 2.0,
+     "ast": 4.7,
+     "fg3m": 1.8,
+     "min": 24.5
+    },
+    "proj": {
+     "pts": 13.3,
+     "reb": 1.9,
+     "ast": 5.1,
+     "fg3m": 2.2
+    },
+    "lines": {
+     "pts": {
+      "line": 13.5,
+      "hits": 3,
+      "n": 9
+     },
+     "reb": {
+      "line": 1.5,
+      "hits": 6,
+      "n": 9
+     },
+     "ast": {
+      "line": 5.5,
+      "hits": 3,
+      "n": 9
+     },
+     "fg3m": {
+      "line": 2.5,
+      "hits": 4,
+      "n": 9
+     }
+    }
+   },
+   {
+    "id": "acb-pybarrueta-acb-monbus-obradoiro",
+    "name": "Y. Barrueta",
+    "gp": 12,
+    "fg3_pct": 0.319,
+    "min": 21.3,
+    "season": {
+     "pts": 9.8,
+     "reb": 2.7,
+     "ast": 1.1,
+     "fg3m": 1.8,
+     "min": 21.7
+    },
+    "recent": {
+     "pts": 9.3,
+     "reb": 2.8,
+     "ast": 0.8,
+     "fg3m": 1.7,
+     "min": 21.3
+    },
+    "proj": {
+     "pts": 10.3,
+     "reb": 2.7,
+     "ast": 1.0,
+     "fg3m": 2.1
+    },
+    "lines": {
+     "pts": {
+      "line": 10.5,
+      "hits": 5,
+      "n": 10
+     },
+     "reb": {
+      "line": 2.5,
+      "hits": 5,
+      "n": 10
+     },
+     "ast": {
+      "line": 1.5,
+      "hits": 2,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 2.5,
+      "hits": 3,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "acb-pagaln-acb-monbus-obradoiro",
+    "name": "A. Galán",
+    "gp": 12,
+    "fg3_pct": 0.259,
+    "min": 17.8,
+    "season": {
+     "pts": 5.0,
+     "reb": 2.3,
+     "ast": 0.8,
+     "fg3m": 0.6,
+     "min": 17.8
+    },
+    "recent": {
+     "pts": 5.6,
+     "reb": 2.2,
+     "ast": 0.8,
+     "fg3m": 0.7,
+     "min": 17.8
+    },
+    "proj": {
+     "pts": 5.8,
+     "reb": 2.2,
+     "ast": 0.9,
+     "fg3m": 0.8
+    },
+    "lines": {
+     "pts": {
+      "line": 5.5,
+      "hits": 3,
+      "n": 10
+     },
+     "reb": {
+      "line": 2.5,
+      "hits": 5,
+      "n": 10
+     },
+     "ast": {
+      "line": 0.5,
+      "hits": 4,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 0.5,
+      "hits": 5,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "acb-pcagada-acb-monbus-obradoiro",
+    "name": "C. Agada",
+    "gp": 12,
+    "fg3_pct": 0.286,
+    "min": 17.3,
+    "season": {
+     "pts": 8.9,
+     "reb": 2.8,
+     "ast": 3.4,
+     "fg3m": 0.8,
+     "min": 17.4
+    },
+    "recent": {
+     "pts": 8.4,
+     "reb": 2.5,
+     "ast": 2.9,
+     "fg3m": 0.7,
+     "min": 17.3
+    },
+    "proj": {
+     "pts": 9.4,
+     "reb": 2.6,
+     "ast": 3.4,
+     "fg3m": 0.9
+    },
+    "lines": {
+     "pts": {
+      "line": 9.5,
+      "hits": 6,
+      "n": 10
+     },
+     "reb": {
+      "line": 2.5,
+      "hits": 5,
+      "n": 10
+     },
+     "ast": {
+      "line": 3.5,
+      "hits": 4,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 0.5,
+      "hits": 5,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "acb-pfdosanjos-acb-monbus-obradoiro",
+    "name": "F. Dos Anjos",
+    "gp": 12,
+    "fg3_pct": null,
+    "min": 14.9,
+    "season": {
+     "pts": 7.1,
+     "reb": 4.0,
+     "ast": 0.2,
+     "fg3m": 0.0,
+     "min": 15.3
+    },
+    "recent": {
+     "pts": 6.4,
+     "reb": 3.4,
+     "ast": 0.1,
+     "fg3m": 0.0,
+     "min": 14.9
+    },
+    "proj": {
+     "pts": 7.3,
+     "reb": 3.5,
+     "ast": 0.2,
+     "fg3m": 0.0
+    },
+    "lines": {
+     "pts": {
+      "line": 7.5,
+      "hits": 5,
+      "n": 10
+     },
+     "reb": {
+      "line": 3.5,
+      "hits": 4,
+      "n": 10
+     },
+     "ast": {
+      "line": 0.5,
+      "hits": 1,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 0.5,
+      "hits": 0,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "acb-psquintela-acb-monbus-obradoiro",
+    "name": "S. Quintela",
+    "gp": 12,
+    "fg3_pct": 0.143,
+    "min": 13.3,
+    "season": {
+     "pts": 4.1,
+     "reb": 1.5,
+     "ast": 2.0,
+     "fg3m": 0.2,
+     "min": 13.2
+    },
+    "recent": {
+     "pts": 4.2,
+     "reb": 1.6,
+     "ast": 2.2,
+     "fg3m": 0.1,
+     "min": 13.3
+    },
+    "proj": {
+     "pts": 4.5,
+     "reb": 1.5,
+     "ast": 2.3,
+     "fg3m": 0.2
+    },
+    "lines": {
+     "pts": {
+      "line": 4.5,
+      "hits": 3,
+      "n": 10
+     },
+     "reb": {
+      "line": 1.5,
+      "hits": 5,
+      "n": 10
+     },
+     "ast": {
+      "line": 2.5,
+      "hits": 5,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 0.5,
+      "hits": 1,
+      "n": 10
+     }
+    }
+   }
+  ],
+  "away": [
+   {
+    "id": "acb-paverge-acb-leyma-coruna",
+    "name": "A. Verge",
+    "gp": 12,
+    "fg3_pct": 0.36,
+    "min": 26.1,
+    "season": {
+     "pts": 22.0,
+     "reb": 3.0,
+     "ast": 7.2,
+     "fg3m": 1.5,
+     "min": 26.2
+    },
+    "recent": {
+     "pts": 21.9,
+     "reb": 3.0,
+     "ast": 7.2,
+     "fg3m": 1.6,
+     "min": 26.1
+    },
+    "proj": {
+     "pts": 21.9,
+     "reb": 3.1,
+     "ast": 7.8,
+     "fg3m": 1.9
+    },
+    "lines": {
+     "pts": {
+      "line": 21.5,
+      "hits": 6,
+      "n": 10
+     },
+     "reb": {
+      "line": 3.5,
+      "hits": 5,
+      "n": 10
+     },
+     "ast": {
+      "line": 7.5,
+      "hits": 4,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 1.5,
+      "hits": 3,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "acb-pcpacheco-acb-leyma-coruna",
+    "name": "C. Pacheco",
+    "gp": 12,
+    "fg3_pct": 0.386,
+    "min": 20.7,
+    "season": {
+     "pts": 8.7,
+     "reb": 1.6,
+     "ast": 2.8,
+     "fg3m": 1.4,
+     "min": 21.4
+    },
+    "recent": {
+     "pts": 8.0,
+     "reb": 1.6,
+     "ast": 2.8,
+     "fg3m": 1.3,
+     "min": 20.7
+    },
+    "proj": {
+     "pts": 8.3,
+     "reb": 1.7,
+     "ast": 3.0,
+     "fg3m": 1.6
+    },
+    "lines": {
+     "pts": {
+      "line": 8.5,
+      "hits": 3,
+      "n": 10
+     },
+     "reb": {
+      "line": 1.5,
+      "hits": 6,
+      "n": 10
+     },
+     "ast": {
+      "line": 3.5,
+      "hits": 2,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 1.5,
+      "hits": 4,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "acb-pdradoncic-acb-leyma-coruna",
+    "name": "D. Radoncic",
+    "gp": 12,
+    "fg3_pct": 0.083,
+    "min": 20.1,
+    "season": {
+     "pts": 6.1,
+     "reb": 3.8,
+     "ast": 1.8,
+     "fg3m": 0.1,
+     "min": 20.3
+    },
+    "recent": {
+     "pts": 6.3,
+     "reb": 4.0,
+     "ast": 1.4,
+     "fg3m": 0.1,
+     "min": 20.1
+    },
+    "proj": {
+     "pts": 6.2,
+     "reb": 4.1,
+     "ast": 1.7,
+     "fg3m": 0.1
+    },
+    "lines": {
+     "pts": {
+      "line": 6.5,
+      "hits": 6,
+      "n": 10
+     },
+     "reb": {
+      "line": 4.5,
+      "hits": 3,
+      "n": 10
+     },
+     "ast": {
+      "line": 1.5,
+      "hits": 4,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 0.5,
+      "hits": 1,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "acb-pluleckas-acb-leyma-coruna",
+    "name": "L. Uleckas",
+    "gp": 11,
+    "fg3_pct": 0.268,
+    "min": 21.6,
+    "season": {
+     "pts": 9.5,
+     "reb": 6.8,
+     "ast": 0.7,
+     "fg3m": 1.0,
+     "min": 22.4
+    },
+    "recent": {
+     "pts": 9.3,
+     "reb": 7.4,
+     "ast": 0.8,
+     "fg3m": 0.9,
+     "min": 21.6
+    },
+    "proj": {
+     "pts": 9.4,
+     "reb": 7.5,
+     "ast": 0.8,
+     "fg3m": 1.1
+    },
+    "lines": {
+     "pts": {
+      "line": 9.5,
+      "hits": 4,
+      "n": 9
+     },
+     "reb": {
+      "line": 7.5,
+      "hits": 5,
+      "n": 9
+     },
+     "ast": {
+      "line": 0.5,
+      "hits": 4,
+      "n": 9
+     },
+     "fg3m": {
+      "line": 1.5,
+      "hits": 1,
+      "n": 9
+     }
+    }
+   },
+   {
+    "id": "acb-pgconditt-acb-leyma-coruna",
+    "name": "G. Conditt",
+    "gp": 12,
+    "fg3_pct": null,
+    "min": 19.2,
+    "season": {
+     "pts": 11.0,
+     "reb": 5.0,
+     "ast": 0.8,
+     "fg3m": 0.0,
+     "min": 19.5
+    },
+    "recent": {
+     "pts": 10.9,
+     "reb": 5.0,
+     "ast": 0.8,
+     "fg3m": 0.0,
+     "min": 19.2
+    },
+    "proj": {
+     "pts": 10.9,
+     "reb": 5.2,
+     "ast": 0.9,
+     "fg3m": 0.0
+    },
+    "lines": {
+     "pts": {
+      "line": 10.5,
+      "hits": 6,
+      "n": 10
+     },
+     "reb": {
+      "line": 5.5,
+      "hits": 3,
+      "n": 10
+     },
+     "ast": {
+      "line": 0.5,
+      "hits": 4,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 0.5,
+      "hits": 0,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "acb-ppjorgensen-acb-leyma-coruna",
+    "name": "P. Jorgensen",
+    "gp": 12,
+    "fg3_pct": 0.375,
+    "min": 19.1,
+    "season": {
+     "pts": 9.2,
+     "reb": 2.0,
+     "ast": 1.0,
+     "fg3m": 1.8,
+     "min": 19.0
+    },
+    "recent": {
+     "pts": 8.8,
+     "reb": 2.2,
+     "ast": 1.2,
+     "fg3m": 1.6,
+     "min": 19.1
+    },
+    "proj": {
+     "pts": 9.0,
+     "reb": 2.2,
+     "ast": 1.2,
+     "fg3m": 2.0
+    },
+    "lines": {
+     "pts": {
+      "line": 8.5,
+      "hits": 4,
+      "n": 10
+     },
+     "reb": {
+      "line": 2.5,
+      "hits": 3,
+      "n": 10
+     },
+     "ast": {
+      "line": 1.5,
+      "hits": 3,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 2.5,
+      "hits": 2,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "acb-pjdiaz-acb-leyma-coruna",
+    "name": "J. Diaz",
+    "gp": 12,
+    "fg3_pct": 0.5,
+    "min": 16.7,
+    "season": {
+     "pts": 5.3,
+     "reb": 2.7,
+     "ast": 0.4,
+     "fg3m": 1.2,
+     "min": 15.6
+    },
+    "recent": {
+     "pts": 5.7,
+     "reb": 2.6,
+     "ast": 0.4,
+     "fg3m": 1.2,
+     "min": 16.7
+    },
+    "proj": {
+     "pts": 5.5,
+     "reb": 2.7,
+     "ast": 0.4,
+     "fg3m": 1.4
+    },
+    "lines": {
+     "pts": {
+      "line": 5.5,
+      "hits": 3,
+      "n": 10
+     },
+     "reb": {
+      "line": 2.5,
+      "hits": 5,
+      "n": 10
+     },
+     "ast": {
+      "line": 0.5,
+      "hits": 3,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 1.5,
+      "hits": 2,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "acb-pksilins-acb-leyma-coruna",
+    "name": "K. Silins",
+    "gp": 12,
+    "fg3_pct": 0.188,
+    "min": 16.1,
+    "season": {
+     "pts": 7.7,
+     "reb": 1.6,
+     "ast": 0.3,
+     "fg3m": 0.5,
+     "min": 16.5
+    },
+    "recent": {
+     "pts": 8.4,
+     "reb": 1.4,
+     "ast": 0.2,
+     "fg3m": 0.6,
+     "min": 16.1
+    },
+    "proj": {
+     "pts": 8.1,
+     "reb": 1.5,
+     "ast": 0.3,
+     "fg3m": 0.7
+    },
+    "lines": {
+     "pts": {
+      "line": 8.5,
+      "hits": 4,
+      "n": 10
+     },
+     "reb": {
+      "line": 1.5,
+      "hits": 5,
+      "n": 10
+     },
+     "ast": {
+      "line": 0.5,
+      "hits": 2,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 0.5,
+      "hits": 5,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "acb-ptdimsa-acb-leyma-coruna",
+    "name": "T. Dimsa",
+    "gp": 7,
+    "fg3_pct": 0.283,
+    "min": 19.2,
+    "season": {
+     "pts": 7.4,
+     "reb": 1.9,
+     "ast": 1.0,
+     "fg3m": 1.9,
+     "min": 19.2
+    },
+    "recent": {
+     "pts": 7.4,
+     "reb": 1.9,
+     "ast": 1.0,
+     "fg3m": 1.9,
+     "min": 19.2
+    },
+    "proj": {
+     "pts": 7.4,
+     "reb": 2.0,
+     "ast": 1.1,
+     "fg3m": 2.3
+    },
+    "lines": {
+     "pts": {
+      "line": 7.5,
+      "hits": 4,
+      "n": 7
+     },
+     "reb": {
+      "line": 1.5,
+      "hits": 4,
+      "n": 7
+     },
+     "ast": {
+      "line": 1.5,
+      "hits": 2,
+      "n": 7
+     },
+     "fg3m": {
+      "line": 2.5,
+      "hits": 2,
+      "n": 7
+     }
+    }
+   }
+  ]
+ },
+ "calls": [
+  {
+   "stat": "pts",
+   "side": "over",
+   "line": 170.5,
+   "p": 0.856
+  },
+  {
+   "stat": "reb",
+   "side": "over",
+   "line": 69.5,
+   "p": 0.867
+  },
+  {
+   "stat": "ast",
+   "side": "over",
+   "line": 32.5,
+   "p": 0.883
+  },
+  {
+   "stat": "fg3m",
+   "side": "over",
+   "line": 16.5,
+   "p": 0.871
+  }
+ ]
+}

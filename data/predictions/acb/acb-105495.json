@@ -1,0 +1,1296 @@
+{
+ "id": "acb-105495",
+ "league": "acb",
+ "date": "2026-12-27T18:00:00Z",
+ "made_at": "2026-12-16T23:29:09Z",
+ "model": "1.0",
+ "home": "acb-recoletas-salud-san-pablo-burgos",
+ "away": "acb-casademont-zaragoza",
+ "win": {
+  "home": 0.444,
+  "away": 0.556
+ },
+ "margin": {
+  "mean": -1.8,
+  "sd": 12.83
+ },
+ "spread": {
+  "fav": "away",
+  "line": 1.5,
+  "p": 0.509
+ },
+ "score": {
+  "home": 90,
+  "away": 92
+ },
+ "stats": {
+  "pts": {
+   "home": 90.5,
+   "away": 92.3,
+   "total": 182.8,
+   "sd_total": 17.2,
+   "sd_margin": 12.83,
+   "parts": {
+    "home": {
+     "average": 91.27,
+     "home": 2.62,
+     "attack": -1.99,
+     "opp_defence": -1.39,
+     "fatigue": 0.0
+    },
+    "away": {
+     "average": 91.27,
+     "home": 0.0,
+     "attack": -0.0,
+     "opp_defence": 1.0,
+     "fatigue": 0.0
+    }
+   },
+   "out": {
+    "home": 0.0,
+    "away": 0.0
+   },
+   "league_total": 185.2,
+   "season_avg": {
+    "home": 89.1,
+    "away": 92.3
+   },
+   "lines": [
+    {
+     "line": 172.5,
+     "over": 0.725
+    },
+    {
+     "line": 177.5,
+     "over": 0.621
+    },
+    {
+     "line": 182.5,
+     "over": 0.507
+    },
+    {
+     "line": 187.5,
+     "over": 0.392
+    },
+    {
+     "line": 192.5,
+     "over": 0.286
+    }
+   ],
+   "call": {
+    "side": "under",
+    "line": 201.5,
+    "p": 0.862
+   },
+   "why": [
+    "Recoletas Salud San Pablo Burgos: 90.5 points expected (their offence produces 2.0 fewer than average; the opposing defence allows 1.4 fewer than average; home court adds +2.6).",
+    "Casademont Zaragoza: 92.3 points expected (the opposing defence allows 1.0 more than average).",
+    "In total, 182.8: 2.4 below a typical game in this league (185.2).",
+    "Call: under 201.5 (86% chance)."
+   ]
+  },
+  "reb": {
+   "home": 36.8,
+   "away": 38.3,
+   "total": 75.2,
+   "sd_total": 8.29,
+   "sd_margin": 7.88,
+   "parts": {
+    "home": {
+     "average": 36.83,
+     "home": 0.22,
+     "attack": 0.25,
+     "opp_defence": -0.48,
+     "fatigue": 0.0
+    },
+    "away": {
+     "average": 36.83,
+     "home": 0.0,
+     "attack": 0.17,
+     "opp_defence": 1.33,
+     "fatigue": 0.0
+    }
+   },
+   "out": {
+    "home": 0.0,
+    "away": 0.0
+   },
+   "league_total": 73.7,
+   "season_avg": {
+    "home": 37.9,
+    "away": 36.7
+   },
+   "lines": [
+    {
+     "line": 69.5,
+     "over": 0.753
+    },
+    {
+     "line": 72.5,
+     "over": 0.626
+    },
+    {
+     "line": 75.5,
+     "over": 0.484
+    },
+    {
+     "line": 78.5,
+     "over": 0.344
+    },
+    {
+     "line": 81.5,
+     "over": 0.223
+    }
+   ],
+   "call": {
+    "side": "over",
+    "line": 66.5,
+    "p": 0.852
+   },
+   "why": [
+    "Recoletas Salud San Pablo Burgos: 36.8 rebounds expected (home court adds +0.2).",
+    "Casademont Zaragoza: 38.3 rebounds expected (the opposing defence allows 1.3 more than average).",
+    "In total, 75.2: 1.4 above a typical game in this league (73.7).",
+    "Call: over 66.5 (85% chance)."
+   ]
+  },
+  "ast": {
+   "home": 17.6,
+   "away": 20.5,
+   "total": 38.2,
+   "sd_total": 5.75,
+   "sd_margin": 5.58,
+   "parts": {
+    "home": {
+     "average": 18.38,
+     "home": 0.64,
+     "attack": -0.81,
+     "opp_defence": -0.6,
+     "fatigue": 0.0
+    },
+    "away": {
+     "average": 18.38,
+     "home": 0.0,
+     "attack": 0.92,
+     "opp_defence": 1.24,
+     "fatigue": 0.0
+    }
+   },
+   "out": {
+    "home": 0.0,
+    "away": 0.0
+   },
+   "league_total": 37.3,
+   "season_avg": {
+    "home": 16.9,
+    "away": 20.4
+   },
+   "lines": [
+    {
+     "line": 32.5,
+     "over": 0.837
+    },
+    {
+     "line": 35.5,
+     "over": 0.678
+    },
+    {
+     "line": 38.5,
+     "over": 0.476
+    },
+    {
+     "line": 41.5,
+     "over": 0.281
+    },
+    {
+     "line": 44.5,
+     "over": 0.135
+    }
+   ],
+   "call": {
+    "side": "over",
+    "line": 31.5,
+    "p": 0.876
+   },
+   "why": [
+    "Recoletas Salud San Pablo Burgos: 17.6 assists expected (their offence produces 0.8 fewer than average; the opposing defence allows 0.6 fewer than average; home court adds +0.6).",
+    "Casademont Zaragoza: 20.5 assists expected (their offence produces 0.9 more than average; the opposing defence allows 1.2 more than average).",
+    "In total, 38.2: 0.9 above a typical game in this league (37.3).",
+    "Call: over 31.5 (88% chance)."
+   ]
+  },
+  "fg3m": {
+   "home": 10.5,
+   "away": 11.1,
+   "total": 21.6,
+   "sd_total": 4.79,
+   "sd_margin": 4.62,
+   "parts": {
+    "home": {
+     "average": 10.89,
+     "home": -0.15,
+     "attack": -0.58,
+     "opp_defence": 0.28,
+     "fatigue": 0.0
+    },
+    "away": {
+     "average": 10.89,
+     "home": 0.0,
+     "attack": -0.27,
+     "opp_defence": 0.5,
+     "fatigue": 0.0
+    }
+   },
+   "out": {
+    "home": 0.0,
+    "away": 0.0
+   },
+   "league_total": 21.6,
+   "season_avg": {
+    "home": 9.3,
+    "away": 10.7
+   },
+   "lines": [
+    {
+     "line": 17.5,
+     "over": 0.802
+    },
+    {
+     "line": 19.5,
+     "over": 0.667
+    },
+    {
+     "line": 21.5,
+     "over": 0.506
+    },
+    {
+     "line": 23.5,
+     "over": 0.344
+    },
+    {
+     "line": 25.5,
+     "over": 0.206
+    }
+   ],
+   "call": {
+    "side": "under",
+    "line": 27.5,
+    "p": 0.892
+   },
+   "why": [
+    "Recoletas Salud San Pablo Burgos: 10.5 threes expected (their offence produces 0.6 fewer than average; home court adds -0.2).",
+    "Casademont Zaragoza: 11.1 threes expected (the opposing defence allows 0.5 more than average).",
+    "In total, 21.6: 0.0 below a typical game in this league (21.6).",
+    "Call: under 27.5 (89% chance)."
+   ]
+  }
+ },
+ "rest": null,
+ "out": {
+  "home": [],
+  "away": []
+ },
+ "form": {
+  "home": {
+   "str": "LLWLL",
+   "net": -11.2,
+   "games": [
+    {
+     "r": "L",
+     "diff": -9,
+     "opp": "Río Breogán",
+     "home": false,
+     "game": "acb-105438"
+    },
+    {
+     "r": "L",
+     "diff": -23,
+     "opp": "Unicaja",
+     "home": true,
+     "game": "acb-105447"
+    },
+    {
+     "r": "W",
+     "diff": 8,
+     "opp": "Asisa Joventut",
+     "home": true,
+     "game": "acb-105462"
+    },
+    {
+     "r": "L",
+     "diff": -2,
+     "opp": "FIATC Girona",
+     "home": false,
+     "game": "acb-105472"
+    },
+    {
+     "r": "L",
+     "diff": -30,
+     "opp": "Barça",
+     "home": true,
+     "game": "acb-105482"
+    }
+   ]
+  },
+  "away": {
+   "str": "LWLWL",
+   "net": -0.8,
+   "games": [
+    {
+     "r": "L",
+     "diff": -5,
+     "opp": "Asisa Joventut",
+     "home": false,
+     "game": "acb-105440"
+    },
+    {
+     "r": "W",
+     "diff": 2,
+     "opp": "UCAM Murcia",
+     "home": false,
+     "game": "acb-105449"
+    },
+    {
+     "r": "L",
+     "diff": -6,
+     "opp": "Río Breogán",
+     "home": true,
+     "game": "acb-105458"
+    },
+    {
+     "r": "W",
+     "diff": 8,
+     "opp": "MoraBanc Andorra",
+     "home": false,
+     "game": "acb-105469"
+    },
+    {
+     "r": "L",
+     "diff": -3,
+     "opp": "Surne Bilbao",
+     "home": false,
+     "game": "acb-105477"
+    }
+   ]
+  }
+ },
+ "fit": {
+  "home_adv": 2.62,
+  "b2b": 0.0,
+  "n_games": 108
+ },
+ "players": {
+  "home": [
+   {
+    "id": "acb-pcaudige-acb-recoletas-salud-san-pablo-burgos",
+    "name": "C. Audige",
+    "gp": 12,
+    "fg3_pct": 0.392,
+    "min": 22.2,
+    "season": {
+     "pts": 14.8,
+     "reb": 1.4,
+     "ast": 1.6,
+     "fg3m": 2.4,
+     "min": 21.8
+    },
+    "recent": {
+     "pts": 14.6,
+     "reb": 1.2,
+     "ast": 1.6,
+     "fg3m": 2.4,
+     "min": 22.2
+    },
+    "proj": {
+     "pts": 14.9,
+     "reb": 1.2,
+     "ast": 1.7,
+     "fg3m": 2.7
+    },
+    "lines": {
+     "pts": {
+      "line": 14.5,
+      "hits": 4,
+      "n": 10
+     },
+     "reb": {
+      "line": 1.5,
+      "hits": 3,
+      "n": 10
+     },
+     "ast": {
+      "line": 1.5,
+      "hits": 5,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 2.5,
+      "hits": 4,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "acb-pcsengfelder-acb-recoletas-salud-san-pablo-burgos",
+    "name": "C. Sengfelder",
+    "gp": 12,
+    "fg3_pct": 0.4,
+    "min": 21.0,
+    "season": {
+     "pts": 9.6,
+     "reb": 5.0,
+     "ast": 1.1,
+     "fg3m": 1.3,
+     "min": 21.5
+    },
+    "recent": {
+     "pts": 9.1,
+     "reb": 4.9,
+     "ast": 1.1,
+     "fg3m": 1.5,
+     "min": 21.0
+    },
+    "proj": {
+     "pts": 9.4,
+     "reb": 4.8,
+     "ast": 1.1,
+     "fg3m": 1.6
+    },
+    "lines": {
+     "pts": {
+      "line": 9.5,
+      "hits": 5,
+      "n": 10
+     },
+     "reb": {
+      "line": 4.5,
+      "hits": 6,
+      "n": 10
+     },
+     "ast": {
+      "line": 1.5,
+      "hits": 3,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 1.5,
+      "hits": 5,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "acb-pdjsteward-acb-recoletas-salud-san-pablo-burgos",
+    "name": "DJ Steward",
+    "gp": 10,
+    "fg3_pct": 0.404,
+    "min": 24.1,
+    "season": {
+     "pts": 15.8,
+     "reb": 2.3,
+     "ast": 2.8,
+     "fg3m": 2.1,
+     "min": 23.9
+    },
+    "recent": {
+     "pts": 15.4,
+     "reb": 2.0,
+     "ast": 3.0,
+     "fg3m": 2.2,
+     "min": 24.1
+    },
+    "proj": {
+     "pts": 15.8,
+     "reb": 2.1,
+     "ast": 3.0,
+     "fg3m": 2.4
+    },
+    "lines": {
+     "pts": {
+      "line": 15.5,
+      "hits": 3,
+      "n": 8
+     },
+     "reb": {
+      "line": 2.5,
+      "hits": 3,
+      "n": 8
+     },
+     "ast": {
+      "line": 3.5,
+      "hits": 3,
+      "n": 8
+     },
+     "fg3m": {
+      "line": 2.5,
+      "hits": 4,
+      "n": 8
+     }
+    }
+   },
+   {
+    "id": "acb-pdradosavljevic-acb-recoletas-salud-san-pablo-burgos",
+    "name": "D.Radosavljevic",
+    "gp": 12,
+    "fg3_pct": 0.05,
+    "min": 18.3,
+    "season": {
+     "pts": 4.9,
+     "reb": 4.7,
+     "ast": 1.6,
+     "fg3m": 0.1,
+     "min": 18.6
+    },
+    "recent": {
+     "pts": 5.5,
+     "reb": 4.9,
+     "ast": 1.6,
+     "fg3m": 0.1,
+     "min": 18.3
+    },
+    "proj": {
+     "pts": 5.3,
+     "reb": 4.7,
+     "ast": 1.7,
+     "fg3m": 0.1
+    },
+    "lines": {
+     "pts": {
+      "line": 5.5,
+      "hits": 5,
+      "n": 10
+     },
+     "reb": {
+      "line": 4.5,
+      "hits": 4,
+      "n": 10
+     },
+     "ast": {
+      "line": 1.5,
+      "hits": 6,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 0.5,
+      "hits": 1,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "acb-pbkoprivica-acb-recoletas-salud-san-pablo-burgos",
+    "name": "B. Koprivica",
+    "gp": 12,
+    "fg3_pct": null,
+    "min": 16.4,
+    "season": {
+     "pts": 7.1,
+     "reb": 4.8,
+     "ast": 0.8,
+     "fg3m": 0.0,
+     "min": 16.3
+    },
+    "recent": {
+     "pts": 6.2,
+     "reb": 4.6,
+     "ast": 0.9,
+     "fg3m": 0.0,
+     "min": 16.4
+    },
+    "proj": {
+     "pts": 6.7,
+     "reb": 4.5,
+     "ast": 0.9,
+     "fg3m": 0.0
+    },
+    "lines": {
+     "pts": {
+      "line": 6.5,
+      "hits": 5,
+      "n": 10
+     },
+     "reb": {
+      "line": 4.5,
+      "hits": 4,
+      "n": 10
+     },
+     "ast": {
+      "line": 0.5,
+      "hits": 7,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 0.5,
+      "hits": 0,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "acb-psdoumbouya-acb-recoletas-salud-san-pablo-burgos",
+    "name": "S. Doumbouya",
+    "gp": 9,
+    "fg3_pct": 0.219,
+    "min": 22.7,
+    "season": {
+     "pts": 12.6,
+     "reb": 4.6,
+     "ast": 1.4,
+     "fg3m": 0.8,
+     "min": 21.9
+    },
+    "recent": {
+     "pts": 13.1,
+     "reb": 5.1,
+     "ast": 1.6,
+     "fg3m": 0.9,
+     "min": 22.7
+    },
+    "proj": {
+     "pts": 13.1,
+     "reb": 4.8,
+     "ast": 1.6,
+     "fg3m": 1.0
+    },
+    "lines": {
+     "pts": {
+      "line": 13.5,
+      "hits": 4,
+      "n": 7
+     },
+     "reb": {
+      "line": 4.5,
+      "hits": 4,
+      "n": 7
+     },
+     "ast": {
+      "line": 1.5,
+      "hits": 3,
+      "n": 7
+     },
+     "fg3m": {
+      "line": 0.5,
+      "hits": 3,
+      "n": 7
+     }
+    }
+   },
+   {
+    "id": "acb-prlobaco-acb-recoletas-salud-san-pablo-burgos",
+    "name": "R. Lobaco",
+    "gp": 12,
+    "fg3_pct": 0.409,
+    "min": 14.6,
+    "season": {
+     "pts": 5.5,
+     "reb": 2.3,
+     "ast": 0.8,
+     "fg3m": 0.8,
+     "min": 15.1
+    },
+    "recent": {
+     "pts": 6.0,
+     "reb": 2.1,
+     "ast": 0.8,
+     "fg3m": 0.9,
+     "min": 14.6
+    },
+    "proj": {
+     "pts": 5.9,
+     "reb": 2.1,
+     "ast": 0.8,
+     "fg3m": 1.0
+    },
+    "lines": {
+     "pts": {
+      "line": 5.5,
+      "hits": 5,
+      "n": 10
+     },
+     "reb": {
+      "line": 2.5,
+      "hits": 4,
+      "n": 10
+     },
+     "ast": {
+      "line": 0.5,
+      "hits": 5,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 0.5,
+      "hits": 5,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "acb-pddez-acb-recoletas-salud-san-pablo-burgos",
+    "name": "D. Díez",
+    "gp": 9,
+    "fg3_pct": 0.368,
+    "min": 17.3,
+    "season": {
+     "pts": 5.3,
+     "reb": 4.6,
+     "ast": 0.6,
+     "fg3m": 0.8,
+     "min": 17.3
+    },
+    "recent": {
+     "pts": 5.9,
+     "reb": 4.1,
+     "ast": 0.4,
+     "fg3m": 0.9,
+     "min": 17.3
+    },
+    "proj": {
+     "pts": 5.8,
+     "reb": 4.2,
+     "ast": 0.5,
+     "fg3m": 1.0
+    },
+    "lines": {
+     "pts": {
+      "line": 5.5,
+      "hits": 3,
+      "n": 7
+     },
+     "reb": {
+      "line": 4.5,
+      "hits": 3,
+      "n": 7
+     },
+     "ast": {
+      "line": 0.5,
+      "hits": 2,
+      "n": 7
+     },
+     "fg3m": {
+      "line": 0.5,
+      "hits": 3,
+      "n": 7
+     }
+    }
+   },
+   {
+    "id": "acb-probasohan-acb-recoletas-salud-san-pablo-burgos",
+    "name": "R. Obasohan",
+    "gp": 6,
+    "fg3_pct": 0.083,
+    "min": 19.2,
+    "season": {
+     "pts": 7.5,
+     "reb": 1.5,
+     "ast": 2.7,
+     "fg3m": 0.2,
+     "min": 19.2
+    },
+    "recent": {
+     "pts": 7.5,
+     "reb": 1.5,
+     "ast": 2.7,
+     "fg3m": 0.2,
+     "min": 19.2
+    },
+    "proj": {
+     "pts": 7.6,
+     "reb": 1.5,
+     "ast": 2.8,
+     "fg3m": 0.2
+    },
+    "lines": {
+     "pts": {
+      "line": 7.5,
+      "hits": 3,
+      "n": 6
+     },
+     "reb": {
+      "line": 1.5,
+      "hits": 2,
+      "n": 6
+     },
+     "ast": {
+      "line": 2.5,
+      "hits": 4,
+      "n": 6
+     },
+     "fg3m": {
+      "line": 0.5,
+      "hits": 1,
+      "n": 6
+     }
+    }
+   }
+  ],
+  "away": [
+   {
+    "id": "acb-pjjaworski-acb-casademont-zaragoza",
+    "name": "J. Jaworski",
+    "gp": 12,
+    "fg3_pct": 0.362,
+    "min": 25.4,
+    "season": {
+     "pts": 13.2,
+     "reb": 1.7,
+     "ast": 1.4,
+     "fg3m": 2.1,
+     "min": 25.7
+    },
+    "recent": {
+     "pts": 12.2,
+     "reb": 1.7,
+     "ast": 1.6,
+     "fg3m": 1.9,
+     "min": 25.4
+    },
+    "proj": {
+     "pts": 12.6,
+     "reb": 1.8,
+     "ast": 1.5,
+     "fg3m": 2.1
+    },
+    "lines": {
+     "pts": {
+      "line": 12.5,
+      "hits": 5,
+      "n": 10
+     },
+     "reb": {
+      "line": 1.5,
+      "hits": 5,
+      "n": 10
+     },
+     "ast": {
+      "line": 1.5,
+      "hits": 4,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 2.5,
+      "hits": 4,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "acb-prblumbergs-acb-casademont-zaragoza",
+    "name": "R. Blumbergs",
+    "gp": 12,
+    "fg3_pct": 0.368,
+    "min": 23.8,
+    "season": {
+     "pts": 8.2,
+     "reb": 4.3,
+     "ast": 1.2,
+     "fg3m": 1.2,
+     "min": 24.5
+    },
+    "recent": {
+     "pts": 7.8,
+     "reb": 3.7,
+     "ast": 1.3,
+     "fg3m": 1.2,
+     "min": 23.8
+    },
+    "proj": {
+     "pts": 8.0,
+     "reb": 4.1,
+     "ast": 1.3,
+     "fg3m": 1.2
+    },
+    "lines": {
+     "pts": {
+      "line": 7.5,
+      "hits": 6,
+      "n": 10
+     },
+     "reb": {
+      "line": 4.5,
+      "hits": 3,
+      "n": 10
+     },
+     "ast": {
+      "line": 1.5,
+      "hits": 4,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 1.5,
+      "hits": 5,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "acb-pnbrussino-acb-casademont-zaragoza",
+    "name": "N. Brussino",
+    "gp": 12,
+    "fg3_pct": 0.431,
+    "min": 23.7,
+    "season": {
+     "pts": 10.1,
+     "reb": 3.8,
+     "ast": 1.6,
+     "fg3m": 1.8,
+     "min": 23.3
+    },
+    "recent": {
+     "pts": 11.0,
+     "reb": 3.8,
+     "ast": 1.8,
+     "fg3m": 2.1,
+     "min": 23.7
+    },
+    "proj": {
+     "pts": 10.6,
+     "reb": 4.0,
+     "ast": 1.7,
+     "fg3m": 2.1
+    },
+    "lines": {
+     "pts": {
+      "line": 10.5,
+      "hits": 5,
+      "n": 10
+     },
+     "reb": {
+      "line": 3.5,
+      "hits": 6,
+      "n": 10
+     },
+     "ast": {
+      "line": 1.5,
+      "hits": 4,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 2.5,
+      "hits": 4,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "acb-pgvives-acb-casademont-zaragoza",
+    "name": "G. Vives",
+    "gp": 12,
+    "fg3_pct": 0.452,
+    "min": 22.7,
+    "season": {
+     "pts": 9.5,
+     "reb": 1.8,
+     "ast": 5.8,
+     "fg3m": 1.6,
+     "min": 22.0
+    },
+    "recent": {
+     "pts": 9.7,
+     "reb": 1.9,
+     "ast": 6.0,
+     "fg3m": 1.5,
+     "min": 22.7
+    },
+    "proj": {
+     "pts": 9.6,
+     "reb": 1.9,
+     "ast": 5.9,
+     "fg3m": 1.6
+    },
+    "lines": {
+     "pts": {
+      "line": 9.5,
+      "hits": 3,
+      "n": 10
+     },
+     "reb": {
+      "line": 1.5,
+      "hits": 5,
+      "n": 10
+     },
+     "ast": {
+      "line": 5.5,
+      "hits": 5,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 1.5,
+      "hits": 5,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "acb-plbirutis-acb-casademont-zaragoza",
+    "name": "L. Birutis",
+    "gp": 12,
+    "fg3_pct": null,
+    "min": 22.0,
+    "season": {
+     "pts": 15.2,
+     "reb": 6.2,
+     "ast": 2.2,
+     "fg3m": 0.0,
+     "min": 21.8
+    },
+    "recent": {
+     "pts": 17.2,
+     "reb": 6.8,
+     "ast": 2.1,
+     "fg3m": 0.0,
+     "min": 22.0
+    },
+    "proj": {
+     "pts": 16.4,
+     "reb": 6.9,
+     "ast": 2.1,
+     "fg3m": 0.0
+    },
+    "lines": {
+     "pts": {
+      "line": 16.5,
+      "hits": 6,
+      "n": 10
+     },
+     "reb": {
+      "line": 6.5,
+      "hits": 6,
+      "n": 10
+     },
+     "ast": {
+      "line": 2.5,
+      "hits": 3,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 0.5,
+      "hits": 0,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "acb-ptbellhaynes-acb-casademont-zaragoza",
+    "name": "T. Bell-Haynes",
+    "gp": 11,
+    "fg3_pct": 0.472,
+    "min": 23.4,
+    "season": {
+     "pts": 14.4,
+     "reb": 3.5,
+     "ast": 5.1,
+     "fg3m": 1.5,
+     "min": 22.8
+    },
+    "recent": {
+     "pts": 14.9,
+     "reb": 3.4,
+     "ast": 5.3,
+     "fg3m": 1.3,
+     "min": 23.4
+    },
+    "proj": {
+     "pts": 14.7,
+     "reb": 3.6,
+     "ast": 5.2,
+     "fg3m": 1.4
+    },
+    "lines": {
+     "pts": {
+      "line": 14.5,
+      "hits": 4,
+      "n": 9
+     },
+     "reb": {
+      "line": 3.5,
+      "hits": 4,
+      "n": 9
+     },
+     "ast": {
+      "line": 5.5,
+      "hits": 5,
+      "n": 9
+     },
+     "fg3m": {
+      "line": 1.5,
+      "hits": 5,
+      "n": 9
+     }
+    }
+   },
+   {
+    "id": "acb-paolaseni-acb-casademont-zaragoza",
+    "name": "A. Olaseni",
+    "gp": 12,
+    "fg3_pct": 0.0,
+    "min": 18.4,
+    "season": {
+     "pts": 7.3,
+     "reb": 5.8,
+     "ast": 1.2,
+     "fg3m": 0.0,
+     "min": 18.5
+    },
+    "recent": {
+     "pts": 7.4,
+     "reb": 5.2,
+     "ast": 1.2,
+     "fg3m": 0.0,
+     "min": 18.4
+    },
+    "proj": {
+     "pts": 7.4,
+     "reb": 5.7,
+     "ast": 1.2,
+     "fg3m": 0.0
+    },
+    "lines": {
+     "pts": {
+      "line": 7.5,
+      "hits": 4,
+      "n": 10
+     },
+     "reb": {
+      "line": 5.5,
+      "hits": 6,
+      "n": 10
+     },
+     "ast": {
+      "line": 1.5,
+      "hits": 4,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 0.5,
+      "hits": 0,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "acb-pchomesley-acb-casademont-zaragoza",
+    "name": "C. Homesley",
+    "gp": 9,
+    "fg3_pct": 0.343,
+    "min": 16.8,
+    "season": {
+     "pts": 7.9,
+     "reb": 2.1,
+     "ast": 0.6,
+     "fg3m": 1.3,
+     "min": 17.7
+    },
+    "recent": {
+     "pts": 7.0,
+     "reb": 2.3,
+     "ast": 0.4,
+     "fg3m": 1.3,
+     "min": 16.8
+    },
+    "proj": {
+     "pts": 7.4,
+     "reb": 2.3,
+     "ast": 0.5,
+     "fg3m": 1.4
+    },
+    "lines": {
+     "pts": {
+      "line": 7.5,
+      "hits": 3,
+      "n": 7
+     },
+     "reb": {
+      "line": 2.5,
+      "hits": 2,
+      "n": 7
+     },
+     "ast": {
+      "line": 0.5,
+      "hits": 2,
+      "n": 7
+     },
+     "fg3m": {
+      "line": 1.5,
+      "hits": 3,
+      "n": 7
+     }
+    }
+   },
+   {
+    "id": "acb-pmgonzlez-acb-casademont-zaragoza",
+    "name": "M. González",
+    "gp": 11,
+    "fg3_pct": 0.412,
+    "min": 12.1,
+    "season": {
+     "pts": 3.0,
+     "reb": 2.2,
+     "ast": 0.5,
+     "fg3m": 0.6,
+     "min": 12.4
+    },
+    "recent": {
+     "pts": 3.0,
+     "reb": 1.7,
+     "ast": 0.3,
+     "fg3m": 0.6,
+     "min": 12.1
+    },
+    "proj": {
+     "pts": 3.0,
+     "reb": 2.0,
+     "ast": 0.4,
+     "fg3m": 0.6
+    },
+    "lines": {
+     "pts": {
+      "line": 2.5,
+      "hits": 5,
+      "n": 9
+     },
+     "reb": {
+      "line": 1.5,
+      "hits": 5,
+      "n": 9
+     },
+     "ast": {
+      "line": 0.5,
+      "hits": 3,
+      "n": 9
+     },
+     "fg3m": {
+      "line": 0.5,
+      "hits": 5,
+      "n": 9
+     }
+    }
+   }
+  ]
+ },
+ "calls": [
+  {
+   "stat": "pts",
+   "side": "under",
+   "line": 201.5,
+   "p": 0.862
+  },
+  {
+   "stat": "reb",
+   "side": "over",
+   "line": 66.5,
+   "p": 0.852
+  },
+  {
+   "stat": "ast",
+   "side": "over",
+   "line": 31.5,
+   "p": 0.876
+  },
+  {
+   "stat": "fg3m",
+   "side": "under",
+   "line": 27.5,
+   "p": 0.892
+  }
+ ]
+}

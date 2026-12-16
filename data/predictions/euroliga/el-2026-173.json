@@ -2,22 +2,22 @@
  "id": "el-2026-173",
  "league": "euroliga",
  "date": "2026-12-17T19:00:00Z",
- "made_at": "2026-12-16T23:20:29Z",
+ "made_at": "2026-12-16T23:27:24Z",
  "model": "1.0",
  "home": "el-ULK",
  "away": "el-TEL",
  "win": {
-  "home": 0.856,
-  "away": 0.144
+  "home": 0.854,
+  "away": 0.146
  },
  "margin": {
-  "mean": 12.3,
+  "mean": 12.2,
   "sd": 11.6
  },
  "spread": {
   "fav": "home",
   "line": 12.5,
-  "p": 0.493
+  "p": 0.49
  },
  "score": {
   "home": 89,
@@ -26,23 +26,23 @@
  "stats": {
   "pts": {
    "home": 89.3,
-   "away": 77.0,
-   "total": 166.3,
-   "sd_total": 18.86,
+   "away": 77.1,
+   "total": 166.5,
+   "sd_total": 18.88,
    "sd_margin": 11.6,
    "parts": {
     "home": {
-     "average": 85.17,
-     "home": 2.89,
-     "attack": -1.64,
-     "opp_defence": 2.91,
+     "average": 85.21,
+     "home": 2.91,
+     "attack": -1.7,
+     "opp_defence": 2.9,
      "fatigue": 0.0
     },
     "away": {
-     "average": 85.17,
+     "average": 85.21,
      "home": 0.0,
-     "attack": -2.55,
-     "opp_defence": -5.65,
+     "attack": -2.49,
+     "opp_defence": -5.56,
      "fatigue": 0.0
     }
    },
@@ -58,55 +58,55 @@
    "lines": [
     {
      "line": 156.5,
-     "over": 0.698
+     "over": 0.701
     },
     {
      "line": 161.5,
-     "over": 0.601
+     "over": 0.604
     },
     {
      "line": 166.5,
-     "over": 0.496
+     "over": 0.499
     },
     {
      "line": 171.5,
-     "over": 0.392
+     "over": 0.395
     },
     {
      "line": 176.5,
-     "over": 0.294
+     "over": 0.298
     }
    ],
    "call": {
     "side": "under",
     "line": 186.5,
-    "p": 0.858
+    "p": 0.856
    },
    "why": [
-    "Fenerbahce Tarfin Istanbul: 89.3 points expected (their offence produces 1.6 fewer than average; the opposing defence allows 2.9 more than average; home court adds +2.9).",
-    "Maccabi Rapyd Tel Aviv: 77.0 points expected (their offence produces 2.5 fewer than average; the opposing defence allows 5.6 fewer than average).",
-    "In total, 166.3: 7.2 below a typical game in this league (173.5).",
+    "Fenerbahce Tarfin Istanbul: 89.3 points expected (their offence produces 1.7 fewer than average; the opposing defence allows 2.9 more than average; home court adds +2.9).",
+    "Maccabi Rapyd Tel Aviv: 77.1 points expected (their offence produces 2.5 fewer than average; the opposing defence allows 5.6 fewer than average).",
+    "In total, 166.5: 7.0 below a typical game in this league (173.5).",
     "Call: under 186.5 (86% chance)."
    ]
   },
   "reb": {
    "home": 36.9,
-   "away": 33.4,
+   "away": 33.5,
    "total": 70.3,
-   "sd_total": 8.1,
+   "sd_total": 8.11,
    "sd_margin": 7.36,
    "parts": {
     "home": {
-     "average": 35.62,
-     "home": 0.76,
-     "attack": 1.27,
-     "opp_defence": -0.74,
+     "average": 35.6,
+     "home": 0.75,
+     "attack": 1.23,
+     "opp_defence": -0.72,
      "fatigue": 0.0
     },
     "away": {
-     "average": 35.62,
+     "average": 35.6,
      "home": 0.0,
-     "attack": -1.94,
+     "attack": -1.87,
      "opp_defence": -0.24,
      "fatigue": 0.0
     }
@@ -131,7 +131,7 @@
     },
     {
      "line": 70.5,
-     "over": 0.493
+     "over": 0.492
     },
     {
      "line": 73.5,
@@ -148,31 +148,31 @@
     "p": 0.871
    },
    "why": [
-    "Fenerbahce Tarfin Istanbul: 36.9 rebounds expected (their offence produces 1.3 more than average; the opposing defence allows 0.7 fewer than average; home court adds +0.8).",
-    "Maccabi Rapyd Tel Aviv: 33.4 rebounds expected (their offence produces 1.9 fewer than average).",
+    "Fenerbahce Tarfin Istanbul: 36.9 rebounds expected (their offence produces 1.2 more than average; the opposing defence allows 0.7 fewer than average; home court adds +0.8).",
+    "Maccabi Rapyd Tel Aviv: 33.5 rebounds expected (their offence produces 1.9 fewer than average).",
     "In total, 70.3: 1.7 below a typical game in this league (72.1).",
     "Call: under 79.5 (87% chance)."
    ]
   },
   "ast": {
    "home": 19.6,
-   "away": 16.5,
+   "away": 16.6,
    "total": 36.1,
-   "sd_total": 6.03,
-   "sd_margin": 4.96,
+   "sd_total": 6.04,
+   "sd_margin": 4.97,
    "parts": {
     "home": {
-     "average": 18.7,
+     "average": 18.72,
      "home": 0.66,
-     "attack": -1.35,
-     "opp_defence": 1.56,
+     "attack": -1.37,
+     "opp_defence": 1.55,
      "fatigue": 0.0
     },
     "away": {
-     "average": 18.7,
+     "average": 18.72,
      "home": 0.0,
-     "attack": -0.7,
-     "opp_defence": -1.49,
+     "attack": -0.68,
+     "opp_defence": -1.46,
      "fatigue": 0.0
     }
    },
@@ -188,39 +188,39 @@
    "lines": [
     {
      "line": 30.5,
-     "over": 0.823
+     "over": 0.825
     },
     {
      "line": 33.5,
-     "over": 0.667
+     "over": 0.67
     },
     {
      "line": 36.5,
-     "over": 0.474
+     "over": 0.477
     },
     {
      "line": 39.5,
-     "over": 0.287
+     "over": 0.289
     },
     {
      "line": 42.5,
-     "over": 0.144
+     "over": 0.146
     }
    ],
    "call": {
     "side": "under",
     "line": 42.5,
-    "p": 0.856
+    "p": 0.854
    },
    "why": [
-    "Fenerbahce Tarfin Istanbul: 19.6 assists expected (their offence produces 1.3 fewer than average; the opposing defence allows 1.6 more than average; home court adds +0.7).",
-    "Maccabi Rapyd Tel Aviv: 16.5 assists expected (their offence produces 0.7 fewer than average; the opposing defence allows 1.5 fewer than average).",
-    "In total, 36.1: 2.1 below a typical game in this league (38.2).",
-    "Call: under 42.5 (86% chance)."
+    "Fenerbahce Tarfin Istanbul: 19.6 assists expected (their offence produces 1.4 fewer than average; the opposing defence allows 1.6 more than average; home court adds +0.7).",
+    "Maccabi Rapyd Tel Aviv: 16.6 assists expected (their offence produces 0.7 fewer than average; the opposing defence allows 1.5 fewer than average).",
+    "In total, 36.1: 2.0 below a typical game in this league (38.2).",
+    "Call: under 42.5 (85% chance)."
    ]
   },
   "fg3m": {
-   "home": 11.7,
+   "home": 11.6,
    "away": 8.1,
    "total": 19.8,
    "sd_total": 4.55,
@@ -228,16 +228,16 @@
    "parts": {
     "home": {
      "average": 9.52,
-     "home": 0.51,
-     "attack": 0.01,
-     "opp_defence": 1.62,
+     "home": 0.5,
+     "attack": 0.0,
+     "opp_defence": 1.61,
      "fatigue": 0.0
     },
     "away": {
      "average": 9.52,
      "home": 0.0,
-     "attack": -0.37,
-     "opp_defence": -1.06,
+     "attack": -0.38,
+     "opp_defence": -1.04,
      "fatigue": 0.0
     }
    },
@@ -257,7 +257,7 @@
     },
     {
      "line": 17.5,
-     "over": 0.69
+     "over": 0.689
     },
     {
      "line": 19.5,
@@ -265,7 +265,7 @@
     },
     {
      "line": 21.5,
-     "over": 0.35
+     "over": 0.351
     },
     {
      "line": 23.5,
@@ -278,8 +278,8 @@
     "p": 0.876
    },
    "why": [
-    "Fenerbahce Tarfin Istanbul: 11.7 threes expected (the opposing defence allows 1.6 more than average; home court adds +0.5).",
-    "Maccabi Rapyd Tel Aviv: 8.1 threes expected (their offence produces 0.4 fewer than average; the opposing defence allows 1.1 fewer than average).",
+    "Fenerbahce Tarfin Istanbul: 11.6 threes expected (the opposing defence allows 1.6 more than average; home court adds +0.5).",
+    "Maccabi Rapyd Tel Aviv: 8.1 threes expected (their offence produces 0.4 fewer than average; the opposing defence allows 1.0 fewer than average).",
     "In total, 19.8: 0.2 above a typical game in this league (19.6).",
     "Call: over 14.5 (88% chance)."
    ]
@@ -375,9 +375,9 @@
   }
  },
  "fit": {
-  "home_adv": 2.89,
+  "home_adv": 2.91,
   "b2b": 0.0,
-  "n_games": 539
+  "n_games": 572
  },
  "players": {
   "home": [
@@ -846,7 +846,7 @@
     },
     "proj": {
      "pts": 6.4,
-     "reb": 4.7,
+     "reb": 4.8,
      "ast": 1.1,
      "fg3m": 0.1
     },
@@ -944,7 +944,7 @@
     },
     "proj": {
      "pts": 5.9,
-     "reb": 4.8,
+     "reb": 4.9,
      "ast": 0.6,
      "fg3m": 0.6
     },
@@ -994,7 +994,7 @@
     "proj": {
      "pts": 10.3,
      "reb": 1.9,
-     "ast": 4.1,
+     "ast": 4.2,
      "fg3m": 1.3
     },
     "lines": {
@@ -1041,8 +1041,8 @@
      "min": 19.6
     },
     "proj": {
-     "pts": 9.4,
-     "reb": 3.1,
+     "pts": 9.5,
+     "reb": 3.2,
      "ast": 0.5,
      "fg3m": 1.6
     },
@@ -1271,13 +1271,13 @@
   {
    "stat": "win",
    "pick": "home",
-   "p": 0.856
+   "p": 0.854
   },
   {
    "stat": "pts",
    "side": "under",
    "line": 186.5,
-   "p": 0.858
+   "p": 0.856
   },
   {
    "stat": "reb",
@@ -1289,7 +1289,7 @@
    "stat": "ast",
    "side": "under",
    "line": 42.5,
-   "p": 0.856
+   "p": 0.854
   },
   {
    "stat": "fg3m",

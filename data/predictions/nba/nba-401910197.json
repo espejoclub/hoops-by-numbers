@@ -2,22 +2,22 @@
  "id": "nba-401910197",
  "league": "nba",
  "date": "2026-12-27T23:00:00Z",
- "made_at": "2026-12-16T23:03:26Z",
+ "made_at": "2026-12-16T23:25:38Z",
  "model": "1.0",
  "home": "nba-14",
  "away": "nba-30",
  "win": {
-  "home": 0.734,
-  "away": 0.266
+  "home": 0.732,
+  "away": 0.268
  },
  "margin": {
-  "mean": 9.2,
+  "mean": 9.1,
   "sd": 14.74
  },
  "spread": {
   "fav": "home",
   "line": 9.5,
-  "p": 0.492
+  "p": 0.489
  },
  "score": {
   "home": 117,
@@ -25,7 +25,7 @@
  },
  "stats": {
   "pts": {
-   "home": 117.0,
+   "home": 116.9,
    "away": 107.8,
    "total": 224.7,
    "sd_total": 19.0,
@@ -83,7 +83,7 @@
     "p": 0.851
    },
    "why": [
-    "Miami Heat: 117.0 points expected (their offence produces 4.1 more than average; the opposing defence allows 1.9 fewer than average; home court adds +1.6; fatigue (back-to-back games) moves it +1.5).",
+    "Miami Heat: 116.9 points expected (their offence produces 4.1 more than average; the opposing defence allows 1.9 fewer than average; home court adds +1.6; fatigue (back-to-back games) moves it +1.5).",
     "Charlotte Hornets: 107.8 points expected (their offence produces 5.7 fewer than average; the opposing defence allows 2.4 more than average; fatigue (back-to-back games) moves it -0.6).",
     "In total, 224.7: 0.6 below a typical game in this league (225.3).",
     "Call: under 244.5 (85% chance)."
@@ -510,8 +510,8 @@
     },
     "lines": {
      "pts": {
-      "line": 27.5,
-      "hits": 4,
+      "line": 26.5,
+      "hits": 5,
       "n": 8
      },
      "reb": {

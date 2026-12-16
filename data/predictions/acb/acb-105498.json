@@ -1,0 +1,1296 @@
+{
+ "id": "acb-105498",
+ "league": "acb",
+ "date": "2026-12-27T18:00:00Z",
+ "made_at": "2026-12-16T23:29:09Z",
+ "model": "1.0",
+ "home": "acb-fiatc-girona",
+ "away": "acb-valencia-basket",
+ "win": {
+  "home": 0.328,
+  "away": 0.672
+ },
+ "margin": {
+  "mean": -5.7,
+  "sd": 12.83
+ },
+ "spread": {
+  "fav": "away",
+  "line": 5.5,
+  "p": 0.506
+ },
+ "score": {
+  "home": 91,
+  "away": 97
+ },
+ "stats": {
+  "pts": {
+   "home": 91.2,
+   "away": 96.9,
+   "total": 188.0,
+   "sd_total": 17.2,
+   "sd_margin": 12.83,
+   "parts": {
+    "home": {
+     "average": 91.27,
+     "home": 2.62,
+     "attack": -1.2,
+     "opp_defence": -1.53,
+     "fatigue": 0.0
+    },
+    "away": {
+     "average": 91.27,
+     "home": 0.0,
+     "attack": 5.6,
+     "opp_defence": -0.01,
+     "fatigue": 0.0
+    }
+   },
+   "out": {
+    "home": 0.0,
+    "away": 0.0
+   },
+   "league_total": 185.2,
+   "season_avg": {
+    "home": 89.4,
+    "away": 102.1
+   },
+   "lines": [
+    {
+     "line": 178.5,
+     "over": 0.71
+    },
+    {
+     "line": 183.5,
+     "over": 0.604
+    },
+    {
+     "line": 188.5,
+     "over": 0.489
+    },
+    {
+     "line": 193.5,
+     "over": 0.375
+    },
+    {
+     "line": 198.5,
+     "over": 0.271
+    }
+   ],
+   "call": {
+    "side": "over",
+    "line": 169.5,
+    "p": 0.859
+   },
+   "why": [
+    "FIATC Girona: 91.2 points expected (their offence produces 1.2 fewer than average; the opposing defence allows 1.5 fewer than average; home court adds +2.6).",
+    "Valencia Basket: 96.9 points expected (their offence produces 5.6 more than average).",
+    "In total, 188.0: 2.8 above a typical game in this league (185.2).",
+    "Call: over 169.5 (86% chance)."
+   ]
+  },
+  "reb": {
+   "home": 37.4,
+   "away": 37.4,
+   "total": 74.9,
+   "sd_total": 8.29,
+   "sd_margin": 7.88,
+   "parts": {
+    "home": {
+     "average": 36.83,
+     "home": 0.22,
+     "attack": -0.07,
+     "opp_defence": 0.45,
+     "fatigue": 0.0
+    },
+    "away": {
+     "average": 36.83,
+     "home": 0.0,
+     "attack": 1.25,
+     "opp_defence": -0.65,
+     "fatigue": 0.0
+    }
+   },
+   "out": {
+    "home": 0.0,
+    "away": 0.0
+   },
+   "league_total": 73.7,
+   "season_avg": {
+    "home": 36.3,
+    "away": 39.2
+   },
+   "lines": [
+    {
+     "line": 68.5,
+     "over": 0.779
+    },
+    {
+     "line": 71.5,
+     "over": 0.658
+    },
+    {
+     "line": 74.5,
+     "over": 0.518
+    },
+    {
+     "line": 77.5,
+     "over": 0.376
+    },
+    {
+     "line": 80.5,
+     "over": 0.249
+    }
+   ],
+   "call": {
+    "side": "over",
+    "line": 65.5,
+    "p": 0.871
+   },
+   "why": [
+    "FIATC Girona: 37.4 rebounds expected (home court adds +0.2).",
+    "Valencia Basket: 37.4 rebounds expected (their offence produces 1.2 more than average; the opposing defence allows 0.6 fewer than average).",
+    "In total, 74.9: 1.1 above a typical game in this league (73.7).",
+    "Call: over 65.5 (87% chance)."
+   ]
+  },
+  "ast": {
+   "home": 17.7,
+   "away": 19.0,
+   "total": 36.7,
+   "sd_total": 5.75,
+   "sd_margin": 5.58,
+   "parts": {
+    "home": {
+     "average": 18.38,
+     "home": 0.64,
+     "attack": -1.19,
+     "opp_defence": -0.14,
+     "fatigue": 0.0
+    },
+    "away": {
+     "average": 18.38,
+     "home": 0.0,
+     "attack": -0.07,
+     "opp_defence": 0.68,
+     "fatigue": 0.0
+    }
+   },
+   "out": {
+    "home": 0.0,
+    "away": 0.0
+   },
+   "league_total": 37.3,
+   "season_avg": {
+    "home": 16.2,
+    "away": 18.7
+   },
+   "lines": [
+    {
+     "line": 30.5,
+     "over": 0.859
+    },
+    {
+     "line": 33.5,
+     "over": 0.71
+    },
+    {
+     "line": 36.5,
+     "over": 0.513
+    },
+    {
+     "line": 39.5,
+     "over": 0.312
+    },
+    {
+     "line": 42.5,
+     "over": 0.156
+    }
+   ],
+   "call": {
+    "side": "under",
+    "line": 43.5,
+    "p": 0.882
+   },
+   "why": [
+    "FIATC Girona: 17.7 assists expected (their offence produces 1.2 fewer than average; home court adds +0.6).",
+    "Valencia Basket: 19.0 assists expected (the opposing defence allows 0.7 more than average).",
+    "In total, 36.7: 0.6 below a typical game in this league (37.3).",
+    "Call: under 43.5 (88% chance)."
+   ]
+  },
+  "fg3m": {
+   "home": 10.0,
+   "away": 12.1,
+   "total": 22.0,
+   "sd_total": 4.79,
+   "sd_margin": 4.62,
+   "parts": {
+    "home": {
+     "average": 10.89,
+     "home": -0.15,
+     "attack": 0.19,
+     "opp_defence": -0.95,
+     "fatigue": 0.0
+    },
+    "away": {
+     "average": 10.89,
+     "home": 0.0,
+     "attack": 0.26,
+     "opp_defence": 0.91,
+     "fatigue": 0.0
+    }
+   },
+   "out": {
+    "home": 0.0,
+    "away": 0.0
+   },
+   "league_total": 21.6,
+   "season_avg": {
+    "home": 11.1,
+    "away": 11.2
+   },
+   "lines": [
+    {
+     "line": 18.5,
+     "over": 0.77
+    },
+    {
+     "line": 20.5,
+     "over": 0.626
+    },
+    {
+     "line": 22.5,
+     "over": 0.462
+    },
+    {
+     "line": 24.5,
+     "over": 0.304
+    },
+    {
+     "line": 26.5,
+     "over": 0.176
+    }
+   ],
+   "call": {
+    "side": "over",
+    "line": 16.5,
+    "p": 0.876
+   },
+   "why": [
+    "FIATC Girona: 10.0 threes expected (the opposing defence allows 0.9 fewer than average; home court adds -0.2).",
+    "Valencia Basket: 12.1 threes expected (the opposing defence allows 0.9 more than average).",
+    "In total, 22.0: 0.5 above a typical game in this league (21.6).",
+    "Call: over 16.5 (88% chance)."
+   ]
+  }
+ },
+ "rest": null,
+ "out": {
+  "home": [],
+  "away": []
+ },
+ "form": {
+  "home": {
+   "str": "LLWWW",
+   "net": 1.0,
+   "games": [
+    {
+     "r": "L",
+     "diff": -12,
+     "opp": "Unicaja",
+     "home": false,
+     "game": "acb-105443"
+    },
+    {
+     "r": "L",
+     "diff": -10,
+     "opp": "Monbus Obradoiro",
+     "home": false,
+     "game": "acb-105450"
+    },
+    {
+     "r": "W",
+     "diff": 7,
+     "opp": "Barça",
+     "home": true,
+     "game": "acb-105460"
+    },
+    {
+     "r": "W",
+     "diff": 2,
+     "opp": "Recoletas Salud San Pablo Burgos",
+     "home": true,
+     "game": "acb-105472"
+    },
+    {
+     "r": "W",
+     "diff": 18,
+     "opp": "La Laguna Tenerife",
+     "home": false,
+     "game": "acb-105481"
+    }
+   ]
+  },
+  "away": {
+   "str": "WWWLW",
+   "net": 13.6,
+   "games": [
+    {
+     "r": "W",
+     "diff": 14,
+     "opp": "Leyma Coruña",
+     "home": true,
+     "game": "acb-105442"
+    },
+    {
+     "r": "W",
+     "diff": 18,
+     "opp": "Río Breogán",
+     "home": true,
+     "game": "acb-105453"
+    },
+    {
+     "r": "W",
+     "diff": 14,
+     "opp": "Unicaja",
+     "home": false,
+     "game": "acb-105464"
+    },
+    {
+     "r": "L",
+     "diff": -8,
+     "opp": "Asisa Joventut",
+     "home": false,
+     "game": "acb-105468"
+    },
+    {
+     "r": "W",
+     "diff": 30,
+     "opp": "Kids&Us Manresa",
+     "home": false,
+     "game": "acb-105474"
+    }
+   ]
+  }
+ },
+ "fit": {
+  "home_adv": 2.62,
+  "b2b": 0.0,
+  "n_games": 108
+ },
+ "players": {
+  "home": [
+   {
+    "id": "acb-pdnguessan-acb-fiatc-girona",
+    "name": "D. N'Guessan",
+    "gp": 12,
+    "fg3_pct": 0.4,
+    "min": 25.3,
+    "season": {
+     "pts": 9.3,
+     "reb": 5.0,
+     "ast": 1.2,
+     "fg3m": 0.5,
+     "min": 25.3
+    },
+    "recent": {
+     "pts": 9.3,
+     "reb": 5.1,
+     "ast": 1.4,
+     "fg3m": 0.6,
+     "min": 25.3
+    },
+    "proj": {
+     "pts": 9.5,
+     "reb": 5.2,
+     "ast": 1.4,
+     "fg3m": 0.5
+    },
+    "lines": {
+     "pts": {
+      "line": 9.5,
+      "hits": 4,
+      "n": 10
+     },
+     "reb": {
+      "line": 5.5,
+      "hits": 3,
+      "n": 10
+     },
+     "ast": {
+      "line": 1.5,
+      "hits": 5,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 0.5,
+      "hits": 5,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "acb-pmgeben-acb-fiatc-girona",
+    "name": "M. Geben",
+    "gp": 12,
+    "fg3_pct": 0.429,
+    "min": 23.8,
+    "season": {
+     "pts": 10.3,
+     "reb": 6.2,
+     "ast": 1.5,
+     "fg3m": 1.0,
+     "min": 23.7
+    },
+    "recent": {
+     "pts": 10.3,
+     "reb": 6.2,
+     "ast": 1.6,
+     "fg3m": 1.1,
+     "min": 23.8
+    },
+    "proj": {
+     "pts": 10.5,
+     "reb": 6.4,
+     "ast": 1.7,
+     "fg3m": 1.0
+    },
+    "lines": {
+     "pts": {
+      "line": 10.5,
+      "hits": 5,
+      "n": 10
+     },
+     "reb": {
+      "line": 6.5,
+      "hits": 3,
+      "n": 10
+     },
+     "ast": {
+      "line": 1.5,
+      "hits": 4,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 0.5,
+      "hits": 8,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "acb-psmartnez-acb-fiatc-girona",
+    "name": "S. Martínez",
+    "gp": 12,
+    "fg3_pct": 0.333,
+    "min": 23.3,
+    "season": {
+     "pts": 5.8,
+     "reb": 3.2,
+     "ast": 1.2,
+     "fg3m": 0.8,
+     "min": 23.2
+    },
+    "recent": {
+     "pts": 6.4,
+     "reb": 3.8,
+     "ast": 1.4,
+     "fg3m": 0.9,
+     "min": 23.3
+    },
+    "proj": {
+     "pts": 6.3,
+     "reb": 3.7,
+     "ast": 1.4,
+     "fg3m": 0.8
+    },
+    "lines": {
+     "pts": {
+      "line": 6.5,
+      "hits": 4,
+      "n": 10
+     },
+     "reb": {
+      "line": 3.5,
+      "hits": 6,
+      "n": 10
+     },
+     "ast": {
+      "line": 1.5,
+      "hits": 4,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 0.5,
+      "hits": 5,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "acb-papluta-acb-fiatc-girona",
+    "name": "A. Pluta",
+    "gp": 12,
+    "fg3_pct": 0.306,
+    "min": 21.2,
+    "season": {
+     "pts": 8.4,
+     "reb": 1.9,
+     "ast": 2.7,
+     "fg3m": 1.6,
+     "min": 20.3
+    },
+    "recent": {
+     "pts": 9.5,
+     "reb": 2.1,
+     "ast": 2.7,
+     "fg3m": 1.9,
+     "min": 21.2
+    },
+    "proj": {
+     "pts": 9.2,
+     "reb": 2.1,
+     "ast": 2.9,
+     "fg3m": 1.6
+    },
+    "lines": {
+     "pts": {
+      "line": 9.5,
+      "hits": 6,
+      "n": 10
+     },
+     "reb": {
+      "line": 2.5,
+      "hits": 4,
+      "n": 10
+     },
+     "ast": {
+      "line": 2.5,
+      "hits": 4,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 1.5,
+      "hits": 5,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "acb-pjprez-acb-fiatc-girona",
+    "name": "J. Pérez",
+    "gp": 10,
+    "fg3_pct": 0.4,
+    "min": 22.8,
+    "season": {
+     "pts": 19.5,
+     "reb": 3.8,
+     "ast": 2.1,
+     "fg3m": 2.4,
+     "min": 22.4
+    },
+    "recent": {
+     "pts": 20.0,
+     "reb": 3.1,
+     "ast": 2.2,
+     "fg3m": 2.8,
+     "min": 22.8
+    },
+    "proj": {
+     "pts": 20.2,
+     "reb": 3.5,
+     "ast": 2.4,
+     "fg3m": 2.4
+    },
+    "lines": {
+     "pts": {
+      "line": 20.5,
+      "hits": 2,
+      "n": 8
+     },
+     "reb": {
+      "line": 3.5,
+      "hits": 4,
+      "n": 8
+     },
+     "ast": {
+      "line": 2.5,
+      "hits": 3,
+      "n": 8
+     },
+     "fg3m": {
+      "line": 2.5,
+      "hits": 4,
+      "n": 8
+     }
+    }
+   },
+   {
+    "id": "acb-pnmaric-acb-fiatc-girona",
+    "name": "N. Maric",
+    "gp": 12,
+    "fg3_pct": 0.0,
+    "min": 15.3,
+    "season": {
+     "pts": 5.8,
+     "reb": 2.8,
+     "ast": 0.7,
+     "fg3m": 0.0,
+     "min": 15.4
+    },
+    "recent": {
+     "pts": 6.0,
+     "reb": 2.7,
+     "ast": 0.4,
+     "fg3m": 0.0,
+     "min": 15.3
+    },
+    "proj": {
+     "pts": 6.0,
+     "reb": 2.8,
+     "ast": 0.6,
+     "fg3m": 0.0
+    },
+    "lines": {
+     "pts": {
+      "line": 6.5,
+      "hits": 4,
+      "n": 10
+     },
+     "reb": {
+      "line": 2.5,
+      "hits": 6,
+      "n": 10
+     },
+     "ast": {
+      "line": 0.5,
+      "hits": 4,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 0.5,
+      "hits": 0,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "acb-pswhittaker-acb-fiatc-girona",
+    "name": "S. Whittaker",
+    "gp": 9,
+    "fg3_pct": 0.333,
+    "min": 21.8,
+    "season": {
+     "pts": 9.4,
+     "reb": 2.7,
+     "ast": 2.4,
+     "fg3m": 1.0,
+     "min": 22.0
+    },
+    "recent": {
+     "pts": 8.3,
+     "reb": 2.9,
+     "ast": 2.0,
+     "fg3m": 0.7,
+     "min": 21.8
+    },
+    "proj": {
+     "pts": 8.9,
+     "reb": 2.9,
+     "ast": 2.4,
+     "fg3m": 0.7
+    },
+    "lines": {
+     "pts": {
+      "line": 8.5,
+      "hits": 4,
+      "n": 7
+     },
+     "reb": {
+      "line": 2.5,
+      "hits": 4,
+      "n": 7
+     },
+     "ast": {
+      "line": 2.5,
+      "hits": 2,
+      "n": 7
+     },
+     "fg3m": {
+      "line": 0.5,
+      "hits": 4,
+      "n": 7
+     }
+    }
+   },
+   {
+    "id": "acb-pakunc-acb-fiatc-girona",
+    "name": "A. Kunc",
+    "gp": 11,
+    "fg3_pct": 0.286,
+    "min": 12.0,
+    "season": {
+     "pts": 3.0,
+     "reb": 2.3,
+     "ast": 0.5,
+     "fg3m": 0.5,
+     "min": 11.7
+    },
+    "recent": {
+     "pts": 3.3,
+     "reb": 2.3,
+     "ast": 0.5,
+     "fg3m": 0.6,
+     "min": 12.0
+    },
+    "proj": {
+     "pts": 3.2,
+     "reb": 2.4,
+     "ast": 0.5,
+     "fg3m": 0.5
+    },
+    "lines": {
+     "pts": {
+      "line": 3.5,
+      "hits": 5,
+      "n": 10
+     },
+     "reb": {
+      "line": 2.5,
+      "hits": 4,
+      "n": 10
+     },
+     "ast": {
+      "line": 0.5,
+      "hits": 3,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 0.5,
+      "hits": 4,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "acb-pgglas-acb-fiatc-girona",
+    "name": "G. Glas",
+    "gp": 8,
+    "fg3_pct": 0.4,
+    "min": 14.9,
+    "season": {
+     "pts": 5.9,
+     "reb": 2.4,
+     "ast": 0.6,
+     "fg3m": 1.5,
+     "min": 14.9
+    },
+    "recent": {
+     "pts": 5.9,
+     "reb": 2.4,
+     "ast": 0.6,
+     "fg3m": 1.5,
+     "min": 14.9
+    },
+    "proj": {
+     "pts": 6.0,
+     "reb": 2.5,
+     "ast": 0.7,
+     "fg3m": 1.4
+    },
+    "lines": {
+     "pts": {
+      "line": 6.5,
+      "hits": 3,
+      "n": 8
+     },
+     "reb": {
+      "line": 2.5,
+      "hits": 2,
+      "n": 8
+     },
+     "ast": {
+      "line": 0.5,
+      "hits": 3,
+      "n": 8
+     },
+     "fg3m": {
+      "line": 1.5,
+      "hits": 4,
+      "n": 8
+     }
+    }
+   }
+  ],
+  "away": [
+   {
+    "id": "acb-pktaylor-acb-valencia-basket",
+    "name": "K. Taylor",
+    "gp": 12,
+    "fg3_pct": 0.308,
+    "min": 20.9,
+    "season": {
+     "pts": 9.8,
+     "reb": 4.0,
+     "ast": 2.3,
+     "fg3m": 1.0,
+     "min": 21.2
+    },
+    "recent": {
+     "pts": 9.6,
+     "reb": 4.0,
+     "ast": 2.0,
+     "fg3m": 0.8,
+     "min": 20.9
+    },
+    "proj": {
+     "pts": 9.2,
+     "reb": 3.8,
+     "ast": 2.2,
+     "fg3m": 0.9
+    },
+    "lines": {
+     "pts": {
+      "line": 9.5,
+      "hits": 7,
+      "n": 10
+     },
+     "reb": {
+      "line": 3.5,
+      "hits": 6,
+      "n": 10
+     },
+     "ast": {
+      "line": 2.5,
+      "hits": 3,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 0.5,
+      "hits": 6,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "acb-ptjshorts-acb-valencia-basket",
+    "name": "TJ Shorts",
+    "gp": 12,
+    "fg3_pct": 0.28,
+    "min": 20.8,
+    "season": {
+     "pts": 15.2,
+     "reb": 2.6,
+     "ast": 5.1,
+     "fg3m": 0.6,
+     "min": 20.9
+    },
+    "recent": {
+     "pts": 14.9,
+     "reb": 2.5,
+     "ast": 5.0,
+     "fg3m": 0.4,
+     "min": 20.8
+    },
+    "proj": {
+     "pts": 14.3,
+     "reb": 2.4,
+     "ast": 5.1,
+     "fg3m": 0.5
+    },
+    "lines": {
+     "pts": {
+      "line": 14.5,
+      "hits": 6,
+      "n": 10
+     },
+     "reb": {
+      "line": 2.5,
+      "hits": 4,
+      "n": 10
+     },
+     "ast": {
+      "line": 5.5,
+      "hits": 3,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 0.5,
+      "hits": 3,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "acb-pdosetkowski-acb-valencia-basket",
+    "name": "D. Osetkowski",
+    "gp": 10,
+    "fg3_pct": 0.559,
+    "min": 20.2,
+    "season": {
+     "pts": 7.3,
+     "reb": 3.6,
+     "ast": 1.2,
+     "fg3m": 1.9,
+     "min": 20.2
+    },
+    "recent": {
+     "pts": 7.3,
+     "reb": 3.6,
+     "ast": 1.2,
+     "fg3m": 1.9,
+     "min": 20.2
+    },
+    "proj": {
+     "pts": 6.9,
+     "reb": 3.4,
+     "ast": 1.2,
+     "fg3m": 2.0
+    },
+    "lines": {
+     "pts": {
+      "line": 6.5,
+      "hits": 4,
+      "n": 10
+     },
+     "reb": {
+      "line": 3.5,
+      "hits": 5,
+      "n": 10
+     },
+     "ast": {
+      "line": 1.5,
+      "hits": 3,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 2.5,
+      "hits": 2,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "acb-pabrooks-acb-valencia-basket",
+    "name": "A. Brooks",
+    "gp": 12,
+    "fg3_pct": 0.439,
+    "min": 19.0,
+    "season": {
+     "pts": 15.8,
+     "reb": 2.8,
+     "ast": 1.9,
+     "fg3m": 3.0,
+     "min": 19.2
+    },
+    "recent": {
+     "pts": 17.5,
+     "reb": 2.8,
+     "ast": 1.9,
+     "fg3m": 3.3,
+     "min": 19.0
+    },
+    "proj": {
+     "pts": 16.0,
+     "reb": 2.7,
+     "ast": 1.9,
+     "fg3m": 3.4
+    },
+    "lines": {
+     "pts": {
+      "line": 15.5,
+      "hits": 5,
+      "n": 10
+     },
+     "reb": {
+      "line": 2.5,
+      "hits": 6,
+      "n": 10
+     },
+     "ast": {
+      "line": 1.5,
+      "hits": 7,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 3.5,
+      "hits": 5,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "acb-pnsako-acb-valencia-basket",
+    "name": "N. Sako",
+    "gp": 12,
+    "fg3_pct": null,
+    "min": 19.0,
+    "season": {
+     "pts": 6.8,
+     "reb": 8.0,
+     "ast": 0.4,
+     "fg3m": 0.0,
+     "min": 18.7
+    },
+    "recent": {
+     "pts": 7.0,
+     "reb": 8.6,
+     "ast": 0.4,
+     "fg3m": 0.0,
+     "min": 19.0
+    },
+    "proj": {
+     "pts": 6.6,
+     "reb": 8.0,
+     "ast": 0.4,
+     "fg3m": 0.0
+    },
+    "lines": {
+     "pts": {
+      "line": 6.5,
+      "hits": 5,
+      "n": 10
+     },
+     "reb": {
+      "line": 7.5,
+      "hits": 6,
+      "n": 10
+     },
+     "ast": {
+      "line": 0.5,
+      "hits": 3,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 0.5,
+      "hits": 0,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "acb-pjpuerto-acb-valencia-basket",
+    "name": "J. Puerto",
+    "gp": 12,
+    "fg3_pct": 0.484,
+    "min": 16.7,
+    "season": {
+     "pts": 6.5,
+     "reb": 2.2,
+     "ast": 0.6,
+     "fg3m": 1.2,
+     "min": 16.0
+    },
+    "recent": {
+     "pts": 5.3,
+     "reb": 2.4,
+     "ast": 0.7,
+     "fg3m": 0.9,
+     "min": 16.7
+    },
+    "proj": {
+     "pts": 5.5,
+     "reb": 2.2,
+     "ast": 0.7,
+     "fg3m": 1.1
+    },
+    "lines": {
+     "pts": {
+      "line": 5.5,
+      "hits": 4,
+      "n": 10
+     },
+     "reb": {
+      "line": 2.5,
+      "hits": 3,
+      "n": 10
+     },
+     "ast": {
+      "line": 0.5,
+      "hits": 4,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 1.5,
+      "hits": 2,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "acb-pacrdenas-acb-valencia-basket",
+    "name": "A. Cárdenas",
+    "gp": 12,
+    "fg3_pct": 0.44,
+    "min": 16.1,
+    "season": {
+     "pts": 6.9,
+     "reb": 1.3,
+     "ast": 3.3,
+     "fg3m": 0.9,
+     "min": 16.4
+    },
+    "recent": {
+     "pts": 6.7,
+     "reb": 1.6,
+     "ast": 3.0,
+     "fg3m": 0.8,
+     "min": 16.1
+    },
+    "proj": {
+     "pts": 6.4,
+     "reb": 1.4,
+     "ast": 3.2,
+     "fg3m": 0.9
+    },
+    "lines": {
+     "pts": {
+      "line": 6.5,
+      "hits": 5,
+      "n": 10
+     },
+     "reb": {
+      "line": 1.5,
+      "hits": 5,
+      "n": 10
+     },
+     "ast": {
+      "line": 3.5,
+      "hits": 4,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 0.5,
+      "hits": 5,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "acb-pmsaintsupery-acb-valencia-basket",
+    "name": "M. Saint-Supery",
+    "gp": 12,
+    "fg3_pct": 0.226,
+    "min": 13.7,
+    "season": {
+     "pts": 6.9,
+     "reb": 1.7,
+     "ast": 1.7,
+     "fg3m": 0.6,
+     "min": 14.1
+    },
+    "recent": {
+     "pts": 7.2,
+     "reb": 1.5,
+     "ast": 1.6,
+     "fg3m": 0.5,
+     "min": 13.7
+    },
+    "proj": {
+     "pts": 6.7,
+     "reb": 1.5,
+     "ast": 1.7,
+     "fg3m": 0.6
+    },
+    "lines": {
+     "pts": {
+      "line": 6.5,
+      "hits": 5,
+      "n": 10
+     },
+     "reb": {
+      "line": 1.5,
+      "hits": 5,
+      "n": 10
+     },
+     "ast": {
+      "line": 1.5,
+      "hits": 3,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 0.5,
+      "hits": 4,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "acb-pjrivero-acb-valencia-basket",
+    "name": "J. Rivero",
+    "gp": 11,
+    "fg3_pct": 0.6,
+    "min": 15.0,
+    "season": {
+     "pts": 7.9,
+     "reb": 3.9,
+     "ast": 0.8,
+     "fg3m": 0.3,
+     "min": 14.9
+    },
+    "recent": {
+     "pts": 8.9,
+     "reb": 3.9,
+     "ast": 0.9,
+     "fg3m": 0.3,
+     "min": 15.0
+    },
+    "proj": {
+     "pts": 8.1,
+     "reb": 3.7,
+     "ast": 0.9,
+     "fg3m": 0.3
+    },
+    "lines": {
+     "pts": {
+      "line": 8.5,
+      "hits": 3,
+      "n": 9
+     },
+     "reb": {
+      "line": 3.5,
+      "hits": 5,
+      "n": 9
+     },
+     "ast": {
+      "line": 0.5,
+      "hits": 7,
+      "n": 9
+     },
+     "fg3m": {
+      "line": 0.5,
+      "hits": 3,
+      "n": 9
+     }
+    }
+   }
+  ]
+ },
+ "calls": [
+  {
+   "stat": "pts",
+   "side": "over",
+   "line": 169.5,
+   "p": 0.859
+  },
+  {
+   "stat": "reb",
+   "side": "over",
+   "line": 65.5,
+   "p": 0.871
+  },
+  {
+   "stat": "ast",
+   "side": "under",
+   "line": 43.5,
+   "p": 0.882
+  },
+  {
+   "stat": "fg3m",
+   "side": "over",
+   "line": 16.5,
+   "p": 0.876
+  }
+ ]
+}

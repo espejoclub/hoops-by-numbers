@@ -2,32 +2,32 @@
  "id": "nba-401910119",
  "league": "nba",
  "date": "2026-12-17T00:00:00Z",
- "made_at": "2026-12-16T23:03:26Z",
+ "made_at": "2026-12-16T23:25:38Z",
  "model": "1.0",
  "home": "nba-8",
  "away": "nba-21",
  "win": {
-  "home": 0.454,
-  "away": 0.546
+  "home": 0.385,
+  "away": 0.615
  },
  "margin": {
-  "mean": -1.7,
+  "mean": -4.3,
   "sd": 14.74
  },
  "spread": {
   "fav": "away",
-  "line": 1.5,
-  "p": 0.505
+  "line": 4.5,
+  "p": 0.495
  },
  "score": {
-  "home": 100,
+  "home": 97,
   "away": 102
  },
  "stats": {
   "pts": {
-   "home": 99.9,
+   "home": 97.3,
    "away": 101.6,
-   "total": 201.5,
+   "total": 198.8,
    "sd_total": 19.0,
    "sd_margin": 14.74,
    "parts": {
@@ -47,7 +47,7 @@
     }
    },
    "out": {
-    "home": -12.91,
+    "home": -15.61,
     "away": -6.19
    },
    "league_total": 225.3,
@@ -57,44 +57,44 @@
    },
    "lines": [
     {
-     "line": 191.5,
-     "over": 0.701
+     "line": 188.5,
+     "over": 0.706
     },
     {
-     "line": 196.5,
-     "over": 0.604
+     "line": 193.5,
+     "over": 0.61
     },
     {
-     "line": 201.5,
-     "over": 0.5
+     "line": 198.5,
+     "over": 0.506
     },
     {
-     "line": 206.5,
-     "over": 0.396
+     "line": 203.5,
+     "over": 0.402
     },
     {
-     "line": 211.5,
-     "over": 0.299
+     "line": 208.5,
+     "over": 0.305
     }
    ],
    "call": {
     "side": "under",
-    "line": 221.5,
-    "p": 0.854
+    "line": 219.5,
+    "p": 0.862
    },
    "why": [
     "Detroit Pistons: 112.9 points expected (their offence produces 1.5 fewer than average; home court adds +1.6).",
     "Phoenix Suns: 107.8 points expected (the opposing defence allows 3.9 fewer than average).",
-    "Detroit Pistons absences: -12.9 points.",
+    "Detroit Pistons absences: -15.6 points.",
     "Phoenix Suns absences: -6.2 points.",
-    "In total, 201.5: 23.8 below a typical game in this league (225.3).",
-    "Call: under 221.5 (85% chance)."
+    "In total, 198.8: 26.5 below a typical game in this league (225.3).",
+    "Call: under 219.5 (86% chance)."
    ]
   },
   "reb": {
-   "home": 36.0,
+   "home": 36.5,
    "away": 41.4,
-   "total": 77.4,
+   "total": 77.9,
    "sd_total": 9.09,
    "sd_margin": 9.12,
    "parts": {
@@ -114,7 +114,7 @@
     }
    },
    "out": {
-    "home": -6.44,
+    "home": -5.94,
     "away": -2.0
    },
    "league_total": 87.1,
@@ -125,43 +125,43 @@
    "lines": [
     {
      "line": 71.5,
-     "over": 0.741
+     "over": 0.758
     },
     {
      "line": 74.5,
-     "over": 0.624
+     "over": 0.645
     },
     {
      "line": 77.5,
-     "over": 0.494
+     "over": 0.516
     },
     {
      "line": 80.5,
-     "over": 0.365
+     "over": 0.386
     },
     {
      "line": 83.5,
-     "over": 0.25
+     "over": 0.268
     }
    ],
    "call": {
     "side": "under",
     "line": 87.5,
-    "p": 0.867
+    "p": 0.855
    },
    "why": [
     "Detroit Pistons: 42.4 rebounds expected (their offence produces 1.4 fewer than average; home court adds +0.1).",
     "Phoenix Suns: 43.4 rebounds expected (their offence produces 1.3 fewer than average; the opposing defence allows 1.3 more than average).",
-    "Detroit Pistons absences: -6.4 rebounds.",
+    "Detroit Pistons absences: -5.9 rebounds.",
     "Phoenix Suns absences: -2.0 rebounds.",
-    "In total, 77.4: 9.7 below a typical game in this league (87.1).",
-    "Call: under 87.5 (87% chance)."
+    "In total, 77.9: 9.2 below a typical game in this league (87.1).",
+    "Call: under 87.5 (86% chance)."
    ]
   },
   "ast": {
-   "home": 24.2,
+   "home": 23.4,
    "away": 21.6,
-   "total": 45.8,
+   "total": 45.0,
    "sd_total": 7.2,
    "sd_margin": 6.74,
    "parts": {
@@ -181,7 +181,7 @@
     }
    },
    "out": {
-    "home": -3.06,
+    "home": -3.86,
     "away": -2.16
    },
    "league_total": 52.6,
@@ -192,43 +192,43 @@
    "lines": [
     {
      "line": 39.5,
-     "over": 0.81
+     "over": 0.779
     },
     {
      "line": 42.5,
-     "over": 0.678
+     "over": 0.637
     },
     {
      "line": 45.5,
-     "over": 0.518
+     "over": 0.474
     },
     {
      "line": 48.5,
-     "over": 0.355
+     "over": 0.315
     },
     {
      "line": 51.5,
-     "over": 0.216
+     "over": 0.185
     }
    ],
    "call": {
     "side": "under",
-    "line": 53.5,
-    "p": 0.857
+    "line": 52.5,
+    "p": 0.85
    },
    "why": [
     "Detroit Pistons: 27.3 assists expected (their offence produces 0.5 more than average; home court adds +1.0).",
     "Phoenix Suns: 23.8 assists expected (the opposing defence allows 1.5 fewer than average).",
-    "Detroit Pistons absences: -3.1 assists.",
+    "Detroit Pistons absences: -3.9 assists.",
     "Phoenix Suns absences: -2.2 assists.",
-    "In total, 45.8: 6.7 below a typical game in this league (52.6).",
-    "Call: under 53.5 (86% chance)."
+    "In total, 45.0: 7.5 below a typical game in this league (52.6).",
+    "Call: under 52.5 (85% chance)."
    ]
   },
   "fg3m": {
-   "home": 12.1,
+   "home": 10.9,
    "away": 10.2,
-   "total": 22.2,
+   "total": 21.1,
    "sd_total": 5.05,
    "sd_margin": 5.25,
    "parts": {
@@ -248,7 +248,7 @@
     }
    },
    "out": {
-    "home": -1.02,
+    "home": -2.18,
     "away": -1.56
    },
    "league_total": 26.7,
@@ -258,38 +258,38 @@
    },
    "lines": [
     {
-     "line": 18.5,
-     "over": 0.77
+     "line": 17.5,
+     "over": 0.76
     },
     {
-     "line": 20.5,
-     "over": 0.634
+     "line": 19.5,
+     "over": 0.622
     },
     {
-     "line": 22.5,
-     "over": 0.479
+     "line": 21.5,
+     "over": 0.466
     },
     {
-     "line": 24.5,
-     "over": 0.327
+     "line": 23.5,
+     "over": 0.315
     },
     {
-     "line": 26.5,
-     "over": 0.199
+     "line": 25.5,
+     "over": 0.19
     }
    ],
    "call": {
     "side": "under",
-    "line": 27.5,
-    "p": 0.852
+    "line": 26.5,
+    "p": 0.859
    },
    "why": [
     "Detroit Pistons: 13.1 threes expected (their offence produces 0.4 fewer than average; home court adds +0.1).",
     "Phoenix Suns: 11.7 threes expected (the opposing defence allows 1.2 fewer than average).",
-    "Detroit Pistons absences: -1.0 threes.",
+    "Detroit Pistons absences: -2.2 threes.",
     "Phoenix Suns absences: -1.6 threes.",
-    "In total, 22.2: 4.4 below a typical game in this league (26.7).",
-    "Call: under 27.5 (85% chance)."
+    "In total, 21.1: 5.6 below a typical game in this league (26.7).",
+    "Call: under 26.5 (86% chance)."
    ]
   }
  },
@@ -299,6 +299,25 @@
  },
  "out": {
   "home": [
+   {
+    "id": "nba-p4395702",
+    "name": "Isaiah Joe",
+    "status": "Out",
+    "effect": {
+     "pts": -5.0,
+     "reb": -1.0,
+     "ast": -1.2,
+     "fg3m": -1.2
+    },
+    "season": {
+     "pts": 14.2,
+     "reb": 2.5,
+     "ast": 3.0,
+     "fg3m": 2.9,
+     "min": 25.9
+    },
+    "half": false
+   },
    {
     "id": "nba-p4278562",
     "name": "Paul Reed",
@@ -338,25 +357,6 @@
     "half": false
    },
    {
-    "id": "nba-p4433621",
-    "name": "Jalen Duren",
-    "status": "Out",
-    "effect": {
-     "pts": -2.3,
-     "reb": -1.5,
-     "ast": -0.4,
-     "fg3m": -0.0
-    },
-    "season": {
-     "pts": 13.0,
-     "reb": 7.5,
-     "ast": 2.0,
-     "fg3m": 0.0,
-     "min": 19.0
-    },
-    "half": true
-   },
-   {
     "id": "nba-p4432166",
     "name": "Cade Cunningham",
     "status": "Out",
@@ -374,6 +374,12 @@
      "min": 34.9
     },
     "half": true
+   },
+   {
+    "id": "nba-p2990962",
+    "name": "Taurean Prince",
+    "status": "Out",
+    "effect": null
    }
   ],
   "away": [
@@ -541,14 +547,14 @@
      "min": 33.6
     },
     "proj": {
-     "pts": 14.2,
+     "pts": 13.8,
      "reb": 2.7,
-     "ast": 3.8,
-     "fg3m": 2.3
+     "ast": 3.6,
+     "fg3m": 2.1
     },
     "lines": {
      "pts": {
-      "line": 14.5,
+      "line": 13.5,
       "hits": 6,
       "n": 10
      },
@@ -590,9 +596,9 @@
      "min": 31.9
     },
     "proj": {
-     "pts": 10.4,
-     "reb": 7.3,
-     "ast": 5.2,
+     "pts": 10.2,
+     "reb": 7.4,
+     "ast": 5.0,
      "fg3m": 0.0
     },
     "lines": {
@@ -607,62 +613,13 @@
       "n": 10
      },
      "ast": {
-      "line": 5.5,
-      "hits": 7,
+      "line": 4.5,
+      "hits": 8,
       "n": 10
      },
      "fg3m": {
       "line": 0.5,
       "hits": 0,
-      "n": 10
-     }
-    }
-   },
-   {
-    "id": "nba-p4395702",
-    "name": "Isaiah Joe",
-    "gp": 15,
-    "fg3_pct": 0.384,
-    "min": 31.3,
-    "season": {
-     "pts": 14.2,
-     "reb": 2.5,
-     "ast": 3.0,
-     "fg3m": 2.9,
-     "min": 25.9
-    },
-    "recent": {
-     "pts": 17.1,
-     "reb": 3.0,
-     "ast": 4.0,
-     "fg3m": 3.6,
-     "min": 31.3
-    },
-    "proj": {
-     "pts": 14.4,
-     "reb": 2.4,
-     "ast": 3.2,
-     "fg3m": 3.1
-    },
-    "lines": {
-     "pts": {
-      "line": 14.5,
-      "hits": 8,
-      "n": 10
-     },
-     "reb": {
-      "line": 2.5,
-      "hits": 5,
-      "n": 10
-     },
-     "ast": {
-      "line": 3.5,
-      "hits": 5,
-      "n": 10
-     },
-     "fg3m": {
-      "line": 3.5,
-      "hits": 6,
       "n": 10
      }
     }
@@ -688,10 +645,10 @@
      "min": 25.3
     },
     "proj": {
-     "pts": 12.4,
+     "pts": 12.0,
      "reb": 4.2,
-     "ast": 0.8,
-     "fg3m": 1.8
+     "ast": 0.7,
+     "fg3m": 1.6
     },
     "lines": {
      "pts": {
@@ -737,15 +694,15 @@
      "min": 27.2
     },
     "proj": {
-     "pts": 8.0,
+     "pts": 7.8,
      "reb": 3.1,
-     "ast": 2.8,
-     "fg3m": 0.9
+     "ast": 2.7,
+     "fg3m": 0.8
     },
     "lines": {
      "pts": {
-      "line": 8.5,
-      "hits": 5,
+      "line": 7.5,
+      "hits": 6,
       "n": 9
      },
      "reb": {
@@ -786,15 +743,15 @@
      "min": 28.7
     },
     "proj": {
-     "pts": 12.0,
+     "pts": 11.7,
      "reb": 1.7,
-     "ast": 1.8,
-     "fg3m": 2.2
+     "ast": 1.7,
+     "fg3m": 2.0
     },
     "lines": {
      "pts": {
-      "line": 12.5,
-      "hits": 2,
+      "line": 11.5,
+      "hits": 3,
       "n": 6
      },
      "reb": {
@@ -808,8 +765,8 @@
       "n": 6
      },
      "fg3m": {
-      "line": 2.5,
-      "hits": 2,
+      "line": 1.5,
+      "hits": 3,
       "n": 6
      }
     }
@@ -835,9 +792,9 @@
      "min": 17.0
     },
     "proj": {
-     "pts": 6.3,
-     "reb": 3.0,
-     "ast": 1.4,
+     "pts": 6.1,
+     "reb": 3.1,
+     "ast": 1.3,
      "fg3m": 0.5
     },
     "lines": {
@@ -884,8 +841,8 @@
      "min": 16.5
     },
     "proj": {
-     "pts": 3.9,
-     "reb": 4.6,
+     "pts": 3.8,
+     "reb": 4.7,
      "ast": 0.9,
      "fg3m": 0.0
     },
@@ -933,14 +890,14 @@
      "min": 16.0
     },
     "proj": {
-     "pts": 4.1,
+     "pts": 4.0,
      "reb": 1.6,
-     "ast": 3.3,
-     "fg3m": 0.8
+     "ast": 3.2,
+     "fg3m": 0.7
     },
     "lines": {
      "pts": {
-      "line": 4.5,
+      "line": 3.5,
       "hits": 3,
       "n": 6
      },
@@ -957,6 +914,55 @@
      "fg3m": {
       "line": 0.5,
       "hits": 4,
+      "n": 6
+     }
+    }
+   },
+   {
+    "id": "nba-p4700852",
+    "name": "Chaz Lanier",
+    "gp": 13,
+    "fg3_pct": 0.462,
+    "min": 9.3,
+    "season": {
+     "pts": 3.5,
+     "reb": 0.6,
+     "ast": 0.2,
+     "fg3m": 0.9,
+     "min": 9.0
+    },
+    "recent": {
+     "pts": 3.5,
+     "reb": 0.7,
+     "ast": 0.3,
+     "fg3m": 0.8,
+     "min": 9.3
+    },
+    "proj": {
+     "pts": 3.1,
+     "reb": 0.6,
+     "ast": 0.2,
+     "fg3m": 0.7
+    },
+    "lines": {
+     "pts": {
+      "line": 3.5,
+      "hits": 2,
+      "n": 6
+     },
+     "reb": {
+      "line": 0.5,
+      "hits": 3,
+      "n": 6
+     },
+     "ast": {
+      "line": 0.5,
+      "hits": 2,
+      "n": 6
+     },
+     "fg3m": {
+      "line": 0.5,
+      "hits": 3,
       "n": 6
      }
     }
@@ -1410,26 +1416,26 @@
   {
    "stat": "pts",
    "side": "under",
-   "line": 221.5,
-   "p": 0.854
+   "line": 219.5,
+   "p": 0.862
   },
   {
    "stat": "reb",
    "side": "under",
    "line": 87.5,
-   "p": 0.867
+   "p": 0.855
   },
   {
    "stat": "ast",
    "side": "under",
-   "line": 53.5,
-   "p": 0.857
+   "line": 52.5,
+   "p": 0.85
   },
   {
    "stat": "fg3m",
    "side": "under",
-   "line": 27.5,
-   "p": 0.852
+   "line": 26.5,
+   "p": 0.859
   }
  ]
 }

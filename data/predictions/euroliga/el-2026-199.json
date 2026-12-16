@@ -2,22 +2,22 @@
  "id": "el-2026-199",
  "league": "euroliga",
  "date": "2026-12-30T19:30:00Z",
- "made_at": "2026-12-16T23:20:29Z",
+ "made_at": "2026-12-16T23:27:24Z",
  "model": "1.0",
  "home": "el-VIR",
  "away": "el-MIL",
  "win": {
-  "home": 0.599,
-  "away": 0.401
+  "home": 0.595,
+  "away": 0.405
  },
  "margin": {
-  "mean": 2.9,
+  "mean": 2.8,
   "sd": 11.6
  },
  "spread": {
   "fav": "home",
   "line": 2.5,
-  "p": 0.514
+  "p": 0.51
  },
  "score": {
   "home": 87,
@@ -26,23 +26,23 @@
  "stats": {
   "pts": {
    "home": 87.2,
-   "away": 84.3,
-   "total": 171.5,
-   "sd_total": 18.86,
+   "away": 84.4,
+   "total": 171.7,
+   "sd_total": 18.88,
    "sd_margin": 11.6,
    "parts": {
     "home": {
-     "average": 85.17,
-     "home": 2.89,
-     "attack": 1.29,
-     "opp_defence": -2.14,
+     "average": 85.21,
+     "home": 2.91,
+     "attack": 1.25,
+     "opp_defence": -2.16,
      "fatigue": 0.0
     },
     "away": {
-     "average": 85.17,
+     "average": 85.21,
      "home": 0.0,
-     "attack": -2.67,
-     "opp_defence": 1.81,
+     "attack": -2.65,
+     "opp_defence": 1.89,
      "fatigue": 0.0
     }
    },
@@ -58,56 +58,56 @@
    "lines": [
     {
      "line": 161.5,
-     "over": 0.702
+     "over": 0.705
     },
     {
      "line": 166.5,
-     "over": 0.605
+     "over": 0.608
     },
     {
      "line": 171.5,
-     "over": 0.5
+     "over": 0.503
     },
     {
      "line": 176.5,
-     "over": 0.396
+     "over": 0.399
     },
     {
      "line": 181.5,
-     "over": 0.298
+     "over": 0.301
     }
    ],
    "call": {
     "side": "under",
     "line": 191.5,
-    "p": 0.855
+    "p": 0.853
    },
    "why": [
-    "Virtus Bologna: 87.2 points expected (their offence produces 1.3 more than average; the opposing defence allows 2.1 fewer than average; home court adds +2.9).",
-    "Armani Olimpia Milan: 84.3 points expected (their offence produces 2.7 fewer than average; the opposing defence allows 1.8 more than average).",
-    "In total, 171.5: 2.0 below a typical game in this league (173.5).",
-    "Call: under 191.5 (86% chance)."
+    "Virtus Bologna: 87.2 points expected (their offence produces 1.3 more than average; the opposing defence allows 2.2 fewer than average; home court adds +2.9).",
+    "Armani Olimpia Milan: 84.4 points expected (their offence produces 2.7 fewer than average; the opposing defence allows 1.9 more than average).",
+    "In total, 171.7: 1.8 below a typical game in this league (173.5).",
+    "Call: under 191.5 (85% chance)."
    ]
   },
   "reb": {
-   "home": 37.9,
-   "away": 35.4,
-   "total": 73.2,
-   "sd_total": 8.1,
+   "home": 37.8,
+   "away": 35.3,
+   "total": 73.1,
+   "sd_total": 8.11,
    "sd_margin": 7.36,
    "parts": {
     "home": {
-     "average": 35.62,
-     "home": 0.76,
-     "attack": 2.27,
+     "average": 35.6,
+     "home": 0.75,
+     "attack": 2.23,
      "opp_defence": -0.79,
      "fatigue": 0.0
     },
     "away": {
-     "average": 35.62,
+     "average": 35.6,
      "home": 0.0,
-     "attack": -1.51,
-     "opp_defence": 1.25,
+     "attack": -1.49,
+     "opp_defence": 1.23,
      "fatigue": 0.0
     }
    },
@@ -123,56 +123,56 @@
    "lines": [
     {
      "line": 67.5,
-     "over": 0.759
+     "over": 0.757
     },
     {
      "line": 70.5,
-     "over": 0.631
+     "over": 0.627
     },
     {
      "line": 73.5,
-     "over": 0.486
+     "over": 0.482
     },
     {
      "line": 76.5,
-     "over": 0.342
+     "over": 0.339
     },
     {
      "line": 79.5,
-     "over": 0.219
+     "over": 0.216
     }
    ],
    "call": {
     "side": "over",
     "line": 64.5,
-    "p": 0.859
+    "p": 0.857
    },
    "why": [
-    "Virtus Bologna: 37.9 rebounds expected (their offence produces 2.3 more than average; the opposing defence allows 0.8 fewer than average; home court adds +0.8).",
-    "Armani Olimpia Milan: 35.4 rebounds expected (their offence produces 1.5 fewer than average; the opposing defence allows 1.2 more than average).",
-    "In total, 73.2: 1.1 above a typical game in this league (72.1).",
+    "Virtus Bologna: 37.8 rebounds expected (their offence produces 2.2 more than average; the opposing defence allows 0.8 fewer than average; home court adds +0.8).",
+    "Armani Olimpia Milan: 35.3 rebounds expected (their offence produces 1.5 fewer than average; the opposing defence allows 1.2 more than average).",
+    "In total, 73.1: 1.1 above a typical game in this league (72.1).",
     "Call: over 64.5 (86% chance)."
    ]
   },
   "ast": {
    "home": 17.8,
    "away": 19.1,
-   "total": 36.8,
-   "sd_total": 6.03,
-   "sd_margin": 4.96,
+   "total": 36.9,
+   "sd_total": 6.04,
+   "sd_margin": 4.97,
    "parts": {
     "home": {
-     "average": 18.7,
+     "average": 18.72,
      "home": 0.66,
-     "attack": -0.71,
+     "attack": -0.69,
      "opp_defence": -0.89,
      "fatigue": 0.0
     },
     "away": {
-     "average": 18.7,
+     "average": 18.72,
      "home": 0.0,
-     "attack": 0.14,
-     "opp_defence": 0.24,
+     "attack": 0.12,
+     "opp_defence": 0.28,
      "fatigue": 0.0
     }
    },
@@ -188,56 +188,56 @@
    "lines": [
     {
      "line": 30.5,
-     "over": 0.853
+     "over": 0.856
     },
     {
      "line": 33.5,
-     "over": 0.71
+     "over": 0.715
     },
     {
      "line": 36.5,
-     "over": 0.523
+     "over": 0.528
     },
     {
      "line": 39.5,
-     "over": 0.33
+     "over": 0.335
     },
     {
      "line": 42.5,
-     "over": 0.174
+     "over": 0.178
     }
    ],
    "call": {
     "side": "under",
     "line": 43.5,
-    "p": 0.865
+    "p": 0.862
    },
    "why": [
     "Virtus Bologna: 17.8 assists expected (their offence produces 0.7 fewer than average; the opposing defence allows 0.9 fewer than average; home court adds +0.7).",
     "Armani Olimpia Milan: 19.1 assists expected.",
-    "In total, 36.8: 1.3 below a typical game in this league (38.2).",
+    "In total, 36.9: 1.2 below a typical game in this league (38.2).",
     "Call: under 43.5 (86% chance)."
    ]
   },
   "fg3m": {
    "home": 10.3,
-   "away": 9.1,
-   "total": 19.4,
+   "away": 9.2,
+   "total": 19.5,
    "sd_total": 4.55,
    "sd_margin": 4.39,
    "parts": {
     "home": {
      "average": 9.52,
-     "home": 0.51,
-     "attack": 0.28,
-     "opp_defence": 0.01,
+     "home": 0.5,
+     "attack": 0.27,
+     "opp_defence": 0.0,
      "fatigue": 0.0
     },
     "away": {
      "average": 9.52,
      "home": 0.0,
      "attack": -0.51,
-     "opp_defence": 0.11,
+     "opp_defence": 0.14,
      "fatigue": 0.0
     }
    },
@@ -257,30 +257,30 @@
     },
     {
      "line": 17.5,
-     "over": 0.665
+     "over": 0.666
     },
     {
      "line": 19.5,
-     "over": 0.495
+     "over": 0.496
     },
     {
      "line": 21.5,
-     "over": 0.325
+     "over": 0.327
     },
     {
      "line": 23.5,
-     "over": 0.186
+     "over": 0.187
     }
    ],
    "call": {
     "side": "under",
     "line": 24.5,
-    "p": 0.867
+    "p": 0.866
    },
    "why": [
     "Virtus Bologna: 10.3 threes expected (home court adds +0.5).",
-    "Armani Olimpia Milan: 9.1 threes expected (their offence produces 0.5 fewer than average).",
-    "In total, 19.4: 0.1 below a typical game in this league (19.6).",
+    "Armani Olimpia Milan: 9.2 threes expected (their offence produces 0.5 fewer than average).",
+    "In total, 19.5: 0.1 below a typical game in this league (19.6).",
     "Call: under 24.5 (87% chance)."
    ]
   }
@@ -375,9 +375,9 @@
   }
  },
  "fit": {
-  "home_adv": 2.89,
+  "home_adv": 2.91,
   "b2b": 0.0,
-  "n_games": 539
+  "n_games": 572
  },
  "players": {
   "home": [
@@ -512,7 +512,7 @@
       "n": 10
      },
      "reb": {
-      "line": 4.5,
+      "line": 3.5,
       "hits": 5,
       "n": 10
      },
@@ -550,7 +550,7 @@
     },
     "proj": {
      "pts": 12.5,
-     "reb": 6.7,
+     "reb": 6.6,
      "ast": 1.0,
      "fg3m": 0.0
     },
@@ -746,7 +746,7 @@
     },
     "proj": {
      "pts": 6.0,
-     "reb": 4.6,
+     "reb": 4.5,
      "ast": 0.6,
      "fg3m": 0.0
     },
@@ -1044,7 +1044,7 @@
      "pts": 10.7,
      "reb": 1.9,
      "ast": 2.3,
-     "fg3m": 1.5
+     "fg3m": 1.6
     },
     "lines": {
      "pts": {
@@ -1091,7 +1091,7 @@
     },
     "proj": {
      "pts": 7.9,
-     "reb": 2.1,
+     "reb": 2.0,
      "ast": 3.3,
      "fg3m": 0.9
     },
@@ -1146,7 +1146,7 @@
     },
     "lines": {
      "pts": {
-      "line": 4.5,
+      "line": 5.5,
       "hits": 3,
       "n": 10
      },
@@ -1272,25 +1272,25 @@
    "stat": "pts",
    "side": "under",
    "line": 191.5,
-   "p": 0.855
+   "p": 0.853
   },
   {
    "stat": "reb",
    "side": "over",
    "line": 64.5,
-   "p": 0.859
+   "p": 0.857
   },
   {
    "stat": "ast",
    "side": "under",
    "line": 43.5,
-   "p": 0.865
+   "p": 0.862
   },
   {
    "stat": "fg3m",
    "side": "under",
    "line": 24.5,
-   "p": 0.867
+   "p": 0.866
   }
  ]
 }

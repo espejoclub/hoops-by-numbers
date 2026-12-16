@@ -1,0 +1,1296 @@
+{
+ "id": "acb-105491",
+ "league": "acb",
+ "date": "2026-12-20T18:00:00Z",
+ "made_at": "2026-12-16T23:29:09Z",
+ "model": "1.0",
+ "home": "acb-casademont-zaragoza",
+ "away": "acb-real-madrid",
+ "win": {
+  "home": 0.293,
+  "away": 0.707
+ },
+ "margin": {
+  "mean": -7.0,
+  "sd": 12.83
+ },
+ "spread": {
+  "fav": "away",
+  "line": 7.5,
+  "p": 0.484
+ },
+ "score": {
+  "home": 90,
+  "away": 98
+ },
+ "stats": {
+  "pts": {
+   "home": 90.5,
+   "away": 97.5,
+   "total": 188.0,
+   "sd_total": 17.2,
+   "sd_margin": 12.83,
+   "parts": {
+    "home": {
+     "average": 91.27,
+     "home": 2.62,
+     "attack": -0.0,
+     "opp_defence": -3.41,
+     "fatigue": 0.0
+    },
+    "away": {
+     "average": 91.27,
+     "home": 0.0,
+     "attack": 7.58,
+     "opp_defence": -1.39,
+     "fatigue": 0.0
+    }
+   },
+   "out": {
+    "home": 0.0,
+    "away": 0.0
+   },
+   "league_total": 185.2,
+   "season_avg": {
+    "home": 92.3,
+    "away": 106.6
+   },
+   "lines": [
+    {
+     "line": 177.5,
+     "over": 0.728
+    },
+    {
+     "line": 182.5,
+     "over": 0.624
+    },
+    {
+     "line": 187.5,
+     "over": 0.511
+    },
+    {
+     "line": 192.5,
+     "over": 0.396
+    },
+    {
+     "line": 197.5,
+     "over": 0.289
+    }
+   ],
+   "call": {
+    "side": "over",
+    "line": 169.5,
+    "p": 0.858
+   },
+   "why": [
+    "Casademont Zaragoza: 90.5 points expected (the opposing defence allows 3.4 fewer than average; home court adds +2.6).",
+    "Real Madrid: 97.5 points expected (their offence produces 7.6 more than average; the opposing defence allows 1.4 fewer than average).",
+    "In total, 188.0: 2.7 above a typical game in this league (185.2).",
+    "Call: over 169.5 (86% chance)."
+   ]
+  },
+  "reb": {
+   "home": 35.4,
+   "away": 39.9,
+   "total": 75.4,
+   "sd_total": 8.29,
+   "sd_margin": 7.88,
+   "parts": {
+    "home": {
+     "average": 36.83,
+     "home": 0.22,
+     "attack": 0.17,
+     "opp_defence": -1.8,
+     "fatigue": 0.0
+    },
+    "away": {
+     "average": 36.83,
+     "home": 0.0,
+     "attack": 3.57,
+     "opp_defence": -0.48,
+     "fatigue": 0.0
+    }
+   },
+   "out": {
+    "home": 0.0,
+    "away": 0.0
+   },
+   "league_total": 73.7,
+   "season_avg": {
+    "home": 36.7,
+    "away": 44.5
+   },
+   "lines": [
+    {
+     "line": 69.5,
+     "over": 0.76
+    },
+    {
+     "line": 72.5,
+     "over": 0.634
+    },
+    {
+     "line": 75.5,
+     "over": 0.493
+    },
+    {
+     "line": 78.5,
+     "over": 0.352
+    },
+    {
+     "line": 81.5,
+     "over": 0.229
+    }
+   ],
+   "call": {
+    "side": "over",
+    "line": 66.5,
+    "p": 0.857
+   },
+   "why": [
+    "Casademont Zaragoza: 35.4 rebounds expected (the opposing defence allows 1.8 fewer than average; home court adds +0.2).",
+    "Real Madrid: 39.9 rebounds expected (their offence produces 3.6 more than average).",
+    "In total, 75.4: 1.6 above a typical game in this league (73.7).",
+    "Call: over 66.5 (86% chance)."
+   ]
+  },
+  "ast": {
+   "home": 19.0,
+   "away": 19.3,
+   "total": 38.3,
+   "sd_total": 5.75,
+   "sd_margin": 5.58,
+   "parts": {
+    "home": {
+     "average": 18.38,
+     "home": 0.64,
+     "attack": 0.92,
+     "opp_defence": -0.96,
+     "fatigue": 0.0
+    },
+    "away": {
+     "average": 18.38,
+     "home": 0.0,
+     "attack": 1.5,
+     "opp_defence": -0.6,
+     "fatigue": 0.0
+    }
+   },
+   "out": {
+    "home": 0.0,
+    "away": 0.0
+   },
+   "league_total": 37.3,
+   "season_avg": {
+    "home": 20.4,
+    "away": 22.0
+   },
+   "lines": [
+    {
+     "line": 32.5,
+     "over": 0.842
+    },
+    {
+     "line": 35.5,
+     "over": 0.685
+    },
+    {
+     "line": 38.5,
+     "over": 0.484
+    },
+    {
+     "line": 41.5,
+     "over": 0.287
+    },
+    {
+     "line": 44.5,
+     "over": 0.139
+    }
+   ],
+   "call": {
+    "side": "over",
+    "line": 31.5,
+    "p": 0.88
+   },
+   "why": [
+    "Casademont Zaragoza: 19.0 assists expected (their offence produces 0.9 more than average; the opposing defence allows 1.0 fewer than average; home court adds +0.6).",
+    "Real Madrid: 19.3 assists expected (their offence produces 1.5 more than average; the opposing defence allows 0.6 fewer than average).",
+    "In total, 38.3: 1.0 above a typical game in this league (37.3).",
+    "Call: over 31.5 (88% chance)."
+   ]
+  },
+  "fg3m": {
+   "home": 9.7,
+   "away": 12.7,
+   "total": 22.3,
+   "sd_total": 4.79,
+   "sd_margin": 4.62,
+   "parts": {
+    "home": {
+     "average": 10.89,
+     "home": -0.15,
+     "attack": -0.27,
+     "opp_defence": -0.82,
+     "fatigue": 0.0
+    },
+    "away": {
+     "average": 10.89,
+     "home": 0.0,
+     "attack": 1.48,
+     "opp_defence": 0.28,
+     "fatigue": 0.0
+    }
+   },
+   "out": {
+    "home": 0.0,
+    "away": 0.0
+   },
+   "league_total": 21.6,
+   "season_avg": {
+    "home": 10.7,
+    "away": 13.6
+   },
+   "lines": [
+    {
+     "line": 18.5,
+     "over": 0.787
+    },
+    {
+     "line": 20.5,
+     "over": 0.647
+    },
+    {
+     "line": 22.5,
+     "over": 0.484
+    },
+    {
+     "line": 24.5,
+     "over": 0.324
+    },
+    {
+     "line": 26.5,
+     "over": 0.191
+    }
+   ],
+   "call": {
+    "side": "over",
+    "line": 16.5,
+    "p": 0.887
+   },
+   "why": [
+    "Casademont Zaragoza: 9.7 threes expected (the opposing defence allows 0.8 fewer than average; home court adds -0.2).",
+    "Real Madrid: 12.7 threes expected (their offence produces 1.5 more than average).",
+    "In total, 22.3: 0.7 above a typical game in this league (21.6).",
+    "Call: over 16.5 (89% chance)."
+   ]
+  }
+ },
+ "rest": null,
+ "out": {
+  "home": [],
+  "away": []
+ },
+ "form": {
+  "home": {
+   "str": "LWLWL",
+   "net": -0.8,
+   "games": [
+    {
+     "r": "L",
+     "diff": -5,
+     "opp": "Asisa Joventut",
+     "home": false,
+     "game": "acb-105440"
+    },
+    {
+     "r": "W",
+     "diff": 2,
+     "opp": "UCAM Murcia",
+     "home": false,
+     "game": "acb-105449"
+    },
+    {
+     "r": "L",
+     "diff": -6,
+     "opp": "Río Breogán",
+     "home": true,
+     "game": "acb-105458"
+    },
+    {
+     "r": "W",
+     "diff": 8,
+     "opp": "MoraBanc Andorra",
+     "home": false,
+     "game": "acb-105469"
+    },
+    {
+     "r": "L",
+     "diff": -3,
+     "opp": "Surne Bilbao",
+     "home": false,
+     "game": "acb-105477"
+    }
+   ]
+  },
+  "away": {
+   "str": "WWWWW",
+   "net": 19.6,
+   "games": [
+    {
+     "r": "W",
+     "diff": 14,
+     "opp": "Kosner Baskonia",
+     "home": false,
+     "game": "acb-105446"
+    },
+    {
+     "r": "W",
+     "diff": 3,
+     "opp": "Asisa Joventut",
+     "home": true,
+     "game": "acb-105455"
+    },
+    {
+     "r": "W",
+     "diff": 38,
+     "opp": "MoraBanc Andorra",
+     "home": true,
+     "game": "acb-105461"
+    },
+    {
+     "r": "W",
+     "diff": 21,
+     "opp": "Leyma Coruña",
+     "home": false,
+     "game": "acb-105467"
+    },
+    {
+     "r": "W",
+     "diff": 22,
+     "opp": "Río Breogán",
+     "home": false,
+     "game": "acb-105475"
+    }
+   ]
+  }
+ },
+ "fit": {
+  "home_adv": 2.62,
+  "b2b": 0.0,
+  "n_games": 108
+ },
+ "players": {
+  "home": [
+   {
+    "id": "acb-pjjaworski-acb-casademont-zaragoza",
+    "name": "J. Jaworski",
+    "gp": 12,
+    "fg3_pct": 0.362,
+    "min": 25.4,
+    "season": {
+     "pts": 13.2,
+     "reb": 1.7,
+     "ast": 1.4,
+     "fg3m": 2.1,
+     "min": 25.7
+    },
+    "recent": {
+     "pts": 12.2,
+     "reb": 1.7,
+     "ast": 1.6,
+     "fg3m": 1.9,
+     "min": 25.4
+    },
+    "proj": {
+     "pts": 12.3,
+     "reb": 1.6,
+     "ast": 1.4,
+     "fg3m": 1.8
+    },
+    "lines": {
+     "pts": {
+      "line": 12.5,
+      "hits": 5,
+      "n": 10
+     },
+     "reb": {
+      "line": 1.5,
+      "hits": 5,
+      "n": 10
+     },
+     "ast": {
+      "line": 1.5,
+      "hits": 4,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 1.5,
+      "hits": 5,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "acb-prblumbergs-acb-casademont-zaragoza",
+    "name": "R. Blumbergs",
+    "gp": 12,
+    "fg3_pct": 0.368,
+    "min": 23.8,
+    "season": {
+     "pts": 8.2,
+     "reb": 4.3,
+     "ast": 1.2,
+     "fg3m": 1.2,
+     "min": 24.5
+    },
+    "recent": {
+     "pts": 7.8,
+     "reb": 3.7,
+     "ast": 1.3,
+     "fg3m": 1.2,
+     "min": 23.8
+    },
+    "proj": {
+     "pts": 7.8,
+     "reb": 3.8,
+     "ast": 1.2,
+     "fg3m": 1.1
+    },
+    "lines": {
+     "pts": {
+      "line": 7.5,
+      "hits": 6,
+      "n": 10
+     },
+     "reb": {
+      "line": 3.5,
+      "hits": 7,
+      "n": 10
+     },
+     "ast": {
+      "line": 1.5,
+      "hits": 4,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 1.5,
+      "hits": 5,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "acb-pnbrussino-acb-casademont-zaragoza",
+    "name": "N. Brussino",
+    "gp": 12,
+    "fg3_pct": 0.431,
+    "min": 23.7,
+    "season": {
+     "pts": 10.1,
+     "reb": 3.8,
+     "ast": 1.6,
+     "fg3m": 1.8,
+     "min": 23.3
+    },
+    "recent": {
+     "pts": 11.0,
+     "reb": 3.8,
+     "ast": 1.8,
+     "fg3m": 2.1,
+     "min": 23.7
+    },
+    "proj": {
+     "pts": 10.4,
+     "reb": 3.7,
+     "ast": 1.6,
+     "fg3m": 1.8
+    },
+    "lines": {
+     "pts": {
+      "line": 10.5,
+      "hits": 5,
+      "n": 10
+     },
+     "reb": {
+      "line": 3.5,
+      "hits": 6,
+      "n": 10
+     },
+     "ast": {
+      "line": 1.5,
+      "hits": 4,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 1.5,
+      "hits": 5,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "acb-pgvives-acb-casademont-zaragoza",
+    "name": "G. Vives",
+    "gp": 12,
+    "fg3_pct": 0.452,
+    "min": 22.7,
+    "season": {
+     "pts": 9.5,
+     "reb": 1.8,
+     "ast": 5.8,
+     "fg3m": 1.6,
+     "min": 22.0
+    },
+    "recent": {
+     "pts": 9.7,
+     "reb": 1.9,
+     "ast": 6.0,
+     "fg3m": 1.5,
+     "min": 22.7
+    },
+    "proj": {
+     "pts": 9.4,
+     "reb": 1.8,
+     "ast": 5.5,
+     "fg3m": 1.4
+    },
+    "lines": {
+     "pts": {
+      "line": 9.5,
+      "hits": 3,
+      "n": 10
+     },
+     "reb": {
+      "line": 1.5,
+      "hits": 5,
+      "n": 10
+     },
+     "ast": {
+      "line": 5.5,
+      "hits": 5,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 1.5,
+      "hits": 5,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "acb-plbirutis-acb-casademont-zaragoza",
+    "name": "L. Birutis",
+    "gp": 12,
+    "fg3_pct": null,
+    "min": 22.0,
+    "season": {
+     "pts": 15.2,
+     "reb": 6.2,
+     "ast": 2.2,
+     "fg3m": 0.0,
+     "min": 21.8
+    },
+    "recent": {
+     "pts": 17.2,
+     "reb": 6.8,
+     "ast": 2.1,
+     "fg3m": 0.0,
+     "min": 22.0
+    },
+    "proj": {
+     "pts": 16.1,
+     "reb": 6.3,
+     "ast": 2.0,
+     "fg3m": 0.0
+    },
+    "lines": {
+     "pts": {
+      "line": 16.5,
+      "hits": 6,
+      "n": 10
+     },
+     "reb": {
+      "line": 6.5,
+      "hits": 6,
+      "n": 10
+     },
+     "ast": {
+      "line": 1.5,
+      "hits": 7,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 0.5,
+      "hits": 0,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "acb-ptbellhaynes-acb-casademont-zaragoza",
+    "name": "T. Bell-Haynes",
+    "gp": 11,
+    "fg3_pct": 0.472,
+    "min": 23.4,
+    "season": {
+     "pts": 14.4,
+     "reb": 3.5,
+     "ast": 5.1,
+     "fg3m": 1.5,
+     "min": 22.8
+    },
+    "recent": {
+     "pts": 14.9,
+     "reb": 3.4,
+     "ast": 5.3,
+     "fg3m": 1.3,
+     "min": 23.4
+    },
+    "proj": {
+     "pts": 14.4,
+     "reb": 3.3,
+     "ast": 4.9,
+     "fg3m": 1.3
+    },
+    "lines": {
+     "pts": {
+      "line": 14.5,
+      "hits": 4,
+      "n": 9
+     },
+     "reb": {
+      "line": 3.5,
+      "hits": 4,
+      "n": 9
+     },
+     "ast": {
+      "line": 4.5,
+      "hits": 6,
+      "n": 9
+     },
+     "fg3m": {
+      "line": 1.5,
+      "hits": 5,
+      "n": 9
+     }
+    }
+   },
+   {
+    "id": "acb-paolaseni-acb-casademont-zaragoza",
+    "name": "A. Olaseni",
+    "gp": 12,
+    "fg3_pct": 0.0,
+    "min": 18.4,
+    "season": {
+     "pts": 7.3,
+     "reb": 5.8,
+     "ast": 1.2,
+     "fg3m": 0.0,
+     "min": 18.5
+    },
+    "recent": {
+     "pts": 7.4,
+     "reb": 5.2,
+     "ast": 1.2,
+     "fg3m": 0.0,
+     "min": 18.4
+    },
+    "proj": {
+     "pts": 7.2,
+     "reb": 5.3,
+     "ast": 1.1,
+     "fg3m": 0.0
+    },
+    "lines": {
+     "pts": {
+      "line": 7.5,
+      "hits": 4,
+      "n": 10
+     },
+     "reb": {
+      "line": 5.5,
+      "hits": 6,
+      "n": 10
+     },
+     "ast": {
+      "line": 1.5,
+      "hits": 4,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 0.5,
+      "hits": 0,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "acb-pchomesley-acb-casademont-zaragoza",
+    "name": "C. Homesley",
+    "gp": 9,
+    "fg3_pct": 0.343,
+    "min": 16.8,
+    "season": {
+     "pts": 7.9,
+     "reb": 2.1,
+     "ast": 0.6,
+     "fg3m": 1.3,
+     "min": 17.7
+    },
+    "recent": {
+     "pts": 7.0,
+     "reb": 2.3,
+     "ast": 0.4,
+     "fg3m": 1.3,
+     "min": 16.8
+    },
+    "proj": {
+     "pts": 7.2,
+     "reb": 2.1,
+     "ast": 0.4,
+     "fg3m": 1.2
+    },
+    "lines": {
+     "pts": {
+      "line": 7.5,
+      "hits": 3,
+      "n": 7
+     },
+     "reb": {
+      "line": 2.5,
+      "hits": 2,
+      "n": 7
+     },
+     "ast": {
+      "line": 0.5,
+      "hits": 2,
+      "n": 7
+     },
+     "fg3m": {
+      "line": 1.5,
+      "hits": 3,
+      "n": 7
+     }
+    }
+   },
+   {
+    "id": "acb-pmgonzlez-acb-casademont-zaragoza",
+    "name": "M. González",
+    "gp": 11,
+    "fg3_pct": 0.412,
+    "min": 12.1,
+    "season": {
+     "pts": 3.0,
+     "reb": 2.2,
+     "ast": 0.5,
+     "fg3m": 0.6,
+     "min": 12.4
+    },
+    "recent": {
+     "pts": 3.0,
+     "reb": 1.7,
+     "ast": 0.3,
+     "fg3m": 0.6,
+     "min": 12.1
+    },
+    "proj": {
+     "pts": 2.9,
+     "reb": 1.8,
+     "ast": 0.4,
+     "fg3m": 0.5
+    },
+    "lines": {
+     "pts": {
+      "line": 2.5,
+      "hits": 5,
+      "n": 9
+     },
+     "reb": {
+      "line": 1.5,
+      "hits": 5,
+      "n": 9
+     },
+     "ast": {
+      "line": 0.5,
+      "hits": 3,
+      "n": 9
+     },
+     "fg3m": {
+      "line": 0.5,
+      "hits": 5,
+      "n": 9
+     }
+    }
+   }
+  ],
+  "away": [
+   {
+    "id": "acb-pjpradilla-acb-real-madrid",
+    "name": "J. Pradilla",
+    "gp": 12,
+    "fg3_pct": 0.524,
+    "min": 20.2,
+    "season": {
+     "pts": 9.3,
+     "reb": 6.2,
+     "ast": 1.2,
+     "fg3m": 0.9,
+     "min": 20.2
+    },
+    "recent": {
+     "pts": 9.7,
+     "reb": 6.5,
+     "ast": 1.3,
+     "fg3m": 1.0,
+     "min": 20.2
+    },
+    "proj": {
+     "pts": 8.7,
+     "reb": 5.7,
+     "ast": 1.1,
+     "fg3m": 0.9
+    },
+    "lines": {
+     "pts": {
+      "line": 8.5,
+      "hits": 7,
+      "n": 10
+     },
+     "reb": {
+      "line": 5.5,
+      "hits": 5,
+      "n": 10
+     },
+     "ast": {
+      "line": 1.5,
+      "hits": 4,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 0.5,
+      "hits": 7,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "acb-pafeliz-acb-real-madrid",
+    "name": "A. Feliz",
+    "gp": 11,
+    "fg3_pct": 0.419,
+    "min": 19.2,
+    "season": {
+     "pts": 12.2,
+     "reb": 4.2,
+     "ast": 2.9,
+     "fg3m": 1.2,
+     "min": 19.9
+    },
+    "recent": {
+     "pts": 12.8,
+     "reb": 4.1,
+     "ast": 2.7,
+     "fg3m": 1.2,
+     "min": 19.2
+    },
+    "proj": {
+     "pts": 11.5,
+     "reb": 3.7,
+     "ast": 2.4,
+     "fg3m": 1.1
+    },
+    "lines": {
+     "pts": {
+      "line": 11.5,
+      "hits": 5,
+      "n": 10
+     },
+     "reb": {
+      "line": 3.5,
+      "hits": 6,
+      "n": 10
+     },
+     "ast": {
+      "line": 2.5,
+      "hits": 5,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 1.5,
+      "hits": 4,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "acb-pgprocida-acb-real-madrid",
+    "name": "G. Procida",
+    "gp": 10,
+    "fg3_pct": 0.25,
+    "min": 19.4,
+    "season": {
+     "pts": 7.0,
+     "reb": 1.7,
+     "ast": 1.4,
+     "fg3m": 0.9,
+     "min": 18.8
+    },
+    "recent": {
+     "pts": 7.1,
+     "reb": 1.9,
+     "ast": 1.4,
+     "fg3m": 1.0,
+     "min": 19.4
+    },
+    "proj": {
+     "pts": 6.5,
+     "reb": 1.6,
+     "ast": 1.2,
+     "fg3m": 0.9
+    },
+    "lines": {
+     "pts": {
+      "line": 6.5,
+      "hits": 5,
+      "n": 9
+     },
+     "reb": {
+      "line": 1.5,
+      "hits": 5,
+      "n": 9
+     },
+     "ast": {
+      "line": 1.5,
+      "hits": 4,
+      "n": 9
+     },
+     "fg3m": {
+      "line": 0.5,
+      "hits": 6,
+      "n": 9
+     }
+    }
+   },
+   {
+    "id": "acb-pluwawucabarrot-acb-real-madrid",
+    "name": "Luwawu-Cabarrot",
+    "gp": 10,
+    "fg3_pct": 0.386,
+    "min": 20.2,
+    "season": {
+     "pts": 14.9,
+     "reb": 3.4,
+     "ast": 1.7,
+     "fg3m": 2.7,
+     "min": 21.7
+    },
+    "recent": {
+     "pts": 13.8,
+     "reb": 3.1,
+     "ast": 1.9,
+     "fg3m": 2.5,
+     "min": 20.2
+    },
+    "proj": {
+     "pts": 13.0,
+     "reb": 2.9,
+     "ast": 1.6,
+     "fg3m": 2.4
+    },
+    "lines": {
+     "pts": {
+      "line": 13.5,
+      "hits": 4,
+      "n": 8
+     },
+     "reb": {
+      "line": 2.5,
+      "hits": 4,
+      "n": 8
+     },
+     "ast": {
+      "line": 1.5,
+      "hits": 5,
+      "n": 8
+     },
+     "fg3m": {
+      "line": 2.5,
+      "hits": 3,
+      "n": 8
+     }
+    }
+   },
+   {
+    "id": "acb-psllull-acb-real-madrid",
+    "name": "S. Llull",
+    "gp": 12,
+    "fg3_pct": 0.36,
+    "min": 15.6,
+    "season": {
+     "pts": 7.3,
+     "reb": 1.6,
+     "ast": 2.2,
+     "fg3m": 1.5,
+     "min": 14.4
+    },
+    "recent": {
+     "pts": 8.6,
+     "reb": 1.8,
+     "ast": 2.2,
+     "fg3m": 1.8,
+     "min": 15.6
+    },
+    "proj": {
+     "pts": 7.4,
+     "reb": 1.5,
+     "ast": 1.9,
+     "fg3m": 1.6
+    },
+    "lines": {
+     "pts": {
+      "line": 7.5,
+      "hits": 6,
+      "n": 10
+     },
+     "reb": {
+      "line": 1.5,
+      "hits": 4,
+      "n": 10
+     },
+     "ast": {
+      "line": 1.5,
+      "hits": 6,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 1.5,
+      "hits": 5,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "acb-pwtavares-acb-real-madrid",
+    "name": "W. Tavares",
+    "gp": 12,
+    "fg3_pct": null,
+    "min": 15.0,
+    "season": {
+     "pts": 7.1,
+     "reb": 6.8,
+     "ast": 0.2,
+     "fg3m": 0.0,
+     "min": 16.1
+    },
+    "recent": {
+     "pts": 7.3,
+     "reb": 6.2,
+     "ast": 0.3,
+     "fg3m": 0.0,
+     "min": 15.0
+    },
+    "proj": {
+     "pts": 6.6,
+     "reb": 5.8,
+     "ast": 0.2,
+     "fg3m": 0.0
+    },
+    "lines": {
+     "pts": {
+      "line": 6.5,
+      "hits": 5,
+      "n": 10
+     },
+     "reb": {
+      "line": 5.5,
+      "hits": 6,
+      "n": 10
+     },
+     "ast": {
+      "line": 0.5,
+      "hits": 3,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 0.5,
+      "hits": 0,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "acb-pdjones-acb-real-madrid",
+    "name": "D. Jones",
+    "gp": 9,
+    "fg3_pct": 0.615,
+    "min": 16.4,
+    "season": {
+     "pts": 10.1,
+     "reb": 3.2,
+     "ast": 0.4,
+     "fg3m": 0.9,
+     "min": 16.3
+    },
+    "recent": {
+     "pts": 10.4,
+     "reb": 3.4,
+     "ast": 0.4,
+     "fg3m": 1.0,
+     "min": 16.4
+    },
+    "proj": {
+     "pts": 9.4,
+     "reb": 3.0,
+     "ast": 0.4,
+     "fg3m": 0.9
+    },
+    "lines": {
+     "pts": {
+      "line": 9.5,
+      "hits": 5,
+      "n": 8
+     },
+     "reb": {
+      "line": 2.5,
+      "hits": 5,
+      "n": 8
+     },
+     "ast": {
+      "line": 0.5,
+      "hits": 2,
+      "n": 8
+     },
+     "fg3m": {
+      "line": 0.5,
+      "hits": 5,
+      "n": 8
+     }
+    }
+   },
+   {
+    "id": "acb-paabalde-acb-real-madrid",
+    "name": "A. Abalde",
+    "gp": 8,
+    "fg3_pct": 0.478,
+    "min": 18.5,
+    "season": {
+     "pts": 8.5,
+     "reb": 3.8,
+     "ast": 1.8,
+     "fg3m": 1.4,
+     "min": 18.1
+    },
+    "recent": {
+     "pts": 8.4,
+     "reb": 4.1,
+     "ast": 2.0,
+     "fg3m": 1.4,
+     "min": 18.5
+    },
+    "proj": {
+     "pts": 7.7,
+     "reb": 3.6,
+     "ast": 1.7,
+     "fg3m": 1.3
+    },
+    "lines": {
+     "pts": {
+      "line": 7.5,
+      "hits": 4,
+      "n": 7
+     },
+     "reb": {
+      "line": 3.5,
+      "hits": 4,
+      "n": 7
+     },
+     "ast": {
+      "line": 1.5,
+      "hits": 4,
+      "n": 7
+     },
+     "fg3m": {
+      "line": 1.5,
+      "hits": 4,
+      "n": 7
+     }
+    }
+   },
+   {
+    "id": "acb-pfcampazzo-acb-real-madrid",
+    "name": "F. Campazzo",
+    "gp": 8,
+    "fg3_pct": 0.436,
+    "min": 17.9,
+    "season": {
+     "pts": 11.0,
+     "reb": 2.1,
+     "ast": 6.5,
+     "fg3m": 2.1,
+     "min": 18.3
+    },
+    "recent": {
+     "pts": 10.4,
+     "reb": 2.1,
+     "ast": 6.7,
+     "fg3m": 2.1,
+     "min": 17.9
+    },
+    "proj": {
+     "pts": 9.7,
+     "reb": 1.9,
+     "ast": 5.8,
+     "fg3m": 2.0
+    },
+    "lines": {
+     "pts": {
+      "line": 9.5,
+      "hits": 3,
+      "n": 7
+     },
+     "reb": {
+      "line": 1.5,
+      "hits": 5,
+      "n": 7
+     },
+     "ast": {
+      "line": 5.5,
+      "hits": 4,
+      "n": 7
+     },
+     "fg3m": {
+      "line": 1.5,
+      "hits": 5,
+      "n": 7
+     }
+    }
+   }
+  ]
+ },
+ "calls": [
+  {
+   "stat": "pts",
+   "side": "over",
+   "line": 169.5,
+   "p": 0.858
+  },
+  {
+   "stat": "reb",
+   "side": "over",
+   "line": 66.5,
+   "p": 0.857
+  },
+  {
+   "stat": "ast",
+   "side": "over",
+   "line": 31.5,
+   "p": 0.88
+  },
+  {
+   "stat": "fg3m",
+   "side": "over",
+   "line": 16.5,
+   "p": 0.887
+  }
+ ]
+}

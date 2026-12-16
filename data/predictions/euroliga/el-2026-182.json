@@ -2,22 +2,22 @@
  "id": "el-2026-182",
  "league": "euroliga",
  "date": "2026-12-22T18:45:00Z",
- "made_at": "2026-12-16T23:20:29Z",
+ "made_at": "2026-12-16T23:27:24Z",
  "model": "1.0",
  "home": "el-HTA",
  "away": "el-PAR",
  "win": {
-  "home": 0.605,
-  "away": 0.395
+  "home": 0.609,
+  "away": 0.391
  },
  "margin": {
-  "mean": 3.1,
+  "mean": 3.2,
   "sd": 11.6
  },
  "spread": {
   "fav": "home",
   "line": 3.5,
-  "p": 0.486
+  "p": 0.49
  },
  "score": {
   "home": 84,
@@ -25,24 +25,24 @@
  },
  "stats": {
   "pts": {
-   "home": 83.5,
-   "away": 80.4,
-   "total": 163.9,
-   "sd_total": 18.86,
+   "home": 83.7,
+   "away": 80.5,
+   "total": 164.2,
+   "sd_total": 18.88,
    "sd_margin": 11.6,
    "parts": {
     "home": {
-     "average": 85.17,
-     "home": 2.89,
-     "attack": 0.73,
-     "opp_defence": -5.26,
+     "average": 85.21,
+     "home": 2.91,
+     "attack": 0.79,
+     "opp_defence": -5.25,
      "fatigue": 0.0
     },
     "away": {
-     "average": 85.17,
+     "average": 85.21,
      "home": 0.0,
-     "attack": -4.78,
-     "opp_defence": 0.0,
+     "attack": -4.74,
+     "opp_defence": 0.05,
      "fatigue": 0.0
     }
    },
@@ -57,57 +57,57 @@
    },
    "lines": [
     {
-     "line": 153.5,
-     "over": 0.71
+     "line": 154.5,
+     "over": 0.696
     },
     {
-     "line": 158.5,
-     "over": 0.613
+     "line": 159.5,
+     "over": 0.598
     },
     {
-     "line": 163.5,
-     "over": 0.509
+     "line": 164.5,
+     "over": 0.493
     },
     {
-     "line": 168.5,
-     "over": 0.404
+     "line": 169.5,
+     "over": 0.389
     },
     {
-     "line": 173.5,
-     "over": 0.306
+     "line": 174.5,
+     "over": 0.292
     }
    ],
    "call": {
     "side": "under",
-    "line": 183.5,
-    "p": 0.85
+    "line": 184.5,
+    "p": 0.859
    },
    "why": [
-    "Hapoel IBI Tel Aviv: 83.5 points expected (the opposing defence allows 5.3 fewer than average; home court adds +2.9).",
-    "Partizan Mozzart Bet Belgrade: 80.4 points expected (their offence produces 4.8 fewer than average).",
-    "In total, 163.9: 9.6 below a typical game in this league (173.5).",
-    "Call: under 183.5 (85% chance)."
+    "Hapoel IBI Tel Aviv: 83.7 points expected (the opposing defence allows 5.3 fewer than average; home court adds +2.9).",
+    "Partizan Mozzart Bet Belgrade: 80.5 points expected (their offence produces 4.7 fewer than average).",
+    "In total, 164.2: 9.3 below a typical game in this league (173.5).",
+    "Call: under 184.5 (86% chance)."
    ]
   },
   "reb": {
-   "home": 35.8,
-   "away": 35.3,
-   "total": 71.1,
-   "sd_total": 8.1,
+   "home": 35.7,
+   "away": 35.2,
+   "total": 71.0,
+   "sd_total": 8.11,
    "sd_margin": 7.36,
    "parts": {
     "home": {
-     "average": 35.62,
-     "home": 0.76,
-     "attack": -1.14,
-     "opp_defence": 0.55,
+     "average": 35.6,
+     "home": 0.75,
+     "attack": -1.18,
+     "opp_defence": 0.56,
      "fatigue": 0.0
     },
     "away": {
-     "average": 35.62,
+     "average": 35.6,
      "home": 0.0,
-     "attack": -0.86,
-     "opp_defence": 0.51,
+     "attack": -0.84,
+     "opp_defence": 0.48,
      "fatigue": 0.0
     }
    },
@@ -122,56 +122,56 @@
    },
    "lines": [
     {
-     "line": 65.5,
-     "over": 0.754
+     "line": 64.5,
+     "over": 0.788
     },
     {
-     "line": 68.5,
-     "over": 0.624
+     "line": 67.5,
+     "over": 0.666
     },
     {
-     "line": 71.5,
-     "over": 0.478
+     "line": 70.5,
+     "over": 0.523
     },
     {
-     "line": 74.5,
-     "over": 0.335
+     "line": 73.5,
+     "over": 0.377
     },
     {
-     "line": 77.5,
-     "over": 0.213
+     "line": 76.5,
+     "over": 0.248
     }
    ],
    "call": {
     "side": "under",
     "line": 79.5,
-    "p": 0.851
+    "p": 0.854
    },
    "why": [
-    "Hapoel IBI Tel Aviv: 35.8 rebounds expected (their offence produces 1.1 fewer than average; the opposing defence allows 0.6 more than average; home court adds +0.8).",
-    "Partizan Mozzart Bet Belgrade: 35.3 rebounds expected (their offence produces 0.9 fewer than average; the opposing defence allows 0.5 more than average).",
-    "In total, 71.1: 1.0 below a typical game in this league (72.1).",
+    "Hapoel IBI Tel Aviv: 35.7 rebounds expected (their offence produces 1.2 fewer than average; the opposing defence allows 0.6 more than average; home court adds +0.8).",
+    "Partizan Mozzart Bet Belgrade: 35.2 rebounds expected (their offence produces 0.8 fewer than average).",
+    "In total, 71.0: 1.1 below a typical game in this league (72.1).",
     "Call: under 79.5 (85% chance)."
    ]
   },
   "ast": {
    "home": 17.2,
-   "away": 18.6,
-   "total": 35.8,
-   "sd_total": 6.03,
-   "sd_margin": 4.96,
+   "away": 18.7,
+   "total": 35.9,
+   "sd_total": 6.04,
+   "sd_margin": 4.97,
    "parts": {
     "home": {
-     "average": 18.7,
+     "average": 18.72,
      "home": 0.66,
-     "attack": -0.97,
-     "opp_defence": -1.23,
+     "attack": -0.96,
+     "opp_defence": -1.22,
      "fatigue": 0.0
     },
     "away": {
-     "average": 18.7,
+     "average": 18.72,
      "home": 0.0,
-     "attack": 0.03,
+     "attack": 0.04,
      "opp_defence": -0.1,
      "fatigue": 0.0
     }
@@ -188,56 +188,56 @@
    "lines": [
     {
      "line": 29.5,
-     "over": 0.852
+     "over": 0.854
     },
     {
      "line": 32.5,
-     "over": 0.708
+     "over": 0.711
     },
     {
      "line": 35.5,
-     "over": 0.52
+     "over": 0.524
     },
     {
      "line": 38.5,
-     "over": 0.328
+     "over": 0.331
     },
     {
      "line": 41.5,
-     "over": 0.173
+     "over": 0.175
     }
    ],
    "call": {
     "side": "under",
     "line": 42.5,
-    "p": 0.866
+    "p": 0.864
    },
    "why": [
     "Hapoel IBI Tel Aviv: 17.2 assists expected (their offence produces 1.0 fewer than average; the opposing defence allows 1.2 fewer than average; home court adds +0.7).",
-    "Partizan Mozzart Bet Belgrade: 18.6 assists expected.",
-    "In total, 35.8: 2.3 below a typical game in this league (38.2).",
-    "Call: under 42.5 (87% chance)."
+    "Partizan Mozzart Bet Belgrade: 18.7 assists expected.",
+    "In total, 35.9: 2.3 below a typical game in this league (38.2).",
+    "Call: under 42.5 (86% chance)."
    ]
   },
   "fg3m": {
    "home": 8.2,
    "away": 7.6,
-   "total": 15.7,
+   "total": 15.8,
    "sd_total": 4.55,
    "sd_margin": 4.39,
    "parts": {
     "home": {
      "average": 9.52,
-     "home": 0.51,
-     "attack": -0.66,
+     "home": 0.5,
+     "attack": -0.65,
      "opp_defence": -1.2,
      "fatigue": 0.0
     },
     "away": {
      "average": 9.52,
      "home": 0.0,
-     "attack": -1.37,
-     "opp_defence": -0.59,
+     "attack": -1.35,
+     "opp_defence": -0.58,
      "fatigue": 0.0
     }
    },
@@ -253,34 +253,34 @@
    "lines": [
     {
      "line": 11.5,
-     "over": 0.824
+     "over": 0.826
     },
     {
      "line": 13.5,
-     "over": 0.689
+     "over": 0.691
     },
     {
      "line": 15.5,
-     "over": 0.521
+     "over": 0.524
     },
     {
      "line": 17.5,
-     "over": 0.349
+     "over": 0.352
     },
     {
      "line": 19.5,
-     "over": 0.204
+     "over": 0.207
     }
    ],
    "call": {
     "side": "under",
     "line": 20.5,
-    "p": 0.852
+    "p": 0.85
    },
    "why": [
     "Hapoel IBI Tel Aviv: 8.2 threes expected (their offence produces 0.7 fewer than average; the opposing defence allows 1.2 fewer than average; home court adds +0.5).",
     "Partizan Mozzart Bet Belgrade: 7.6 threes expected (their offence produces 1.4 fewer than average; the opposing defence allows 0.6 fewer than average).",
-    "In total, 15.7: 3.8 below a typical game in this league (19.6).",
+    "In total, 15.8: 3.8 below a typical game in this league (19.6).",
     "Call: under 20.5 (85% chance)."
    ]
   }
@@ -375,9 +375,9 @@
   }
  },
  "fit": {
-  "home_adv": 2.89,
+  "home_adv": 2.91,
   "b2b": 0.0,
-  "n_games": 539
+  "n_games": 572
  },
  "players": {
   "home": [
@@ -402,7 +402,7 @@
      "min": 27.8
     },
     "proj": {
-     "pts": 12.7,
+     "pts": 12.8,
      "reb": 4.1,
      "ast": 4.6,
      "fg3m": 0.8
@@ -452,7 +452,7 @@
     },
     "proj": {
      "pts": 11.3,
-     "reb": 5.9,
+     "reb": 5.8,
      "ast": 0.9,
      "fg3m": 0.0
     },
@@ -549,8 +549,8 @@
      "min": 21.1
     },
     "proj": {
-     "pts": 13.0,
-     "reb": 2.3,
+     "pts": 13.1,
+     "reb": 2.2,
      "ast": 0.8,
      "fg3m": 2.2
     },
@@ -647,7 +647,7 @@
      "min": 28.2
     },
     "proj": {
-     "pts": 13.5,
+     "pts": 13.6,
      "reb": 3.3,
      "ast": 5.3,
      "fg3m": 1.6
@@ -696,7 +696,7 @@
      "min": 18.5
     },
     "proj": {
-     "pts": 6.5,
+     "pts": 6.6,
      "reb": 2.6,
      "ast": 0.7,
      "fg3m": 1.6
@@ -745,7 +745,7 @@
      "min": 18.4
     },
     "proj": {
-     "pts": 4.2,
+     "pts": 4.3,
      "reb": 1.2,
      "ast": 0.7,
      "fg3m": 0.4
@@ -847,7 +847,7 @@
     "proj": {
      "pts": 15.5,
      "reb": 4.0,
-     "ast": 5.8,
+     "ast": 5.9,
      "fg3m": 1.1
     },
     "lines": {
@@ -1190,7 +1190,7 @@
     "proj": {
      "pts": 9.9,
      "reb": 2.0,
-     "ast": 2.5,
+     "ast": 2.6,
      "fg3m": 1.2
     },
     "lines": {
@@ -1238,8 +1238,8 @@
     },
     "proj": {
      "pts": 8.5,
-     "reb": 4.2,
-     "ast": 0.7,
+     "reb": 4.1,
+     "ast": 0.8,
      "fg3m": 0.0
     },
     "lines": {
@@ -1271,26 +1271,26 @@
   {
    "stat": "pts",
    "side": "under",
-   "line": 183.5,
-   "p": 0.85
+   "line": 184.5,
+   "p": 0.859
   },
   {
    "stat": "reb",
    "side": "under",
    "line": 79.5,
-   "p": 0.851
+   "p": 0.854
   },
   {
    "stat": "ast",
    "side": "under",
    "line": 42.5,
-   "p": 0.866
+   "p": 0.864
   },
   {
    "stat": "fg3m",
    "side": "under",
    "line": 20.5,
-   "p": 0.852
+   "p": 0.85
   }
  ]
 }

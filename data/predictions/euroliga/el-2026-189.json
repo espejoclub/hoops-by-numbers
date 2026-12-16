@@ -2,22 +2,22 @@
  "id": "el-2026-189",
  "league": "euroliga",
  "date": "2026-12-23T19:05:00Z",
- "made_at": "2026-12-16T23:20:29Z",
+ "made_at": "2026-12-16T23:27:24Z",
  "model": "1.0",
  "home": "el-TEL",
  "away": "el-IST",
  "win": {
-  "home": 0.401,
-  "away": 0.599
+  "home": 0.405,
+  "away": 0.595
  },
  "margin": {
-  "mean": -2.9,
+  "mean": -2.8,
   "sd": 11.6
  },
  "spread": {
   "fav": "away",
   "line": 2.5,
-  "p": 0.514
+  "p": 0.51
  },
  "score": {
   "home": 84,
@@ -25,24 +25,24 @@
  },
  "stats": {
   "pts": {
-   "home": 84.3,
+   "home": 84.4,
    "away": 87.2,
    "total": 171.6,
-   "sd_total": 18.86,
+   "sd_total": 18.88,
    "sd_margin": 11.6,
    "parts": {
     "home": {
-     "average": 85.17,
-     "home": 2.89,
-     "attack": -2.55,
-     "opp_defence": -1.19,
+     "average": 85.21,
+     "home": 2.91,
+     "attack": -2.49,
+     "opp_defence": -1.23,
      "fatigue": 0.0
     },
     "away": {
-     "average": 85.17,
+     "average": 85.21,
      "home": 0.0,
-     "attack": -0.84,
-     "opp_defence": 2.91,
+     "attack": -0.93,
+     "opp_defence": 2.9,
      "fatigue": 0.0
     }
    },
@@ -66,7 +66,7 @@
     },
     {
      "line": 171.5,
-     "over": 0.501
+     "over": 0.502
     },
     {
      "line": 176.5,
@@ -80,34 +80,34 @@
    "call": {
     "side": "under",
     "line": 191.5,
-    "p": 0.855
+    "p": 0.854
    },
    "why": [
-    "Maccabi Rapyd Tel Aviv: 84.3 points expected (their offence produces 2.5 fewer than average; the opposing defence allows 1.2 fewer than average; home court adds +2.9).",
+    "Maccabi Rapyd Tel Aviv: 84.4 points expected (their offence produces 2.5 fewer than average; the opposing defence allows 1.2 fewer than average; home court adds +2.9).",
     "Anadolu Efes Istanbul: 87.2 points expected (the opposing defence allows 2.9 more than average).",
     "In total, 171.6: 1.9 below a typical game in this league (173.5).",
-    "Call: under 191.5 (86% chance)."
+    "Call: under 191.5 (85% chance)."
    ]
   },
   "reb": {
    "home": 34.3,
    "away": 34.7,
    "total": 69.0,
-   "sd_total": 8.1,
+   "sd_total": 8.11,
    "sd_margin": 7.36,
    "parts": {
     "home": {
-     "average": 35.62,
-     "home": 0.76,
-     "attack": -1.94,
-     "opp_defence": -0.18,
+     "average": 35.6,
+     "home": 0.75,
+     "attack": -1.87,
+     "opp_defence": -0.17,
      "fatigue": 0.0
     },
     "away": {
-     "average": 35.62,
+     "average": 35.6,
      "home": 0.0,
-     "attack": -0.15,
-     "opp_defence": -0.74,
+     "attack": -0.18,
+     "opp_defence": -0.72,
      "fatigue": 0.0
     }
    },
@@ -122,24 +122,24 @@
    },
    "lines": [
     {
-     "line": 62.5,
-     "over": 0.788
+     "line": 63.5,
+     "over": 0.751
     },
     {
-     "line": 65.5,
-     "over": 0.667
+     "line": 66.5,
+     "over": 0.621
     },
     {
-     "line": 68.5,
-     "over": 0.524
+     "line": 69.5,
+     "over": 0.476
     },
     {
-     "line": 71.5,
-     "over": 0.378
+     "line": 72.5,
+     "over": 0.333
     },
     {
-     "line": 74.5,
-     "over": 0.248
+     "line": 75.5,
+     "over": 0.211
     }
    ],
    "call": {
@@ -158,21 +158,21 @@
    "home": 18.6,
    "away": 21.4,
    "total": 40.0,
-   "sd_total": 6.03,
-   "sd_margin": 4.96,
+   "sd_total": 6.04,
+   "sd_margin": 4.97,
    "parts": {
     "home": {
-     "average": 18.7,
+     "average": 18.72,
      "home": 0.66,
-     "attack": -0.7,
+     "attack": -0.68,
      "opp_defence": -0.09,
      "fatigue": 0.0
     },
     "away": {
-     "average": 18.7,
+     "average": 18.72,
      "home": 0.0,
-     "attack": 1.17,
-     "opp_defence": 1.56,
+     "attack": 1.13,
+     "opp_defence": 1.55,
      "fatigue": 0.0
     }
    },
@@ -214,7 +214,7 @@
    },
    "why": [
     "Maccabi Rapyd Tel Aviv: 18.6 assists expected (their offence produces 0.7 fewer than average; home court adds +0.7).",
-    "Anadolu Efes Istanbul: 21.4 assists expected (their offence produces 1.2 more than average; the opposing defence allows 1.6 more than average).",
+    "Anadolu Efes Istanbul: 21.4 assists expected (their offence produces 1.1 more than average; the opposing defence allows 1.6 more than average).",
     "In total, 40.0: 1.9 above a typical game in this league (38.2).",
     "Call: over 33.5 (86% chance)."
    ]
@@ -222,22 +222,22 @@
   "fg3m": {
    "home": 10.0,
    "away": 10.9,
-   "total": 21.0,
+   "total": 20.9,
    "sd_total": 4.55,
    "sd_margin": 4.39,
    "parts": {
     "home": {
      "average": 9.52,
-     "home": 0.51,
-     "attack": -0.37,
-     "opp_defence": 0.38,
+     "home": 0.5,
+     "attack": -0.38,
+     "opp_defence": 0.37,
      "fatigue": 0.0
     },
     "away": {
      "average": 9.52,
      "home": 0.0,
-     "attack": -0.21,
-     "opp_defence": 1.62,
+     "attack": -0.22,
+     "opp_defence": 1.61,
      "fatigue": 0.0
     }
    },
@@ -253,35 +253,35 @@
    "lines": [
     {
      "line": 16.5,
-     "over": 0.837
+     "over": 0.835
     },
     {
      "line": 18.5,
-     "over": 0.707
+     "over": 0.704
     },
     {
      "line": 20.5,
-     "over": 0.542
+     "over": 0.538
     },
     {
      "line": 22.5,
-     "over": 0.369
+     "over": 0.366
     },
     {
      "line": 24.5,
-     "over": 0.219
+     "over": 0.217
     }
    ],
    "call": {
     "side": "over",
     "line": 15.5,
-    "p": 0.886
+    "p": 0.884
    },
    "why": [
     "Maccabi Rapyd Tel Aviv: 10.0 threes expected (their offence produces 0.4 fewer than average; the opposing defence allows 0.4 more than average; home court adds +0.5).",
     "Anadolu Efes Istanbul: 10.9 threes expected (the opposing defence allows 1.6 more than average).",
-    "In total, 21.0: 1.4 above a typical game in this league (19.6).",
-    "Call: over 15.5 (89% chance)."
+    "In total, 20.9: 1.4 above a typical game in this league (19.6).",
+    "Call: over 15.5 (88% chance)."
    ]
   }
  },
@@ -375,9 +375,9 @@
   }
  },
  "fit": {
-  "home_adv": 2.89,
+  "home_adv": 2.91,
   "b2b": 0.0,
-  "n_games": 539
+  "n_games": 572
  },
  "players": {
   "home": [
@@ -402,7 +402,7 @@
      "min": 25.2
     },
     "proj": {
-     "pts": 7.0,
+     "pts": 7.1,
      "reb": 4.9,
      "ast": 1.2,
      "fg3m": 0.1
@@ -598,7 +598,7 @@
      "min": 19.6
     },
     "proj": {
-     "pts": 10.3,
+     "pts": 10.4,
      "reb": 3.2,
      "ast": 0.6,
      "fg3m": 2.0
@@ -745,7 +745,7 @@
      "min": 21.1
     },
     "proj": {
-     "pts": 9.4,
+     "pts": 9.5,
      "reb": 2.1,
      "ast": 2.6,
      "fg3m": 1.1
@@ -1272,7 +1272,7 @@
    "stat": "pts",
    "side": "under",
    "line": 191.5,
-   "p": 0.855
+   "p": 0.854
   },
   {
    "stat": "reb",
@@ -1290,7 +1290,7 @@
    "stat": "fg3m",
    "side": "over",
    "line": 15.5,
-   "p": 0.886
+   "p": 0.884
   }
  ]
 }

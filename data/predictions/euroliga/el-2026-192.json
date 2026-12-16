@@ -2,47 +2,47 @@
  "id": "el-2026-192",
  "league": "euroliga",
  "date": "2026-12-29T19:30:00Z",
- "made_at": "2026-12-16T23:20:29Z",
+ "made_at": "2026-12-16T23:27:24Z",
  "model": "1.0",
  "home": "el-BAS",
  "away": "el-PAM",
  "win": {
-  "home": 0.368,
-  "away": 0.632
+  "home": 0.372,
+  "away": 0.628
  },
  "margin": {
-  "mean": -3.9,
+  "mean": -3.8,
   "sd": 11.6
  },
  "spread": {
   "fav": "away",
   "line": 3.5,
-  "p": 0.514
+  "p": 0.51
  },
  "score": {
-  "home": 86,
+  "home": 87,
   "away": 90
  },
  "stats": {
   "pts": {
-   "home": 86.4,
-   "away": 90.3,
-   "total": 176.8,
-   "sd_total": 18.86,
+   "home": 86.6,
+   "away": 90.4,
+   "total": 177.0,
+   "sd_total": 18.88,
    "sd_margin": 11.6,
    "parts": {
     "home": {
-     "average": 85.17,
-     "home": 2.89,
-     "attack": -2.53,
-     "opp_defence": 0.9,
+     "average": 85.21,
+     "home": 2.91,
+     "attack": -2.43,
+     "opp_defence": 0.88,
      "fatigue": 0.0
     },
     "away": {
-     "average": 85.17,
+     "average": 85.21,
      "home": 0.0,
-     "attack": 4.3,
-     "opp_defence": 0.87,
+     "attack": 4.24,
+     "opp_defence": 0.96,
      "fatigue": 0.0
     }
    },
@@ -58,56 +58,56 @@
    "lines": [
     {
      "line": 166.5,
-     "over": 0.707
+     "over": 0.71
     },
     {
      "line": 171.5,
-     "over": 0.61
+     "over": 0.614
     },
     {
      "line": 176.5,
-     "over": 0.506
+     "over": 0.51
     },
     {
      "line": 181.5,
-     "over": 0.401
+     "over": 0.405
     },
     {
      "line": 186.5,
-     "over": 0.303
+     "over": 0.307
     }
    ],
    "call": {
     "side": "over",
     "line": 156.5,
-    "p": 0.859
+    "p": 0.861
    },
    "why": [
-    "Kosner Baskonia Vitoria-Gasteiz: 86.4 points expected (their offence produces 2.5 fewer than average; home court adds +2.9).",
-    "Valencia Basket: 90.3 points expected (their offence produces 4.3 more than average).",
-    "In total, 176.8: 3.3 above a typical game in this league (173.5).",
+    "Kosner Baskonia Vitoria-Gasteiz: 86.6 points expected (their offence produces 2.4 fewer than average; home court adds +2.9).",
+    "Valencia Basket: 90.4 points expected (their offence produces 4.2 more than average).",
+    "In total, 177.0: 3.5 above a typical game in this league (173.5).",
     "Call: over 156.5 (86% chance)."
    ]
   },
   "reb": {
    "home": 37.4,
    "away": 37.2,
-   "total": 74.6,
-   "sd_total": 8.1,
+   "total": 74.5,
+   "sd_total": 8.11,
    "sd_margin": 7.36,
    "parts": {
     "home": {
-     "average": 35.62,
-     "home": 0.76,
-     "attack": 0.32,
+     "average": 35.6,
+     "home": 0.75,
+     "attack": 0.28,
      "opp_defence": 0.72,
      "fatigue": 0.0
     },
     "away": {
-     "average": 35.62,
+     "average": 35.6,
      "home": 0.0,
      "attack": 1.89,
-     "opp_defence": -0.31,
+     "opp_defence": -0.3,
      "fatigue": 0.0
     }
    },
@@ -123,34 +123,34 @@
    "lines": [
     {
      "line": 68.5,
-     "over": 0.775
+     "over": 0.772
     },
     {
      "line": 71.5,
-     "over": 0.65
+     "over": 0.646
     },
     {
      "line": 74.5,
-     "over": 0.506
+     "over": 0.502
     },
     {
      "line": 77.5,
-     "over": 0.361
+     "over": 0.358
     },
     {
      "line": 80.5,
-     "over": 0.234
+     "over": 0.231
     }
    ],
    "call": {
     "side": "over",
     "line": 65.5,
-    "p": 0.87
+    "p": 0.868
    },
    "why": [
     "Kosner Baskonia Vitoria-Gasteiz: 37.4 rebounds expected (the opposing defence allows 0.7 more than average; home court adds +0.8).",
     "Valencia Basket: 37.2 rebounds expected (their offence produces 1.9 more than average).",
-    "In total, 74.6: 2.5 above a typical game in this league (72.1).",
+    "In total, 74.5: 2.5 above a typical game in this league (72.1).",
     "Call: over 65.5 (87% chance)."
    ]
   },
@@ -158,21 +158,21 @@
    "home": 19.8,
    "away": 18.9,
    "total": 38.7,
-   "sd_total": 6.03,
-   "sd_margin": 4.96,
+   "sd_total": 6.04,
+   "sd_margin": 4.97,
    "parts": {
     "home": {
-     "average": 18.7,
+     "average": 18.72,
      "home": 0.66,
-     "attack": 0.12,
-     "opp_defence": 0.3,
+     "attack": 0.13,
+     "opp_defence": 0.29,
      "fatigue": 0.0
     },
     "away": {
-     "average": 18.7,
+     "average": 18.72,
      "home": 0.0,
-     "attack": -0.17,
-     "opp_defence": 0.35,
+     "attack": -0.15,
+     "opp_defence": 0.36,
      "fatigue": 0.0
     }
    },
@@ -188,34 +188,34 @@
    "lines": [
     {
      "line": 32.5,
-     "over": 0.847
+     "over": 0.849
     },
     {
      "line": 35.5,
-     "over": 0.701
+     "over": 0.703
     },
     {
      "line": 38.5,
-     "over": 0.512
+     "over": 0.515
     },
     {
      "line": 41.5,
-     "over": 0.32
+     "over": 0.323
     },
     {
      "line": 44.5,
-     "over": 0.167
+     "over": 0.169
     }
    ],
    "call": {
     "side": "over",
     "line": 31.5,
-    "p": 0.883
+    "p": 0.884
    },
    "why": [
     "Kosner Baskonia Vitoria-Gasteiz: 19.8 assists expected (home court adds +0.7).",
     "Valencia Basket: 18.9 assists expected.",
-    "In total, 38.7: 0.5 above a typical game in this league (38.2).",
+    "In total, 38.7: 0.6 above a typical game in this league (38.2).",
     "Call: over 31.5 (88% chance)."
    ]
   },
@@ -228,15 +228,15 @@
    "parts": {
     "home": {
      "average": 9.52,
-     "home": 0.51,
-     "attack": -1.04,
+     "home": 0.5,
+     "attack": -1.02,
      "opp_defence": 0.04,
      "fatigue": 0.0
     },
     "away": {
      "average": 9.52,
      "home": 0.0,
-     "attack": 0.45,
+     "attack": 0.44,
      "opp_defence": -0.85,
      "fatigue": 0.0
     }
@@ -253,33 +253,33 @@
    "lines": [
     {
      "line": 14.5,
-     "over": 0.789
+     "over": 0.79
     },
     {
      "line": 16.5,
-     "over": 0.642
+     "over": 0.643
     },
     {
      "line": 18.5,
-     "over": 0.47
+     "over": 0.471
     },
     {
      "line": 20.5,
-     "over": 0.303
+     "over": 0.304
     },
     {
      "line": 22.5,
-     "over": 0.17
+     "over": 0.171
     }
    ],
    "call": {
     "side": "under",
     "line": 23.5,
-    "p": 0.88
+    "p": 0.879
    },
    "why": [
     "Kosner Baskonia Vitoria-Gasteiz: 9.0 threes expected (their offence produces 1.0 fewer than average; home court adds +0.5).",
-    "Valencia Basket: 9.1 threes expected (their offence produces 0.5 more than average; the opposing defence allows 0.9 fewer than average).",
+    "Valencia Basket: 9.1 threes expected (their offence produces 0.4 more than average; the opposing defence allows 0.8 fewer than average).",
     "In total, 18.2: 1.4 below a typical game in this league (19.6).",
     "Call: under 23.5 (88% chance)."
    ]
@@ -375,9 +375,9 @@
   }
  },
  "fit": {
-  "home_adv": 2.89,
+  "home_adv": 2.91,
   "b2b": 0.0,
-  "n_games": 539
+  "n_games": 572
  },
  "players": {
   "home": [
@@ -402,7 +402,7 @@
      "min": 25.7
     },
     "proj": {
-     "pts": 11.6,
+     "pts": 11.7,
      "reb": 3.0,
      "ast": 4.3,
      "fg3m": 1.0
@@ -507,7 +507,7 @@
     },
     "lines": {
      "pts": {
-      "line": 8.5,
+      "line": 9.5,
       "hits": 2,
       "n": 10
      },
@@ -598,7 +598,7 @@
      "min": 20.0
     },
     "proj": {
-     "pts": 12.4,
+     "pts": 12.5,
      "reb": 3.0,
      "ast": 1.7,
      "fg3m": 2.7
@@ -745,7 +745,7 @@
      "min": 12.8
     },
     "proj": {
-     "pts": 4.4,
+     "pts": 4.5,
      "reb": 1.5,
      "ast": 1.5,
      "fg3m": 0.3
@@ -794,7 +794,7 @@
      "min": 25.0
     },
     "proj": {
-     "pts": 10.2,
+     "pts": 10.3,
      "reb": 9.1,
      "ast": 1.5,
      "fg3m": 0.0
@@ -1272,25 +1272,25 @@
    "stat": "pts",
    "side": "over",
    "line": 156.5,
-   "p": 0.859
+   "p": 0.861
   },
   {
    "stat": "reb",
    "side": "over",
    "line": 65.5,
-   "p": 0.87
+   "p": 0.868
   },
   {
    "stat": "ast",
    "side": "over",
    "line": 31.5,
-   "p": 0.883
+   "p": 0.884
   },
   {
    "stat": "fg3m",
    "side": "under",
    "line": 23.5,
-   "p": 0.88
+   "p": 0.879
   }
  ]
 }

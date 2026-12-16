@@ -2,22 +2,22 @@
  "id": "el-2026-190",
  "league": "euroliga",
  "date": "2026-12-23T19:30:00Z",
- "made_at": "2026-12-16T23:20:29Z",
+ "made_at": "2026-12-16T23:27:24Z",
  "model": "1.0",
  "home": "el-MIL",
  "away": "el-PRS",
  "win": {
-  "home": 0.575,
-  "away": 0.425
+  "home": 0.572,
+  "away": 0.428
  },
  "margin": {
-  "mean": 2.2,
+  "mean": 2.1,
   "sd": 11.6
  },
  "spread": {
   "fav": "home",
   "line": 2.5,
-  "p": 0.49
+  "p": 0.486
  },
  "score": {
   "home": 86,
@@ -26,23 +26,23 @@
  "stats": {
   "pts": {
    "home": 86.4,
-   "away": 84.2,
-   "total": 170.6,
-   "sd_total": 18.86,
+   "away": 84.3,
+   "total": 170.7,
+   "sd_total": 18.88,
    "sd_margin": 11.6,
    "parts": {
     "home": {
-     "average": 85.17,
-     "home": 2.89,
-     "attack": -2.67,
-     "opp_defence": 0.96,
+     "average": 85.21,
+     "home": 2.91,
+     "attack": -2.65,
+     "opp_defence": 0.95,
      "fatigue": 0.0
     },
     "away": {
-     "average": 85.17,
+     "average": 85.21,
      "home": 0.0,
      "attack": 1.22,
-     "opp_defence": -2.14,
+     "opp_defence": -2.16,
      "fatigue": 0.0
     }
    },
@@ -58,34 +58,34 @@
    "lines": [
     {
      "line": 160.5,
-     "over": 0.704
+     "over": 0.705
     },
     {
      "line": 165.5,
-     "over": 0.607
+     "over": 0.608
     },
     {
      "line": 170.5,
-     "over": 0.502
+     "over": 0.504
     },
     {
      "line": 175.5,
-     "over": 0.398
+     "over": 0.399
     },
     {
      "line": 180.5,
-     "over": 0.3
+     "over": 0.301
     }
    ],
    "call": {
     "side": "under",
     "line": 190.5,
-    "p": 0.854
+    "p": 0.853
    },
    "why": [
     "Armani Olimpia Milan: 86.4 points expected (their offence produces 2.7 fewer than average; home court adds +2.9).",
-    "Paris Basketball: 84.2 points expected (their offence produces 1.2 more than average; the opposing defence allows 2.1 fewer than average).",
-    "In total, 170.6: 2.9 below a typical game in this league (173.5).",
+    "Paris Basketball: 84.3 points expected (their offence produces 1.2 more than average; the opposing defence allows 2.2 fewer than average).",
+    "In total, 170.7: 2.8 below a typical game in this league (173.5).",
     "Call: under 190.5 (85% chance)."
    ]
   },
@@ -93,20 +93,20 @@
    "home": 37.6,
    "away": 35.8,
    "total": 73.4,
-   "sd_total": 8.1,
+   "sd_total": 8.11,
    "sd_margin": 7.36,
    "parts": {
     "home": {
-     "average": 35.62,
-     "home": 0.76,
-     "attack": -1.51,
+     "average": 35.6,
+     "home": 0.75,
+     "attack": -1.49,
      "opp_defence": 2.71,
      "fatigue": 0.0
     },
     "away": {
-     "average": 35.62,
+     "average": 35.6,
      "home": 0.0,
-     "attack": 1.02,
+     "attack": 1.03,
      "opp_defence": -0.79,
      "fatigue": 0.0
     }
@@ -123,7 +123,7 @@
    "lines": [
     {
      "line": 67.5,
-     "over": 0.768
+     "over": 0.767
     },
     {
      "line": 70.5,
@@ -145,7 +145,7 @@
    "call": {
     "side": "over",
     "line": 64.5,
-    "p": 0.865
+    "p": 0.864
    },
    "why": [
     "Armani Olimpia Milan: 37.6 rebounds expected (their offence produces 1.5 fewer than average; the opposing defence allows 2.7 more than average; home court adds +0.8).",
@@ -156,22 +156,22 @@
   },
   "ast": {
    "home": 20.2,
-   "away": 17.8,
+   "away": 17.9,
    "total": 38.0,
-   "sd_total": 6.03,
-   "sd_margin": 4.96,
+   "sd_total": 6.04,
+   "sd_margin": 4.97,
    "parts": {
     "home": {
-     "average": 18.7,
+     "average": 18.72,
      "home": 0.66,
-     "attack": 0.14,
-     "opp_defence": 0.67,
+     "attack": 0.12,
+     "opp_defence": 0.68,
      "fatigue": 0.0
     },
     "away": {
-     "average": 18.7,
+     "average": 18.72,
      "home": 0.0,
-     "attack": 0.04,
+     "attack": 0.02,
      "opp_defence": -0.89,
      "fatigue": 0.0
     }
@@ -188,33 +188,33 @@
    "lines": [
     {
      "line": 32.5,
-     "over": 0.82
+     "over": 0.821
     },
     {
      "line": 35.5,
-     "over": 0.662
+     "over": 0.663
     },
     {
      "line": 38.5,
-     "over": 0.468
+     "over": 0.47
     },
     {
      "line": 41.5,
-     "over": 0.282
+     "over": 0.283
     },
     {
      "line": 44.5,
-     "over": 0.141
+     "over": 0.142
     }
    ],
    "call": {
     "side": "under",
     "line": 44.5,
-    "p": 0.859
+    "p": 0.858
    },
    "why": [
     "Armani Olimpia Milan: 20.2 assists expected (the opposing defence allows 0.7 more than average; home court adds +0.7).",
-    "Paris Basketball: 17.8 assists expected (the opposing defence allows 0.9 fewer than average).",
+    "Paris Basketball: 17.9 assists expected (the opposing defence allows 0.9 fewer than average).",
     "In total, 38.0: 0.1 below a typical game in this league (38.2).",
     "Call: under 44.5 (86% chance)."
    ]
@@ -228,7 +228,7 @@
    "parts": {
     "home": {
      "average": 9.52,
-     "home": 0.51,
+     "home": 0.5,
      "attack": -0.51,
      "opp_defence": -0.22,
      "fatigue": 0.0
@@ -236,8 +236,8 @@
     "away": {
      "average": 9.52,
      "home": 0.0,
-     "attack": 0.87,
-     "opp_defence": 0.01,
+     "attack": 0.9,
+     "opp_defence": 0.0,
      "fatigue": 0.0
     }
    },
@@ -257,19 +257,19 @@
     },
     {
      "line": 17.5,
-     "over": 0.686
+     "over": 0.687
     },
     {
      "line": 19.5,
-     "over": 0.518
+     "over": 0.519
     },
     {
      "line": 21.5,
-     "over": 0.347
+     "over": 0.348
     },
     {
      "line": 23.5,
-     "over": 0.202
+     "over": 0.203
     }
    ],
    "call": {
@@ -375,9 +375,9 @@
   }
  },
  "fit": {
-  "home_adv": 2.89,
+  "home_adv": 2.91,
   "b2b": 0.0,
-  "n_games": 539
+  "n_games": 572
  },
  "players": {
   "home": [
@@ -845,9 +845,9 @@
      "min": 25.2
     },
     "proj": {
-     "pts": 19.0,
+     "pts": 19.1,
      "reb": 2.0,
-     "ast": 4.4,
+     "ast": 4.5,
      "fg3m": 2.2
     },
     "lines": {
@@ -896,7 +896,7 @@
     "proj": {
      "pts": 8.2,
      "reb": 1.4,
-     "ast": 1.5,
+     "ast": 1.6,
      "fg3m": 2.0
     },
     "lines": {
@@ -992,7 +992,7 @@
      "min": 18.3
     },
     "proj": {
-     "pts": 6.3,
+     "pts": 6.4,
      "reb": 5.8,
      "ast": 1.8,
      "fg3m": 0.0
@@ -1090,7 +1090,7 @@
      "min": 14.5
     },
     "proj": {
-     "pts": 4.4,
+     "pts": 4.5,
      "reb": 4.8,
      "ast": 1.2,
      "fg3m": 0.3
@@ -1272,19 +1272,19 @@
    "stat": "pts",
    "side": "under",
    "line": 190.5,
-   "p": 0.854
+   "p": 0.853
   },
   {
    "stat": "reb",
    "side": "over",
    "line": 64.5,
-   "p": 0.865
+   "p": 0.864
   },
   {
    "stat": "ast",
    "side": "under",
    "line": 44.5,
-   "p": 0.859
+   "p": 0.858
   },
   {
    "stat": "fg3m",

@@ -2,22 +2,22 @@
  "id": "el-2026-183",
  "league": "euroliga",
  "date": "2026-12-22T19:00:00Z",
- "made_at": "2026-12-16T23:20:29Z",
+ "made_at": "2026-12-16T23:27:24Z",
  "model": "1.0",
  "home": "el-ASV",
  "away": "el-BAR",
  "win": {
-  "home": 0.375,
-  "away": 0.625
+  "home": 0.372,
+  "away": 0.628
  },
  "margin": {
-  "mean": -3.7,
+  "mean": -3.8,
   "sd": 11.6
  },
  "spread": {
   "fav": "away",
   "line": 3.5,
-  "p": 0.507
+  "p": 0.51
  },
  "score": {
   "home": 88,
@@ -25,24 +25,24 @@
  },
  "stats": {
   "pts": {
-   "home": 88.1,
-   "away": 91.8,
-   "total": 179.9,
-   "sd_total": 18.86,
+   "home": 87.9,
+   "away": 91.7,
+   "total": 179.6,
+   "sd_total": 18.88,
    "sd_margin": 11.6,
    "parts": {
     "home": {
-     "average": 85.17,
-     "home": 2.89,
-     "attack": -0.12,
-     "opp_defence": 0.12,
+     "average": 85.21,
+     "home": 2.91,
+     "attack": -0.18,
+     "opp_defence": -0.01,
      "fatigue": 0.0
     },
     "away": {
-     "average": 85.17,
+     "average": 85.21,
      "home": 0.0,
-     "attack": -0.22,
-     "opp_defence": 6.85,
+     "attack": -0.31,
+     "opp_defence": 6.79,
      "fatigue": 0.0
     }
    },
@@ -58,34 +58,34 @@
    "lines": [
     {
      "line": 169.5,
-     "over": 0.709
+     "over": 0.704
     },
     {
      "line": 174.5,
-     "over": 0.612
+     "over": 0.607
     },
     {
      "line": 179.5,
-     "over": 0.508
+     "over": 0.502
     },
     {
      "line": 184.5,
-     "over": 0.403
+     "over": 0.398
     },
     {
      "line": 189.5,
-     "over": 0.305
+     "over": 0.3
     }
    ],
    "call": {
     "side": "over",
     "line": 159.5,
-    "p": 0.86
+    "p": 0.857
    },
    "why": [
-    "LDLC ASVEL Villeurbanne: 88.1 points expected (home court adds +2.9).",
-    "FC Barcelona: 91.8 points expected (the opposing defence allows 6.8 more than average).",
-    "In total, 179.9: 6.4 above a typical game in this league (173.5).",
+    "LDLC ASVEL Villeurbanne: 87.9 points expected (home court adds +2.9).",
+    "FC Barcelona: 91.7 points expected (the opposing defence allows 6.8 more than average).",
+    "In total, 179.6: 6.1 above a typical game in this league (173.5).",
     "Call: over 159.5 (86% chance)."
    ]
   },
@@ -93,21 +93,21 @@
    "home": 33.0,
    "away": 36.2,
    "total": 69.2,
-   "sd_total": 8.1,
+   "sd_total": 8.11,
    "sd_margin": 7.36,
    "parts": {
     "home": {
-     "average": 35.62,
-     "home": 0.76,
-     "attack": -3.36,
-     "opp_defence": -0.04,
+     "average": 35.6,
+     "home": 0.75,
+     "attack": -3.33,
+     "opp_defence": -0.06,
      "fatigue": 0.0
     },
     "away": {
-     "average": 35.62,
+     "average": 35.6,
      "home": 0.0,
      "attack": 0.35,
-     "opp_defence": 0.24,
+     "opp_defence": 0.27,
      "fatigue": 0.0
     }
    },
@@ -127,7 +127,7 @@
     },
     {
      "line": 66.5,
-     "over": 0.629
+     "over": 0.63
     },
     {
      "line": 69.5,
@@ -139,7 +139,7 @@
     },
     {
      "line": 75.5,
-     "over": 0.217
+     "over": 0.218
     }
    ],
    "call": {
@@ -148,7 +148,7 @@
     "p": 0.875
    },
    "why": [
-    "LDLC ASVEL Villeurbanne: 33.0 rebounds expected (their offence produces 3.4 fewer than average; home court adds +0.8).",
+    "LDLC ASVEL Villeurbanne: 33.0 rebounds expected (their offence produces 3.3 fewer than average; home court adds +0.8).",
     "FC Barcelona: 36.2 rebounds expected.",
     "In total, 69.2: 2.9 below a typical game in this league (72.1).",
     "Call: under 78.5 (88% chance)."
@@ -158,21 +158,21 @@
    "home": 19.1,
    "away": 20.3,
    "total": 39.4,
-   "sd_total": 6.03,
-   "sd_margin": 4.96,
+   "sd_total": 6.04,
+   "sd_margin": 4.97,
    "parts": {
     "home": {
-     "average": 18.7,
+     "average": 18.72,
      "home": 0.66,
-     "attack": 0.65,
-     "opp_defence": -0.95,
+     "attack": 0.66,
+     "opp_defence": -0.99,
      "fatigue": 0.0
     },
     "away": {
-     "average": 18.7,
+     "average": 18.72,
      "home": 0.0,
-     "attack": -0.96,
-     "opp_defence": 2.58,
+     "attack": -0.98,
+     "opp_defence": 2.57,
      "fatigue": 0.0
     }
    },
@@ -188,32 +188,32 @@
    "lines": [
     {
      "line": 33.5,
-     "over": 0.836
+     "over": 0.834
     },
     {
      "line": 36.5,
-     "over": 0.685
+     "over": 0.682
     },
     {
      "line": 39.5,
-     "over": 0.493
+     "over": 0.491
     },
     {
      "line": 42.5,
-     "over": 0.304
+     "over": 0.302
     },
     {
      "line": 45.5,
-     "over": 0.156
+     "over": 0.155
     }
    ],
    "call": {
     "side": "over",
     "line": 32.5,
-    "p": 0.874
+    "p": 0.872
    },
    "why": [
-    "LDLC ASVEL Villeurbanne: 19.1 assists expected (their offence produces 0.7 more than average; the opposing defence allows 0.9 fewer than average; home court adds +0.7).",
+    "LDLC ASVEL Villeurbanne: 19.1 assists expected (their offence produces 0.7 more than average; the opposing defence allows 1.0 fewer than average; home court adds +0.7).",
     "FC Barcelona: 20.3 assists expected (their offence produces 1.0 fewer than average; the opposing defence allows 2.6 more than average).",
     "In total, 39.4: 1.2 above a typical game in this league (38.2).",
     "Call: over 32.5 (87% chance)."
@@ -228,16 +228,16 @@
    "parts": {
     "home": {
      "average": 9.52,
-     "home": 0.51,
+     "home": 0.5,
      "attack": 0.38,
-     "opp_defence": 0.61,
+     "opp_defence": 0.59,
      "fatigue": 0.0
     },
     "away": {
      "average": 9.52,
      "home": 0.0,
-     "attack": 0.5,
-     "opp_defence": 1.19,
+     "attack": 0.48,
+     "opp_defence": 1.18,
      "fatigue": 0.0
     }
    },
@@ -253,35 +253,35 @@
    "lines": [
     {
      "line": 18.5,
-     "over": 0.794
+     "over": 0.79
     },
     {
      "line": 20.5,
-     "over": 0.648
+     "over": 0.644
     },
     {
      "line": 22.5,
-     "over": 0.477
+     "over": 0.472
     },
     {
      "line": 24.5,
-     "over": 0.309
+     "over": 0.305
     },
     {
      "line": 26.5,
-     "over": 0.174
+     "over": 0.171
     }
    ],
    "call": {
     "side": "over",
-    "line": 17.5,
-    "p": 0.851
+    "line": 16.5,
+    "p": 0.894
    },
    "why": [
     "LDLC ASVEL Villeurbanne: 11.0 threes expected (their offence produces 0.4 more than average; the opposing defence allows 0.6 more than average; home court adds +0.5).",
     "FC Barcelona: 11.2 threes expected (their offence produces 0.5 more than average; the opposing defence allows 1.2 more than average).",
-    "In total, 22.2: 2.7 above a typical game in this league (19.6).",
-    "Call: over 17.5 (85% chance)."
+    "In total, 22.2: 2.6 above a typical game in this league (19.6).",
+    "Call: over 16.5 (89% chance)."
    ]
   }
  },
@@ -375,9 +375,9 @@
   }
  },
  "fit": {
-  "home_adv": 2.89,
+  "home_adv": 2.91,
   "b2b": 0.0,
-  "n_games": 539
+  "n_games": 572
  },
  "players": {
   "home": [
@@ -794,7 +794,7 @@
      "min": 22.8
     },
     "proj": {
-     "pts": 9.4,
+     "pts": 9.3,
      "reb": 3.6,
      "ast": 3.3,
      "fg3m": 1.3
@@ -845,7 +845,7 @@
      "min": 24.4
     },
     "proj": {
-     "pts": 16.3,
+     "pts": 16.2,
      "reb": 2.0,
      "ast": 5.0,
      "fg3m": 2.6
@@ -1237,7 +1237,7 @@
      "min": 24.4
     },
     "proj": {
-     "pts": 8.2,
+     "pts": 8.1,
      "reb": 8.3,
      "ast": 0.9,
      "fg3m": 0.0
@@ -1272,7 +1272,7 @@
    "stat": "pts",
    "side": "over",
    "line": 159.5,
-   "p": 0.86
+   "p": 0.857
   },
   {
    "stat": "reb",
@@ -1284,13 +1284,13 @@
    "stat": "ast",
    "side": "over",
    "line": 32.5,
-   "p": 0.874
+   "p": 0.872
   },
   {
    "stat": "fg3m",
    "side": "over",
-   "line": 17.5,
-   "p": 0.851
+   "line": 16.5,
+   "p": 0.894
   }
  ]
 }

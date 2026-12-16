@@ -2,22 +2,22 @@
  "id": "el-2026-188",
  "league": "euroliga",
  "date": "2026-12-23T18:00:00Z",
- "made_at": "2026-12-16T23:20:29Z",
+ "made_at": "2026-12-16T23:27:24Z",
  "model": "1.0",
  "home": "el-ZAL",
  "away": "el-PAM",
  "win": {
-  "home": 0.462,
-  "away": 0.538
+  "home": 0.466,
+  "away": 0.534
  },
  "margin": {
-  "mean": -1.1,
+  "mean": -1.0,
   "sd": 11.6
  },
  "spread": {
   "fav": "away",
   "line": 1.5,
-  "p": 0.486
+  "p": 0.483
  },
  "score": {
   "home": 90,
@@ -26,23 +26,23 @@
  "stats": {
   "pts": {
    "home": 90.5,
-   "away": 91.6,
-   "total": 182.1,
-   "sd_total": 18.86,
+   "away": 91.5,
+   "total": 181.9,
+   "sd_total": 18.88,
    "sd_margin": 11.6,
    "parts": {
     "home": {
-     "average": 85.17,
-     "home": 2.89,
-     "attack": 1.51,
-     "opp_defence": 0.9,
+     "average": 85.21,
+     "home": 2.91,
+     "attack": 1.46,
+     "opp_defence": 0.88,
      "fatigue": 0.0
     },
     "away": {
-     "average": 85.17,
+     "average": 85.21,
      "home": 0.0,
-     "attack": 4.3,
-     "opp_defence": 2.12,
+     "attack": 4.24,
+     "opp_defence": 2.02,
      "fatigue": 0.0
     }
    },
@@ -57,57 +57,57 @@
    },
    "lines": [
     {
-     "line": 172.5,
-     "over": 0.694
+     "line": 171.5,
+     "over": 0.71
     },
     {
-     "line": 177.5,
-     "over": 0.596
+     "line": 176.5,
+     "over": 0.613
     },
     {
-     "line": 182.5,
-     "over": 0.491
+     "line": 181.5,
+     "over": 0.509
     },
     {
-     "line": 187.5,
-     "over": 0.387
+     "line": 186.5,
+     "over": 0.404
     },
     {
-     "line": 192.5,
-     "over": 0.29
+     "line": 191.5,
+     "over": 0.306
     }
    ],
    "call": {
     "side": "over",
-    "line": 162.5,
-    "p": 0.85
+    "line": 161.5,
+    "p": 0.86
    },
    "why": [
     "Zalgiris Kaunas: 90.5 points expected (their offence produces 1.5 more than average; home court adds +2.9).",
-    "Valencia Basket: 91.6 points expected (their offence produces 4.3 more than average; the opposing defence allows 2.1 more than average).",
-    "In total, 182.1: 8.6 above a typical game in this league (173.5).",
-    "Call: over 162.5 (85% chance)."
+    "Valencia Basket: 91.5 points expected (their offence produces 4.2 more than average; the opposing defence allows 2.0 more than average).",
+    "In total, 181.9: 8.4 above a typical game in this league (173.5).",
+    "Call: over 161.5 (86% chance)."
    ]
   },
   "reb": {
    "home": 39.1,
    "away": 36.9,
    "total": 76.0,
-   "sd_total": 8.1,
+   "sd_total": 8.11,
    "sd_margin": 7.36,
    "parts": {
     "home": {
-     "average": 35.62,
-     "home": 0.76,
-     "attack": 2.0,
+     "average": 35.6,
+     "home": 0.75,
+     "attack": 1.98,
      "opp_defence": 0.72,
      "fatigue": 0.0
     },
     "away": {
-     "average": 35.62,
+     "average": 35.6,
      "home": 0.0,
      "attack": 1.89,
-     "opp_defence": -0.61,
+     "opp_defence": -0.6,
      "fatigue": 0.0
     }
    },
@@ -122,30 +122,30 @@
    },
    "lines": [
     {
-     "line": 70.5,
-     "over": 0.752
+     "line": 69.5,
+     "over": 0.787
     },
     {
-     "line": 73.5,
-     "over": 0.621
+     "line": 72.5,
+     "over": 0.665
     },
     {
-     "line": 76.5,
-     "over": 0.476
+     "line": 75.5,
+     "over": 0.522
     },
     {
-     "line": 79.5,
-     "over": 0.333
+     "line": 78.5,
+     "over": 0.377
     },
     {
-     "line": 82.5,
-     "over": 0.211
+     "line": 81.5,
+     "over": 0.247
     }
    ],
    "call": {
     "side": "over",
     "line": 67.5,
-    "p": 0.853
+    "p": 0.851
    },
    "why": [
     "Zalgiris Kaunas: 39.1 rebounds expected (their offence produces 2.0 more than average; the opposing defence allows 0.7 more than average; home court adds +0.8).",
@@ -158,21 +158,21 @@
    "home": 19.9,
    "away": 18.8,
    "total": 38.7,
-   "sd_total": 6.03,
-   "sd_margin": 4.96,
+   "sd_total": 6.04,
+   "sd_margin": 4.97,
    "parts": {
     "home": {
-     "average": 18.7,
+     "average": 18.72,
      "home": 0.66,
-     "attack": 0.26,
-     "opp_defence": 0.3,
+     "attack": 0.25,
+     "opp_defence": 0.29,
      "fatigue": 0.0
     },
     "away": {
-     "average": 18.7,
+     "average": 18.72,
      "home": 0.0,
-     "attack": -0.17,
-     "opp_defence": 0.23,
+     "attack": -0.15,
+     "opp_defence": 0.2,
      "fatigue": 0.0
     }
    },
@@ -196,7 +196,7 @@
     },
     {
      "line": 38.5,
-     "over": 0.513
+     "over": 0.512
     },
     {
      "line": 41.5,
@@ -228,7 +228,7 @@
    "parts": {
     "home": {
      "average": 9.52,
-     "home": 0.51,
+     "home": 0.5,
      "attack": -0.14,
      "opp_defence": 0.04,
      "fatigue": 0.0
@@ -236,8 +236,8 @@
     "away": {
      "average": 9.52,
      "home": 0.0,
-     "attack": 0.45,
-     "opp_defence": -0.29,
+     "attack": 0.44,
+     "opp_defence": -0.3,
      "fatigue": 0.0
     }
    },
@@ -253,33 +253,33 @@
    "lines": [
     {
      "line": 15.5,
-     "over": 0.818
+     "over": 0.816
     },
     {
      "line": 17.5,
-     "over": 0.68
+     "over": 0.677
     },
     {
      "line": 19.5,
-     "over": 0.511
+     "over": 0.509
     },
     {
      "line": 21.5,
-     "over": 0.34
+     "over": 0.338
     },
     {
      "line": 23.5,
-     "over": 0.197
+     "over": 0.196
     }
    ],
    "call": {
     "side": "over",
     "line": 14.5,
-    "p": 0.87
+    "p": 0.868
    },
    "why": [
     "Zalgiris Kaunas: 9.9 threes expected (home court adds +0.5).",
-    "Valencia Basket: 9.7 threes expected (their offence produces 0.5 more than average).",
+    "Valencia Basket: 9.7 threes expected (their offence produces 0.4 more than average; the opposing defence allows 0.3 fewer than average).",
     "In total, 19.6: 0.0 above a typical game in this league (19.6).",
     "Call: over 14.5 (87% chance)."
    ]
@@ -375,9 +375,9 @@
   }
  },
  "fit": {
-  "home_adv": 2.89,
+  "home_adv": 2.91,
   "b2b": 0.0,
-  "n_games": 539
+  "n_games": 572
  },
  "players": {
   "home": [
@@ -1271,14 +1271,14 @@
   {
    "stat": "pts",
    "side": "over",
-   "line": 162.5,
-   "p": 0.85
+   "line": 161.5,
+   "p": 0.86
   },
   {
    "stat": "reb",
    "side": "over",
    "line": 67.5,
-   "p": 0.853
+   "p": 0.851
   },
   {
    "stat": "ast",
@@ -1290,7 +1290,7 @@
    "stat": "fg3m",
    "side": "over",
    "line": 14.5,
-   "p": 0.87
+   "p": 0.868
   }
  ]
 }

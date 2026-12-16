@@ -2,7 +2,7 @@
  "id": "el-2026-197",
  "league": "euroliga",
  "date": "2026-12-30T17:30:00Z",
- "made_at": "2026-12-16T23:20:29Z",
+ "made_at": "2026-12-16T23:27:24Z",
  "model": "1.0",
  "home": "el-IST",
  "away": "el-BAR",
@@ -25,24 +25,24 @@
  },
  "stats": {
   "pts": {
-   "home": 87.3,
-   "away": 83.8,
-   "total": 171.1,
-   "sd_total": 18.86,
+   "home": 87.2,
+   "away": 83.7,
+   "total": 170.8,
+   "sd_total": 18.88,
    "sd_margin": 11.6,
    "parts": {
     "home": {
-     "average": 85.17,
-     "home": 2.89,
-     "attack": -0.84,
-     "opp_defence": 0.12,
+     "average": 85.21,
+     "home": 2.91,
+     "attack": -0.93,
+     "opp_defence": -0.01,
      "fatigue": 0.0
     },
     "away": {
-     "average": 85.17,
+     "average": 85.21,
      "home": 0.0,
-     "attack": -0.22,
-     "opp_defence": -1.19,
+     "attack": -0.31,
+     "opp_defence": -1.23,
      "fatigue": 0.0
     }
    },
@@ -57,57 +57,57 @@
    },
    "lines": [
     {
-     "line": 161.5,
-     "over": 0.695
+     "line": 160.5,
+     "over": 0.708
     },
     {
-     "line": 166.5,
-     "over": 0.596
+     "line": 165.5,
+     "over": 0.612
     },
     {
-     "line": 171.5,
-     "over": 0.491
+     "line": 170.5,
+     "over": 0.507
     },
     {
-     "line": 176.5,
-     "over": 0.387
+     "line": 175.5,
+     "over": 0.403
     },
     {
-     "line": 181.5,
-     "over": 0.291
+     "line": 180.5,
+     "over": 0.305
     }
    ],
    "call": {
     "side": "under",
-    "line": 191.5,
-    "p": 0.86
+    "line": 190.5,
+    "p": 0.851
    },
    "why": [
-    "Anadolu Efes Istanbul: 87.3 points expected (home court adds +2.9).",
-    "FC Barcelona: 83.8 points expected (the opposing defence allows 1.2 fewer than average).",
-    "In total, 171.1: 2.4 below a typical game in this league (173.5).",
-    "Call: under 191.5 (86% chance)."
+    "Anadolu Efes Istanbul: 87.2 points expected (home court adds +2.9).",
+    "FC Barcelona: 83.7 points expected (the opposing defence allows 1.2 fewer than average).",
+    "In total, 170.8: 2.6 below a typical game in this league (173.5).",
+    "Call: under 190.5 (85% chance)."
    ]
   },
   "reb": {
-   "home": 36.2,
+   "home": 36.1,
    "away": 35.8,
-   "total": 72.0,
-   "sd_total": 8.1,
+   "total": 71.9,
+   "sd_total": 8.11,
    "sd_margin": 7.36,
    "parts": {
     "home": {
-     "average": 35.62,
-     "home": 0.76,
-     "attack": -0.15,
-     "opp_defence": -0.04,
+     "average": 35.6,
+     "home": 0.75,
+     "attack": -0.18,
+     "opp_defence": -0.06,
      "fatigue": 0.0
     },
     "away": {
-     "average": 35.62,
+     "average": 35.6,
      "home": 0.0,
      "attack": 0.35,
-     "opp_defence": -0.18,
+     "opp_defence": -0.17,
      "fatigue": 0.0
     }
    },
@@ -123,55 +123,55 @@
    "lines": [
     {
      "line": 65.5,
-     "over": 0.788
+     "over": 0.785
     },
     {
      "line": 68.5,
-     "over": 0.666
+     "over": 0.662
     },
     {
      "line": 71.5,
-     "over": 0.523
+     "over": 0.519
     },
     {
      "line": 74.5,
-     "over": 0.377
+     "over": 0.374
     },
     {
      "line": 77.5,
-     "over": 0.247
+     "over": 0.245
     }
    ],
    "call": {
     "side": "under",
     "line": 80.5,
-    "p": 0.854
+    "p": 0.856
    },
    "why": [
-    "Anadolu Efes Istanbul: 36.2 rebounds expected (home court adds +0.8).",
+    "Anadolu Efes Istanbul: 36.1 rebounds expected (home court adds +0.8).",
     "FC Barcelona: 35.8 rebounds expected.",
-    "In total, 72.0: 0.1 below a typical game in this league (72.1).",
-    "Call: under 80.5 (85% chance)."
+    "In total, 71.9: 0.2 below a typical game in this league (72.1).",
+    "Call: under 80.5 (86% chance)."
    ]
   },
   "ast": {
-   "home": 19.6,
-   "away": 17.7,
+   "home": 19.5,
+   "away": 17.6,
    "total": 37.2,
-   "sd_total": 6.03,
-   "sd_margin": 4.96,
+   "sd_total": 6.04,
+   "sd_margin": 4.97,
    "parts": {
     "home": {
-     "average": 18.7,
+     "average": 18.72,
      "home": 0.66,
-     "attack": 1.17,
-     "opp_defence": -0.95,
+     "attack": 1.13,
+     "opp_defence": -0.99,
      "fatigue": 0.0
     },
     "away": {
-     "average": 18.7,
+     "average": 18.72,
      "home": 0.0,
-     "attack": -0.96,
+     "attack": -0.98,
      "opp_defence": -0.09,
      "fatigue": 0.0
     }
@@ -188,35 +188,35 @@
    "lines": [
     {
      "line": 31.5,
-     "over": 0.83
+     "over": 0.826
     },
     {
      "line": 34.5,
-     "over": 0.676
+     "over": 0.671
     },
     {
      "line": 37.5,
-     "over": 0.483
+     "over": 0.478
     },
     {
      "line": 40.5,
-     "over": 0.295
+     "over": 0.291
     },
     {
      "line": 43.5,
-     "over": 0.15
+     "over": 0.147
     }
    ],
    "call": {
     "side": "under",
-    "line": 44.5,
-    "p": 0.885
+    "line": 43.5,
+    "p": 0.853
    },
    "why": [
-    "Anadolu Efes Istanbul: 19.6 assists expected (their offence produces 1.2 more than average; the opposing defence allows 0.9 fewer than average; home court adds +0.7).",
-    "FC Barcelona: 17.7 assists expected (their offence produces 1.0 fewer than average).",
-    "In total, 37.2: 0.9 below a typical game in this league (38.2).",
-    "Call: under 44.5 (88% chance)."
+    "Anadolu Efes Istanbul: 19.5 assists expected (their offence produces 1.1 more than average; the opposing defence allows 1.0 fewer than average; home court adds +0.7).",
+    "FC Barcelona: 17.6 assists expected (their offence produces 1.0 fewer than average).",
+    "In total, 37.2: 1.0 below a typical game in this league (38.2).",
+    "Call: under 43.5 (85% chance)."
    ]
   },
   "fg3m": {
@@ -228,16 +228,16 @@
    "parts": {
     "home": {
      "average": 9.52,
-     "home": 0.51,
-     "attack": -0.21,
-     "opp_defence": 0.61,
+     "home": 0.5,
+     "attack": -0.22,
+     "opp_defence": 0.59,
      "fatigue": 0.0
     },
     "away": {
      "average": 9.52,
      "home": 0.0,
-     "attack": 0.5,
-     "opp_defence": 0.38,
+     "attack": 0.48,
+     "opp_defence": 0.37,
      "fatigue": 0.0
     }
    },
@@ -253,29 +253,29 @@
    "lines": [
     {
      "line": 16.5,
-     "over": 0.829
+     "over": 0.825
     },
     {
      "line": 18.5,
-     "over": 0.696
+     "over": 0.691
     },
     {
      "line": 20.5,
-     "over": 0.529
+     "over": 0.523
     },
     {
      "line": 22.5,
-     "over": 0.357
+     "over": 0.352
     },
     {
      "line": 24.5,
-     "over": 0.21
+     "over": 0.206
     }
    ],
    "call": {
     "side": "over",
     "line": 15.5,
-    "p": 0.879
+    "p": 0.876
    },
    "why": [
     "Anadolu Efes Istanbul: 10.4 threes expected (the opposing defence allows 0.6 more than average; home court adds +0.5).",
@@ -375,9 +375,9 @@
   }
  },
  "fit": {
-  "home_adv": 2.89,
+  "home_adv": 2.91,
   "b2b": 0.0,
-  "n_games": 539
+  "n_games": 572
  },
  "players": {
   "home": [
@@ -451,7 +451,7 @@
      "min": 25.4
     },
     "proj": {
-     "pts": 12.6,
+     "pts": 12.5,
      "reb": 3.5,
      "ast": 1.6,
      "fg3m": 2.3
@@ -500,7 +500,7 @@
      "min": 23.9
     },
     "proj": {
-     "pts": 11.7,
+     "pts": 11.6,
      "reb": 1.7,
      "ast": 5.1,
      "fg3m": 1.6
@@ -647,7 +647,7 @@
      "min": 15.3
     },
     "proj": {
-     "pts": 6.7,
+     "pts": 6.6,
      "reb": 1.9,
      "ast": 0.7,
      "fg3m": 0.9
@@ -992,7 +992,7 @@
      "min": 20.7
     },
     "proj": {
-     "pts": 9.9,
+     "pts": 9.8,
      "reb": 2.3,
      "ast": 3.0,
      "fg3m": 1.2
@@ -1041,7 +1041,7 @@
      "min": 17.5
     },
     "proj": {
-     "pts": 5.5,
+     "pts": 5.4,
      "reb": 4.2,
      "ast": 0.6,
      "fg3m": 0.4
@@ -1271,26 +1271,26 @@
   {
    "stat": "pts",
    "side": "under",
-   "line": 191.5,
-   "p": 0.86
+   "line": 190.5,
+   "p": 0.851
   },
   {
    "stat": "reb",
    "side": "under",
    "line": 80.5,
-   "p": 0.854
+   "p": 0.856
   },
   {
    "stat": "ast",
    "side": "under",
-   "line": 44.5,
-   "p": 0.885
+   "line": 43.5,
+   "p": 0.853
   },
   {
    "stat": "fg3m",
    "side": "over",
    "line": 15.5,
-   "p": 0.879
+   "p": 0.876
   }
  ]
 }

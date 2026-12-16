@@ -1,0 +1,1296 @@
+{
+ "id": "acb-105503",
+ "league": "acb",
+ "date": "2026-12-30T18:00:00Z",
+ "made_at": "2026-12-16T23:29:09Z",
+ "model": "1.0",
+ "home": "acb-fiatc-girona",
+ "away": "acb-morabanc-andorra",
+ "win": {
+  "home": 0.756,
+  "away": 0.244
+ },
+ "margin": {
+  "mean": 8.9,
+  "sd": 12.83
+ },
+ "spread": {
+  "fav": "home",
+  "line": 8.5,
+  "p": 0.512
+ },
+ "score": {
+  "home": 98,
+  "away": 89
+ },
+ "stats": {
+  "pts": {
+   "home": 97.8,
+   "away": 88.9,
+   "total": 186.7,
+   "sd_total": 17.2,
+   "sd_margin": 12.83,
+   "parts": {
+    "home": {
+     "average": 91.27,
+     "home": 2.62,
+     "attack": -1.2,
+     "opp_defence": 5.07,
+     "fatigue": 0.0
+    },
+    "away": {
+     "average": 91.27,
+     "home": 0.0,
+     "attack": -2.33,
+     "opp_defence": -0.01,
+     "fatigue": 0.0
+    }
+   },
+   "out": {
+    "home": 0.0,
+    "away": 0.0
+   },
+   "league_total": 185.2,
+   "season_avg": {
+    "home": 89.4,
+    "away": 87.6
+   },
+   "lines": [
+    {
+     "line": 176.5,
+     "over": 0.724
+    },
+    {
+     "line": 181.5,
+     "over": 0.619
+    },
+    {
+     "line": 186.5,
+     "over": 0.505
+    },
+    {
+     "line": 191.5,
+     "over": 0.39
+    },
+    {
+     "line": 196.5,
+     "over": 0.285
+    }
+   ],
+   "call": {
+    "side": "over",
+    "line": 168.5,
+    "p": 0.855
+   },
+   "why": [
+    "FIATC Girona: 97.8 points expected (their offence produces 1.2 fewer than average; the opposing defence allows 5.1 more than average; home court adds +2.6).",
+    "MoraBanc Andorra: 88.9 points expected (their offence produces 2.3 fewer than average).",
+    "In total, 186.7: 1.5 above a typical game in this league (185.2).",
+    "Call: over 168.5 (86% chance)."
+   ]
+  },
+  "reb": {
+   "home": 37.2,
+   "away": 34.5,
+   "total": 71.7,
+   "sd_total": 8.29,
+   "sd_margin": 7.88,
+   "parts": {
+    "home": {
+     "average": 36.83,
+     "home": 0.22,
+     "attack": -0.07,
+     "opp_defence": 0.19,
+     "fatigue": 0.0
+    },
+    "away": {
+     "average": 36.83,
+     "home": 0.0,
+     "attack": -1.68,
+     "opp_defence": -0.65,
+     "fatigue": 0.0
+    }
+   },
+   "out": {
+    "home": 0.0,
+    "away": 0.0
+   },
+   "league_total": 73.7,
+   "season_avg": {
+    "home": 36.3,
+    "away": 33.4
+   },
+   "lines": [
+    {
+     "line": 65.5,
+     "over": 0.772
+    },
+    {
+     "line": 68.5,
+     "over": 0.649
+    },
+    {
+     "line": 71.5,
+     "over": 0.509
+    },
+    {
+     "line": 74.5,
+     "over": 0.367
+    },
+    {
+     "line": 77.5,
+     "over": 0.242
+    }
+   ],
+   "call": {
+    "side": "under",
+    "line": 80.5,
+    "p": 0.856
+   },
+   "why": [
+    "FIATC Girona: 37.2 rebounds expected (home court adds +0.2).",
+    "MoraBanc Andorra: 34.5 rebounds expected (their offence produces 1.7 fewer than average; the opposing defence allows 0.6 fewer than average).",
+    "In total, 71.7: 2.0 below a typical game in this league (73.7).",
+    "Call: under 80.5 (86% chance)."
+   ]
+  },
+  "ast": {
+   "home": 18.5,
+   "away": 18.0,
+   "total": 36.5,
+   "sd_total": 5.75,
+   "sd_margin": 5.58,
+   "parts": {
+    "home": {
+     "average": 18.38,
+     "home": 0.64,
+     "attack": -1.19,
+     "opp_defence": 0.71,
+     "fatigue": 0.0
+    },
+    "away": {
+     "average": 18.38,
+     "home": 0.0,
+     "attack": -1.09,
+     "opp_defence": 0.68,
+     "fatigue": 0.0
+    }
+   },
+   "out": {
+    "home": 0.0,
+    "away": 0.0
+   },
+   "league_total": 37.3,
+   "season_avg": {
+    "home": 16.2,
+    "away": 16.2
+   },
+   "lines": [
+    {
+     "line": 30.5,
+     "over": 0.852
+    },
+    {
+     "line": 33.5,
+     "over": 0.7
+    },
+    {
+     "line": 36.5,
+     "over": 0.501
+    },
+    {
+     "line": 39.5,
+     "over": 0.302
+    },
+    {
+     "line": 42.5,
+     "over": 0.149
+    }
+   ],
+   "call": {
+    "side": "under",
+    "line": 42.5,
+    "p": 0.851
+   },
+   "why": [
+    "FIATC Girona: 18.5 assists expected (their offence produces 1.2 fewer than average; the opposing defence allows 0.7 more than average; home court adds +0.6).",
+    "MoraBanc Andorra: 18.0 assists expected (their offence produces 1.1 fewer than average; the opposing defence allows 0.7 more than average).",
+    "In total, 36.5: 0.8 below a typical game in this league (37.3).",
+    "Call: under 42.5 (85% chance)."
+   ]
+  },
+  "fg3m": {
+   "home": 11.8,
+   "away": 11.6,
+   "total": 23.4,
+   "sd_total": 4.79,
+   "sd_margin": 4.62,
+   "parts": {
+    "home": {
+     "average": 10.89,
+     "home": -0.15,
+     "attack": 0.19,
+     "opp_defence": 0.85,
+     "fatigue": 0.0
+    },
+    "away": {
+     "average": 10.89,
+     "home": 0.0,
+     "attack": -0.18,
+     "opp_defence": 0.91,
+     "fatigue": 0.0
+    }
+   },
+   "out": {
+    "home": 0.0,
+    "away": 0.0
+   },
+   "league_total": 21.6,
+   "season_avg": {
+    "home": 11.1,
+    "away": 10.2
+   },
+   "lines": [
+    {
+     "line": 19.5,
+     "over": 0.792
+    },
+    {
+     "line": 21.5,
+     "over": 0.654
+    },
+    {
+     "line": 23.5,
+     "over": 0.492
+    },
+    {
+     "line": 25.5,
+     "over": 0.331
+    },
+    {
+     "line": 27.5,
+     "over": 0.196
+    }
+   ],
+   "call": {
+    "side": "over",
+    "line": 17.5,
+    "p": 0.891
+   },
+   "why": [
+    "FIATC Girona: 11.8 threes expected (the opposing defence allows 0.8 more than average; home court adds -0.2).",
+    "MoraBanc Andorra: 11.6 threes expected (the opposing defence allows 0.9 more than average).",
+    "In total, 23.4: 1.8 above a typical game in this league (21.6).",
+    "Call: over 17.5 (89% chance)."
+   ]
+  }
+ },
+ "rest": null,
+ "out": {
+  "home": [],
+  "away": []
+ },
+ "form": {
+  "home": {
+   "str": "LLWWW",
+   "net": 1.0,
+   "games": [
+    {
+     "r": "L",
+     "diff": -12,
+     "opp": "Unicaja",
+     "home": false,
+     "game": "acb-105443"
+    },
+    {
+     "r": "L",
+     "diff": -10,
+     "opp": "Monbus Obradoiro",
+     "home": false,
+     "game": "acb-105450"
+    },
+    {
+     "r": "W",
+     "diff": 7,
+     "opp": "Barça",
+     "home": true,
+     "game": "acb-105460"
+    },
+    {
+     "r": "W",
+     "diff": 2,
+     "opp": "Recoletas Salud San Pablo Burgos",
+     "home": true,
+     "game": "acb-105472"
+    },
+    {
+     "r": "W",
+     "diff": 18,
+     "opp": "La Laguna Tenerife",
+     "home": false,
+     "game": "acb-105481"
+    }
+   ]
+  },
+  "away": {
+   "str": "LLLLL",
+   "net": -15.4,
+   "games": [
+    {
+     "r": "L",
+     "diff": -6,
+     "opp": "La Laguna Tenerife",
+     "home": true,
+     "game": "acb-105439"
+    },
+    {
+     "r": "L",
+     "diff": -4,
+     "opp": "Kids&Us Manresa",
+     "home": false,
+     "game": "acb-105448"
+    },
+    {
+     "r": "L",
+     "diff": -38,
+     "opp": "Real Madrid",
+     "home": false,
+     "game": "acb-105461"
+    },
+    {
+     "r": "L",
+     "diff": -8,
+     "opp": "Casademont Zaragoza",
+     "home": true,
+     "game": "acb-105469"
+    },
+    {
+     "r": "L",
+     "diff": -21,
+     "opp": "UCAM Murcia",
+     "home": true,
+     "game": "acb-105479"
+    }
+   ]
+  }
+ },
+ "fit": {
+  "home_adv": 2.62,
+  "b2b": 0.0,
+  "n_games": 108
+ },
+ "players": {
+  "home": [
+   {
+    "id": "acb-pdnguessan-acb-fiatc-girona",
+    "name": "D. N'Guessan",
+    "gp": 12,
+    "fg3_pct": 0.4,
+    "min": 25.3,
+    "season": {
+     "pts": 9.3,
+     "reb": 5.0,
+     "ast": 1.2,
+     "fg3m": 0.5,
+     "min": 25.3
+    },
+    "recent": {
+     "pts": 9.3,
+     "reb": 5.1,
+     "ast": 1.4,
+     "fg3m": 0.6,
+     "min": 25.3
+    },
+    "proj": {
+     "pts": 10.2,
+     "reb": 5.2,
+     "ast": 1.5,
+     "fg3m": 0.6
+    },
+    "lines": {
+     "pts": {
+      "line": 10.5,
+      "hits": 4,
+      "n": 10
+     },
+     "reb": {
+      "line": 5.5,
+      "hits": 3,
+      "n": 10
+     },
+     "ast": {
+      "line": 1.5,
+      "hits": 5,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 0.5,
+      "hits": 5,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "acb-pmgeben-acb-fiatc-girona",
+    "name": "M. Geben",
+    "gp": 12,
+    "fg3_pct": 0.429,
+    "min": 23.8,
+    "season": {
+     "pts": 10.3,
+     "reb": 6.2,
+     "ast": 1.5,
+     "fg3m": 1.0,
+     "min": 23.7
+    },
+    "recent": {
+     "pts": 10.3,
+     "reb": 6.2,
+     "ast": 1.6,
+     "fg3m": 1.1,
+     "min": 23.8
+    },
+    "proj": {
+     "pts": 11.3,
+     "reb": 6.3,
+     "ast": 1.8,
+     "fg3m": 1.1
+    },
+    "lines": {
+     "pts": {
+      "line": 11.5,
+      "hits": 5,
+      "n": 10
+     },
+     "reb": {
+      "line": 6.5,
+      "hits": 3,
+      "n": 10
+     },
+     "ast": {
+      "line": 1.5,
+      "hits": 4,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 1.5,
+      "hits": 2,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "acb-psmartnez-acb-fiatc-girona",
+    "name": "S. Martínez",
+    "gp": 12,
+    "fg3_pct": 0.333,
+    "min": 23.3,
+    "season": {
+     "pts": 5.8,
+     "reb": 3.2,
+     "ast": 1.2,
+     "fg3m": 0.8,
+     "min": 23.2
+    },
+    "recent": {
+     "pts": 6.4,
+     "reb": 3.8,
+     "ast": 1.4,
+     "fg3m": 0.9,
+     "min": 23.3
+    },
+    "proj": {
+     "pts": 6.7,
+     "reb": 3.6,
+     "ast": 1.5,
+     "fg3m": 0.9
+    },
+    "lines": {
+     "pts": {
+      "line": 6.5,
+      "hits": 4,
+      "n": 10
+     },
+     "reb": {
+      "line": 3.5,
+      "hits": 6,
+      "n": 10
+     },
+     "ast": {
+      "line": 1.5,
+      "hits": 4,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 0.5,
+      "hits": 5,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "acb-papluta-acb-fiatc-girona",
+    "name": "A. Pluta",
+    "gp": 12,
+    "fg3_pct": 0.306,
+    "min": 21.2,
+    "season": {
+     "pts": 8.4,
+     "reb": 1.9,
+     "ast": 2.7,
+     "fg3m": 1.6,
+     "min": 20.3
+    },
+    "recent": {
+     "pts": 9.5,
+     "reb": 2.1,
+     "ast": 2.7,
+     "fg3m": 1.9,
+     "min": 21.2
+    },
+    "proj": {
+     "pts": 9.9,
+     "reb": 2.1,
+     "ast": 3.1,
+     "fg3m": 1.9
+    },
+    "lines": {
+     "pts": {
+      "line": 9.5,
+      "hits": 6,
+      "n": 10
+     },
+     "reb": {
+      "line": 2.5,
+      "hits": 4,
+      "n": 10
+     },
+     "ast": {
+      "line": 3.5,
+      "hits": 3,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 1.5,
+      "hits": 5,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "acb-pjprez-acb-fiatc-girona",
+    "name": "J. Pérez",
+    "gp": 10,
+    "fg3_pct": 0.4,
+    "min": 22.8,
+    "season": {
+     "pts": 19.5,
+     "reb": 3.8,
+     "ast": 2.1,
+     "fg3m": 2.4,
+     "min": 22.4
+    },
+    "recent": {
+     "pts": 20.0,
+     "reb": 3.1,
+     "ast": 2.2,
+     "fg3m": 2.8,
+     "min": 22.8
+    },
+    "proj": {
+     "pts": 21.7,
+     "reb": 3.5,
+     "ast": 2.5,
+     "fg3m": 2.8
+    },
+    "lines": {
+     "pts": {
+      "line": 21.5,
+      "hits": 2,
+      "n": 8
+     },
+     "reb": {
+      "line": 3.5,
+      "hits": 4,
+      "n": 8
+     },
+     "ast": {
+      "line": 2.5,
+      "hits": 3,
+      "n": 8
+     },
+     "fg3m": {
+      "line": 2.5,
+      "hits": 4,
+      "n": 8
+     }
+    }
+   },
+   {
+    "id": "acb-pnmaric-acb-fiatc-girona",
+    "name": "N. Maric",
+    "gp": 12,
+    "fg3_pct": 0.0,
+    "min": 15.3,
+    "season": {
+     "pts": 5.8,
+     "reb": 2.8,
+     "ast": 0.7,
+     "fg3m": 0.0,
+     "min": 15.4
+    },
+    "recent": {
+     "pts": 6.0,
+     "reb": 2.7,
+     "ast": 0.4,
+     "fg3m": 0.0,
+     "min": 15.3
+    },
+    "proj": {
+     "pts": 6.5,
+     "reb": 2.8,
+     "ast": 0.6,
+     "fg3m": 0.0
+    },
+    "lines": {
+     "pts": {
+      "line": 6.5,
+      "hits": 4,
+      "n": 10
+     },
+     "reb": {
+      "line": 2.5,
+      "hits": 6,
+      "n": 10
+     },
+     "ast": {
+      "line": 0.5,
+      "hits": 4,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 0.5,
+      "hits": 0,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "acb-pswhittaker-acb-fiatc-girona",
+    "name": "S. Whittaker",
+    "gp": 9,
+    "fg3_pct": 0.333,
+    "min": 21.8,
+    "season": {
+     "pts": 9.4,
+     "reb": 2.7,
+     "ast": 2.4,
+     "fg3m": 1.0,
+     "min": 22.0
+    },
+    "recent": {
+     "pts": 8.3,
+     "reb": 2.9,
+     "ast": 2.0,
+     "fg3m": 0.7,
+     "min": 21.8
+    },
+    "proj": {
+     "pts": 9.6,
+     "reb": 2.9,
+     "ast": 2.5,
+     "fg3m": 0.9
+    },
+    "lines": {
+     "pts": {
+      "line": 9.5,
+      "hits": 3,
+      "n": 7
+     },
+     "reb": {
+      "line": 2.5,
+      "hits": 4,
+      "n": 7
+     },
+     "ast": {
+      "line": 2.5,
+      "hits": 2,
+      "n": 7
+     },
+     "fg3m": {
+      "line": 0.5,
+      "hits": 4,
+      "n": 7
+     }
+    }
+   },
+   {
+    "id": "acb-pakunc-acb-fiatc-girona",
+    "name": "A. Kunc",
+    "gp": 11,
+    "fg3_pct": 0.286,
+    "min": 12.0,
+    "season": {
+     "pts": 3.0,
+     "reb": 2.3,
+     "ast": 0.5,
+     "fg3m": 0.5,
+     "min": 11.7
+    },
+    "recent": {
+     "pts": 3.3,
+     "reb": 2.3,
+     "ast": 0.5,
+     "fg3m": 0.6,
+     "min": 12.0
+    },
+    "proj": {
+     "pts": 3.5,
+     "reb": 2.4,
+     "ast": 0.6,
+     "fg3m": 0.6
+    },
+    "lines": {
+     "pts": {
+      "line": 3.5,
+      "hits": 5,
+      "n": 10
+     },
+     "reb": {
+      "line": 2.5,
+      "hits": 4,
+      "n": 10
+     },
+     "ast": {
+      "line": 0.5,
+      "hits": 3,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 0.5,
+      "hits": 4,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "acb-pgglas-acb-fiatc-girona",
+    "name": "G. Glas",
+    "gp": 8,
+    "fg3_pct": 0.4,
+    "min": 14.9,
+    "season": {
+     "pts": 5.9,
+     "reb": 2.4,
+     "ast": 0.6,
+     "fg3m": 1.5,
+     "min": 14.9
+    },
+    "recent": {
+     "pts": 5.9,
+     "reb": 2.4,
+     "ast": 0.6,
+     "fg3m": 1.5,
+     "min": 14.9
+    },
+    "proj": {
+     "pts": 6.5,
+     "reb": 2.5,
+     "ast": 0.7,
+     "fg3m": 1.6
+    },
+    "lines": {
+     "pts": {
+      "line": 6.5,
+      "hits": 3,
+      "n": 8
+     },
+     "reb": {
+      "line": 2.5,
+      "hits": 2,
+      "n": 8
+     },
+     "ast": {
+      "line": 0.5,
+      "hits": 3,
+      "n": 8
+     },
+     "fg3m": {
+      "line": 1.5,
+      "hits": 4,
+      "n": 8
+     }
+    }
+   }
+  ],
+  "away": [
+   {
+    "id": "acb-pwiwundu-acb-morabanc-andorra",
+    "name": "W. Iwundu",
+    "gp": 12,
+    "fg3_pct": 0.477,
+    "min": 24.4,
+    "season": {
+     "pts": 10.2,
+     "reb": 4.3,
+     "ast": 0.8,
+     "fg3m": 1.8,
+     "min": 23.9
+    },
+    "recent": {
+     "pts": 10.5,
+     "reb": 4.7,
+     "ast": 0.9,
+     "fg3m": 1.9,
+     "min": 24.4
+    },
+    "proj": {
+     "pts": 10.5,
+     "reb": 4.7,
+     "ast": 1.0,
+     "fg3m": 2.1
+    },
+    "lines": {
+     "pts": {
+      "line": 10.5,
+      "hits": 6,
+      "n": 10
+     },
+     "reb": {
+      "line": 4.5,
+      "hits": 6,
+      "n": 10
+     },
+     "ast": {
+      "line": 0.5,
+      "hits": 6,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 2.5,
+      "hits": 3,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "acb-pkrobertson-acb-morabanc-andorra",
+    "name": "K. Robertson",
+    "gp": 12,
+    "fg3_pct": 0.395,
+    "min": 22.2,
+    "season": {
+     "pts": 9.2,
+     "reb": 2.1,
+     "ast": 1.7,
+     "fg3m": 1.4,
+     "min": 23.2
+    },
+    "recent": {
+     "pts": 9.4,
+     "reb": 2.1,
+     "ast": 1.7,
+     "fg3m": 1.6,
+     "min": 22.2
+    },
+    "proj": {
+     "pts": 9.5,
+     "reb": 2.2,
+     "ast": 1.9,
+     "fg3m": 1.7
+    },
+    "lines": {
+     "pts": {
+      "line": 9.5,
+      "hits": 4,
+      "n": 10
+     },
+     "reb": {
+      "line": 2.5,
+      "hits": 3,
+      "n": 10
+     },
+     "ast": {
+      "line": 1.5,
+      "hits": 4,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 1.5,
+      "hits": 6,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "acb-pcmcgriff-acb-morabanc-andorra",
+    "name": "C. McGriff",
+    "gp": 11,
+    "fg3_pct": 0.304,
+    "min": 21.7,
+    "season": {
+     "pts": 10.9,
+     "reb": 3.8,
+     "ast": 0.7,
+     "fg3m": 1.5,
+     "min": 21.9
+    },
+    "recent": {
+     "pts": 11.3,
+     "reb": 4.1,
+     "ast": 0.8,
+     "fg3m": 1.6,
+     "min": 21.7
+    },
+    "proj": {
+     "pts": 11.3,
+     "reb": 4.1,
+     "ast": 0.8,
+     "fg3m": 1.8
+    },
+    "lines": {
+     "pts": {
+      "line": 11.5,
+      "hits": 6,
+      "n": 10
+     },
+     "reb": {
+      "line": 4.5,
+      "hits": 4,
+      "n": 10
+     },
+     "ast": {
+      "line": 0.5,
+      "hits": 6,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 1.5,
+      "hits": 3,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "acb-pjakinjo-acb-morabanc-andorra",
+    "name": "J. Akinjo",
+    "gp": 9,
+    "fg3_pct": 0.263,
+    "min": 29.3,
+    "season": {
+     "pts": 12.8,
+     "reb": 3.4,
+     "ast": 7.6,
+     "fg3m": 1.1,
+     "min": 29.4
+    },
+    "recent": {
+     "pts": 12.3,
+     "reb": 3.3,
+     "ast": 7.0,
+     "fg3m": 1.0,
+     "min": 29.3
+    },
+    "proj": {
+     "pts": 12.7,
+     "reb": 3.4,
+     "ast": 8.1,
+     "fg3m": 1.2
+    },
+    "lines": {
+     "pts": {
+      "line": 12.5,
+      "hits": 4,
+      "n": 7
+     },
+     "reb": {
+      "line": 3.5,
+      "hits": 3,
+      "n": 7
+     },
+     "ast": {
+      "line": 8.5,
+      "hits": 2,
+      "n": 7
+     },
+     "fg3m": {
+      "line": 1.5,
+      "hits": 2,
+      "n": 7
+     }
+    }
+   },
+   {
+    "id": "acb-papustovyi-acb-morabanc-andorra",
+    "name": "A. Pustovyi",
+    "gp": 12,
+    "fg3_pct": null,
+    "min": 19.8,
+    "season": {
+     "pts": 13.8,
+     "reb": 4.4,
+     "ast": 0.2,
+     "fg3m": 0.0,
+     "min": 20.1
+    },
+    "recent": {
+     "pts": 13.4,
+     "reb": 3.7,
+     "ast": 0.3,
+     "fg3m": 0.0,
+     "min": 19.8
+    },
+    "proj": {
+     "pts": 13.8,
+     "reb": 4.1,
+     "ast": 0.3,
+     "fg3m": 0.0
+    },
+    "lines": {
+     "pts": {
+      "line": 13.5,
+      "hits": 4,
+      "n": 10
+     },
+     "reb": {
+      "line": 4.5,
+      "hits": 3,
+      "n": 10
+     },
+     "ast": {
+      "line": 0.5,
+      "hits": 3,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 0.5,
+      "hits": 0,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "acb-pabest-acb-morabanc-andorra",
+    "name": "A. Best",
+    "gp": 12,
+    "fg3_pct": 0.465,
+    "min": 18.9,
+    "season": {
+     "pts": 9.5,
+     "reb": 1.8,
+     "ast": 1.6,
+     "fg3m": 1.7,
+     "min": 18.9
+    },
+    "recent": {
+     "pts": 10.0,
+     "reb": 1.8,
+     "ast": 1.8,
+     "fg3m": 1.7,
+     "min": 18.9
+    },
+    "proj": {
+     "pts": 9.9,
+     "reb": 1.9,
+     "ast": 1.9,
+     "fg3m": 1.9
+    },
+    "lines": {
+     "pts": {
+      "line": 9.5,
+      "hits": 5,
+      "n": 10
+     },
+     "reb": {
+      "line": 1.5,
+      "hits": 5,
+      "n": 10
+     },
+     "ast": {
+      "line": 1.5,
+      "hits": 6,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 1.5,
+      "hits": 4,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "acb-pkkuric-acb-morabanc-andorra",
+    "name": "K. Kuric",
+    "gp": 12,
+    "fg3_pct": 0.442,
+    "min": 17.2,
+    "season": {
+     "pts": 9.1,
+     "reb": 2.2,
+     "ast": 0.7,
+     "fg3m": 1.6,
+     "min": 17.1
+    },
+    "recent": {
+     "pts": 9.3,
+     "reb": 2.3,
+     "ast": 0.6,
+     "fg3m": 1.7,
+     "min": 17.2
+    },
+    "proj": {
+     "pts": 9.4,
+     "reb": 2.3,
+     "ast": 0.7,
+     "fg3m": 1.9
+    },
+    "lines": {
+     "pts": {
+      "line": 9.5,
+      "hits": 3,
+      "n": 10
+     },
+     "reb": {
+      "line": 2.5,
+      "hits": 5,
+      "n": 10
+     },
+     "ast": {
+      "line": 0.5,
+      "hits": 5,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 1.5,
+      "hits": 4,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "acb-plmutic-acb-morabanc-andorra",
+    "name": "L. Mutic",
+    "gp": 12,
+    "fg3_pct": 0.241,
+    "min": 14.3,
+    "season": {
+     "pts": 3.6,
+     "reb": 2.7,
+     "ast": 0.3,
+     "fg3m": 0.6,
+     "min": 14.7
+    },
+    "recent": {
+     "pts": 3.6,
+     "reb": 2.7,
+     "ast": 0.3,
+     "fg3m": 0.6,
+     "min": 14.3
+    },
+    "proj": {
+     "pts": 3.7,
+     "reb": 2.8,
+     "ast": 0.3,
+     "fg3m": 0.7
+    },
+    "lines": {
+     "pts": {
+      "line": 3.5,
+      "hits": 4,
+      "n": 10
+     },
+     "reb": {
+      "line": 2.5,
+      "hits": 4,
+      "n": 10
+     },
+     "ast": {
+      "line": 0.5,
+      "hits": 3,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 0.5,
+      "hits": 3,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "acb-plradosevic-acb-morabanc-andorra",
+    "name": "L. Radosevic",
+    "gp": 11,
+    "fg3_pct": 0.308,
+    "min": 15.1,
+    "season": {
+     "pts": 6.0,
+     "reb": 2.9,
+     "ast": 0.9,
+     "fg3m": 0.4,
+     "min": 15.5
+    },
+    "recent": {
+     "pts": 5.3,
+     "reb": 2.4,
+     "ast": 0.9,
+     "fg3m": 0.4,
+     "min": 15.1
+    },
+    "proj": {
+     "pts": 5.7,
+     "reb": 2.7,
+     "ast": 1.0,
+     "fg3m": 0.5
+    },
+    "lines": {
+     "pts": {
+      "line": 5.5,
+      "hits": 4,
+      "n": 9
+     },
+     "reb": {
+      "line": 2.5,
+      "hits": 4,
+      "n": 9
+     },
+     "ast": {
+      "line": 1.5,
+      "hits": 2,
+      "n": 9
+     },
+     "fg3m": {
+      "line": 0.5,
+      "hits": 3,
+      "n": 9
+     }
+    }
+   }
+  ]
+ },
+ "calls": [
+  {
+   "stat": "pts",
+   "side": "over",
+   "line": 168.5,
+   "p": 0.855
+  },
+  {
+   "stat": "reb",
+   "side": "under",
+   "line": 80.5,
+   "p": 0.856
+  },
+  {
+   "stat": "ast",
+   "side": "under",
+   "line": 42.5,
+   "p": 0.851
+  },
+  {
+   "stat": "fg3m",
+   "side": "over",
+   "line": 17.5,
+   "p": 0.891
+  }
+ ]
+}
