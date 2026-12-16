@@ -1,0 +1,1299 @@
+{
+ "id": "nba-401910183",
+ "league": "nba",
+ "date": "2026-12-24T02:00:00Z",
+ "made_at": "2026-12-16T23:03:26Z",
+ "model": "1.0",
+ "home": "nba-21",
+ "away": "nba-11",
+ "win": {
+  "home": 0.53,
+  "away": 0.47
+ },
+ "margin": {
+  "mean": 1.1,
+  "sd": 14.74
+ },
+ "spread": {
+  "fav": "home",
+  "line": 1.5,
+  "p": 0.489
+ },
+ "score": {
+  "home": 114,
+  "away": 113
+ },
+ "stats": {
+  "pts": {
+   "home": 114.1,
+   "away": 113.0,
+   "total": 227.1,
+   "sd_total": 19.0,
+   "sd_margin": 14.74,
+   "parts": {
+    "home": {
+     "average": 111.67,
+     "home": 1.62,
+     "attack": 0.03,
+     "opp_defence": 0.74,
+     "fatigue": 0.0
+    },
+    "away": {
+     "average": 111.67,
+     "home": 0.0,
+     "attack": 0.28,
+     "opp_defence": 1.09,
+     "fatigue": 0.0
+    }
+   },
+   "out": {
+    "home": 0.0,
+    "away": 0.0
+   },
+   "league_total": 225.3,
+   "season_avg": {
+    "home": 112.6,
+    "away": 113.3
+   },
+   "lines": [
+    {
+     "line": 217.5,
+     "over": 0.693
+    },
+    {
+     "line": 222.5,
+     "over": 0.595
+    },
+    {
+     "line": 227.5,
+     "over": 0.491
+    },
+    {
+     "line": 232.5,
+     "over": 0.388
+    },
+    {
+     "line": 237.5,
+     "over": 0.292
+    }
+   ],
+   "call": {
+    "side": "over",
+    "line": 206.5,
+    "p": 0.861
+   },
+   "why": [
+    "Phoenix Suns: 114.1 points expected (home court adds +1.6).",
+    "Indiana Pacers: 113.0 points expected.",
+    "In total, 227.1: 1.8 above a typical game in this league (225.3).",
+    "Call: over 206.5 (86% chance)."
+   ]
+  },
+  "reb": {
+   "home": 43.2,
+   "away": 43.3,
+   "total": 86.5,
+   "sd_total": 9.09,
+   "sd_margin": 9.12,
+   "parts": {
+    "home": {
+     "average": 43.43,
+     "home": 0.13,
+     "attack": -1.34,
+     "opp_defence": 0.95,
+     "fatigue": 0.0
+    },
+    "away": {
+     "average": 43.43,
+     "home": 0.0,
+     "attack": -0.35,
+     "opp_defence": 0.24,
+     "fatigue": 0.0
+    }
+   },
+   "out": {
+    "home": 0.0,
+    "away": 0.0
+   },
+   "league_total": 87.1,
+   "season_avg": {
+    "home": 40.8,
+    "away": 43.0
+   },
+   "lines": [
+    {
+     "line": 80.5,
+     "over": 0.745
+    },
+    {
+     "line": 83.5,
+     "over": 0.629
+    },
+    {
+     "line": 86.5,
+     "over": 0.5
+    },
+    {
+     "line": 89.5,
+     "over": 0.37
+    },
+    {
+     "line": 92.5,
+     "over": 0.254
+    }
+   ],
+   "call": {
+    "side": "under",
+    "line": 96.5,
+    "p": 0.865
+   },
+   "why": [
+    "Phoenix Suns: 43.2 rebounds expected (their offence produces 1.3 fewer than average; the opposing defence allows 0.9 more than average; home court adds +0.1).",
+    "Indiana Pacers: 43.3 rebounds expected.",
+    "In total, 86.5: 0.6 below a typical game in this league (87.1).",
+    "Call: under 96.5 (86% chance)."
+   ]
+  },
+  "ast": {
+   "home": 26.2,
+   "away": 26.5,
+   "total": 52.7,
+   "sd_total": 7.2,
+   "sd_margin": 6.74,
+   "parts": {
+    "home": {
+     "average": 25.7,
+     "home": 1.04,
+     "attack": -0.36,
+     "opp_defence": -0.16,
+     "fatigue": 0.0
+    },
+    "away": {
+     "average": 25.7,
+     "home": 0.0,
+     "attack": 0.74,
+     "opp_defence": 0.01,
+     "fatigue": 0.0
+    }
+   },
+   "out": {
+    "home": 0.0,
+    "away": 0.0
+   },
+   "league_total": 52.6,
+   "season_avg": {
+    "home": 26.0,
+    "away": 27.8
+   },
+   "lines": [
+    {
+     "line": 46.5,
+     "over": 0.804
+    },
+    {
+     "line": 49.5,
+     "over": 0.67
+    },
+    {
+     "line": 52.5,
+     "over": 0.51
+    },
+    {
+     "line": 55.5,
+     "over": 0.347
+    },
+    {
+     "line": 58.5,
+     "over": 0.209
+    }
+   ],
+   "call": {
+    "side": "over",
+    "line": 44.5,
+    "p": 0.872
+   },
+   "why": [
+    "Phoenix Suns: 26.2 assists expected (home court adds +1.0).",
+    "Indiana Pacers: 26.5 assists expected (their offence produces 0.7 more than average).",
+    "In total, 52.7: 0.1 above a typical game in this league (52.6).",
+    "Call: over 44.5 (87% chance)."
+   ]
+  },
+  "fg3m": {
+   "home": 13.5,
+   "away": 12.6,
+   "total": 26.2,
+   "sd_total": 5.05,
+   "sd_margin": 5.25,
+   "parts": {
+    "home": {
+     "average": 13.22,
+     "home": 0.13,
+     "attack": -0.3,
+     "opp_defence": 0.47,
+     "fatigue": 0.0
+    },
+    "away": {
+     "average": 13.22,
+     "home": 0.0,
+     "attack": -0.7,
+     "opp_defence": 0.12,
+     "fatigue": 0.0
+    }
+   },
+   "out": {
+    "home": 0.0,
+    "away": 0.0
+   },
+   "league_total": 26.7,
+   "season_avg": {
+    "home": 12.8,
+    "away": 12.1
+   },
+   "lines": [
+    {
+     "line": 22.5,
+     "over": 0.766
+    },
+    {
+     "line": 24.5,
+     "over": 0.63
+    },
+    {
+     "line": 26.5,
+     "over": 0.474
+    },
+    {
+     "line": 28.5,
+     "over": 0.322
+    },
+    {
+     "line": 30.5,
+     "over": 0.196
+    }
+   ],
+   "call": {
+    "side": "under",
+    "line": 31.5,
+    "p": 0.854
+   },
+   "why": [
+    "Phoenix Suns: 13.5 threes expected (the opposing defence allows 0.5 more than average; home court adds +0.1).",
+    "Indiana Pacers: 12.6 threes expected (their offence produces 0.7 fewer than average).",
+    "In total, 26.2: 0.5 below a typical game in this league (26.7).",
+    "Call: under 31.5 (85% chance)."
+   ]
+  }
+ },
+ "rest": {
+  "home": false,
+  "away": false
+ },
+ "out": {
+  "home": [],
+  "away": []
+ },
+ "form": {
+  "home": {
+   "str": "WLLLW",
+   "net": -1.8,
+   "games": [
+    {
+     "r": "W",
+     "diff": 15,
+     "opp": "Sacramento Kings",
+     "home": true,
+     "game": "nba-401910083"
+    },
+    {
+     "r": "L",
+     "diff": -11,
+     "opp": "Houston Rockets",
+     "home": false,
+     "game": "nba-401937096"
+    },
+    {
+     "r": "L",
+     "diff": -19,
+     "opp": "Oklahoma City Thunder",
+     "home": true,
+     "game": "nba-401937113"
+    },
+    {
+     "r": "L",
+     "diff": -12,
+     "opp": "Minnesota Timberwolves",
+     "home": true,
+     "game": "nba-401910095"
+    },
+    {
+     "r": "W",
+     "diff": 18,
+     "opp": "Atlanta Hawks",
+     "home": true,
+     "game": "nba-401910112"
+    }
+   ]
+  },
+  "away": {
+   "str": "WWWLW",
+   "net": 13.2,
+   "games": [
+    {
+     "r": "W",
+     "diff": 17,
+     "opp": "Cleveland Cavaliers",
+     "home": false,
+     "game": "nba-401910068"
+    },
+    {
+     "r": "W",
+     "diff": 8,
+     "opp": "Atlanta Hawks",
+     "home": false,
+     "game": "nba-401910085"
+    },
+    {
+     "r": "W",
+     "diff": 28,
+     "opp": "Miami Heat",
+     "home": true,
+     "game": "nba-401937103"
+    },
+    {
+     "r": "L",
+     "diff": -1,
+     "opp": "Washington Wizards",
+     "home": false,
+     "game": "nba-401937109"
+    },
+    {
+     "r": "W",
+     "diff": 14,
+     "opp": "Detroit Pistons",
+     "home": true,
+     "game": "nba-401910100"
+    }
+   ]
+  }
+ },
+ "fit": {
+  "home_adv": 1.62,
+  "b2b": -0.58,
+  "n_games": 1705
+ },
+ "players": {
+  "home": [
+   {
+    "id": "nba-p3136193",
+    "name": "Devin Booker",
+    "gp": 25,
+    "fg3_pct": 0.333,
+    "min": 36.5,
+    "season": {
+     "pts": 24.8,
+     "reb": 2.6,
+     "ast": 5.0,
+     "fg3m": 2.0,
+     "min": 35.0
+    },
+    "recent": {
+     "pts": 25.0,
+     "reb": 2.5,
+     "ast": 4.7,
+     "fg3m": 2.3,
+     "min": 36.5
+    },
+    "proj": {
+     "pts": 25.2,
+     "reb": 2.7,
+     "ast": 4.8,
+     "fg3m": 2.3
+    },
+    "lines": {
+     "pts": {
+      "line": 25.5,
+      "hits": 4,
+      "n": 10
+     },
+     "reb": {
+      "line": 2.5,
+      "hits": 5,
+      "n": 10
+     },
+     "ast": {
+      "line": 4.5,
+      "hits": 6,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 2.5,
+      "hits": 3,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "nba-p3155526",
+    "name": "Dillon Brooks",
+    "gp": 25,
+    "fg3_pct": 0.442,
+    "min": 31.3,
+    "season": {
+     "pts": 17.4,
+     "reb": 3.5,
+     "ast": 2.4,
+     "fg3m": 2.1,
+     "min": 29.8
+    },
+    "recent": {
+     "pts": 20.7,
+     "reb": 3.4,
+     "ast": 2.4,
+     "fg3m": 2.1,
+     "min": 31.3
+    },
+    "proj": {
+     "pts": 19.6,
+     "reb": 3.6,
+     "ast": 2.4,
+     "fg3m": 2.2
+    },
+    "lines": {
+     "pts": {
+      "line": 19.5,
+      "hits": 5,
+      "n": 10
+     },
+     "reb": {
+      "line": 3.5,
+      "hits": 4,
+      "n": 10
+     },
+     "ast": {
+      "line": 2.5,
+      "hits": 4,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 2.5,
+      "hits": 4,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "nba-p4066383",
+    "name": "Miles Bridges",
+    "gp": 25,
+    "fg3_pct": 0.333,
+    "min": 29.5,
+    "season": {
+     "pts": 14.6,
+     "reb": 6.9,
+     "ast": 3.0,
+     "fg3m": 1.6,
+     "min": 29.2
+    },
+    "recent": {
+     "pts": 14.3,
+     "reb": 6.6,
+     "ast": 2.6,
+     "fg3m": 1.6,
+     "min": 29.5
+    },
+    "proj": {
+     "pts": 14.6,
+     "reb": 7.1,
+     "ast": 2.8,
+     "fg3m": 1.7
+    },
+    "lines": {
+     "pts": {
+      "line": 14.5,
+      "hits": 3,
+      "n": 10
+     },
+     "reb": {
+      "line": 7.5,
+      "hits": 4,
+      "n": 10
+     },
+     "ast": {
+      "line": 2.5,
+      "hits": 4,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 1.5,
+      "hits": 6,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "nba-p4278585",
+    "name": "Collin Gillespie",
+    "gp": 25,
+    "fg3_pct": 0.377,
+    "min": 27.5,
+    "season": {
+     "pts": 10.4,
+     "reb": 3.3,
+     "ast": 3.9,
+     "fg3m": 2.3,
+     "min": 25.7
+    },
+    "recent": {
+     "pts": 11.5,
+     "reb": 4.4,
+     "ast": 4.0,
+     "fg3m": 2.4,
+     "min": 27.5
+    },
+    "proj": {
+     "pts": 11.2,
+     "reb": 4.2,
+     "ast": 4.0,
+     "fg3m": 2.5
+    },
+    "lines": {
+     "pts": {
+      "line": 11.5,
+      "hits": 5,
+      "n": 10
+     },
+     "reb": {
+      "line": 4.5,
+      "hits": 4,
+      "n": 10
+     },
+     "ast": {
+      "line": 3.5,
+      "hits": 5,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 2.5,
+      "hits": 4,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "nba-p4601023",
+    "name": "Oso Ighodaro",
+    "gp": 23,
+    "fg3_pct": null,
+    "min": 22.9,
+    "season": {
+     "pts": 5.8,
+     "reb": 4.9,
+     "ast": 3.0,
+     "fg3m": 0.0,
+     "min": 22.9
+    },
+    "recent": {
+     "pts": 5.8,
+     "reb": 4.2,
+     "ast": 2.7,
+     "fg3m": 0.0,
+     "min": 22.9
+    },
+    "proj": {
+     "pts": 5.9,
+     "reb": 4.7,
+     "ast": 2.8,
+     "fg3m": 0.0
+    },
+    "lines": {
+     "pts": {
+      "line": 5.5,
+      "hits": 4,
+      "n": 10
+     },
+     "reb": {
+      "line": 4.5,
+      "hits": 4,
+      "n": 10
+     },
+     "ast": {
+      "line": 2.5,
+      "hits": 4,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 0.5,
+      "hits": 0,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "nba-p5203685",
+    "name": "Khaman Maluach",
+    "gp": 25,
+    "fg3_pct": 0.222,
+    "min": 21.2,
+    "season": {
+     "pts": 7.6,
+     "reb": 6.3,
+     "ast": 0.9,
+     "fg3m": 0.1,
+     "min": 19.6
+    },
+    "recent": {
+     "pts": 7.5,
+     "reb": 7.4,
+     "ast": 0.6,
+     "fg3m": 0.0,
+     "min": 21.2
+    },
+    "proj": {
+     "pts": 7.6,
+     "reb": 7.4,
+     "ast": 0.7,
+     "fg3m": 0.0
+    },
+    "lines": {
+     "pts": {
+      "line": 7.5,
+      "hits": 5,
+      "n": 10
+     },
+     "reb": {
+      "line": 7.5,
+      "hits": 4,
+      "n": 10
+     },
+     "ast": {
+      "line": 0.5,
+      "hits": 2,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 0.5,
+      "hits": 0,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "nba-p4278402",
+    "name": "Jordan Goodwin",
+    "gp": 21,
+    "fg3_pct": 0.358,
+    "min": 20.5,
+    "season": {
+     "pts": 7.7,
+     "reb": 4.4,
+     "ast": 2.6,
+     "fg3m": 1.6,
+     "min": 20.6
+    },
+    "recent": {
+     "pts": 6.7,
+     "reb": 4.1,
+     "ast": 2.4,
+     "fg3m": 1.4,
+     "min": 20.5
+    },
+    "proj": {
+     "pts": 7.2,
+     "reb": 4.5,
+     "ast": 2.5,
+     "fg3m": 1.6
+    },
+    "lines": {
+     "pts": {
+      "line": 7.5,
+      "hits": 5,
+      "n": 10
+     },
+     "reb": {
+      "line": 4.5,
+      "hits": 3,
+      "n": 10
+     },
+     "ast": {
+      "line": 2.5,
+      "hits": 4,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 1.5,
+      "hits": 6,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "nba-p4888725",
+    "name": "Ryan Dunn",
+    "gp": 25,
+    "fg3_pct": 0.425,
+    "min": 14.9,
+    "season": {
+     "pts": 4.2,
+     "reb": 3.8,
+     "ast": 1.1,
+     "fg3m": 0.7,
+     "min": 15.7
+    },
+    "recent": {
+     "pts": 3.3,
+     "reb": 3.3,
+     "ast": 1.1,
+     "fg3m": 0.6,
+     "min": 14.9
+    },
+    "proj": {
+     "pts": 3.7,
+     "reb": 3.7,
+     "ast": 1.1,
+     "fg3m": 0.7
+    },
+    "lines": {
+     "pts": {
+      "line": 3.5,
+      "hits": 4,
+      "n": 10
+     },
+     "reb": {
+      "line": 3.5,
+      "hits": 3,
+      "n": 10
+     },
+     "ast": {
+      "line": 1.5,
+      "hits": 4,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 0.5,
+      "hits": 4,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "nba-p4437244",
+    "name": "Jalen Green",
+    "gp": 20,
+    "fg3_pct": 0.3,
+    "min": 29.0,
+    "season": {
+     "pts": 13.1,
+     "reb": 3.6,
+     "ast": 3.0,
+     "fg3m": 1.2,
+     "min": 27.4
+    },
+    "recent": {
+     "pts": 14.8,
+     "reb": 3.4,
+     "ast": 2.4,
+     "fg3m": 1.2,
+     "min": 29.0
+    },
+    "proj": {
+     "pts": 14.3,
+     "reb": 3.7,
+     "ast": 2.7,
+     "fg3m": 1.3
+    },
+    "lines": {
+     "pts": {
+      "line": 14.5,
+      "hits": 3,
+      "n": 5
+     },
+     "reb": {
+      "line": 3.5,
+      "hits": 3,
+      "n": 5
+     },
+     "ast": {
+      "line": 2.5,
+      "hits": 2,
+      "n": 5
+     },
+     "fg3m": {
+      "line": 1.5,
+      "hits": 2,
+      "n": 5
+     }
+    }
+   }
+  ],
+  "away": [
+   {
+    "id": "nba-p4395712",
+    "name": "Andrew Nembhard",
+    "gp": 21,
+    "fg3_pct": 0.369,
+    "min": 31.5,
+    "season": {
+     "pts": 13.5,
+     "reb": 2.4,
+     "ast": 7.4,
+     "fg3m": 2.0,
+     "min": 32.5
+    },
+    "recent": {
+     "pts": 10.1,
+     "reb": 2.5,
+     "ast": 7.1,
+     "fg3m": 1.6,
+     "min": 31.5
+    },
+    "proj": {
+     "pts": 11.4,
+     "reb": 2.5,
+     "ast": 6.9,
+     "fg3m": 1.8
+    },
+    "lines": {
+     "pts": {
+      "line": 11.5,
+      "hits": 4,
+      "n": 10
+     },
+     "reb": {
+      "line": 2.5,
+      "hits": 4,
+      "n": 10
+     },
+     "ast": {
+      "line": 6.5,
+      "hits": 5,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 1.5,
+      "hits": 6,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "nba-p3149673",
+    "name": "Pascal Siakam",
+    "gp": 24,
+    "fg3_pct": 0.387,
+    "min": 30.2,
+    "season": {
+     "pts": 22.4,
+     "reb": 5.6,
+     "ast": 3.5,
+     "fg3m": 1.9,
+     "min": 31.5
+    },
+    "recent": {
+     "pts": 21.4,
+     "reb": 5.0,
+     "ast": 3.0,
+     "fg3m": 2.3,
+     "min": 30.2
+    },
+    "proj": {
+     "pts": 21.7,
+     "reb": 5.3,
+     "ast": 3.0,
+     "fg3m": 2.2
+    },
+    "lines": {
+     "pts": {
+      "line": 21.5,
+      "hits": 4,
+      "n": 10
+     },
+     "reb": {
+      "line": 5.5,
+      "hits": 5,
+      "n": 10
+     },
+     "ast": {
+      "line": 3.5,
+      "hits": 4,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 2.5,
+      "hits": 5,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "nba-p4396909",
+    "name": "Aaron Nesmith",
+    "gp": 22,
+    "fg3_pct": 0.308,
+    "min": 31.4,
+    "season": {
+     "pts": 12.1,
+     "reb": 3.7,
+     "ast": 2.4,
+     "fg3m": 1.6,
+     "min": 28.7
+    },
+    "recent": {
+     "pts": 13.0,
+     "reb": 5.0,
+     "ast": 3.1,
+     "fg3m": 1.8,
+     "min": 31.4
+    },
+    "proj": {
+     "pts": 12.6,
+     "reb": 4.5,
+     "ast": 2.7,
+     "fg3m": 1.8
+    },
+    "lines": {
+     "pts": {
+      "line": 12.5,
+      "hits": 4,
+      "n": 9
+     },
+     "reb": {
+      "line": 4.5,
+      "hits": 5,
+      "n": 9
+     },
+     "ast": {
+      "line": 2.5,
+      "hits": 6,
+      "n": 9
+     },
+     "fg3m": {
+      "line": 1.5,
+      "hits": 5,
+      "n": 9
+     }
+    }
+   },
+   {
+    "id": "nba-p3133603",
+    "name": "Kelly Oubre Jr.",
+    "gp": 23,
+    "fg3_pct": 0.337,
+    "min": 28.3,
+    "season": {
+     "pts": 12.7,
+     "reb": 3.7,
+     "ast": 1.1,
+     "fg3m": 1.5,
+     "min": 26.1
+    },
+    "recent": {
+     "pts": 14.8,
+     "reb": 4.5,
+     "ast": 0.9,
+     "fg3m": 2.1,
+     "min": 28.3
+    },
+    "proj": {
+     "pts": 13.9,
+     "reb": 4.2,
+     "ast": 0.9,
+     "fg3m": 1.9
+    },
+    "lines": {
+     "pts": {
+      "line": 13.5,
+      "hits": 8,
+      "n": 10
+     },
+     "reb": {
+      "line": 4.5,
+      "hits": 4,
+      "n": 10
+     },
+     "ast": {
+      "line": 0.5,
+      "hits": 5,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 1.5,
+      "hits": 7,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "nba-p4017837",
+    "name": "Ivica Zubac",
+    "gp": 20,
+    "fg3_pct": null,
+    "min": 28.3,
+    "season": {
+     "pts": 11.8,
+     "reb": 10.3,
+     "ast": 2.0,
+     "fg3m": 0.0,
+     "min": 25.9
+    },
+    "recent": {
+     "pts": 13.9,
+     "reb": 12.7,
+     "ast": 2.1,
+     "fg3m": 0.0,
+     "min": 28.3
+    },
+    "proj": {
+     "pts": 13.0,
+     "reb": 11.8,
+     "ast": 2.0,
+     "fg3m": 0.0
+    },
+    "lines": {
+     "pts": {
+      "line": 13.5,
+      "hits": 6,
+      "n": 10
+     },
+     "reb": {
+      "line": 11.5,
+      "hits": 7,
+      "n": 10
+     },
+     "ast": {
+      "line": 1.5,
+      "hits": 6,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 0.5,
+      "hits": 0,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "nba-p4278355",
+    "name": "Obi Toppin",
+    "gp": 22,
+    "fg3_pct": 0.319,
+    "min": 20.5,
+    "season": {
+     "pts": 11.0,
+     "reb": 4.0,
+     "ast": 1.5,
+     "fg3m": 1.4,
+     "min": 20.1
+    },
+    "recent": {
+     "pts": 10.7,
+     "reb": 3.9,
+     "ast": 1.5,
+     "fg3m": 1.3,
+     "min": 20.5
+    },
+    "proj": {
+     "pts": 10.8,
+     "reb": 4.0,
+     "ast": 1.4,
+     "fg3m": 1.4
+    },
+    "lines": {
+     "pts": {
+      "line": 10.5,
+      "hits": 4,
+      "n": 10
+     },
+     "reb": {
+      "line": 3.5,
+      "hits": 5,
+      "n": 10
+     },
+     "ast": {
+      "line": 1.5,
+      "hits": 4,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 1.5,
+      "hits": 5,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "nba-p4398207",
+    "name": "Jalen Slawson",
+    "gp": 22,
+    "fg3_pct": 0.375,
+    "min": 13.4,
+    "season": {
+     "pts": 4.5,
+     "reb": 3.3,
+     "ast": 1.3,
+     "fg3m": 0.4,
+     "min": 13.8
+    },
+    "recent": {
+     "pts": 5.3,
+     "reb": 3.1,
+     "ast": 1.4,
+     "fg3m": 0.6,
+     "min": 13.4
+    },
+    "proj": {
+     "pts": 5.0,
+     "reb": 3.2,
+     "ast": 1.3,
+     "fg3m": 0.5
+    },
+    "lines": {
+     "pts": {
+      "line": 4.5,
+      "hits": 3,
+      "n": 9
+     },
+     "reb": {
+      "line": 3.5,
+      "hits": 2,
+      "n": 9
+     },
+     "ast": {
+      "line": 1.5,
+      "hits": 5,
+      "n": 9
+     },
+     "fg3m": {
+      "line": 0.5,
+      "hits": 3,
+      "n": 9
+     }
+    }
+   },
+   {
+    "id": "nba-p5105854",
+    "name": "Braden Smith",
+    "gp": 15,
+    "fg3_pct": 0.381,
+    "min": 16.1,
+    "season": {
+     "pts": 4.5,
+     "reb": 1.6,
+     "ast": 3.3,
+     "fg3m": 0.5,
+     "min": 15.8
+    },
+    "recent": {
+     "pts": 4.1,
+     "reb": 2.0,
+     "ast": 4.0,
+     "fg3m": 0.6,
+     "min": 16.1
+    },
+    "proj": {
+     "pts": 4.2,
+     "reb": 1.9,
+     "ast": 3.5,
+     "fg3m": 0.6
+    },
+    "lines": {
+     "pts": {
+      "line": 4.5,
+      "hits": 4,
+      "n": 7
+     },
+     "reb": {
+      "line": 1.5,
+      "hits": 4,
+      "n": 7
+     },
+     "ast": {
+      "line": 3.5,
+      "hits": 4,
+      "n": 7
+     },
+     "fg3m": {
+      "line": 0.5,
+      "hits": 3,
+      "n": 7
+     }
+    }
+   },
+   {
+    "id": "nba-p4592829",
+    "name": "Quenton Jackson",
+    "gp": 21,
+    "fg3_pct": 0.309,
+    "min": 18.2,
+    "season": {
+     "pts": 9.1,
+     "reb": 3.2,
+     "ast": 2.6,
+     "fg3m": 1.0,
+     "min": 21.0
+    },
+    "recent": {
+     "pts": 7.3,
+     "reb": 2.0,
+     "ast": 1.5,
+     "fg3m": 0.7,
+     "min": 18.2
+    },
+    "proj": {
+     "pts": 8.0,
+     "reb": 2.5,
+     "ast": 1.8,
+     "fg3m": 0.9
+    },
+    "lines": {
+     "pts": {
+      "line": 7.5,
+      "hits": 4,
+      "n": 6
+     },
+     "reb": {
+      "line": 2.5,
+      "hits": 2,
+      "n": 6
+     },
+     "ast": {
+      "line": 1.5,
+      "hits": 3,
+      "n": 6
+     },
+     "fg3m": {
+      "line": 0.5,
+      "hits": 4,
+      "n": 6
+     }
+    }
+   }
+  ]
+ },
+ "calls": [
+  {
+   "stat": "pts",
+   "side": "over",
+   "line": 206.5,
+   "p": 0.861
+  },
+  {
+   "stat": "reb",
+   "side": "under",
+   "line": 96.5,
+   "p": 0.865
+  },
+  {
+   "stat": "ast",
+   "side": "over",
+   "line": 44.5,
+   "p": 0.872
+  },
+  {
+   "stat": "fg3m",
+   "side": "under",
+   "line": 31.5,
+   "p": 0.854
+  }
+ ]
+}

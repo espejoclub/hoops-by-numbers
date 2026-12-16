@@ -1,0 +1,1296 @@
+{
+ "id": "el-2026-182",
+ "league": "euroliga",
+ "date": "2026-12-22T18:45:00Z",
+ "made_at": "2026-12-16T23:20:29Z",
+ "model": "1.0",
+ "home": "el-HTA",
+ "away": "el-PAR",
+ "win": {
+  "home": 0.605,
+  "away": 0.395
+ },
+ "margin": {
+  "mean": 3.1,
+  "sd": 11.6
+ },
+ "spread": {
+  "fav": "home",
+  "line": 3.5,
+  "p": 0.486
+ },
+ "score": {
+  "home": 84,
+  "away": 80
+ },
+ "stats": {
+  "pts": {
+   "home": 83.5,
+   "away": 80.4,
+   "total": 163.9,
+   "sd_total": 18.86,
+   "sd_margin": 11.6,
+   "parts": {
+    "home": {
+     "average": 85.17,
+     "home": 2.89,
+     "attack": 0.73,
+     "opp_defence": -5.26,
+     "fatigue": 0.0
+    },
+    "away": {
+     "average": 85.17,
+     "home": 0.0,
+     "attack": -4.78,
+     "opp_defence": 0.0,
+     "fatigue": 0.0
+    }
+   },
+   "out": {
+    "home": 0.0,
+    "away": 0.0
+   },
+   "league_total": 173.5,
+   "season_avg": {
+    "home": 88.4,
+    "away": 80.1
+   },
+   "lines": [
+    {
+     "line": 153.5,
+     "over": 0.71
+    },
+    {
+     "line": 158.5,
+     "over": 0.613
+    },
+    {
+     "line": 163.5,
+     "over": 0.509
+    },
+    {
+     "line": 168.5,
+     "over": 0.404
+    },
+    {
+     "line": 173.5,
+     "over": 0.306
+    }
+   ],
+   "call": {
+    "side": "under",
+    "line": 183.5,
+    "p": 0.85
+   },
+   "why": [
+    "Hapoel IBI Tel Aviv: 83.5 points expected (the opposing defence allows 5.3 fewer than average; home court adds +2.9).",
+    "Partizan Mozzart Bet Belgrade: 80.4 points expected (their offence produces 4.8 fewer than average).",
+    "In total, 163.9: 9.6 below a typical game in this league (173.5).",
+    "Call: under 183.5 (85% chance)."
+   ]
+  },
+  "reb": {
+   "home": 35.8,
+   "away": 35.3,
+   "total": 71.1,
+   "sd_total": 8.1,
+   "sd_margin": 7.36,
+   "parts": {
+    "home": {
+     "average": 35.62,
+     "home": 0.76,
+     "attack": -1.14,
+     "opp_defence": 0.55,
+     "fatigue": 0.0
+    },
+    "away": {
+     "average": 35.62,
+     "home": 0.0,
+     "attack": -0.86,
+     "opp_defence": 0.51,
+     "fatigue": 0.0
+    }
+   },
+   "out": {
+    "home": 0.0,
+    "away": 0.0
+   },
+   "league_total": 72.1,
+   "season_avg": {
+    "home": 34.4,
+    "away": 34.5
+   },
+   "lines": [
+    {
+     "line": 65.5,
+     "over": 0.754
+    },
+    {
+     "line": 68.5,
+     "over": 0.624
+    },
+    {
+     "line": 71.5,
+     "over": 0.478
+    },
+    {
+     "line": 74.5,
+     "over": 0.335
+    },
+    {
+     "line": 77.5,
+     "over": 0.213
+    }
+   ],
+   "call": {
+    "side": "under",
+    "line": 79.5,
+    "p": 0.851
+   },
+   "why": [
+    "Hapoel IBI Tel Aviv: 35.8 rebounds expected (their offence produces 1.1 fewer than average; the opposing defence allows 0.6 more than average; home court adds +0.8).",
+    "Partizan Mozzart Bet Belgrade: 35.3 rebounds expected (their offence produces 0.9 fewer than average; the opposing defence allows 0.5 more than average).",
+    "In total, 71.1: 1.0 below a typical game in this league (72.1).",
+    "Call: under 79.5 (85% chance)."
+   ]
+  },
+  "ast": {
+   "home": 17.2,
+   "away": 18.6,
+   "total": 35.8,
+   "sd_total": 6.03,
+   "sd_margin": 4.96,
+   "parts": {
+    "home": {
+     "average": 18.7,
+     "home": 0.66,
+     "attack": -0.97,
+     "opp_defence": -1.23,
+     "fatigue": 0.0
+    },
+    "away": {
+     "average": 18.7,
+     "home": 0.0,
+     "attack": 0.03,
+     "opp_defence": -0.1,
+     "fatigue": 0.0
+    }
+   },
+   "out": {
+    "home": 0.0,
+    "away": 0.0
+   },
+   "league_total": 38.2,
+   "season_avg": {
+    "home": 17.3,
+    "away": 19.4
+   },
+   "lines": [
+    {
+     "line": 29.5,
+     "over": 0.852
+    },
+    {
+     "line": 32.5,
+     "over": 0.708
+    },
+    {
+     "line": 35.5,
+     "over": 0.52
+    },
+    {
+     "line": 38.5,
+     "over": 0.328
+    },
+    {
+     "line": 41.5,
+     "over": 0.173
+    }
+   ],
+   "call": {
+    "side": "under",
+    "line": 42.5,
+    "p": 0.866
+   },
+   "why": [
+    "Hapoel IBI Tel Aviv: 17.2 assists expected (their offence produces 1.0 fewer than average; the opposing defence allows 1.2 fewer than average; home court adds +0.7).",
+    "Partizan Mozzart Bet Belgrade: 18.6 assists expected.",
+    "In total, 35.8: 2.3 below a typical game in this league (38.2).",
+    "Call: under 42.5 (87% chance)."
+   ]
+  },
+  "fg3m": {
+   "home": 8.2,
+   "away": 7.6,
+   "total": 15.7,
+   "sd_total": 4.55,
+   "sd_margin": 4.39,
+   "parts": {
+    "home": {
+     "average": 9.52,
+     "home": 0.51,
+     "attack": -0.66,
+     "opp_defence": -1.2,
+     "fatigue": 0.0
+    },
+    "away": {
+     "average": 9.52,
+     "home": 0.0,
+     "attack": -1.37,
+     "opp_defence": -0.59,
+     "fatigue": 0.0
+    }
+   },
+   "out": {
+    "home": 0.0,
+    "away": 0.0
+   },
+   "league_total": 19.6,
+   "season_avg": {
+    "home": 9.1,
+    "away": 7.5
+   },
+   "lines": [
+    {
+     "line": 11.5,
+     "over": 0.824
+    },
+    {
+     "line": 13.5,
+     "over": 0.689
+    },
+    {
+     "line": 15.5,
+     "over": 0.521
+    },
+    {
+     "line": 17.5,
+     "over": 0.349
+    },
+    {
+     "line": 19.5,
+     "over": 0.204
+    }
+   ],
+   "call": {
+    "side": "under",
+    "line": 20.5,
+    "p": 0.852
+   },
+   "why": [
+    "Hapoel IBI Tel Aviv: 8.2 threes expected (their offence produces 0.7 fewer than average; the opposing defence allows 1.2 fewer than average; home court adds +0.5).",
+    "Partizan Mozzart Bet Belgrade: 7.6 threes expected (their offence produces 1.4 fewer than average; the opposing defence allows 0.6 fewer than average).",
+    "In total, 15.7: 3.8 below a typical game in this league (19.6).",
+    "Call: under 20.5 (85% chance)."
+   ]
+  }
+ },
+ "rest": null,
+ "out": {
+  "home": [],
+  "away": []
+ },
+ "form": {
+  "home": {
+   "str": "LLLWL",
+   "net": -3.2,
+   "games": [
+    {
+     "r": "L",
+     "diff": -1,
+     "opp": "Paris Basketball",
+     "home": false,
+     "game": "el-2026-126"
+    },
+    {
+     "r": "L",
+     "diff": -25,
+     "opp": "Olympiacos Piraeus",
+     "home": false,
+     "game": "el-2026-140"
+    },
+    {
+     "r": "L",
+     "diff": -9,
+     "opp": "Armani Olimpia Milan",
+     "home": true,
+     "game": "el-2026-141"
+    },
+    {
+     "r": "W",
+     "diff": 29,
+     "opp": "LDLC ASVEL Villeurbanne",
+     "home": true,
+     "game": "el-2026-151"
+    },
+    {
+     "r": "L",
+     "diff": -10,
+     "opp": "Fenerbahce Tarfin Istanbul",
+     "home": false,
+     "game": "el-2026-164"
+    }
+   ]
+  },
+  "away": {
+   "str": "WWWWL",
+   "net": 3.4,
+   "games": [
+    {
+     "r": "W",
+     "diff": 4,
+     "opp": "Besiktas Fuzul Istanbul",
+     "home": true,
+     "game": "el-2026-129"
+    },
+    {
+     "r": "W",
+     "diff": 13,
+     "opp": "Dubai Basketball",
+     "home": false,
+     "game": "el-2026-137"
+    },
+    {
+     "r": "W",
+     "diff": 6,
+     "opp": "Virtus Bologna",
+     "home": false,
+     "game": "el-2026-149"
+    },
+    {
+     "r": "W",
+     "diff": 7,
+     "opp": "FC Barcelona",
+     "home": true,
+     "game": "el-2026-159"
+    },
+    {
+     "r": "L",
+     "diff": -13,
+     "opp": "Anadolu Efes Istanbul",
+     "home": false,
+     "game": "el-2026-169"
+    }
+   ]
+  }
+ },
+ "fit": {
+  "home_adv": 2.89,
+  "b2b": 0.0,
+  "n_games": 539
+ },
+ "players": {
+  "home": [
+   {
+    "id": "el-pP009846",
+    "name": "Elijah Bryant",
+    "gp": 17,
+    "fg3_pct": 0.306,
+    "min": 27.8,
+    "season": {
+     "pts": 13.9,
+     "reb": 4.7,
+     "ast": 4.3,
+     "fg3m": 0.9,
+     "min": 28.5
+    },
+    "recent": {
+     "pts": 13.2,
+     "reb": 3.4,
+     "ast": 4.8,
+     "fg3m": 0.8,
+     "min": 27.8
+    },
+    "proj": {
+     "pts": 12.7,
+     "reb": 4.1,
+     "ast": 4.6,
+     "fg3m": 0.8
+    },
+    "lines": {
+     "pts": {
+      "line": 12.5,
+      "hits": 6,
+      "n": 10
+     },
+     "reb": {
+      "line": 4.5,
+      "hits": 3,
+      "n": 10
+     },
+     "ast": {
+      "line": 4.5,
+      "hits": 6,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 0.5,
+      "hits": 7,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "el-pP012788",
+    "name": "Dan Oturu",
+    "gp": 17,
+    "fg3_pct": null,
+    "min": 23.1,
+    "season": {
+     "pts": 11.2,
+     "reb": 5.8,
+     "ast": 0.8,
+     "fg3m": 0.0,
+     "min": 21.7
+    },
+    "recent": {
+     "pts": 12.5,
+     "reb": 5.5,
+     "ast": 0.9,
+     "fg3m": 0.0,
+     "min": 23.1
+    },
+    "proj": {
+     "pts": 11.3,
+     "reb": 5.9,
+     "ast": 0.9,
+     "fg3m": 0.0
+    },
+    "lines": {
+     "pts": {
+      "line": 11.5,
+      "hits": 7,
+      "n": 10
+     },
+     "reb": {
+      "line": 5.5,
+      "hits": 4,
+      "n": 10
+     },
+     "ast": {
+      "line": 0.5,
+      "hits": 6,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 0.5,
+      "hits": 0,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "el-pP008987",
+    "name": "Zach Leday",
+    "gp": 17,
+    "fg3_pct": 0.371,
+    "min": 21.3,
+    "season": {
+     "pts": 10.2,
+     "reb": 4.4,
+     "ast": 0.7,
+     "fg3m": 0.8,
+     "min": 21.3
+    },
+    "recent": {
+     "pts": 7.8,
+     "reb": 3.8,
+     "ast": 0.7,
+     "fg3m": 0.4,
+     "min": 21.3
+    },
+    "proj": {
+     "pts": 8.3,
+     "reb": 4.2,
+     "ast": 0.7,
+     "fg3m": 0.5
+    },
+    "lines": {
+     "pts": {
+      "line": 8.5,
+      "hits": 4,
+      "n": 10
+     },
+     "reb": {
+      "line": 4.5,
+      "hits": 4,
+      "n": 10
+     },
+     "ast": {
+      "line": 0.5,
+      "hits": 4,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 0.5,
+      "hits": 4,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "el-pP013402",
+    "name": "Antonio Blakeney",
+    "gp": 17,
+    "fg3_pct": 0.412,
+    "min": 21.1,
+    "season": {
+     "pts": 13.5,
+     "reb": 2.1,
+     "ast": 0.9,
+     "fg3m": 2.4,
+     "min": 21.8
+    },
+    "recent": {
+     "pts": 14.0,
+     "reb": 2.2,
+     "ast": 0.8,
+     "fg3m": 2.5,
+     "min": 21.1
+    },
+    "proj": {
+     "pts": 13.0,
+     "reb": 2.3,
+     "ast": 0.8,
+     "fg3m": 2.2
+    },
+    "lines": {
+     "pts": {
+      "line": 13.5,
+      "hits": 4,
+      "n": 10
+     },
+     "reb": {
+      "line": 2.5,
+      "hits": 5,
+      "n": 10
+     },
+     "ast": {
+      "line": 0.5,
+      "hits": 5,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 2.5,
+      "hits": 3,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "el-pP002939",
+    "name": "Tomas Satoransky",
+    "gp": 16,
+    "fg3_pct": 0.435,
+    "min": 22.5,
+    "season": {
+     "pts": 4.7,
+     "reb": 3.4,
+     "ast": 4.2,
+     "fg3m": 0.6,
+     "min": 22.1
+    },
+    "recent": {
+     "pts": 4.7,
+     "reb": 3.7,
+     "ast": 4.6,
+     "fg3m": 0.6,
+     "min": 22.5
+    },
+    "proj": {
+     "pts": 4.4,
+     "reb": 3.7,
+     "ast": 4.4,
+     "fg3m": 0.5
+    },
+    "lines": {
+     "pts": {
+      "line": 4.5,
+      "hits": 4,
+      "n": 9
+     },
+     "reb": {
+      "line": 3.5,
+      "hits": 5,
+      "n": 9
+     },
+     "ast": {
+      "line": 4.5,
+      "hits": 4,
+      "n": 9
+     },
+     "fg3m": {
+      "line": 0.5,
+      "hits": 4,
+      "n": 9
+     }
+    }
+   },
+   {
+    "id": "el-pP002580",
+    "name": "Vasilije Micic",
+    "gp": 14,
+    "fg3_pct": 0.297,
+    "min": 28.2,
+    "season": {
+     "pts": 13.9,
+     "reb": 2.9,
+     "ast": 4.8,
+     "fg3m": 1.9,
+     "min": 27.2
+    },
+    "recent": {
+     "pts": 14.6,
+     "reb": 3.4,
+     "ast": 5.7,
+     "fg3m": 1.7,
+     "min": 28.2
+    },
+    "proj": {
+     "pts": 13.5,
+     "reb": 3.3,
+     "ast": 5.3,
+     "fg3m": 1.6
+    },
+    "lines": {
+     "pts": {
+      "line": 13.5,
+      "hits": 5,
+      "n": 7
+     },
+     "reb": {
+      "line": 3.5,
+      "hits": 3,
+      "n": 7
+     },
+     "ast": {
+      "line": 5.5,
+      "hits": 5,
+      "n": 7
+     },
+     "fg3m": {
+      "line": 1.5,
+      "hits": 3,
+      "n": 7
+     }
+    }
+   },
+   {
+    "id": "el-pP013284",
+    "name": "Ish Wainright",
+    "gp": 17,
+    "fg3_pct": 0.481,
+    "min": 18.5,
+    "season": {
+     "pts": 5.9,
+     "reb": 2.4,
+     "ast": 0.7,
+     "fg3m": 1.5,
+     "min": 17.7
+    },
+    "recent": {
+     "pts": 7.6,
+     "reb": 2.6,
+     "ast": 0.7,
+     "fg3m": 1.9,
+     "min": 18.5
+    },
+    "proj": {
+     "pts": 6.5,
+     "reb": 2.6,
+     "ast": 0.7,
+     "fg3m": 1.6
+    },
+    "lines": {
+     "pts": {
+      "line": 6.5,
+      "hits": 4,
+      "n": 10
+     },
+     "reb": {
+      "line": 2.5,
+      "hits": 6,
+      "n": 10
+     },
+     "ast": {
+      "line": 0.5,
+      "hits": 6,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 1.5,
+      "hits": 7,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "el-pP015153",
+    "name": "Amir Coffey",
+    "gp": 13,
+    "fg3_pct": 0.273,
+    "min": 18.4,
+    "season": {
+     "pts": 5.4,
+     "reb": 1.6,
+     "ast": 0.8,
+     "fg3m": 0.5,
+     "min": 19.1
+    },
+    "recent": {
+     "pts": 3.9,
+     "reb": 0.9,
+     "ast": 0.6,
+     "fg3m": 0.5,
+     "min": 18.4
+    },
+    "proj": {
+     "pts": 4.2,
+     "reb": 1.2,
+     "ast": 0.7,
+     "fg3m": 0.4
+    },
+    "lines": {
+     "pts": {
+      "line": 4.5,
+      "hits": 3,
+      "n": 10
+     },
+     "reb": {
+      "line": 1.5,
+      "hits": 2,
+      "n": 10
+     },
+     "ast": {
+      "line": 0.5,
+      "hits": 4,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 0.5,
+      "hits": 3,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "el-pP011823",
+    "name": "Tai Odiase",
+    "gp": 16,
+    "fg3_pct": null,
+    "min": 12.5,
+    "season": {
+     "pts": 6.6,
+     "reb": 1.7,
+     "ast": 0.1,
+     "fg3m": 0.0,
+     "min": 13.6
+    },
+    "recent": {
+     "pts": 7.2,
+     "reb": 1.3,
+     "ast": 0.2,
+     "fg3m": 0.0,
+     "min": 12.5
+    },
+    "proj": {
+     "pts": 6.6,
+     "reb": 1.5,
+     "ast": 0.2,
+     "fg3m": 0.0
+    },
+    "lines": {
+     "pts": {
+      "line": 6.5,
+      "hits": 5,
+      "n": 9
+     },
+     "reb": {
+      "line": 1.5,
+      "hits": 3,
+      "n": 9
+     },
+     "ast": {
+      "line": 0.5,
+      "hits": 2,
+      "n": 9
+     },
+     "fg3m": {
+      "line": 0.5,
+      "hits": 0,
+      "n": 9
+     }
+    }
+   }
+  ],
+  "away": [
+   {
+    "id": "el-pP013369",
+    "name": "Carlik Jones",
+    "gp": 17,
+    "fg3_pct": 0.321,
+    "min": 28.9,
+    "season": {
+     "pts": 15.7,
+     "reb": 3.5,
+     "ast": 6.0,
+     "fg3m": 1.1,
+     "min": 28.4
+    },
+    "recent": {
+     "pts": 15.2,
+     "reb": 4.2,
+     "ast": 6.1,
+     "fg3m": 1.1,
+     "min": 28.9
+    },
+    "proj": {
+     "pts": 15.5,
+     "reb": 4.0,
+     "ast": 5.8,
+     "fg3m": 1.1
+    },
+    "lines": {
+     "pts": {
+      "line": 15.5,
+      "hits": 6,
+      "n": 10
+     },
+     "reb": {
+      "line": 4.5,
+      "hits": 4,
+      "n": 10
+     },
+     "ast": {
+      "line": 5.5,
+      "hits": 7,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 1.5,
+      "hits": 3,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "el-pP006739",
+    "name": "Alessandro Pajola",
+    "gp": 17,
+    "fg3_pct": 0.322,
+    "min": 21.4,
+    "season": {
+     "pts": 5.6,
+     "reb": 2.4,
+     "ast": 3.8,
+     "fg3m": 1.1,
+     "min": 21.0
+    },
+    "recent": {
+     "pts": 6.2,
+     "reb": 1.8,
+     "ast": 3.9,
+     "fg3m": 1.4,
+     "min": 21.4
+    },
+    "proj": {
+     "pts": 6.0,
+     "reb": 2.1,
+     "ast": 3.7,
+     "fg3m": 1.3
+    },
+    "lines": {
+     "pts": {
+      "line": 5.5,
+      "hits": 4,
+      "n": 10
+     },
+     "reb": {
+      "line": 2.5,
+      "hits": 2,
+      "n": 10
+     },
+     "ast": {
+      "line": 3.5,
+      "hits": 4,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 1.5,
+      "hits": 3,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "el-pP005637",
+    "name": "Nikola Tanaskovic",
+    "gp": 17,
+    "fg3_pct": 0.0,
+    "min": 19.9,
+    "season": {
+     "pts": 6.6,
+     "reb": 3.6,
+     "ast": 1.1,
+     "fg3m": 0.0,
+     "min": 19.1
+    },
+    "recent": {
+     "pts": 7.1,
+     "reb": 3.4,
+     "ast": 1.3,
+     "fg3m": 0.0,
+     "min": 19.9
+    },
+    "proj": {
+     "pts": 6.9,
+     "reb": 3.6,
+     "ast": 1.2,
+     "fg3m": 0.0
+    },
+    "lines": {
+     "pts": {
+      "line": 6.5,
+      "hits": 4,
+      "n": 10
+     },
+     "reb": {
+      "line": 3.5,
+      "hits": 5,
+      "n": 10
+     },
+     "ast": {
+      "line": 1.5,
+      "hits": 3,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 0.5,
+      "hits": 0,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "el-pP015400",
+    "name": "Robert Franks",
+    "gp": 9,
+    "fg3_pct": 0.292,
+    "min": 21.3,
+    "season": {
+     "pts": 6.6,
+     "reb": 3.9,
+     "ast": 1.2,
+     "fg3m": 0.8,
+     "min": 21.3
+    },
+    "recent": {
+     "pts": 6.6,
+     "reb": 3.9,
+     "ast": 1.2,
+     "fg3m": 0.8,
+     "min": 21.3
+    },
+    "proj": {
+     "pts": 6.6,
+     "reb": 4.0,
+     "ast": 1.2,
+     "fg3m": 0.8
+    },
+    "lines": {
+     "pts": {
+      "line": 6.5,
+      "hits": 6,
+      "n": 9
+     },
+     "reb": {
+      "line": 3.5,
+      "hits": 7,
+      "n": 9
+     },
+     "ast": {
+      "line": 1.5,
+      "hits": 3,
+      "n": 9
+     },
+     "fg3m": {
+      "line": 0.5,
+      "hits": 7,
+      "n": 9
+     }
+    }
+   },
+   {
+    "id": "el-pP004761",
+    "name": "Vanja Marinkovic",
+    "gp": 7,
+    "fg3_pct": 0.257,
+    "min": 20.7,
+    "season": {
+     "pts": 6.7,
+     "reb": 1.7,
+     "ast": 0.7,
+     "fg3m": 1.3,
+     "min": 20.7
+    },
+    "recent": {
+     "pts": 6.7,
+     "reb": 1.7,
+     "ast": 0.7,
+     "fg3m": 1.3,
+     "min": 20.7
+    },
+    "proj": {
+     "pts": 6.7,
+     "reb": 1.7,
+     "ast": 0.7,
+     "fg3m": 1.3
+    },
+    "lines": {
+     "pts": {
+      "line": 6.5,
+      "hits": 3,
+      "n": 7
+     },
+     "reb": {
+      "line": 1.5,
+      "hits": 3,
+      "n": 7
+     },
+     "ast": {
+      "line": 0.5,
+      "hits": 4,
+      "n": 7
+     },
+     "fg3m": {
+      "line": 1.5,
+      "hits": 3,
+      "n": 7
+     }
+    }
+   },
+   {
+    "id": "el-pP014742",
+    "name": "Ethan Thompson",
+    "gp": 14,
+    "fg3_pct": 0.392,
+    "min": 20.0,
+    "season": {
+     "pts": 8.4,
+     "reb": 2.6,
+     "ast": 1.6,
+     "fg3m": 1.4,
+     "min": 19.3
+    },
+    "recent": {
+     "pts": 10.0,
+     "reb": 2.7,
+     "ast": 1.9,
+     "fg3m": 1.7,
+     "min": 20.0
+    },
+    "proj": {
+     "pts": 9.4,
+     "reb": 2.7,
+     "ast": 1.7,
+     "fg3m": 1.6
+    },
+    "lines": {
+     "pts": {
+      "line": 9.5,
+      "hits": 4,
+      "n": 7
+     },
+     "reb": {
+      "line": 2.5,
+      "hits": 4,
+      "n": 7
+     },
+     "ast": {
+      "line": 1.5,
+      "hits": 4,
+      "n": 7
+     },
+     "fg3m": {
+      "line": 1.5,
+      "hits": 4,
+      "n": 7
+     }
+    }
+   },
+   {
+    "id": "el-pP010390",
+    "name": "Kevarrius Hayes",
+    "gp": 14,
+    "fg3_pct": 1.0,
+    "min": 19.2,
+    "season": {
+     "pts": 9.7,
+     "reb": 4.4,
+     "ast": 0.5,
+     "fg3m": 0.1,
+     "min": 19.6
+    },
+    "recent": {
+     "pts": 11.0,
+     "reb": 5.0,
+     "ast": 0.7,
+     "fg3m": 0.0,
+     "min": 19.2
+    },
+    "proj": {
+     "pts": 10.5,
+     "reb": 4.9,
+     "ast": 0.6,
+     "fg3m": 0.0
+    },
+    "lines": {
+     "pts": {
+      "line": 10.5,
+      "hits": 4,
+      "n": 7
+     },
+     "reb": {
+      "line": 4.5,
+      "hits": 4,
+      "n": 7
+     },
+     "ast": {
+      "line": 0.5,
+      "hits": 5,
+      "n": 7
+     },
+     "fg3m": {
+      "line": 0.5,
+      "hits": 0,
+      "n": 7
+     }
+    }
+   },
+   {
+    "id": "el-pP011924",
+    "name": "Kyle Allman",
+    "gp": 13,
+    "fg3_pct": 0.429,
+    "min": 21.1,
+    "season": {
+     "pts": 8.2,
+     "reb": 1.8,
+     "ast": 2.4,
+     "fg3m": 0.9,
+     "min": 19.1
+    },
+    "recent": {
+     "pts": 11.0,
+     "reb": 2.0,
+     "ast": 2.8,
+     "fg3m": 1.3,
+     "min": 21.1
+    },
+    "proj": {
+     "pts": 9.9,
+     "reb": 2.0,
+     "ast": 2.5,
+     "fg3m": 1.2
+    },
+    "lines": {
+     "pts": {
+      "line": 9.5,
+      "hits": 4,
+      "n": 6
+     },
+     "reb": {
+      "line": 1.5,
+      "hits": 4,
+      "n": 6
+     },
+     "ast": {
+      "line": 2.5,
+      "hits": 4,
+      "n": 6
+     },
+     "fg3m": {
+      "line": 1.5,
+      "hits": 3,
+      "n": 6
+     }
+    }
+   },
+   {
+    "id": "el-pP009733",
+    "name": "Tonye Jekiri",
+    "gp": 13,
+    "fg3_pct": 0.0,
+    "min": 17.9,
+    "season": {
+     "pts": 9.1,
+     "reb": 4.0,
+     "ast": 0.9,
+     "fg3m": 0.0,
+     "min": 17.6
+    },
+    "recent": {
+     "pts": 8.1,
+     "reb": 4.1,
+     "ast": 0.7,
+     "fg3m": 0.0,
+     "min": 17.9
+    },
+    "proj": {
+     "pts": 8.5,
+     "reb": 4.2,
+     "ast": 0.7,
+     "fg3m": 0.0
+    },
+    "lines": {
+     "pts": {
+      "line": 8.5,
+      "hits": 4,
+      "n": 7
+     },
+     "reb": {
+      "line": 4.5,
+      "hits": 3,
+      "n": 7
+     },
+     "ast": {
+      "line": 0.5,
+      "hits": 4,
+      "n": 7
+     },
+     "fg3m": {
+      "line": 0.5,
+      "hits": 0,
+      "n": 7
+     }
+    }
+   }
+  ]
+ },
+ "calls": [
+  {
+   "stat": "pts",
+   "side": "under",
+   "line": 183.5,
+   "p": 0.85
+  },
+  {
+   "stat": "reb",
+   "side": "under",
+   "line": 79.5,
+   "p": 0.851
+  },
+  {
+   "stat": "ast",
+   "side": "under",
+   "line": 42.5,
+   "p": 0.866
+  },
+  {
+   "stat": "fg3m",
+   "side": "under",
+   "line": 20.5,
+   "p": 0.852
+  }
+ ]
+}

@@ -1,0 +1,1296 @@
+{
+ "id": "el-2026-180",
+ "league": "euroliga",
+ "date": "2026-12-18T18:30:00Z",
+ "made_at": "2026-12-16T23:20:29Z",
+ "model": "1.0",
+ "home": "el-OLY",
+ "away": "el-PAR",
+ "win": {
+  "home": 0.766,
+  "away": 0.234
+ },
+ "margin": {
+  "mean": 8.4,
+  "sd": 11.6
+ },
+ "spread": {
+  "fav": "home",
+  "line": 8.5,
+  "p": 0.497
+ },
+ "score": {
+  "home": 84,
+  "away": 75
+ },
+ "stats": {
+  "pts": {
+   "home": 83.8,
+   "away": 75.4,
+   "total": 159.1,
+   "sd_total": 18.86,
+   "sd_margin": 11.6,
+   "parts": {
+    "home": {
+     "average": 85.17,
+     "home": 2.89,
+     "attack": 0.97,
+     "opp_defence": -5.26,
+     "fatigue": 0.0
+    },
+    "away": {
+     "average": 85.17,
+     "home": 0.0,
+     "attack": -4.78,
+     "opp_defence": -5.02,
+     "fatigue": 0.0
+    }
+   },
+   "out": {
+    "home": 0.0,
+    "away": 0.0
+   },
+   "league_total": 173.5,
+   "season_avg": {
+    "home": 88.8,
+    "away": 80.1
+   },
+   "lines": [
+    {
+     "line": 149.5,
+     "over": 0.695
+    },
+    {
+     "line": 154.5,
+     "over": 0.597
+    },
+    {
+     "line": 159.5,
+     "over": 0.492
+    },
+    {
+     "line": 164.5,
+     "over": 0.388
+    },
+    {
+     "line": 169.5,
+     "over": 0.291
+    }
+   ],
+   "call": {
+    "side": "under",
+    "line": 179.5,
+    "p": 0.86
+   },
+   "why": [
+    "Olympiacos Piraeus: 83.8 points expected (the opposing defence allows 5.3 fewer than average; home court adds +2.9).",
+    "Partizan Mozzart Bet Belgrade: 75.4 points expected (their offence produces 4.8 fewer than average; the opposing defence allows 5.0 fewer than average).",
+    "In total, 159.1: 14.4 below a typical game in this league (173.5).",
+    "Call: under 179.5 (86% chance)."
+   ]
+  },
+  "reb": {
+   "home": 37.1,
+   "away": 33.8,
+   "total": 70.9,
+   "sd_total": 8.1,
+   "sd_margin": 7.36,
+   "parts": {
+    "home": {
+     "average": 35.62,
+     "home": 0.76,
+     "attack": 0.22,
+     "opp_defence": 0.55,
+     "fatigue": 0.0
+    },
+    "away": {
+     "average": 35.62,
+     "home": 0.0,
+     "attack": -0.86,
+     "opp_defence": -1.0,
+     "fatigue": 0.0
+    }
+   },
+   "out": {
+    "home": 0.0,
+    "away": 0.0
+   },
+   "league_total": 72.1,
+   "season_avg": {
+    "home": 36.5,
+    "away": 34.5
+   },
+   "lines": [
+    {
+     "line": 64.5,
+     "over": 0.785
+    },
+    {
+     "line": 67.5,
+     "over": 0.663
+    },
+    {
+     "line": 70.5,
+     "over": 0.52
+    },
+    {
+     "line": 73.5,
+     "over": 0.374
+    },
+    {
+     "line": 76.5,
+     "over": 0.245
+    }
+   ],
+   "call": {
+    "side": "under",
+    "line": 79.5,
+    "p": 0.856
+   },
+   "why": [
+    "Olympiacos Piraeus: 37.1 rebounds expected (the opposing defence allows 0.6 more than average; home court adds +0.8).",
+    "Partizan Mozzart Bet Belgrade: 33.8 rebounds expected (their offence produces 0.9 fewer than average; the opposing defence allows 1.0 fewer than average).",
+    "In total, 70.9: 1.2 below a typical game in this league (72.1).",
+    "Call: under 79.5 (86% chance)."
+   ]
+  },
+  "ast": {
+   "home": 19.2,
+   "away": 19.2,
+   "total": 38.4,
+   "sd_total": 6.03,
+   "sd_margin": 4.96,
+   "parts": {
+    "home": {
+     "average": 18.7,
+     "home": 0.66,
+     "attack": 1.08,
+     "opp_defence": -1.23,
+     "fatigue": 0.0
+    },
+    "away": {
+     "average": 18.7,
+     "home": 0.0,
+     "attack": 0.03,
+     "opp_defence": 0.47,
+     "fatigue": 0.0
+    }
+   },
+   "out": {
+    "home": 0.0,
+    "away": 0.0
+   },
+   "league_total": 38.2,
+   "season_avg": {
+    "home": 20.7,
+    "away": 19.4
+   },
+   "lines": [
+    {
+     "line": 32.5,
+     "over": 0.837
+    },
+    {
+     "line": 35.5,
+     "over": 0.686
+    },
+    {
+     "line": 38.5,
+     "over": 0.495
+    },
+    {
+     "line": 41.5,
+     "over": 0.305
+    },
+    {
+     "line": 44.5,
+     "over": 0.157
+    }
+   ],
+   "call": {
+    "side": "over",
+    "line": 31.5,
+    "p": 0.874
+   },
+   "why": [
+    "Olympiacos Piraeus: 19.2 assists expected (their offence produces 1.1 more than average; the opposing defence allows 1.2 fewer than average; home court adds +0.7).",
+    "Partizan Mozzart Bet Belgrade: 19.2 assists expected (the opposing defence allows 0.5 more than average).",
+    "In total, 38.4: 0.3 above a typical game in this league (38.2).",
+    "Call: over 31.5 (87% chance)."
+   ]
+  },
+  "fg3m": {
+   "home": 8.6,
+   "away": 9.0,
+   "total": 17.6,
+   "sd_total": 4.55,
+   "sd_margin": 4.39,
+   "parts": {
+    "home": {
+     "average": 9.52,
+     "home": 0.51,
+     "attack": -0.19,
+     "opp_defence": -1.2,
+     "fatigue": 0.0
+    },
+    "away": {
+     "average": 9.52,
+     "home": 0.0,
+     "attack": -1.37,
+     "opp_defence": 0.83,
+     "fatigue": 0.0
+    }
+   },
+   "out": {
+    "home": 0.0,
+    "away": 0.0
+   },
+   "league_total": 19.6,
+   "season_avg": {
+    "home": 9.2,
+    "away": 7.5
+   },
+   "lines": [
+    {
+     "line": 13.5,
+     "over": 0.818
+    },
+    {
+     "line": 15.5,
+     "over": 0.68
+    },
+    {
+     "line": 17.5,
+     "over": 0.512
+    },
+    {
+     "line": 19.5,
+     "over": 0.341
+    },
+    {
+     "line": 21.5,
+     "over": 0.198
+    }
+   ],
+   "call": {
+    "side": "under",
+    "line": 22.5,
+    "p": 0.858
+   },
+   "why": [
+    "Olympiacos Piraeus: 8.6 threes expected (the opposing defence allows 1.2 fewer than average; home court adds +0.5).",
+    "Partizan Mozzart Bet Belgrade: 9.0 threes expected (their offence produces 1.4 fewer than average; the opposing defence allows 0.8 more than average).",
+    "In total, 17.6: 1.9 below a typical game in this league (19.6).",
+    "Call: under 22.5 (86% chance)."
+   ]
+  }
+ },
+ "rest": null,
+ "out": {
+  "home": [],
+  "away": []
+ },
+ "form": {
+  "home": {
+   "str": "WWWLW",
+   "net": 11.4,
+   "games": [
+    {
+     "r": "W",
+     "diff": 16,
+     "opp": "Real Madrid",
+     "home": true,
+     "game": "el-2026-130"
+    },
+    {
+     "r": "W",
+     "diff": 25,
+     "opp": "Hapoel IBI Tel Aviv",
+     "home": true,
+     "game": "el-2026-140"
+    },
+    {
+     "r": "W",
+     "diff": 16,
+     "opp": "LDLC ASVEL Villeurbanne",
+     "home": true,
+     "game": "el-2026-150"
+    },
+    {
+     "r": "L",
+     "diff": -7,
+     "opp": "Panathinaikos AKTOR Athens",
+     "home": false,
+     "game": "el-2026-160"
+    },
+    {
+     "r": "W",
+     "diff": 7,
+     "opp": "Paris Basketball",
+     "home": false,
+     "game": "el-2026-165"
+    }
+   ]
+  },
+  "away": {
+   "str": "WWWWL",
+   "net": 3.4,
+   "games": [
+    {
+     "r": "W",
+     "diff": 4,
+     "opp": "Besiktas Fuzul Istanbul",
+     "home": true,
+     "game": "el-2026-129"
+    },
+    {
+     "r": "W",
+     "diff": 13,
+     "opp": "Dubai Basketball",
+     "home": false,
+     "game": "el-2026-137"
+    },
+    {
+     "r": "W",
+     "diff": 6,
+     "opp": "Virtus Bologna",
+     "home": false,
+     "game": "el-2026-149"
+    },
+    {
+     "r": "W",
+     "diff": 7,
+     "opp": "FC Barcelona",
+     "home": true,
+     "game": "el-2026-159"
+    },
+    {
+     "r": "L",
+     "diff": -13,
+     "opp": "Anadolu Efes Istanbul",
+     "home": false,
+     "game": "el-2026-169"
+    }
+   ]
+  }
+ },
+ "fit": {
+  "home_adv": 2.89,
+  "b2b": 0.0,
+  "n_games": 539
+ },
+ "players": {
+  "home": [
+   {
+    "id": "el-pP012610",
+    "name": "Tyson Ward",
+    "gp": 17,
+    "fg3_pct": 0.34,
+    "min": 27.8,
+    "season": {
+     "pts": 8.8,
+     "reb": 3.9,
+     "ast": 2.2,
+     "fg3m": 1.0,
+     "min": 24.9
+    },
+    "recent": {
+     "pts": 9.5,
+     "reb": 4.1,
+     "ast": 2.9,
+     "fg3m": 1.1,
+     "min": 27.8
+    },
+    "proj": {
+     "pts": 8.7,
+     "reb": 4.1,
+     "ast": 2.4,
+     "fg3m": 1.0
+    },
+    "lines": {
+     "pts": {
+      "line": 8.5,
+      "hits": 6,
+      "n": 10
+     },
+     "reb": {
+      "line": 4.5,
+      "hits": 3,
+      "n": 10
+     },
+     "ast": {
+      "line": 2.5,
+      "hits": 6,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 0.5,
+      "hits": 8,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "el-pP014316",
+    "name": "Cory Joseph",
+    "gp": 16,
+    "fg3_pct": 0.441,
+    "min": 24.5,
+    "season": {
+     "pts": 7.0,
+     "reb": 0.9,
+     "ast": 2.1,
+     "fg3m": 0.9,
+     "min": 20.6
+    },
+    "recent": {
+     "pts": 9.0,
+     "reb": 1.1,
+     "ast": 3.0,
+     "fg3m": 1.3,
+     "min": 24.5
+    },
+    "proj": {
+     "pts": 7.7,
+     "reb": 1.0,
+     "ast": 2.4,
+     "fg3m": 1.1
+    },
+    "lines": {
+     "pts": {
+      "line": 7.5,
+      "hits": 4,
+      "n": 10
+     },
+     "reb": {
+      "line": 1.5,
+      "hits": 3,
+      "n": 10
+     },
+     "ast": {
+      "line": 2.5,
+      "hits": 6,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 1.5,
+      "hits": 3,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "el-pP013380",
+    "name": "Evan Fournier",
+    "gp": 14,
+    "fg3_pct": 0.356,
+    "min": 29.3,
+    "season": {
+     "pts": 16.1,
+     "reb": 2.4,
+     "ast": 4.2,
+     "fg3m": 2.6,
+     "min": 27.2
+    },
+    "recent": {
+     "pts": 19.6,
+     "reb": 2.5,
+     "ast": 5.4,
+     "fg3m": 3.4,
+     "min": 29.3
+    },
+    "proj": {
+     "pts": 17.2,
+     "reb": 2.5,
+     "ast": 4.6,
+     "fg3m": 2.9
+    },
+    "lines": {
+     "pts": {
+      "line": 17.5,
+      "hits": 5,
+      "n": 8
+     },
+     "reb": {
+      "line": 2.5,
+      "hits": 4,
+      "n": 8
+     },
+     "ast": {
+      "line": 4.5,
+      "hits": 5,
+      "n": 8
+     },
+     "fg3m": {
+      "line": 2.5,
+      "hits": 5,
+      "n": 8
+     }
+    }
+   },
+   {
+    "id": "el-pP003469",
+    "name": "Sasha Vezenkov",
+    "gp": 15,
+    "fg3_pct": 0.403,
+    "min": 28.4,
+    "season": {
+     "pts": 19.8,
+     "reb": 6.1,
+     "ast": 1.1,
+     "fg3m": 1.9,
+     "min": 27.4
+    },
+    "recent": {
+     "pts": 21.5,
+     "reb": 5.8,
+     "ast": 1.2,
+     "fg3m": 2.8,
+     "min": 28.4
+    },
+    "proj": {
+     "pts": 19.6,
+     "reb": 6.0,
+     "ast": 1.1,
+     "fg3m": 2.3
+    },
+    "lines": {
+     "pts": {
+      "line": 19.5,
+      "hits": 5,
+      "n": 8
+     },
+     "reb": {
+      "line": 6.5,
+      "hits": 2,
+      "n": 8
+     },
+     "ast": {
+      "line": 1.5,
+      "hits": 2,
+      "n": 8
+     },
+     "fg3m": {
+      "line": 2.5,
+      "hits": 4,
+      "n": 8
+     }
+    }
+   },
+   {
+    "id": "el-pP009048",
+    "name": "Codi Miller-Mcintyre",
+    "gp": 16,
+    "fg3_pct": 0.328,
+    "min": 23.7,
+    "season": {
+     "pts": 7.4,
+     "reb": 2.6,
+     "ast": 5.1,
+     "fg3m": 1.2,
+     "min": 22.6
+    },
+    "recent": {
+     "pts": 8.0,
+     "reb": 2.2,
+     "ast": 5.1,
+     "fg3m": 1.6,
+     "min": 23.7
+    },
+    "proj": {
+     "pts": 7.3,
+     "reb": 2.4,
+     "ast": 4.7,
+     "fg3m": 1.3
+    },
+    "lines": {
+     "pts": {
+      "line": 7.5,
+      "hits": 5,
+      "n": 9
+     },
+     "reb": {
+      "line": 2.5,
+      "hits": 4,
+      "n": 9
+     },
+     "ast": {
+      "line": 4.5,
+      "hits": 6,
+      "n": 9
+     },
+     "fg3m": {
+      "line": 1.5,
+      "hits": 5,
+      "n": 9
+     }
+    }
+   },
+   {
+    "id": "el-pP012731",
+    "name": "Mbaye Ndiaye",
+    "gp": 17,
+    "fg3_pct": 0.333,
+    "min": 17.4,
+    "season": {
+     "pts": 7.9,
+     "reb": 3.2,
+     "ast": 1.2,
+     "fg3m": 0.5,
+     "min": 17.3
+    },
+    "recent": {
+     "pts": 6.2,
+     "reb": 3.2,
+     "ast": 1.4,
+     "fg3m": 0.4,
+     "min": 17.4
+    },
+    "proj": {
+     "pts": 6.5,
+     "reb": 3.3,
+     "ast": 1.2,
+     "fg3m": 0.4
+    },
+    "lines": {
+     "pts": {
+      "line": 6.5,
+      "hits": 4,
+      "n": 10
+     },
+     "reb": {
+      "line": 3.5,
+      "hits": 5,
+      "n": 10
+     },
+     "ast": {
+      "line": 1.5,
+      "hits": 6,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 0.5,
+      "hits": 3,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "el-pP011981",
+    "name": "Tyrique Jones",
+    "gp": 17,
+    "fg3_pct": 1.0,
+    "min": 15.8,
+    "season": {
+     "pts": 7.2,
+     "reb": 4.1,
+     "ast": 1.1,
+     "fg3m": 0.1,
+     "min": 14.5
+    },
+    "recent": {
+     "pts": 8.3,
+     "reb": 4.4,
+     "ast": 1.0,
+     "fg3m": 0.1,
+     "min": 15.8
+    },
+    "proj": {
+     "pts": 7.4,
+     "reb": 4.4,
+     "ast": 1.0,
+     "fg3m": 0.1
+    },
+    "lines": {
+     "pts": {
+      "line": 7.5,
+      "hits": 5,
+      "n": 10
+     },
+     "reb": {
+      "line": 4.5,
+      "hits": 4,
+      "n": 10
+     },
+     "ast": {
+      "line": 0.5,
+      "hits": 7,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 0.5,
+      "hits": 1,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "el-pP011196",
+    "name": "Donta Hall",
+    "gp": 16,
+    "fg3_pct": null,
+    "min": 14.3,
+    "season": {
+     "pts": 5.2,
+     "reb": 3.1,
+     "ast": 0.6,
+     "fg3m": 0.0,
+     "min": 13.8
+    },
+    "recent": {
+     "pts": 6.7,
+     "reb": 3.1,
+     "ast": 0.4,
+     "fg3m": 0.0,
+     "min": 14.3
+    },
+    "proj": {
+     "pts": 5.8,
+     "reb": 3.2,
+     "ast": 0.4,
+     "fg3m": 0.0
+    },
+    "lines": {
+     "pts": {
+      "line": 5.5,
+      "hits": 5,
+      "n": 10
+     },
+     "reb": {
+      "line": 3.5,
+      "hits": 5,
+      "n": 10
+     },
+     "ast": {
+      "line": 0.5,
+      "hits": 2,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 0.5,
+      "hits": 0,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "el-pP001255",
+    "name": "Kostas Papanikolaou",
+    "gp": 16,
+    "fg3_pct": 0.32,
+    "min": 11.2,
+    "season": {
+     "pts": 2.5,
+     "reb": 1.8,
+     "ast": 0.9,
+     "fg3m": 0.5,
+     "min": 13.2
+    },
+    "recent": {
+     "pts": 1.8,
+     "reb": 1.3,
+     "ast": 0.9,
+     "fg3m": 0.4,
+     "min": 11.2
+    },
+    "proj": {
+     "pts": 2.0,
+     "reb": 1.5,
+     "ast": 0.8,
+     "fg3m": 0.4
+    },
+    "lines": {
+     "pts": {
+      "line": 1.5,
+      "hits": 4,
+      "n": 9
+     },
+     "reb": {
+      "line": 1.5,
+      "hits": 2,
+      "n": 9
+     },
+     "ast": {
+      "line": 0.5,
+      "hits": 4,
+      "n": 9
+     },
+     "fg3m": {
+      "line": 0.5,
+      "hits": 3,
+      "n": 9
+     }
+    }
+   }
+  ],
+  "away": [
+   {
+    "id": "el-pP013369",
+    "name": "Carlik Jones",
+    "gp": 17,
+    "fg3_pct": 0.321,
+    "min": 28.9,
+    "season": {
+     "pts": 15.7,
+     "reb": 3.5,
+     "ast": 6.0,
+     "fg3m": 1.1,
+     "min": 28.4
+    },
+    "recent": {
+     "pts": 15.2,
+     "reb": 4.2,
+     "ast": 6.1,
+     "fg3m": 1.1,
+     "min": 28.9
+    },
+    "proj": {
+     "pts": 14.5,
+     "reb": 3.8,
+     "ast": 6.0,
+     "fg3m": 1.3
+    },
+    "lines": {
+     "pts": {
+      "line": 14.5,
+      "hits": 6,
+      "n": 10
+     },
+     "reb": {
+      "line": 3.5,
+      "hits": 6,
+      "n": 10
+     },
+     "ast": {
+      "line": 6.5,
+      "hits": 4,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 1.5,
+      "hits": 3,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "el-pP006739",
+    "name": "Alessandro Pajola",
+    "gp": 17,
+    "fg3_pct": 0.322,
+    "min": 21.4,
+    "season": {
+     "pts": 5.6,
+     "reb": 2.4,
+     "ast": 3.8,
+     "fg3m": 1.1,
+     "min": 21.0
+    },
+    "recent": {
+     "pts": 6.2,
+     "reb": 1.8,
+     "ast": 3.9,
+     "fg3m": 1.4,
+     "min": 21.4
+    },
+    "proj": {
+     "pts": 5.6,
+     "reb": 2.0,
+     "ast": 3.8,
+     "fg3m": 1.5
+    },
+    "lines": {
+     "pts": {
+      "line": 5.5,
+      "hits": 4,
+      "n": 10
+     },
+     "reb": {
+      "line": 2.5,
+      "hits": 2,
+      "n": 10
+     },
+     "ast": {
+      "line": 3.5,
+      "hits": 4,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 1.5,
+      "hits": 3,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "el-pP005637",
+    "name": "Nikola Tanaskovic",
+    "gp": 17,
+    "fg3_pct": 0.0,
+    "min": 19.9,
+    "season": {
+     "pts": 6.6,
+     "reb": 3.6,
+     "ast": 1.1,
+     "fg3m": 0.0,
+     "min": 19.1
+    },
+    "recent": {
+     "pts": 7.1,
+     "reb": 3.4,
+     "ast": 1.3,
+     "fg3m": 0.0,
+     "min": 19.9
+    },
+    "proj": {
+     "pts": 6.5,
+     "reb": 3.4,
+     "ast": 1.2,
+     "fg3m": 0.0
+    },
+    "lines": {
+     "pts": {
+      "line": 6.5,
+      "hits": 4,
+      "n": 10
+     },
+     "reb": {
+      "line": 3.5,
+      "hits": 5,
+      "n": 10
+     },
+     "ast": {
+      "line": 1.5,
+      "hits": 3,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 0.5,
+      "hits": 0,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "el-pP015400",
+    "name": "Robert Franks",
+    "gp": 9,
+    "fg3_pct": 0.292,
+    "min": 21.3,
+    "season": {
+     "pts": 6.6,
+     "reb": 3.9,
+     "ast": 1.2,
+     "fg3m": 0.8,
+     "min": 21.3
+    },
+    "recent": {
+     "pts": 6.6,
+     "reb": 3.9,
+     "ast": 1.2,
+     "fg3m": 0.8,
+     "min": 21.3
+    },
+    "proj": {
+     "pts": 6.2,
+     "reb": 3.8,
+     "ast": 1.2,
+     "fg3m": 1.0
+    },
+    "lines": {
+     "pts": {
+      "line": 6.5,
+      "hits": 6,
+      "n": 9
+     },
+     "reb": {
+      "line": 3.5,
+      "hits": 7,
+      "n": 9
+     },
+     "ast": {
+      "line": 1.5,
+      "hits": 3,
+      "n": 9
+     },
+     "fg3m": {
+      "line": 0.5,
+      "hits": 7,
+      "n": 9
+     }
+    }
+   },
+   {
+    "id": "el-pP004761",
+    "name": "Vanja Marinkovic",
+    "gp": 7,
+    "fg3_pct": 0.257,
+    "min": 20.7,
+    "season": {
+     "pts": 6.7,
+     "reb": 1.7,
+     "ast": 0.7,
+     "fg3m": 1.3,
+     "min": 20.7
+    },
+    "recent": {
+     "pts": 6.7,
+     "reb": 1.7,
+     "ast": 0.7,
+     "fg3m": 1.3,
+     "min": 20.7
+    },
+    "proj": {
+     "pts": 6.3,
+     "reb": 1.7,
+     "ast": 0.7,
+     "fg3m": 1.6
+    },
+    "lines": {
+     "pts": {
+      "line": 6.5,
+      "hits": 3,
+      "n": 7
+     },
+     "reb": {
+      "line": 1.5,
+      "hits": 3,
+      "n": 7
+     },
+     "ast": {
+      "line": 0.5,
+      "hits": 4,
+      "n": 7
+     },
+     "fg3m": {
+      "line": 1.5,
+      "hits": 3,
+      "n": 7
+     }
+    }
+   },
+   {
+    "id": "el-pP014742",
+    "name": "Ethan Thompson",
+    "gp": 14,
+    "fg3_pct": 0.392,
+    "min": 20.0,
+    "season": {
+     "pts": 8.4,
+     "reb": 2.6,
+     "ast": 1.6,
+     "fg3m": 1.4,
+     "min": 19.3
+    },
+    "recent": {
+     "pts": 10.0,
+     "reb": 2.7,
+     "ast": 1.9,
+     "fg3m": 1.7,
+     "min": 20.0
+    },
+    "proj": {
+     "pts": 8.8,
+     "reb": 2.6,
+     "ast": 1.8,
+     "fg3m": 1.9
+    },
+    "lines": {
+     "pts": {
+      "line": 8.5,
+      "hits": 5,
+      "n": 7
+     },
+     "reb": {
+      "line": 2.5,
+      "hits": 4,
+      "n": 7
+     },
+     "ast": {
+      "line": 1.5,
+      "hits": 4,
+      "n": 7
+     },
+     "fg3m": {
+      "line": 1.5,
+      "hits": 4,
+      "n": 7
+     }
+    }
+   },
+   {
+    "id": "el-pP010390",
+    "name": "Kevarrius Hayes",
+    "gp": 14,
+    "fg3_pct": 1.0,
+    "min": 19.2,
+    "season": {
+     "pts": 9.7,
+     "reb": 4.4,
+     "ast": 0.5,
+     "fg3m": 0.1,
+     "min": 19.6
+    },
+    "recent": {
+     "pts": 11.0,
+     "reb": 5.0,
+     "ast": 0.7,
+     "fg3m": 0.0,
+     "min": 19.2
+    },
+    "proj": {
+     "pts": 9.9,
+     "reb": 4.7,
+     "ast": 0.6,
+     "fg3m": 0.0
+    },
+    "lines": {
+     "pts": {
+      "line": 9.5,
+      "hits": 5,
+      "n": 7
+     },
+     "reb": {
+      "line": 4.5,
+      "hits": 4,
+      "n": 7
+     },
+     "ast": {
+      "line": 0.5,
+      "hits": 5,
+      "n": 7
+     },
+     "fg3m": {
+      "line": 0.5,
+      "hits": 0,
+      "n": 7
+     }
+    }
+   },
+   {
+    "id": "el-pP011924",
+    "name": "Kyle Allman",
+    "gp": 13,
+    "fg3_pct": 0.429,
+    "min": 21.1,
+    "season": {
+     "pts": 8.2,
+     "reb": 1.8,
+     "ast": 2.4,
+     "fg3m": 0.9,
+     "min": 19.1
+    },
+    "recent": {
+     "pts": 11.0,
+     "reb": 2.0,
+     "ast": 2.8,
+     "fg3m": 1.3,
+     "min": 21.1
+    },
+    "proj": {
+     "pts": 9.3,
+     "reb": 1.9,
+     "ast": 2.6,
+     "fg3m": 1.4
+    },
+    "lines": {
+     "pts": {
+      "line": 9.5,
+      "hits": 4,
+      "n": 6
+     },
+     "reb": {
+      "line": 1.5,
+      "hits": 4,
+      "n": 6
+     },
+     "ast": {
+      "line": 2.5,
+      "hits": 4,
+      "n": 6
+     },
+     "fg3m": {
+      "line": 1.5,
+      "hits": 3,
+      "n": 6
+     }
+    }
+   },
+   {
+    "id": "el-pP009733",
+    "name": "Tonye Jekiri",
+    "gp": 13,
+    "fg3_pct": 0.0,
+    "min": 17.9,
+    "season": {
+     "pts": 9.1,
+     "reb": 4.0,
+     "ast": 0.9,
+     "fg3m": 0.0,
+     "min": 17.6
+    },
+    "recent": {
+     "pts": 8.1,
+     "reb": 4.1,
+     "ast": 0.7,
+     "fg3m": 0.0,
+     "min": 17.9
+    },
+    "proj": {
+     "pts": 8.0,
+     "reb": 4.0,
+     "ast": 0.8,
+     "fg3m": 0.0
+    },
+    "lines": {
+     "pts": {
+      "line": 8.5,
+      "hits": 4,
+      "n": 7
+     },
+     "reb": {
+      "line": 3.5,
+      "hits": 5,
+      "n": 7
+     },
+     "ast": {
+      "line": 0.5,
+      "hits": 4,
+      "n": 7
+     },
+     "fg3m": {
+      "line": 0.5,
+      "hits": 0,
+      "n": 7
+     }
+    }
+   }
+  ]
+ },
+ "calls": [
+  {
+   "stat": "pts",
+   "side": "under",
+   "line": 179.5,
+   "p": 0.86
+  },
+  {
+   "stat": "reb",
+   "side": "under",
+   "line": 79.5,
+   "p": 0.856
+  },
+  {
+   "stat": "ast",
+   "side": "over",
+   "line": 31.5,
+   "p": 0.874
+  },
+  {
+   "stat": "fg3m",
+   "side": "under",
+   "line": 22.5,
+   "p": 0.858
+  }
+ ]
+}

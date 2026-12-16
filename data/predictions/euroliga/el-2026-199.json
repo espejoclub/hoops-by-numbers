@@ -1,0 +1,1296 @@
+{
+ "id": "el-2026-199",
+ "league": "euroliga",
+ "date": "2026-12-30T19:30:00Z",
+ "made_at": "2026-12-16T23:20:29Z",
+ "model": "1.0",
+ "home": "el-VIR",
+ "away": "el-MIL",
+ "win": {
+  "home": 0.599,
+  "away": 0.401
+ },
+ "margin": {
+  "mean": 2.9,
+  "sd": 11.6
+ },
+ "spread": {
+  "fav": "home",
+  "line": 2.5,
+  "p": 0.514
+ },
+ "score": {
+  "home": 87,
+  "away": 84
+ },
+ "stats": {
+  "pts": {
+   "home": 87.2,
+   "away": 84.3,
+   "total": 171.5,
+   "sd_total": 18.86,
+   "sd_margin": 11.6,
+   "parts": {
+    "home": {
+     "average": 85.17,
+     "home": 2.89,
+     "attack": 1.29,
+     "opp_defence": -2.14,
+     "fatigue": 0.0
+    },
+    "away": {
+     "average": 85.17,
+     "home": 0.0,
+     "attack": -2.67,
+     "opp_defence": 1.81,
+     "fatigue": 0.0
+    }
+   },
+   "out": {
+    "home": 0.0,
+    "away": 0.0
+   },
+   "league_total": 173.5,
+   "season_avg": {
+    "home": 88.5,
+    "away": 82.7
+   },
+   "lines": [
+    {
+     "line": 161.5,
+     "over": 0.702
+    },
+    {
+     "line": 166.5,
+     "over": 0.605
+    },
+    {
+     "line": 171.5,
+     "over": 0.5
+    },
+    {
+     "line": 176.5,
+     "over": 0.396
+    },
+    {
+     "line": 181.5,
+     "over": 0.298
+    }
+   ],
+   "call": {
+    "side": "under",
+    "line": 191.5,
+    "p": 0.855
+   },
+   "why": [
+    "Virtus Bologna: 87.2 points expected (their offence produces 1.3 more than average; the opposing defence allows 2.1 fewer than average; home court adds +2.9).",
+    "Armani Olimpia Milan: 84.3 points expected (their offence produces 2.7 fewer than average; the opposing defence allows 1.8 more than average).",
+    "In total, 171.5: 2.0 below a typical game in this league (173.5).",
+    "Call: under 191.5 (86% chance)."
+   ]
+  },
+  "reb": {
+   "home": 37.9,
+   "away": 35.4,
+   "total": 73.2,
+   "sd_total": 8.1,
+   "sd_margin": 7.36,
+   "parts": {
+    "home": {
+     "average": 35.62,
+     "home": 0.76,
+     "attack": 2.27,
+     "opp_defence": -0.79,
+     "fatigue": 0.0
+    },
+    "away": {
+     "average": 35.62,
+     "home": 0.0,
+     "attack": -1.51,
+     "opp_defence": 1.25,
+     "fatigue": 0.0
+    }
+   },
+   "out": {
+    "home": 0.0,
+    "away": 0.0
+   },
+   "league_total": 72.1,
+   "season_avg": {
+    "home": 40.1,
+    "away": 33.5
+   },
+   "lines": [
+    {
+     "line": 67.5,
+     "over": 0.759
+    },
+    {
+     "line": 70.5,
+     "over": 0.631
+    },
+    {
+     "line": 73.5,
+     "over": 0.486
+    },
+    {
+     "line": 76.5,
+     "over": 0.342
+    },
+    {
+     "line": 79.5,
+     "over": 0.219
+    }
+   ],
+   "call": {
+    "side": "over",
+    "line": 64.5,
+    "p": 0.859
+   },
+   "why": [
+    "Virtus Bologna: 37.9 rebounds expected (their offence produces 2.3 more than average; the opposing defence allows 0.8 fewer than average; home court adds +0.8).",
+    "Armani Olimpia Milan: 35.4 rebounds expected (their offence produces 1.5 fewer than average; the opposing defence allows 1.2 more than average).",
+    "In total, 73.2: 1.1 above a typical game in this league (72.1).",
+    "Call: over 64.5 (86% chance)."
+   ]
+  },
+  "ast": {
+   "home": 17.8,
+   "away": 19.1,
+   "total": 36.8,
+   "sd_total": 6.03,
+   "sd_margin": 4.96,
+   "parts": {
+    "home": {
+     "average": 18.7,
+     "home": 0.66,
+     "attack": -0.71,
+     "opp_defence": -0.89,
+     "fatigue": 0.0
+    },
+    "away": {
+     "average": 18.7,
+     "home": 0.0,
+     "attack": 0.14,
+     "opp_defence": 0.24,
+     "fatigue": 0.0
+    }
+   },
+   "out": {
+    "home": 0.0,
+    "away": 0.0
+   },
+   "league_total": 38.2,
+   "season_avg": {
+    "home": 17.9,
+    "away": 19.1
+   },
+   "lines": [
+    {
+     "line": 30.5,
+     "over": 0.853
+    },
+    {
+     "line": 33.5,
+     "over": 0.71
+    },
+    {
+     "line": 36.5,
+     "over": 0.523
+    },
+    {
+     "line": 39.5,
+     "over": 0.33
+    },
+    {
+     "line": 42.5,
+     "over": 0.174
+    }
+   ],
+   "call": {
+    "side": "under",
+    "line": 43.5,
+    "p": 0.865
+   },
+   "why": [
+    "Virtus Bologna: 17.8 assists expected (their offence produces 0.7 fewer than average; the opposing defence allows 0.9 fewer than average; home court adds +0.7).",
+    "Armani Olimpia Milan: 19.1 assists expected.",
+    "In total, 36.8: 1.3 below a typical game in this league (38.2).",
+    "Call: under 43.5 (86% chance)."
+   ]
+  },
+  "fg3m": {
+   "home": 10.3,
+   "away": 9.1,
+   "total": 19.4,
+   "sd_total": 4.55,
+   "sd_margin": 4.39,
+   "parts": {
+    "home": {
+     "average": 9.52,
+     "home": 0.51,
+     "attack": 0.28,
+     "opp_defence": 0.01,
+     "fatigue": 0.0
+    },
+    "away": {
+     "average": 9.52,
+     "home": 0.0,
+     "attack": -0.51,
+     "opp_defence": 0.11,
+     "fatigue": 0.0
+    }
+   },
+   "out": {
+    "home": 0.0,
+    "away": 0.0
+   },
+   "league_total": 19.6,
+   "season_avg": {
+    "home": 10.0,
+    "away": 9.0
+   },
+   "lines": [
+    {
+     "line": 15.5,
+     "over": 0.807
+    },
+    {
+     "line": 17.5,
+     "over": 0.665
+    },
+    {
+     "line": 19.5,
+     "over": 0.495
+    },
+    {
+     "line": 21.5,
+     "over": 0.325
+    },
+    {
+     "line": 23.5,
+     "over": 0.186
+    }
+   ],
+   "call": {
+    "side": "under",
+    "line": 24.5,
+    "p": 0.867
+   },
+   "why": [
+    "Virtus Bologna: 10.3 threes expected (home court adds +0.5).",
+    "Armani Olimpia Milan: 9.1 threes expected (their offence produces 0.5 fewer than average).",
+    "In total, 19.4: 0.1 below a typical game in this league (19.6).",
+    "Call: under 24.5 (87% chance)."
+   ]
+  }
+ },
+ "rest": null,
+ "out": {
+  "home": [],
+  "away": []
+ },
+ "form": {
+  "home": {
+   "str": "LWLWW",
+   "net": 7.8,
+   "games": [
+    {
+     "r": "L",
+     "diff": -5,
+     "opp": "Valencia Basket",
+     "home": false,
+     "game": "el-2026-125"
+    },
+    {
+     "r": "W",
+     "diff": 24,
+     "opp": "Crvena Zvezda Meridianbet Belgrade",
+     "home": false,
+     "game": "el-2026-131"
+    },
+    {
+     "r": "L",
+     "diff": -6,
+     "opp": "Partizan Mozzart Bet Belgrade",
+     "home": true,
+     "game": "el-2026-149"
+    },
+    {
+     "r": "W",
+     "diff": 13,
+     "opp": "Maccabi Rapyd Tel Aviv",
+     "home": true,
+     "game": "el-2026-158"
+    },
+    {
+     "r": "W",
+     "diff": 13,
+     "opp": "LDLC ASVEL Villeurbanne",
+     "home": true,
+     "game": "el-2026-163"
+    }
+   ]
+  },
+  "away": {
+   "str": "WWWWW",
+   "net": 8.6,
+   "games": [
+    {
+     "r": "W",
+     "diff": 8,
+     "opp": "Fenerbahce Tarfin Istanbul",
+     "home": true,
+     "game": "el-2026-123"
+    },
+    {
+     "r": "W",
+     "diff": 4,
+     "opp": "LDLC ASVEL Villeurbanne",
+     "home": false,
+     "game": "el-2026-136"
+    },
+    {
+     "r": "W",
+     "diff": 9,
+     "opp": "Hapoel IBI Tel Aviv",
+     "home": false,
+     "game": "el-2026-141"
+    },
+    {
+     "r": "W",
+     "diff": 15,
+     "opp": "FC Bayern Munich",
+     "home": true,
+     "game": "el-2026-153"
+    },
+    {
+     "r": "W",
+     "diff": 7,
+     "opp": "Besiktas Fuzul Istanbul",
+     "home": false,
+     "game": "el-2026-167"
+    }
+   ]
+  }
+ },
+ "fit": {
+  "home_adv": 2.89,
+  "b2b": 0.0,
+  "n_games": 539
+ },
+ "players": {
+  "home": [
+   {
+    "id": "el-pP015029",
+    "name": "Trent Frazier",
+    "gp": 17,
+    "fg3_pct": 0.333,
+    "min": 23.6,
+    "season": {
+     "pts": 9.7,
+     "reb": 1.4,
+     "ast": 3.3,
+     "fg3m": 2.2,
+     "min": 22.3
+    },
+    "recent": {
+     "pts": 11.5,
+     "reb": 1.3,
+     "ast": 3.6,
+     "fg3m": 2.9,
+     "min": 23.6
+    },
+    "proj": {
+     "pts": 10.6,
+     "reb": 1.3,
+     "ast": 3.5,
+     "fg3m": 2.7
+    },
+    "lines": {
+     "pts": {
+      "line": 10.5,
+      "hits": 6,
+      "n": 10
+     },
+     "reb": {
+      "line": 1.5,
+      "hits": 4,
+      "n": 10
+     },
+     "ast": {
+      "line": 3.5,
+      "hits": 3,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 2.5,
+      "hits": 6,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "el-pP014737",
+    "name": "Wendell Moore",
+    "gp": 17,
+    "fg3_pct": 0.403,
+    "min": 20.6,
+    "season": {
+     "pts": 12.2,
+     "reb": 4.2,
+     "ast": 1.6,
+     "fg3m": 1.5,
+     "min": 21.9
+    },
+    "recent": {
+     "pts": 11.7,
+     "reb": 3.7,
+     "ast": 2.1,
+     "fg3m": 1.5,
+     "min": 20.6
+    },
+    "proj": {
+     "pts": 11.7,
+     "reb": 3.7,
+     "ast": 1.9,
+     "fg3m": 1.5
+    },
+    "lines": {
+     "pts": {
+      "line": 11.5,
+      "hits": 5,
+      "n": 10
+     },
+     "reb": {
+      "line": 3.5,
+      "hits": 7,
+      "n": 10
+     },
+     "ast": {
+      "line": 1.5,
+      "hits": 6,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 1.5,
+      "hits": 5,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "el-pP014416",
+    "name": "Kessler Edwards",
+    "gp": 17,
+    "fg3_pct": 0.326,
+    "min": 20.3,
+    "season": {
+     "pts": 5.4,
+     "reb": 4.6,
+     "ast": 1.1,
+     "fg3m": 0.8,
+     "min": 21.3
+    },
+    "recent": {
+     "pts": 6.4,
+     "reb": 4.0,
+     "ast": 1.3,
+     "fg3m": 1.0,
+     "min": 20.3
+    },
+    "proj": {
+     "pts": 5.9,
+     "reb": 4.0,
+     "ast": 1.2,
+     "fg3m": 0.9
+    },
+    "lines": {
+     "pts": {
+      "line": 5.5,
+      "hits": 5,
+      "n": 10
+     },
+     "reb": {
+      "line": 4.5,
+      "hits": 5,
+      "n": 10
+     },
+     "ast": {
+      "line": 1.5,
+      "hits": 3,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 0.5,
+      "hits": 5,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "el-pP014108",
+    "name": "Aliou Diarra",
+    "gp": 17,
+    "fg3_pct": null,
+    "min": 19.3,
+    "season": {
+     "pts": 12.4,
+     "reb": 7.1,
+     "ast": 0.8,
+     "fg3m": 0.0,
+     "min": 19.5
+    },
+    "recent": {
+     "pts": 12.8,
+     "reb": 7.0,
+     "ast": 1.1,
+     "fg3m": 0.0,
+     "min": 19.3
+    },
+    "proj": {
+     "pts": 12.5,
+     "reb": 6.7,
+     "ast": 1.0,
+     "fg3m": 0.0
+    },
+    "lines": {
+     "pts": {
+      "line": 12.5,
+      "hits": 5,
+      "n": 10
+     },
+     "reb": {
+      "line": 6.5,
+      "hits": 6,
+      "n": 10
+     },
+     "ast": {
+      "line": 0.5,
+      "hits": 7,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 0.5,
+      "hits": 0,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "el-pP014005",
+    "name": "Derrick Alston Jr.",
+    "gp": 17,
+    "fg3_pct": 0.355,
+    "min": 18.0,
+    "season": {
+     "pts": 11.5,
+     "reb": 1.6,
+     "ast": 1.2,
+     "fg3m": 1.6,
+     "min": 19.6
+    },
+    "recent": {
+     "pts": 10.6,
+     "reb": 1.4,
+     "ast": 1.1,
+     "fg3m": 1.4,
+     "min": 18.0
+    },
+    "proj": {
+     "pts": 10.8,
+     "reb": 1.4,
+     "ast": 1.1,
+     "fg3m": 1.5
+    },
+    "lines": {
+     "pts": {
+      "line": 10.5,
+      "hits": 5,
+      "n": 10
+     },
+     "reb": {
+      "line": 1.5,
+      "hits": 4,
+      "n": 10
+     },
+     "ast": {
+      "line": 1.5,
+      "hits": 4,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 1.5,
+      "hits": 4,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "el-pP012707",
+    "name": "Marcus Carr",
+    "gp": 16,
+    "fg3_pct": 0.338,
+    "min": 19.9,
+    "season": {
+     "pts": 11.6,
+     "reb": 1.8,
+     "ast": 4.4,
+     "fg3m": 1.4,
+     "min": 20.9
+    },
+    "recent": {
+     "pts": 9.7,
+     "reb": 1.9,
+     "ast": 3.6,
+     "fg3m": 1.2,
+     "min": 19.9
+    },
+    "proj": {
+     "pts": 10.3,
+     "reb": 1.8,
+     "ast": 3.9,
+     "fg3m": 1.3
+    },
+    "lines": {
+     "pts": {
+      "line": 10.5,
+      "hits": 5,
+      "n": 9
+     },
+     "reb": {
+      "line": 1.5,
+      "hits": 5,
+      "n": 9
+     },
+     "ast": {
+      "line": 3.5,
+      "hits": 4,
+      "n": 9
+     },
+     "fg3m": {
+      "line": 1.5,
+      "hits": 4,
+      "n": 9
+     }
+    }
+   },
+   {
+    "id": "el-pP014802",
+    "name": "Rasheed Bello",
+    "gp": 17,
+    "fg3_pct": 0.32,
+    "min": 17.0,
+    "season": {
+     "pts": 6.5,
+     "reb": 1.9,
+     "ast": 2.5,
+     "fg3m": 0.9,
+     "min": 14.8
+    },
+    "recent": {
+     "pts": 7.2,
+     "reb": 2.5,
+     "ast": 2.8,
+     "fg3m": 1.2,
+     "min": 17.0
+    },
+    "proj": {
+     "pts": 6.8,
+     "reb": 2.1,
+     "ast": 2.7,
+     "fg3m": 1.1
+    },
+    "lines": {
+     "pts": {
+      "line": 6.5,
+      "hits": 5,
+      "n": 10
+     },
+     "reb": {
+      "line": 2.5,
+      "hits": 2,
+      "n": 10
+     },
+     "ast": {
+      "line": 2.5,
+      "hits": 6,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 1.5,
+      "hits": 5,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "el-pP013374",
+    "name": "Mouhamet Diouf",
+    "gp": 17,
+    "fg3_pct": 0.0,
+    "min": 15.3,
+    "season": {
+     "pts": 5.9,
+     "reb": 4.4,
+     "ast": 0.5,
+     "fg3m": 0.0,
+     "min": 14.2
+    },
+    "recent": {
+     "pts": 6.2,
+     "reb": 5.1,
+     "ast": 0.6,
+     "fg3m": 0.0,
+     "min": 15.3
+    },
+    "proj": {
+     "pts": 6.0,
+     "reb": 4.6,
+     "ast": 0.6,
+     "fg3m": 0.0
+    },
+    "lines": {
+     "pts": {
+      "line": 5.5,
+      "hits": 5,
+      "n": 10
+     },
+     "reb": {
+      "line": 4.5,
+      "hits": 5,
+      "n": 10
+     },
+     "ast": {
+      "line": 0.5,
+      "hits": 5,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 0.5,
+      "hits": 0,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "el-pP001844",
+    "name": "Daniel Hackett",
+    "gp": 15,
+    "fg3_pct": 0.4,
+    "min": 15.5,
+    "season": {
+     "pts": 3.4,
+     "reb": 2.1,
+     "ast": 1.0,
+     "fg3m": 0.4,
+     "min": 14.3
+    },
+    "recent": {
+     "pts": 4.1,
+     "reb": 2.2,
+     "ast": 1.3,
+     "fg3m": 0.6,
+     "min": 15.5
+    },
+    "proj": {
+     "pts": 3.8,
+     "reb": 2.0,
+     "ast": 1.2,
+     "fg3m": 0.5
+    },
+    "lines": {
+     "pts": {
+      "line": 3.5,
+      "hits": 4,
+      "n": 9
+     },
+     "reb": {
+      "line": 2.5,
+      "hits": 3,
+      "n": 9
+     },
+     "ast": {
+      "line": 1.5,
+      "hits": 3,
+      "n": 9
+     },
+     "fg3m": {
+      "line": 0.5,
+      "hits": 4,
+      "n": 9
+     }
+    }
+   }
+  ],
+  "away": [
+   {
+    "id": "el-pP011205",
+    "name": "Devon Hall",
+    "gp": 17,
+    "fg3_pct": 0.338,
+    "min": 26.0,
+    "season": {
+     "pts": 9.2,
+     "reb": 2.8,
+     "ast": 4.1,
+     "fg3m": 1.4,
+     "min": 25.9
+    },
+    "recent": {
+     "pts": 8.7,
+     "reb": 3.0,
+     "ast": 3.7,
+     "fg3m": 1.2,
+     "min": 26.0
+    },
+    "proj": {
+     "pts": 9.1,
+     "reb": 3.1,
+     "ast": 3.9,
+     "fg3m": 1.3
+    },
+    "lines": {
+     "pts": {
+      "line": 9.5,
+      "hits": 4,
+      "n": 10
+     },
+     "reb": {
+      "line": 3.5,
+      "hits": 3,
+      "n": 10
+     },
+     "ast": {
+      "line": 3.5,
+      "hits": 6,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 1.5,
+      "hits": 3,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "el-pP012878",
+    "name": "Moses Wright",
+    "gp": 17,
+    "fg3_pct": 0.059,
+    "min": 25.4,
+    "season": {
+     "pts": 14.6,
+     "reb": 6.0,
+     "ast": 1.1,
+     "fg3m": 0.1,
+     "min": 24.3
+    },
+    "recent": {
+     "pts": 15.8,
+     "reb": 6.0,
+     "ast": 1.3,
+     "fg3m": 0.0,
+     "min": 25.4
+    },
+    "proj": {
+     "pts": 15.6,
+     "reb": 6.3,
+     "ast": 1.2,
+     "fg3m": 0.0
+    },
+    "lines": {
+     "pts": {
+      "line": 15.5,
+      "hits": 6,
+      "n": 10
+     },
+     "reb": {
+      "line": 6.5,
+      "hits": 4,
+      "n": 10
+     },
+     "ast": {
+      "line": 1.5,
+      "hits": 5,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 0.5,
+      "hits": 0,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "el-pP008985",
+    "name": "Leandro Bolmaro",
+    "gp": 16,
+    "fg3_pct": 0.391,
+    "min": 24.3,
+    "season": {
+     "pts": 11.1,
+     "reb": 3.2,
+     "ast": 2.6,
+     "fg3m": 1.1,
+     "min": 23.8
+    },
+    "recent": {
+     "pts": 12.9,
+     "reb": 2.9,
+     "ast": 2.8,
+     "fg3m": 1.3,
+     "min": 24.3
+    },
+    "proj": {
+     "pts": 12.4,
+     "reb": 3.2,
+     "ast": 2.7,
+     "fg3m": 1.2
+    },
+    "lines": {
+     "pts": {
+      "line": 12.5,
+      "hits": 5,
+      "n": 9
+     },
+     "reb": {
+      "line": 3.5,
+      "hits": 4,
+      "n": 9
+     },
+     "ast": {
+      "line": 2.5,
+      "hits": 5,
+      "n": 9
+     },
+     "fg3m": {
+      "line": 1.5,
+      "hits": 4,
+      "n": 9
+     }
+    }
+   },
+   {
+    "id": "el-pP011078",
+    "name": "Darius Thompson",
+    "gp": 17,
+    "fg3_pct": 0.304,
+    "min": 20.2,
+    "season": {
+     "pts": 6.8,
+     "reb": 1.4,
+     "ast": 2.7,
+     "fg3m": 0.8,
+     "min": 19.2
+    },
+    "recent": {
+     "pts": 7.6,
+     "reb": 1.7,
+     "ast": 2.9,
+     "fg3m": 1.0,
+     "min": 20.2
+    },
+    "proj": {
+     "pts": 7.4,
+     "reb": 1.7,
+     "ast": 2.8,
+     "fg3m": 0.9
+    },
+    "lines": {
+     "pts": {
+      "line": 7.5,
+      "hits": 6,
+      "n": 10
+     },
+     "reb": {
+      "line": 1.5,
+      "hits": 6,
+      "n": 10
+     },
+     "ast": {
+      "line": 2.5,
+      "hits": 4,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 0.5,
+      "hits": 6,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "el-pP004004",
+    "name": "Marko Guduric",
+    "gp": 15,
+    "fg3_pct": 0.362,
+    "min": 20.1,
+    "season": {
+     "pts": 9.8,
+     "reb": 1.9,
+     "ast": 2.2,
+     "fg3m": 1.4,
+     "min": 20.3
+    },
+    "recent": {
+     "pts": 10.9,
+     "reb": 1.7,
+     "ast": 2.3,
+     "fg3m": 1.6,
+     "min": 20.1
+    },
+    "proj": {
+     "pts": 10.7,
+     "reb": 1.9,
+     "ast": 2.3,
+     "fg3m": 1.5
+    },
+    "lines": {
+     "pts": {
+      "line": 10.5,
+      "hits": 5,
+      "n": 9
+     },
+     "reb": {
+      "line": 1.5,
+      "hits": 4,
+      "n": 9
+     },
+     "ast": {
+      "line": 2.5,
+      "hits": 3,
+      "n": 9
+     },
+     "fg3m": {
+      "line": 1.5,
+      "hits": 3,
+      "n": 9
+     }
+    }
+   },
+   {
+    "id": "el-pP013929",
+    "name": "Rj Cole",
+    "gp": 17,
+    "fg3_pct": 0.368,
+    "min": 18.0,
+    "season": {
+     "pts": 7.9,
+     "reb": 2.0,
+     "ast": 3.1,
+     "fg3m": 0.8,
+     "min": 17.5
+    },
+    "recent": {
+     "pts": 7.7,
+     "reb": 1.9,
+     "ast": 3.4,
+     "fg3m": 1.0,
+     "min": 18.0
+    },
+    "proj": {
+     "pts": 7.9,
+     "reb": 2.1,
+     "ast": 3.3,
+     "fg3m": 0.9
+    },
+    "lines": {
+     "pts": {
+      "line": 7.5,
+      "hits": 6,
+      "n": 10
+     },
+     "reb": {
+      "line": 2.5,
+      "hits": 3,
+      "n": 10
+     },
+     "ast": {
+      "line": 3.5,
+      "hits": 5,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 0.5,
+      "hits": 6,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "el-pP014782",
+    "name": "Jason Burnell",
+    "gp": 17,
+    "fg3_pct": 0.39,
+    "min": 15.7,
+    "season": {
+     "pts": 5.2,
+     "reb": 3.0,
+     "ast": 1.1,
+     "fg3m": 0.9,
+     "min": 15.5
+    },
+    "recent": {
+     "pts": 4.7,
+     "reb": 3.0,
+     "ast": 1.1,
+     "fg3m": 0.6,
+     "min": 15.7
+    },
+    "proj": {
+     "pts": 5.0,
+     "reb": 3.2,
+     "ast": 1.1,
+     "fg3m": 0.7
+    },
+    "lines": {
+     "pts": {
+      "line": 4.5,
+      "hits": 3,
+      "n": 10
+     },
+     "reb": {
+      "line": 3.5,
+      "hits": 6,
+      "n": 10
+     },
+     "ast": {
+      "line": 1.5,
+      "hits": 4,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 0.5,
+      "hits": 3,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "el-pP001518",
+    "name": "Giampaolo Ricci",
+    "gp": 13,
+    "fg3_pct": 0.333,
+    "min": 15.6,
+    "season": {
+     "pts": 3.7,
+     "reb": 2.6,
+     "ast": 0.5,
+     "fg3m": 1.0,
+     "min": 12.8
+    },
+    "recent": {
+     "pts": 4.7,
+     "reb": 2.8,
+     "ast": 0.6,
+     "fg3m": 1.2,
+     "min": 15.6
+    },
+    "proj": {
+     "pts": 4.4,
+     "reb": 2.9,
+     "ast": 0.6,
+     "fg3m": 1.1
+    },
+    "lines": {
+     "pts": {
+      "line": 4.5,
+      "hits": 4,
+      "n": 9
+     },
+     "reb": {
+      "line": 2.5,
+      "hits": 4,
+      "n": 9
+     },
+     "ast": {
+      "line": 0.5,
+      "hits": 4,
+      "n": 9
+     },
+     "fg3m": {
+      "line": 1.5,
+      "hits": 3,
+      "n": 9
+     }
+    }
+   },
+   {
+    "id": "el-pP013385",
+    "name": "Ousmane Diop",
+    "gp": 11,
+    "fg3_pct": null,
+    "min": 12.8,
+    "season": {
+     "pts": 5.1,
+     "reb": 2.9,
+     "ast": 0.7,
+     "fg3m": 0.0,
+     "min": 12.0
+    },
+    "recent": {
+     "pts": 5.5,
+     "reb": 3.1,
+     "ast": 0.8,
+     "fg3m": 0.0,
+     "min": 12.8
+    },
+    "proj": {
+     "pts": 5.4,
+     "reb": 3.2,
+     "ast": 0.8,
+     "fg3m": 0.0
+    },
+    "lines": {
+     "pts": {
+      "line": 5.5,
+      "hits": 4,
+      "n": 10
+     },
+     "reb": {
+      "line": 3.5,
+      "hits": 4,
+      "n": 10
+     },
+     "ast": {
+      "line": 0.5,
+      "hits": 4,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 0.5,
+      "hits": 0,
+      "n": 10
+     }
+    }
+   }
+  ]
+ },
+ "calls": [
+  {
+   "stat": "pts",
+   "side": "under",
+   "line": 191.5,
+   "p": 0.855
+  },
+  {
+   "stat": "reb",
+   "side": "over",
+   "line": 64.5,
+   "p": 0.859
+  },
+  {
+   "stat": "ast",
+   "side": "under",
+   "line": 43.5,
+   "p": 0.865
+  },
+  {
+   "stat": "fg3m",
+   "side": "under",
+   "line": 24.5,
+   "p": 0.867
+  }
+ ]
+}

@@ -1,0 +1,1299 @@
+{
+ "id": "nba-401910177",
+ "league": "nba",
+ "date": "2026-12-24T00:30:00Z",
+ "made_at": "2026-12-16T23:03:26Z",
+ "model": "1.0",
+ "home": "nba-14",
+ "away": "nba-4",
+ "win": {
+  "home": 0.665,
+  "away": 0.335
+ },
+ "margin": {
+  "mean": 6.3,
+  "sd": 14.74
+ },
+ "spread": {
+  "fav": "home",
+  "line": 6.5,
+  "p": 0.495
+ },
+ "score": {
+  "home": 122,
+  "away": 115
+ },
+ "stats": {
+  "pts": {
+   "home": 121.6,
+   "away": 115.3,
+   "total": 236.9,
+   "sd_total": 19.0,
+   "sd_margin": 14.74,
+   "parts": {
+    "home": {
+     "average": 111.67,
+     "home": 1.62,
+     "attack": 4.08,
+     "opp_defence": 4.23,
+     "fatigue": 0.0
+    },
+    "away": {
+     "average": 111.67,
+     "home": 0.0,
+     "attack": 1.24,
+     "opp_defence": 2.39,
+     "fatigue": 0.0
+    }
+   },
+   "out": {
+    "home": 0.0,
+    "away": 0.0
+   },
+   "league_total": 225.3,
+   "season_avg": {
+    "home": 119.0,
+    "away": 114.5
+   },
+   "lines": [
+    {
+     "line": 226.5,
+     "over": 0.708
+    },
+    {
+     "line": 231.5,
+     "over": 0.612
+    },
+    {
+     "line": 236.5,
+     "over": 0.508
+    },
+    {
+     "line": 241.5,
+     "over": 0.404
+    },
+    {
+     "line": 246.5,
+     "over": 0.307
+    }
+   ],
+   "call": {
+    "side": "over",
+    "line": 216.5,
+    "p": 0.858
+   },
+   "why": [
+    "Miami Heat: 121.6 points expected (their offence produces 4.1 more than average; the opposing defence allows 4.2 more than average; home court adds +1.6).",
+    "Chicago Bulls: 115.3 points expected (their offence produces 1.2 more than average; the opposing defence allows 2.4 more than average).",
+    "In total, 236.9: 11.6 above a typical game in this league (225.3).",
+    "Call: over 216.5 (86% chance)."
+   ]
+  },
+  "reb": {
+   "home": 44.0,
+   "away": 43.5,
+   "total": 87.5,
+   "sd_total": 9.09,
+   "sd_margin": 9.12,
+   "parts": {
+    "home": {
+     "average": 43.43,
+     "home": 0.13,
+     "attack": -0.29,
+     "opp_defence": 0.73,
+     "fatigue": 0.0
+    },
+    "away": {
+     "average": 43.43,
+     "home": 0.0,
+     "attack": -0.56,
+     "opp_defence": 0.59,
+     "fatigue": 0.0
+    }
+   },
+   "out": {
+    "home": 0.0,
+    "away": 0.0
+   },
+   "league_total": 87.1,
+   "season_avg": {
+    "home": 42.9,
+    "away": 42.4
+   },
+   "lines": [
+    {
+     "line": 81.5,
+     "over": 0.744
+    },
+    {
+     "line": 84.5,
+     "over": 0.628
+    },
+    {
+     "line": 87.5,
+     "over": 0.498
+    },
+    {
+     "line": 90.5,
+     "over": 0.369
+    },
+    {
+     "line": 93.5,
+     "over": 0.253
+    }
+   ],
+   "call": {
+    "side": "over",
+    "line": 77.5,
+    "p": 0.863
+   },
+   "why": [
+    "Miami Heat: 44.0 rebounds expected (the opposing defence allows 0.7 more than average; home court adds +0.1).",
+    "Chicago Bulls: 43.5 rebounds expected.",
+    "In total, 87.5: 0.4 above a typical game in this league (87.1).",
+    "Call: over 77.5 (86% chance)."
+   ]
+  },
+  "ast": {
+   "home": 29.2,
+   "away": 27.1,
+   "total": 56.4,
+   "sd_total": 7.2,
+   "sd_margin": 6.74,
+   "parts": {
+    "home": {
+     "average": 25.7,
+     "home": 1.04,
+     "attack": 1.62,
+     "opp_defence": 0.86,
+     "fatigue": 0.0
+    },
+    "away": {
+     "average": 25.7,
+     "home": 0.0,
+     "attack": 0.74,
+     "opp_defence": 0.71,
+     "fatigue": 0.0
+    }
+   },
+   "out": {
+    "home": 0.0,
+    "away": 0.0
+   },
+   "league_total": 52.6,
+   "season_avg": {
+    "home": 29.3,
+    "away": 27.7
+   },
+   "lines": [
+    {
+     "line": 50.5,
+     "over": 0.792
+    },
+    {
+     "line": 53.5,
+     "over": 0.655
+    },
+    {
+     "line": 56.5,
+     "over": 0.492
+    },
+    {
+     "line": 59.5,
+     "over": 0.332
+    },
+    {
+     "line": 62.5,
+     "over": 0.197
+    }
+   ],
+   "call": {
+    "side": "over",
+    "line": 48.5,
+    "p": 0.863
+   },
+   "why": [
+    "Miami Heat: 29.2 assists expected (their offence produces 1.6 more than average; the opposing defence allows 0.9 more than average; home court adds +1.0).",
+    "Chicago Bulls: 27.1 assists expected (their offence produces 0.7 more than average; the opposing defence allows 0.7 more than average).",
+    "In total, 56.4: 3.8 above a typical game in this league (52.6).",
+    "Call: over 48.5 (86% chance)."
+   ]
+  },
+  "fg3m": {
+   "home": 13.4,
+   "away": 14.4,
+   "total": 27.8,
+   "sd_total": 5.05,
+   "sd_margin": 5.25,
+   "parts": {
+    "home": {
+     "average": 13.22,
+     "home": 0.13,
+     "attack": 0.65,
+     "opp_defence": -0.6,
+     "fatigue": 0.0
+    },
+    "away": {
+     "average": 13.22,
+     "home": 0.0,
+     "attack": 0.6,
+     "opp_defence": 0.62,
+     "fatigue": 0.0
+    }
+   },
+   "out": {
+    "home": 0.0,
+    "away": 0.0
+   },
+   "league_total": 26.7,
+   "season_avg": {
+    "home": 14.3,
+    "away": 14.2
+   },
+   "lines": [
+    {
+     "line": 23.5,
+     "over": 0.805
+    },
+    {
+     "line": 25.5,
+     "over": 0.679
+    },
+    {
+     "line": 27.5,
+     "over": 0.527
+    },
+    {
+     "line": 29.5,
+     "over": 0.372
+    },
+    {
+     "line": 31.5,
+     "over": 0.235
+    }
+   ],
+   "call": {
+    "side": "over",
+    "line": 22.5,
+    "p": 0.855
+   },
+   "why": [
+    "Miami Heat: 13.4 threes expected (their offence produces 0.6 more than average; the opposing defence allows 0.6 fewer than average; home court adds +0.1).",
+    "Chicago Bulls: 14.4 threes expected (their offence produces 0.6 more than average; the opposing defence allows 0.6 more than average).",
+    "In total, 27.8: 1.2 above a typical game in this league (26.7).",
+    "Call: over 22.5 (86% chance)."
+   ]
+  }
+ },
+ "rest": {
+  "home": false,
+  "away": false
+ },
+ "out": {
+  "home": [],
+  "away": []
+ },
+ "form": {
+  "home": {
+   "str": "WLWWW",
+   "net": 7.4,
+   "games": [
+    {
+     "r": "W",
+     "diff": 4,
+     "opp": "Washington Wizards",
+     "home": true,
+     "game": "nba-401910086"
+    },
+    {
+     "r": "L",
+     "diff": -28,
+     "opp": "Indiana Pacers",
+     "home": false,
+     "game": "nba-401937103"
+    },
+    {
+     "r": "W",
+     "diff": 50,
+     "opp": "Cleveland Cavaliers",
+     "home": true,
+     "game": "nba-401937111"
+    },
+    {
+     "r": "W",
+     "diff": 6,
+     "opp": "New York Knicks",
+     "home": true,
+     "game": "nba-401910094"
+    },
+    {
+     "r": "W",
+     "diff": 5,
+     "opp": "Chicago Bulls",
+     "home": false,
+     "game": "nba-401910108"
+    }
+   ]
+  },
+  "away": {
+   "str": "LLWWL",
+   "net": -6.2,
+   "games": [
+    {
+     "r": "L",
+     "diff": -12,
+     "opp": "Cleveland Cavaliers",
+     "home": true,
+     "game": "nba-401910087"
+    },
+    {
+     "r": "L",
+     "diff": -27,
+     "opp": "Brooklyn Nets",
+     "home": true,
+     "game": "nba-401937105"
+    },
+    {
+     "r": "W",
+     "diff": 5,
+     "opp": "Orlando Magic",
+     "home": false,
+     "game": "nba-401937108"
+    },
+    {
+     "r": "W",
+     "diff": 8,
+     "opp": "Houston Rockets",
+     "home": true,
+     "game": "nba-401910101"
+    },
+    {
+     "r": "L",
+     "diff": -5,
+     "opp": "Miami Heat",
+     "home": true,
+     "game": "nba-401910108"
+    }
+   ]
+  }
+ },
+ "fit": {
+  "home_adv": 1.62,
+  "b2b": -0.58,
+  "n_games": 1705
+ },
+ "players": {
+  "home": [
+   {
+    "id": "nba-p4278053",
+    "name": "Davion Mitchell",
+    "gp": 25,
+    "fg3_pct": 0.419,
+    "min": 35.2,
+    "season": {
+     "pts": 15.7,
+     "reb": 2.4,
+     "ast": 8.8,
+     "fg3m": 2.2,
+     "min": 35.4
+    },
+    "recent": {
+     "pts": 13.5,
+     "reb": 2.4,
+     "ast": 8.6,
+     "fg3m": 1.6,
+     "min": 35.2
+    },
+    "proj": {
+     "pts": 14.7,
+     "reb": 2.5,
+     "ast": 8.7,
+     "fg3m": 1.7
+    },
+    "lines": {
+     "pts": {
+      "line": 14.5,
+      "hits": 4,
+      "n": 10
+     },
+     "reb": {
+      "line": 2.5,
+      "hits": 4,
+      "n": 10
+     },
+     "ast": {
+      "line": 8.5,
+      "hits": 6,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 1.5,
+      "hits": 4,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "nba-p4066261",
+    "name": "Bam Adebayo",
+    "gp": 25,
+    "fg3_pct": 0.3,
+    "min": 34.1,
+    "season": {
+     "pts": 19.2,
+     "reb": 8.6,
+     "ast": 3.6,
+     "fg3m": 1.0,
+     "min": 33.0
+    },
+    "recent": {
+     "pts": 19.7,
+     "reb": 9.8,
+     "ast": 4.2,
+     "fg3m": 1.2,
+     "min": 34.1
+    },
+    "proj": {
+     "pts": 19.9,
+     "reb": 9.6,
+     "ast": 3.9,
+     "fg3m": 1.1
+    },
+    "lines": {
+     "pts": {
+      "line": 19.5,
+      "hits": 6,
+      "n": 10
+     },
+     "reb": {
+      "line": 9.5,
+      "hits": 6,
+      "n": 10
+     },
+     "ast": {
+      "line": 3.5,
+      "hits": 4,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 1.5,
+      "hits": 4,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "nba-p3032977",
+    "name": "Giannis Antetokounmpo",
+    "gp": 23,
+    "fg3_pct": 0.255,
+    "min": 32.4,
+    "season": {
+     "pts": 27.9,
+     "reb": 12.7,
+     "ast": 5.4,
+     "fg3m": 0.5,
+     "min": 32.3
+    },
+    "recent": {
+     "pts": 27.2,
+     "reb": 12.8,
+     "ast": 5.4,
+     "fg3m": 0.5,
+     "min": 32.4
+    },
+    "proj": {
+     "pts": 28.1,
+     "reb": 13.1,
+     "ast": 5.4,
+     "fg3m": 0.5
+    },
+    "lines": {
+     "pts": {
+      "line": 28.5,
+      "hits": 3,
+      "n": 8
+     },
+     "reb": {
+      "line": 13.5,
+      "hits": 3,
+      "n": 8
+     },
+     "ast": {
+      "line": 5.5,
+      "hits": 3,
+      "n": 8
+     },
+     "fg3m": {
+      "line": 0.5,
+      "hits": 3,
+      "n": 8
+     }
+    }
+   },
+   {
+    "id": "nba-p6475",
+    "name": "Klay Thompson",
+    "gp": 24,
+    "fg3_pct": 0.399,
+    "min": 25.4,
+    "season": {
+     "pts": 14.4,
+     "reb": 1.9,
+     "ast": 2.3,
+     "fg3m": 3.6,
+     "min": 24.6
+    },
+    "recent": {
+     "pts": 13.1,
+     "reb": 2.7,
+     "ast": 2.7,
+     "fg3m": 3.0,
+     "min": 25.4
+    },
+    "proj": {
+     "pts": 13.9,
+     "reb": 2.4,
+     "ast": 2.5,
+     "fg3m": 3.0
+    },
+    "lines": {
+     "pts": {
+      "line": 13.5,
+      "hits": 5,
+      "n": 10
+     },
+     "reb": {
+      "line": 2.5,
+      "hits": 6,
+      "n": 10
+     },
+     "ast": {
+      "line": 2.5,
+      "hits": 5,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 3.5,
+      "hits": 3,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "nba-p4601025",
+    "name": "Pelle Larsson",
+    "gp": 21,
+    "fg3_pct": 0.381,
+    "min": 27.1,
+    "season": {
+     "pts": 10.7,
+     "reb": 3.0,
+     "ast": 3.1,
+     "fg3m": 1.1,
+     "min": 27.8
+    },
+    "recent": {
+     "pts": 10.7,
+     "reb": 2.6,
+     "ast": 2.8,
+     "fg3m": 0.9,
+     "min": 27.1
+    },
+    "proj": {
+     "pts": 10.9,
+     "reb": 2.8,
+     "ast": 2.9,
+     "fg3m": 0.9
+    },
+    "lines": {
+     "pts": {
+      "line": 10.5,
+      "hits": 5,
+      "n": 9
+     },
+     "reb": {
+      "line": 2.5,
+      "hits": 4,
+      "n": 9
+     },
+     "ast": {
+      "line": 2.5,
+      "hits": 5,
+      "n": 9
+     },
+     "fg3m": {
+      "line": 0.5,
+      "hits": 5,
+      "n": 9
+     }
+    }
+   },
+   {
+    "id": "nba-p5107157",
+    "name": "Ryan Conwell",
+    "gp": 23,
+    "fg3_pct": 0.389,
+    "min": 22.7,
+    "season": {
+     "pts": 8.5,
+     "reb": 2.0,
+     "ast": 1.4,
+     "fg3m": 1.8,
+     "min": 19.7
+    },
+    "recent": {
+     "pts": 10.1,
+     "reb": 2.0,
+     "ast": 1.5,
+     "fg3m": 2.3,
+     "min": 22.7
+    },
+    "proj": {
+     "pts": 9.7,
+     "reb": 2.1,
+     "ast": 1.5,
+     "fg3m": 2.0
+    },
+    "lines": {
+     "pts": {
+      "line": 9.5,
+      "hits": 4,
+      "n": 10
+     },
+     "reb": {
+      "line": 2.5,
+      "hits": 3,
+      "n": 10
+     },
+     "ast": {
+      "line": 1.5,
+      "hits": 4,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 1.5,
+      "hits": 8,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "nba-p3059319",
+    "name": "Andrew Wiggins",
+    "gp": 25,
+    "fg3_pct": 0.319,
+    "min": 21.3,
+    "season": {
+     "pts": 8.7,
+     "reb": 2.8,
+     "ast": 1.5,
+     "fg3m": 1.2,
+     "min": 24.4
+    },
+    "recent": {
+     "pts": 7.5,
+     "reb": 2.6,
+     "ast": 1.3,
+     "fg3m": 1.0,
+     "min": 21.3
+    },
+    "proj": {
+     "pts": 8.2,
+     "reb": 2.7,
+     "ast": 1.4,
+     "fg3m": 1.0
+    },
+    "lines": {
+     "pts": {
+      "line": 8.5,
+      "hits": 3,
+      "n": 10
+     },
+     "reb": {
+      "line": 2.5,
+      "hits": 5,
+      "n": 10
+     },
+     "ast": {
+      "line": 1.5,
+      "hits": 5,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 1.5,
+      "hits": 2,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "nba-p3064482",
+    "name": "Bobby Portis",
+    "gp": 25,
+    "fg3_pct": 0.34,
+    "min": 16.8,
+    "season": {
+     "pts": 7.6,
+     "reb": 5.6,
+     "ast": 1.1,
+     "fg3m": 1.4,
+     "min": 18.6
+    },
+    "recent": {
+     "pts": 7.8,
+     "reb": 6.0,
+     "ast": 0.4,
+     "fg3m": 1.5,
+     "min": 16.8
+    },
+    "proj": {
+     "pts": 7.9,
+     "reb": 6.0,
+     "ast": 0.7,
+     "fg3m": 1.4
+    },
+    "lines": {
+     "pts": {
+      "line": 7.5,
+      "hits": 7,
+      "n": 10
+     },
+     "reb": {
+      "line": 5.5,
+      "hits": 6,
+      "n": 10
+     },
+     "ast": {
+      "line": 0.5,
+      "hits": 4,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 1.5,
+      "hits": 4,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "nba-p4997528",
+    "name": "Nikola Jovic",
+    "gp": 16,
+    "fg3_pct": 0.385,
+    "min": 15.7,
+    "season": {
+     "pts": 5.0,
+     "reb": 2.8,
+     "ast": 2.0,
+     "fg3m": 0.9,
+     "min": 13.8
+    },
+    "recent": {
+     "pts": 8.1,
+     "reb": 3.4,
+     "ast": 2.7,
+     "fg3m": 1.9,
+     "min": 15.7
+    },
+    "proj": {
+     "pts": 7.0,
+     "reb": 3.2,
+     "ast": 2.4,
+     "fg3m": 1.4
+    },
+    "lines": {
+     "pts": {
+      "line": 7.5,
+      "hits": 4,
+      "n": 7
+     },
+     "reb": {
+      "line": 3.5,
+      "hits": 3,
+      "n": 7
+     },
+     "ast": {
+      "line": 2.5,
+      "hits": 4,
+      "n": 7
+     },
+     "fg3m": {
+      "line": 1.5,
+      "hits": 5,
+      "n": 7
+     }
+    }
+   }
+  ],
+  "away": [
+   {
+    "id": "nba-p4711294",
+    "name": "Matas Buzelis",
+    "gp": 25,
+    "fg3_pct": 0.357,
+    "min": 30.2,
+    "season": {
+     "pts": 15.7,
+     "reb": 4.9,
+     "ast": 1.9,
+     "fg3m": 2.0,
+     "min": 28.4
+    },
+    "recent": {
+     "pts": 17.2,
+     "reb": 5.1,
+     "ast": 1.9,
+     "fg3m": 2.1,
+     "min": 30.2
+    },
+    "proj": {
+     "pts": 16.7,
+     "reb": 5.1,
+     "ast": 1.9,
+     "fg3m": 2.1
+    },
+    "lines": {
+     "pts": {
+      "line": 16.5,
+      "hits": 5,
+      "n": 10
+     },
+     "reb": {
+      "line": 5.5,
+      "hits": 3,
+      "n": 10
+     },
+     "ast": {
+      "line": 1.5,
+      "hits": 6,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 2.5,
+      "hits": 4,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "nba-p4432822",
+    "name": "Isaac Okoro",
+    "gp": 25,
+    "fg3_pct": 0.304,
+    "min": 27.7,
+    "season": {
+     "pts": 7.8,
+     "reb": 2.9,
+     "ast": 1.8,
+     "fg3m": 1.0,
+     "min": 25.0
+    },
+    "recent": {
+     "pts": 8.4,
+     "reb": 3.3,
+     "ast": 1.9,
+     "fg3m": 1.1,
+     "min": 27.7
+    },
+    "proj": {
+     "pts": 8.2,
+     "reb": 3.2,
+     "ast": 1.8,
+     "fg3m": 1.1
+    },
+    "lines": {
+     "pts": {
+      "line": 8.5,
+      "hits": 6,
+      "n": 10
+     },
+     "reb": {
+      "line": 3.5,
+      "hits": 5,
+      "n": 10
+     },
+     "ast": {
+      "line": 1.5,
+      "hits": 8,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 1.5,
+      "hits": 3,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "nba-p4871145",
+    "name": "Josh Giddey",
+    "gp": 23,
+    "fg3_pct": 0.29,
+    "min": 30.2,
+    "season": {
+     "pts": 10.7,
+     "reb": 6.3,
+     "ast": 8.9,
+     "fg3m": 1.2,
+     "min": 28.7
+    },
+    "recent": {
+     "pts": 12.2,
+     "reb": 7.1,
+     "ast": 9.9,
+     "fg3m": 1.2,
+     "min": 30.2
+    },
+    "proj": {
+     "pts": 11.7,
+     "reb": 6.9,
+     "ast": 9.3,
+     "fg3m": 1.2
+    },
+    "lines": {
+     "pts": {
+      "line": 11.5,
+      "hits": 5,
+      "n": 8
+     },
+     "reb": {
+      "line": 6.5,
+      "hits": 5,
+      "n": 8
+     },
+     "ast": {
+      "line": 9.5,
+      "hits": 4,
+      "n": 8
+     },
+     "fg3m": {
+      "line": 1.5,
+      "hits": 4,
+      "n": 8
+     }
+    }
+   },
+   {
+    "id": "nba-p2990984",
+    "name": "Buddy Hield",
+    "gp": 23,
+    "fg3_pct": 0.465,
+    "min": 24.2,
+    "season": {
+     "pts": 10.7,
+     "reb": 3.1,
+     "ast": 1.9,
+     "fg3m": 2.6,
+     "min": 19.7
+    },
+    "recent": {
+     "pts": 14.2,
+     "reb": 4.2,
+     "ast": 2.2,
+     "fg3m": 3.6,
+     "min": 24.2
+    },
+    "proj": {
+     "pts": 12.9,
+     "reb": 3.9,
+     "ast": 2.0,
+     "fg3m": 3.2
+    },
+    "lines": {
+     "pts": {
+      "line": 12.5,
+      "hits": 5,
+      "n": 10
+     },
+     "reb": {
+      "line": 3.5,
+      "hits": 6,
+      "n": 10
+     },
+     "ast": {
+      "line": 2.5,
+      "hits": 3,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 3.5,
+      "hits": 5,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "nba-p4397189",
+    "name": "Jalen Smith",
+    "gp": 22,
+    "fg3_pct": 0.372,
+    "min": 26.8,
+    "season": {
+     "pts": 12.9,
+     "reb": 7.6,
+     "ast": 2.4,
+     "fg3m": 2.0,
+     "min": 25.5
+    },
+    "recent": {
+     "pts": 12.1,
+     "reb": 7.1,
+     "ast": 2.8,
+     "fg3m": 2.3,
+     "min": 26.8
+    },
+    "proj": {
+     "pts": 12.5,
+     "reb": 7.5,
+     "ast": 2.6,
+     "fg3m": 2.2
+    },
+    "lines": {
+     "pts": {
+      "line": 12.5,
+      "hits": 4,
+      "n": 9
+     },
+     "reb": {
+      "line": 7.5,
+      "hits": 4,
+      "n": 9
+     },
+     "ast": {
+      "line": 2.5,
+      "hits": 6,
+      "n": 9
+     },
+     "fg3m": {
+      "line": 2.5,
+      "hits": 3,
+      "n": 9
+     }
+    }
+   },
+   {
+    "id": "nba-p4395626",
+    "name": "Tre Jones",
+    "gp": 25,
+    "fg3_pct": 0.194,
+    "min": 22.1,
+    "season": {
+     "pts": 11.9,
+     "reb": 2.4,
+     "ast": 4.3,
+     "fg3m": 0.3,
+     "min": 20.4
+    },
+    "recent": {
+     "pts": 13.4,
+     "reb": 3.0,
+     "ast": 5.3,
+     "fg3m": 0.2,
+     "min": 22.1
+    },
+    "proj": {
+     "pts": 12.9,
+     "reb": 2.8,
+     "ast": 4.8,
+     "fg3m": 0.2
+    },
+    "lines": {
+     "pts": {
+      "line": 12.5,
+      "hits": 6,
+      "n": 10
+     },
+     "reb": {
+      "line": 2.5,
+      "hits": 7,
+      "n": 10
+     },
+     "ast": {
+      "line": 4.5,
+      "hits": 6,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 0.5,
+      "hits": 2,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "nba-p4278067",
+    "name": "Nic Claxton",
+    "gp": 15,
+    "fg3_pct": null,
+    "min": 21.7,
+    "season": {
+     "pts": 8.3,
+     "reb": 4.4,
+     "ast": 1.3,
+     "fg3m": 0.0,
+     "min": 21.3
+    },
+    "recent": {
+     "pts": 7.6,
+     "reb": 4.1,
+     "ast": 1.0,
+     "fg3m": 0.0,
+     "min": 21.7
+    },
+    "proj": {
+     "pts": 7.9,
+     "reb": 4.3,
+     "ast": 1.1,
+     "fg3m": 0.0
+    },
+    "lines": {
+     "pts": {
+      "line": 7.5,
+      "hits": 3,
+      "n": 9
+     },
+     "reb": {
+      "line": 4.5,
+      "hits": 5,
+      "n": 9
+     },
+     "ast": {
+      "line": 1.5,
+      "hits": 3,
+      "n": 9
+     },
+     "fg3m": {
+      "line": 0.5,
+      "hits": 0,
+      "n": 9
+     }
+    }
+   },
+   {
+    "id": "nba-p4431687",
+    "name": "Patrick Williams",
+    "gp": 18,
+    "fg3_pct": 0.4,
+    "min": 17.9,
+    "season": {
+     "pts": 6.2,
+     "reb": 2.7,
+     "ast": 1.4,
+     "fg3m": 1.1,
+     "min": 19.5
+    },
+    "recent": {
+     "pts": 5.7,
+     "reb": 2.6,
+     "ast": 1.0,
+     "fg3m": 1.3,
+     "min": 17.9
+    },
+    "proj": {
+     "pts": 5.9,
+     "reb": 2.7,
+     "ast": 1.1,
+     "fg3m": 1.2
+    },
+    "lines": {
+     "pts": {
+      "line": 5.5,
+      "hits": 5,
+      "n": 10
+     },
+     "reb": {
+      "line": 2.5,
+      "hits": 4,
+      "n": 10
+     },
+     "ast": {
+      "line": 1.5,
+      "hits": 4,
+      "n": 10
+     },
+     "fg3m": {
+      "line": 1.5,
+      "hits": 4,
+      "n": 10
+     }
+    }
+   },
+   {
+    "id": "nba-p4683750",
+    "name": "Jordan Hawkins",
+    "gp": 15,
+    "fg3_pct": 0.312,
+    "min": 20.1,
+    "season": {
+     "pts": 7.3,
+     "reb": 1.4,
+     "ast": 1.1,
+     "fg3m": 1.3,
+     "min": 15.2
+    },
+    "recent": {
+     "pts": 10.6,
+     "reb": 1.9,
+     "ast": 1.6,
+     "fg3m": 2.2,
+     "min": 20.1
+    },
+    "proj": {
+     "pts": 9.3,
+     "reb": 1.7,
+     "ast": 1.4,
+     "fg3m": 1.9
+    },
+    "lines": {
+     "pts": {
+      "line": 9.5,
+      "hits": 5,
+      "n": 8
+     },
+     "reb": {
+      "line": 1.5,
+      "hits": 3,
+      "n": 8
+     },
+     "ast": {
+      "line": 1.5,
+      "hits": 5,
+      "n": 8
+     },
+     "fg3m": {
+      "line": 1.5,
+      "hits": 5,
+      "n": 8
+     }
+    }
+   }
+  ]
+ },
+ "calls": [
+  {
+   "stat": "pts",
+   "side": "over",
+   "line": 216.5,
+   "p": 0.858
+  },
+  {
+   "stat": "reb",
+   "side": "over",
+   "line": 77.5,
+   "p": 0.863
+  },
+  {
+   "stat": "ast",
+   "side": "over",
+   "line": 48.5,
+   "p": 0.863
+  },
+  {
+   "stat": "fg3m",
+   "side": "over",
+   "line": 22.5,
+   "p": 0.855
+  }
+ ]
+}
