@@ -1,0 +1,447 @@
+/* Hoops by Numbers — static single-page site that reads site/data/*.json */
+"use strict";
+
+const LEAGUES = { nba: "NBA", euroliga: "EuroLeague", acb: "Liga ACB" };
+const STATS = ["pts", "reb", "ast", "fg3m"];
+const SN = { pts: "Points", reb: "Rebounds", ast: "Assists", fg3m: "Threes", win: "Winner" };
+const SN1 = { pts: "pts", reb: "reb", ast: "ast", fg3m: "threes" };
+const app = document.getElementById("app");
+const cache = new Map();
+let META = null;
+
+function get(path) {
+  if (window.__DATA && path in window.__DATA) return Promise.resolve(window.__DATA[path]);
+  if (!cache.has(path)) {
+    cache.set(path, fetch(`data/${path}`, { cache: "no-cache" }).then(r => {
+      if (!r.ok) throw new Error(`${r.status} ${path}`);
+      return r.json();
+    }).catch(e => { cache.delete(path); throw e; }));
+  }
+  return cache.get(path);
+}
+
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const fx = (x, d = 1) => (x == null || isNaN(x) ? "–" : Number(x).toLocaleString("en-GB", { minimumFractionDigits: d, maximumFractionDigits: d }));
+const sgn = (x, d = 1) => (x == null ? "–" : `${x > 0 ? "+" : x < 0 ? "−" : ""}${fx(Math.abs(x), d)}`);
+const pct = (x, d = 0) => (x == null ? "–" : `${fx(x * 100, d)}%`);
+const dFmt = new Intl.DateTimeFormat("en-GB", { weekday: "long", day: "numeric", month: "long" });
+const tFmt = new Intl.DateTimeFormat("en-GB", { hour: "2-digit", minute: "2-digit" });
+const sFmt = new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "short" });
+const dayKey = iso => new Date(iso).toLocaleDateString("en-GB", { year: "numeric", month: "2-digit", day: "2-digit" });
+
+function ago(iso) {
+  const m = Math.round((Date.now() - new Date(iso)) / 60000);
+  if (m < 1) return "just now";
+  if (m < 60) return `${m} min ago`;
+  const h = Math.round(m / 60);
+  return h < 48 ? `${h} h ago` : `${Math.round(h / 24)} days ago`;
+}
+
+/* team colours: feed colour when there is one, otherwise a stable colour from the name */
+const PALETTE = ["#1d428a", "#c8102e", "#007a33", "#5a2d81", "#e56020", "#006bb6", "#860038", "#00788c", "#ce1141", "#0c2340", "#b4975a", "#2f6f4f"];
+function hash(s) { let h = 0; for (const c of s) h = (h * 31 + c.charCodeAt(0)) >>> 0; return h; }
+function colorOf(t) {
+  const c = t && t.color;
+  if (c && /^#[0-9a-f]{6}$/i.test(c) && c.toLowerCase() !== "#ffffff" && c.toLowerCase() !== "#000000") return c;
+  return PALETTE[hash((t && (t.name || t.id)) || "x") % PALETTE.length];
+}
+function lum(hex) { const n = parseInt(hex.slice(1), 16); return (0.299 * (n >> 16) + 0.587 * ((n >> 8) & 255) + 0.114 * (n & 255)) / 255; }
+function cdist(x, y) { const p = parseInt(x.slice(1), 16), q = parseInt(y.slice(1), 16); return Math.hypot((p >> 16) - (q >> 16), ((p >> 8) & 255) - ((q >> 8) & 255), (p & 255) - (q & 255)); }
+function pairColors(h, a) {
+  const ch = colorOf(h);
+  let ca = colorOf(a);
+  if (cdist(ch, ca) < 90) ca = PALETTE.find(c => cdist(c, ch) >= 120) || "#8a8f99";
+  return [ch, ca];
+}
+function disc(t, size = "") {
+  const c = colorOf(t);
+  if (t && t.logo) return `<span class="disc ${size}" style="background:#fff"><img src="${esc(t.logo)}" alt="" loading="lazy" onerror="this.parentNode.style.background='${c}';this.remove()"></span>`;
+  return `<span class="disc ${size}" style="background:${c};color:${lum(c) > 0.6 ? "#111" : "#fff"}">${esc((t && t.abbr || "?").slice(0, 3))}</span>`;
+}
+const lgPill = lg => `<span class="pill lg-${lg}">${LEAGUES[lg] || lg}</span>${lg === "acb" ? ' <span class="pill beta" title="ACB data is read from its website and may break if the site changes">beta</span>' : ""}`;
+const teamLink = t => `<a href="#/equipo/${encodeURIComponent(t.id)}">${esc(t.short || t.name)}</a>`;
+
+function strip(h, a, win, big = false) {
+  const [ch, ca] = pairColors(h, a);
+  return `<div class="strip ${big ? "big" : ""}" role="img" aria-label="${esc(h.short)} ${pct(win.home)}, ${esc(a.short)} ${pct(win.away)}">
+    <i style="width:${win.home * 100}%;background:${ch}"></i><i style="width:${win.away * 100}%;background:${ca}"></i></div>
+    <div class="strip-lab"><span>${pct(win.home)}</span><span>${pct(win.away)}</span></div>`;
+}
+const ord = n => { const v = n % 100, x = ["th", "st", "nd", "rd"]; return n + (x[(v - 20) % 10] || x[v] || x[0]); };
+const callScore = (hits, n) => `<span class="cscore ${hits === n ? "all" : n - hits >= 2 ? "low" : ""}" title="${hits} of ${n} calls came true">${hits}/${n}</span>`;
+
+function setNav(key) { document.querySelectorAll(".nav a").forEach(a => a.toggleAttribute("aria-current", a.dataset.nav === key)); }
+function title(t) { document.title = t ? `${t} — Hoops by Numbers` : "Hoops by Numbers"; }
+
+/* ---------- fixture cards ---------- */
+function fixtureCard(c, showLg = true) {
+  const fin = c.status === "final" && c.score;
+  const when = fin ? sFmt.format(new Date(c.date)) : (c.time_tbc ? "time TBC" : tFmt.format(new Date(c.date)));
+  const live = c.status === "live" ? '<span class="pill" style="background:var(--bad);color:#fff">live</span>' : "";
+  const row = side => {
+    const t = c[side];
+    let v = "";
+    if (fin) { const w = c.score[side] > c.score[side === "home" ? "away" : "home"]; v = `<span class="fx-val ${w ? "win" : "lose"}">${c.score[side]}</span>`; }
+    else if (c.exp) v = `<span class="fx-val lose" title="Expected points">${c.exp[side]}</span>`;
+    return `<div class="fx-row"><span class="fx-team">${disc(t)}<span class="n">${esc(t.short || t.name)}</span></span>${v}</div>`;
+  };
+  let foot = "";
+  if (fin && c.calls_hit != null) foot = `<span class="sub small">Calls</span>${callScore(c.calls_hit, c.ncalls)}`;
+  else if (!fin && c.win) foot = `<div style="flex:1">${strip(c.home, c.away, c.win)}</div>`;
+  else if (!fin) foot = `<span class="sub small">No estimate yet</span>`;
+  return `<a class="card fx" href="#/partido/${encodeURIComponent(c.id)}">
+    <div class="fx-top"><span>${showLg ? lgPill(c.league) : ""} ${c.round ? `<span class="sub small">${esc(c.round)}</span>` : ""}</span><span class="sub small">${live || when}</span></div>
+    ${row("home")}${row("away")}
+    ${foot ? `<div class="fx-foot">${foot}</div>` : ""}</a>`;
+}
+function byDay(list, showLg = true) {
+  if (!list.length) return `<p class="empty">No games.</p>`;
+  const groups = new Map();
+  for (const c of list) { const k = dayKey(c.date); if (!groups.has(k)) groups.set(k, []); groups.get(k).push(c); }
+  const keys = [...groups.keys()];
+  return keys.map(k => `<p class="day">${dFmt.format(new Date(groups.get(k)[0].date))}</p><div class="grid">${groups.get(k).map(c => fixtureCard(c, showLg)).join("")}</div>`).join("");
+}
+
+/* ---------- home ---------- */
+async function renderHome() {
+  setNav("home"); title("");
+  const [H, A] = await Promise.all([get("home.json"), get("accuracy.json").catch(() => null)]);
+  const ov = A && (A.overall || null);
+  const bt = A && A.backtest ? Object.entries(A.backtest) : [];
+  let record = "";
+  if (ov && ov.n >= 10) {
+    record = `<div class="kpis">
+      <div class="kpi"><div class="v">${pct(ov.win_acc)}</div><div class="l">winner picked right in ${ov.n} games (average chance given: ${pct(ov.win_p)})</div></div>
+      ${ov.calls ? `<div class="kpi"><div class="v">${pct(ov.calls.hit)}</div><div class="l">of ${ov.calls.n} calls came true (average chance: ${pct(ov.calls.p)})</div></div>` : ""}
+      <div class="kpi"><div class="v">${fx(ov.stats.pts ? ov.stats.pts.mae : null)}</div><div class="l">points average error on the game total</div></div></div>`;
+  } else if (bt.length) {
+    record = `<p class="note">The live track record counts games played from now on. Meanwhile, the <a href="#/historial">test on last season</a> shows how the same method would have done.</p>`;
+  }
+  app.innerHTML = `<div class="wrap">
+    <section class="hero"><h1>Basketball, by the numbers</h1>
+      <p>Game stats for the NBA, the EuroLeague and Liga ACB, and estimates for upcoming games: who is more likely to win, how many points, rebounds, assists and threes to expect, and why. Every estimate is frozen at tip-off and scored afterwards.</p>
+      <div class="chips">${Object.entries(LEAGUES).map(([k, v]) => `<a href="#/liga/${k}">${v}</a>`).join("")}</div></section>
+    ${record ? `<section class="section">${record}</section>` : ""}
+    <section class="section"><h2>Upcoming games</h2>${byDay(H.upcoming)}</section>
+    <section class="section"><h2>Recent results</h2>${byDay(H.results)}</section></div>`;
+}
+
+/* ---------- league ---------- */
+function leadersBlock(L) {
+  if (!L || !L.pts) return "";
+  return `<div class="grid">${STATS.map(k => `<div class="card"><h3>${SN[k]} per game</h3><ol class="lead-list">${(L[k] || []).slice(0, 8).map((p, i) =>
+    `<li><span class="r">${i + 1}</span><span>${esc(p.name)} <span class="sub small">· ${teamLink(p.team)}</span></span><span class="num">${fx(p.avg)}</span></li>`).join("")}</ol></div>`).join("")}</div>`;
+}
+async function renderLeague(lg) {
+  setNav("liga");
+  if (!LEAGUES[lg]) lg = "nba";
+  title(LEAGUES[lg]);
+  const L = await get(`league-${lg}.json`).catch(() => null);
+  const chips = `<div class="chips">${Object.entries(LEAGUES).map(([k, v]) => `<a href="#/liga/${k}" ${k === lg ? 'aria-current="page"' : ""}>${v}</a>`).join("")}</div>`;
+  if (!L) { app.innerHTML = `<div class="wrap"><section class="hero"><h1>${LEAGUES[lg]}</h1>${chips}</section><p class="empty">No data for this league yet.</p></div>`; return; }
+  const m = META && META.leagues && META.leagues[lg];
+  const tbl = `<div class="tbl-wrap"><table class="t"><thead><tr><th>#</th><th class="l">Team</th><th>GP</th><th>W</th><th>L</th><th>%</th><th>Pts</th><th>Opp</th><th>Diff</th><th>Home</th><th>Away</th><th class="l">Last 5</th></tr></thead><tbody>
+    ${L.table.map((r, i) => `<tr><td>${i + 1}</td><td class="l team">${disc(r.team)}${teamLink(r.team)}</td><td>${r.gp}</td><td>${r.w}</td><td>${r.l}</td><td>${fx(r.pct * 100, 0)}</td><td>${fx(r.ppg)}</td><td>${fx(r.oppg)}</td>
+      <td class="${r.net > 0 ? "pos" : r.net < 0 ? "neg" : ""}">${sgn(r.net)}</td><td>${r.hw}-${r.hl}</td><td>${r.aw}-${r.al}</td><td class="l"><span class="form">${[...r.form].map(x => `<i class="${x}">${x}</i>`).join("")}</span></td></tr>`).join("")}
+    </tbody></table></div>`;
+  const rat = L.ratings && L.ratings.length ? `<div class="tbl-wrap"><table class="t"><thead><tr><th>#</th><th class="l">Team</th><th title="Points scored above (or below) an average team">Offence</th><th title="Points allowed above (+) or below (−) an average team">Defence</th><th>Net</th></tr></thead><tbody>
+    ${L.ratings.map((r, i) => `<tr><td>${i + 1}</td><td class="l team">${disc(r.team)}${teamLink(r.team)}</td><td class="${r.att > 0 ? "pos" : "neg"}">${sgn(r.att)}</td><td class="${r.def < 0 ? "pos" : "neg"}">${sgn(r.def)}</td><td class="num">${sgn(r.net)}</td></tr>`).join("")}
+    </tbody></table></div><p class="sub small">The model's rating, in points per game against an average team in the league, weighting recent games more and with home court already taken out.</p>` : "";
+  app.innerHTML = `<div class="wrap">
+    <section class="hero"><h1>${LEAGUES[lg]} ${lg === "acb" ? '<span class="pill beta">beta</span>' : ""}</h1>
+      <p>Season ${esc(L.season)}${m ? ` · ${m.games} games played · ${fx(m.avg_total)} points per game on average${m.home_adv != null ? ` · home court is worth ${sgn(m.home_adv)} points` : ""}${m.b2b != null ? ` · second night of a back-to-back, ${sgn(m.b2b)}` : ""}` : ""}</p>${chips}</section>
+    <section class="section"><h2>Upcoming games</h2>${byDay(L.upcoming.slice(0, 30), false)}</section>
+    <section class="section"><h2>Standings</h2>${tbl}</section>
+    ${rat ? `<section class="section"><h2>Team ratings</h2>${rat}</section>` : ""}
+    <section class="section"><h2>Leaders</h2>${leadersBlock(L.leaders)}<p class="sub small">Players with at least half as many games as the player with the most.</p></section>
+    <section class="section"><h2>Results</h2>${byDay(L.results.slice(0, 30), false)}</section></div>`;
+}
+
+/* ---------- teams ---------- */
+async function renderTeams() {
+  setNav("equipos"); title("Teams");
+  const S = await get("search.json");
+  app.innerHTML = `<div class="wrap"><section class="hero"><h1>Teams</h1></section>
+    ${Object.entries(LEAGUES).map(([lg, name]) => {
+      const ts = S.teams.filter(t => t.league === lg).sort((a, b) => a.name.localeCompare(b.name, "es"));
+      return ts.length ? `<section class="section"><h2>${name}</h2><div class="grid">${ts.map(t => `<a class="card fx" href="#/equipo/${encodeURIComponent(t.id)}"><span class="fx-team">${disc({ ...t, short: t.name })}<span class="n">${esc(t.name)}</span></span></a>`).join("")}</div></section>` : "";
+    }).join("")}</div>`;
+}
+
+async function renderTeam(id) {
+  setNav("equipos");
+  const T = await get(`team/${encodeURIComponent(id)}.json`);
+  const t = T.team; title(t.name);
+  const r = T.record;
+  const played = T.games.filter(g => g.status === "final");
+  const next = T.games.filter(g => g.status !== "final" && g.status !== "postponed").slice(0, 6);
+  const avg = T.avgs || { for: {}, against: {} };
+  const statRows = STATS.map(k => `<tr><td class="l">${SN[k]}</td><td>${fx(avg.for[k])}</td><td>${fx(avg.against[k])}</td><td class="sub">${fx(T.league_avgs[k])}</td></tr>`).join("");
+  const players = `<div class="tbl-wrap"><table class="t"><thead><tr><th class="l">Player</th><th>GP</th><th>GS</th><th>Min</th><th>Pts</th><th>Reb</th><th>Ast</th><th>3PM</th><th>3P%</th><th title="Team last 10 games">Pts (last 10)</th><th>Min (last 10)</th></tr></thead><tbody>
+    ${T.players.filter(p => p.gp > 0).map(p => `<tr><td class="l">${esc(p.name)}</td><td>${p.gp}</td><td>${p.starts}</td><td>${fx(p.season.min)}</td><td class="num">${fx(p.season.pts)}</td><td>${fx(p.season.reb)}</td><td>${fx(p.season.ast)}</td><td>${fx(p.season.fg3m)}</td><td>${p.fg3_pct != null ? pct(p.fg3_pct) : "–"}</td><td>${p.recent ? fx(p.recent.pts) : "–"}</td><td>${fx(p.min_recent)}</td></tr>`).join("")}
+    </tbody></table></div>`;
+  const c = colorOf(t);
+  app.innerHTML = `<div class="court mhero" style="background-color:${c}"><div class="wrap">
+      <div class="crumbs">${lgPill(T.league)} <a href="#/liga/${T.league}">${esc(T.league_name)}</a> · Season ${esc(T.season)}</div>
+      <div style="display:flex;gap:18px;align-items:center;flex-wrap:wrap">${disc(t, "lg")}<div><h1>${esc(t.name)}</h1>
+      ${r ? `<p style="color:rgba(255,255,255,.85);margin:6px 0 0">${r.w}-${r.l} · ${ord(T.pos)} of ${T.nteams} · ${fx(r.ppg)} scored and ${fx(r.oppg)} allowed per game${T.rank ? ` · ${ord(T.rank)} in the model rating` : ""}</p>` : ""}</div></div></div></div>
+    <div class="wrap">
+    ${r ? `<section class="section kpis">
+      <div class="kpi"><div class="v">${r.w}-${r.l}</div><div class="l">record (${r.hw}-${r.hl} at home, ${r.aw}-${r.al} away)</div></div>
+      <div class="kpi"><div class="v ${r.net > 0 ? "pos" : "neg"}">${sgn(r.net)}</div><div class="l">point differential per game</div></div>
+      ${T.rating ? `<div class="kpi"><div class="v">${sgn(T.rating.att)} / ${sgn(-T.rating.def)}</div><div class="l">offence / defence vs an average team (positive = better)</div></div>` : ""}
+      <div class="kpi"><div class="v"><span class="form">${[...(r.form || "")].map(x => `<i class="${x}">${x}</i>`).join("")}</span></div><div class="l">last 5</div></div></section>` : ""}
+    ${next.length ? `<section class="section"><h2>Upcoming games</h2><div class="grid">${next.map(g => fixtureCard(g, false)).join("")}</div></section>` : ""}
+    <section class="section"><h2>Stats per game</h2><div class="tbl-wrap" style="max-width:520px"><table class="t"><thead><tr><th class="l"></th><th>For</th><th>Against</th><th>League avg</th></tr></thead><tbody>${statRows}</tbody></table></div></section>
+    <section class="section"><h2>Players</h2>${players}</section>
+    <section class="section"><h2>Results</h2><div class="grid">${played.slice().reverse().map(g => fixtureCard(g, false)).join("") || '<p class="empty">No games played yet.</p>'}</div></section></div>`;
+}
+
+/* ---------- match ---------- */
+function linesTable(k, s, actual) {
+  const call = s.call;
+  const rows = s.lines.slice();
+  if (call && !rows.some(l => l.line === call.line)) {
+    rows.push({ line: call.line, over: call.side === "over" ? call.p : 1 - call.p, extra: true });
+    rows.sort((a, b) => a.line - b.line);
+  }
+  return `<table class="lines"><thead><tr><th>Line</th><th>Over</th><th>Under</th>${actual != null ? "<th>Result</th>" : ""}</tr></thead><tbody>
+    ${rows.map(l => {
+      const isCall = call && call.line === l.line;
+      const res = actual != null ? `<td>${actual > l.line ? "over" : "under"}</td>` : "";
+      return `<tr class="${isCall ? "call" : ""}"><td>${fx(l.line)}${l.extra ? ' <span class="sub small">(call)</span>' : ""}</td>
+        <td>${pct(l.over)}<span class="pbar"><i style="width:${l.over * 100}%"></i></span></td><td>${pct(1 - l.over)}</td>${res}</tr>`;
+    }).join("")}</tbody></table>`;
+}
+function partsTable(s, g) {
+  const lab = { average: "League average", home: "Home court", attack: "Their offence", opp_defence: "Opposing defence", fatigue: "Back-to-back" };
+  const keys = Object.keys(lab);
+  return `<table class="parts"><thead><tr><th></th><th>${esc(g.home.short)}</th><th>${esc(g.away.short)}</th></tr></thead><tbody>
+    ${keys.map(k => `<tr><td>${lab[k]}</td><td>${k === "average" ? fx(s.parts.home[k]) : sgn(s.parts.home[k])}</td><td>${k === "average" ? fx(s.parts.away[k]) : sgn(s.parts.away[k])}</td></tr>`).join("")}
+    ${(s.out.home || s.out.away) ? `<tr><td>Absences</td><td>${sgn(s.out.home)}</td><td>${sgn(s.out.away)}</td></tr>` : ""}
+    <tr class="tot"><td>Expected</td><td>${fx(s.home)}</td><td>${fx(s.away)}</td></tr>
+    <tr><td class="sub">Their season average</td><td class="sub">${fx(s.season_avg.home)}</td><td class="sub">${fx(s.season_avg.away)}</td></tr></tbody></table>`;
+}
+function statPanel(k, P, g, R) {
+  const s = P.stats[k];
+  if (!s) return `<p class="empty">No estimate for this stat.</p>`;
+  const actual = R && R.stats[k] ? R.stats[k].actual : null;
+  const call = s.call;
+  const callOk = R && R.calls.find(c => c.stat === k);
+  const callBox = call ? `<div class="callbox"><span class="sub small">Call</span><br><b>${call.side === "over" ? "Over" : "Under"} ${fx(call.line)} ${SN1[k]}</b> · ${pct(call.p)} chance
+      ${callOk ? `<br><span class="${callOk.ok ? "pos" : "neg"}"><b>${callOk.ok ? "✓ Hit" : "✗ Miss"}</b> (actual: ${actual})</span>` : ""}</div>`
+    : `<div class="callbox none">No line reaches an 85% chance: no call.</div>`;
+  const [ch, ca] = pairColors(g.home, g.away);
+  return `<div class="statgrid"><div class="card">
+      <div class="expect"><div><div class="v" style="color:${ch}">${fx(s.home)}</div><div class="sub small">${esc(g.home.short)}</div></div>
+        <div><div class="t">${fx(s.total)}</div><div class="sub small">expected total</div></div>
+        <div><div class="v" style="color:${ca}">${fx(s.away)}</div><div class="sub small">${esc(g.away.short)}</div></div></div>
+      ${actual != null ? `<p class="sub" style="text-align:center">Actual: <b>${R.stats[k].actual}</b> (error ${sgn(R.stats[k].err)})</p>` : ""}
+      <p class="sub small" style="text-align:center">League average: ${fx(s.league_total)} per game · typical error on the total: ±${fx(s.sd_total)}</p>
+    </div><div>${callBox}${linesTable(k, s, actual)}</div></div>
+    <details class="box"><summary>Why</summary><ul class="why">${s.why.map(w => `<li>${esc(w)}</li>`).join("")}</ul>${partsTable(s, g)}</details>`;
+}
+function playersSection(P, g) {
+  const sides = ["home", "away"].filter(s => P.players && P.players[s] && P.players[s].length);
+  if (!sides.length) return "";
+  const tab = (s, k) => `<div class="tbl-wrap"><table class="t"><thead><tr><th class="l">${esc(g[s].short)}</th><th>Min</th><th>Season avg</th><th>Last 10</th><th>Estimate</th><th>Line</th><th title="Times he went over it in his last 10 games">Last 10 over</th></tr></thead><tbody>
+    ${P.players[s].map(p => { const L = p.lines[k]; return `<tr><td class="l">${esc(p.name)}</td><td>${fx(p.min)}</td><td>${fx(p.season[k])}</td><td>${fx(p.recent[k])}</td><td class="num">${fx(p.proj[k])}</td><td>${fx(L.line)}</td><td>${L.hits}/${L.n}</td></tr>`; }).join("")}</tbody></table></div>`;
+  return `<section class="section"><h2>Players</h2>
+    <div class="tabs" role="tablist" data-ptabs>${STATS.map((k, i) => `<button role="tab" aria-selected="${i === 0}" data-k="${k}">${SN[k]}</button>`).join("")}</div>
+    <div data-pbody>${STATS.map((k, i) => `<div data-k="${k}" ${i ? "hidden" : ""} class="stack">${sides.map(s => tab(s, k)).join("")}</div>`).join("")}</div>
+    <p class="sub small">Each team's usual rotation (players listed out are left off). Estimate = 60% last 10 games + 40% season, adjusted to what the team is expected to do in this game. Player estimates are not scored in the track record.</p></section>`;
+}
+function compareSection(M) {
+  const g = M.game, A = M.avgs;
+  if (!A.home || !A.away) return "";
+  const [ch, ca] = pairColors(g.home, g.away);
+  const row = (lab, a, b) => { const mx = Math.max(a || 0, b || 0) || 1; return `<div class="a"><span class="v">${fx(a)}</span><span class="bar"><i style="width:${(a || 0) / mx * 100}%;background:${ch}"></i></span></div><div class="lab">${lab}</div><div class="b"><span class="bar"><i style="width:${(b || 0) / mx * 100}%;background:${ca}"></i></span><span class="v">${fx(b)}</span></div>`; };
+  return `<section class="section"><h2>This season compared</h2><div class="card"><div class="cmp">
+    <div class="a"><b>${esc(g.home.short)}</b></div><div class="lab"></div><div class="b"><b>${esc(g.away.short)}</b></div>
+    ${STATS.map(k => row(`${SN[k]} for`, A.home.for[k], A.away.for[k]) + row(`${SN[k]} against`, A.home.against[k], A.away.against[k])).join("")}</div></div></section>`;
+}
+function boxSection(g) {
+  if (!g.players) return "";
+  const tab = s => `<div class="tbl-wrap"><table class="t"><thead><tr><th class="l">${esc(g[s].short)}</th><th>Min</th><th>Pts</th><th>Reb</th><th>Ast</th><th>3PM</th></tr></thead><tbody>
+    ${g.players[s].slice().sort((a, b) => b.min - a.min).map(p => `<tr><td class="l">${esc(p.name)}${p.starter ? "" : ' <span class="sub small">· bench</span>'}</td><td>${fx(p.min, 0)}</td><td class="num">${p.pts}</td><td>${p.reb}</td><td>${p.ast}</td><td>${p.fg3m}/${p.fg3a ?? "–"}</td></tr>`).join("")}
+    ${g.box ? `<tr class="hi"><td class="l"><b>Team</b></td><td></td><td class="num">${g.box[s].pts}</td><td>${g.box[s].reb ?? "–"}</td><td>${g.box[s].ast ?? "–"}</td><td>${g.box[s].fg3m ?? "–"}/${g.box[s].fg3a ?? "–"}</td></tr>` : ""}</tbody></table></div>`;
+  return `<section class="section"><h2>Box score</h2><div class="grid2">${tab("home")}${tab("away")}</div></section>`;
+}
+function outSection(P, g) {
+  if (!P.out || (!P.out.home.length && !P.out.away.length)) return "";
+  const li = o => `<li>${esc(o.name)} <span class="pill">${esc(o.status)}</span>${o.effect ? ` <span class="sub small">· ${sgn(o.effect.pts)} pts to the team${o.half ? " (counts half: already missed most of the last 10)" : ""}</span>` : ' <span class="sub small">· no effect on the estimate</span>'}</li>`;
+  return `<section class="section"><h2>Absences</h2><div class="grid2">${["home", "away"].map(s => `<div class="card"><h3>${esc(g[s].short)}</h3>${P.out[s].length ? `<ul>${P.out[s].map(li).join("")}</ul>` : '<p class="sub">None on the report.</p>'}</div>`).join("")}</div>
+    <p class="sub small">ESPN injury report (NBA only). A player who is out takes off 35% of his points per game (40% of rebounds, assists and threes): team-mates cover the rest. It is a rule of thumb, not measured; doubtful players are not taken off.</p></section>`;
+}
+async function renderMatch(id) {
+  setNav("liga");
+  const M = await get(`match/${encodeURIComponent(id)}.json`);
+  const g = M.game, P = M.prediction, R = M.result;
+  title(`${g.home.short} - ${g.away.short}`);
+  const fin = g.status === "final" && g.score;
+  const [ch, ca] = pairColors(g.home, g.away);
+  const when = new Date(g.date);
+  const side = s => `<div class="side">${disc(g[s], "lg")}${teamLink(g[s])}<span class="rec">${M.records[s] ? `${M.records[s]}${M.pos[s] ? ` · ${ord(M.pos[s])}` : ""}` : ""}${P && P.rest && P.rest[s] ? " · back-to-back" : ""}</span></div>`;
+  let mid;
+  if (fin) mid = `<div class="lab">Final</div><div class="big">${g.score.home}<span style="opacity:.5"> - </span>${g.score.away}</div>${P ? `<div class="lab">expected ${P.score.home}-${P.score.away}</div>` : ""}`;
+  else if (P) mid = `<div class="lab">Expected score</div><div class="big exp">${P.score.home}<span style="opacity:.5"> - </span>${P.score.away}</div>`;
+  else mid = `<div class="big exp">vs</div>`;
+  const heroBg = `linear-gradient(100deg, ${ch} 0%, var(--court) 42%, var(--court) 58%, ${ca} 100%)`;
+  let calls = "";
+  if (P && P.calls && P.calls.length) {
+    const resC = R ? Object.fromEntries(R.calls.map(c => [c.stat, c])) : {};
+    calls = `<section class="section"><h2>Calls ${R ? callScore(R.calls_hit, R.calls.length) : ""}</h2><div class="grid">${P.calls.map(c => {
+      const r = resC[c.stat];
+      const txt = c.stat === "win" ? `${esc(g[c.pick].short)} win` : `${c.side === "over" ? "Over" : "Under"} ${fx(c.line)} ${SN1[c.stat]}`;
+      return `<div class="card"><span class="sub small">${SN[c.stat]}</span><div class="num" style="font-size:1.35rem">${txt}</div><span class="sub">${pct(c.p)} chance</span>${r ? `<div class="${r.ok ? "pos" : "neg"}" style="font-weight:700;margin-top:4px">${r.ok ? "✓ Hit" : "✗ Miss"}</div>` : ""}</div>`;
+    }).join("")}</div><p class="sub small">A call is the tightest line with at least an 85% chance, on the side where this game differs from a typical game in the league. Calls are frozen at tip-off.</p></section>`;
+  }
+  const form = P && P.form ? `<section class="section"><h2>Form</h2><div class="grid2">${["home", "away"].map(s => `<div class="card"><h3>${esc(g[s].short)}</h3><span class="form">${[...P.form[s].str].map(x => `<i class="${x}">${x}</i>`).join("")}</span>
+    <p class="sub small" style="margin-top:6px">${P.form[s].games.map(x => `${x.r === "W" ? "Won" : "Lost"} ${sgn(x.diff, 0)} ${x.home ? "vs" : "at"} ${esc(x.opp)}`).join(" · ") || "No games"}</p></div>`).join("")}</div>
+    <p class="sub small">For information only: the rating already weights recent games more, so form is not added on top.</p></section>` : "";
+  const spread = P ? `<p style="text-align:center;margin:10px 0 0;color:rgba(233,237,246,.9)">Expected margin: ${esc(g[P.spread.fav].short)} by ${fx(Math.abs(P.margin.mean))} · ${pct(P.spread.p)} chance to win by more than ${fx(P.spread.line)}${R ? ` · <b>${R.spread_ok ? "it did" : "it did not"}</b>` : ""}</p>` : "";
+  app.innerHTML = `<div class="mhero" style="background:${heroBg}"><div class="wrap">
+      <div class="crumbs">${lgPill(g.league)} <a href="#/liga/${g.league}">${esc(M.league_name)}</a>${g.round ? ` · ${esc(g.round)}` : ""} · ${dFmt.format(when)}${g.league === "acb" && !g.time_known && !fin ? " · time TBC" : ` · ${tFmt.format(when)}`}${g.venue ? ` · ${esc(g.venue)}` : ""}</div>
+      <div class="vs">${side("home")}<div class="mid">${mid}</div>${side("away")}</div>
+      ${P ? `<div style="max-width:560px;margin:0 auto">${strip(g.home, g.away, P.win, true)}<p style="text-align:center;margin:4px 0 0;font-size:.85rem;color:rgba(233,237,246,.8)">Win probability</p></div>${spread}` : ""}
+    </div></div>
+    <div class="wrap">
+    ${P ? `<p class="sub small" style="margin-top:14px">${P.frozen ? `Estimate frozen at tip-off (made ${ago(P.made_at)})` : `Estimate updated ${ago(P.made_at)}; it is redone on every update until tip-off`}.</p>` : `<p class="note" style="margin-top:20px">${fin ? "There was no estimate before this game." : "Estimates are made for games in the next 14 days."}</p>`}
+    ${calls}
+    ${P ? `<section class="section"><h2>Expected stats</h2><div class="tabs" role="tablist" data-stabs>${STATS.map((k, i) => `<button role="tab" aria-selected="${i === 0}" data-k="${k}">${SN[k]}</button>`).join("")}</div>
+      <div data-sbody>${STATS.map((k, i) => `<div data-k="${k}" ${i ? "hidden" : ""}>${statPanel(k, P, g, R)}</div>`).join("")}</div></section>` : ""}
+    ${P ? outSection(P, g) : ""}
+    ${!fin && P ? playersSection(P, g) : ""}
+    ${boxSection(g)}
+    ${form}
+    ${compareSection(M)}
+    ${M.h2h && M.h2h.length ? `<section class="section"><h2>Head to head this season</h2><div class="grid">${M.h2h.map(c => fixtureCard(c, false)).join("")}</div></section>` : ""}
+    </div>`;
+  for (const [tabsSel, bodySel] of [["[data-stabs]", "[data-sbody]"], ["[data-ptabs]", "[data-pbody]"]]) {
+    const tabs = app.querySelector(tabsSel), body = app.querySelector(bodySel);
+    if (!tabs) continue;
+    tabs.addEventListener("click", e => {
+      const b = e.target.closest("button"); if (!b) return;
+      tabs.querySelectorAll("button").forEach(x => x.setAttribute("aria-selected", x === b));
+      body.querySelectorAll(":scope > [data-k]").forEach(x => x.hidden = x.dataset.k !== b.dataset.k);
+    });
+  }
+}
+
+/* ---------- track record ---------- */
+function calibSvg(bins) {
+  const W = 300, H = 220, pad = 40, sx = p => pad + (p - 0.5) / 0.5 * (W - pad - 10), sy = p => H - pad - (p - 0.5) / 0.5 * (H - pad - 10);
+  const pts = bins.filter(b => b.n >= 5);
+  return `<svg class="calib" viewBox="0 0 ${W} ${H}" role="img" aria-label="Calibration: chance given vs actual hit rate">
+    <line x1="${sx(0.5)}" y1="${sy(0.5)}" x2="${sx(1)}" y2="${sy(1)}" stroke="currentColor" stroke-opacity=".3" stroke-dasharray="4 4"/>
+    ${[0.5, 0.75, 1].map(v => `<text x="${sx(v)}" y="${H - 12}" font-size="11" text-anchor="middle" fill="currentColor" opacity=".6">${v * 100}%</text><text x="${pad - 6}" y="${sy(v) + 4}" font-size="11" text-anchor="end" fill="currentColor" opacity=".6">${v * 100}%</text>`).join("")}
+    ${pts.map(b => `<circle cx="${sx(b.p)}" cy="${sy(Math.max(0.5, Math.min(1, b.hit)))}" r="${4 + Math.sqrt(b.n) / 2}" fill="var(--ball)" fill-opacity=".85"><title>${pct(b.p)} given · ${pct(b.hit)} actual · ${b.n} games</title></circle>`).join("")}
+  </svg><p class="sub small">Horizontal: chance given to the favourite. Vertical: how often they won. The closer to the diagonal, the better calibrated.</p>`;
+}
+function summaryBlock(S, label) {
+  if (!S || !S.n) return `<p class="empty">No games scored yet.</p>`;
+  const duel = (m, b, lab) => { const mx = Math.max(m, b); return `<div class="duel"><span class="small">Model</span><span class="bar"><i style="width:${m / mx * 100}%;background:var(--ball)"></i></span><span class="num">${fx(m, 3)}</span>
+    <span class="small">${lab}</span><span class="bar"><i style="width:${b / mx * 100}%;background:var(--muted)"></i></span><span class="num">${fx(b, 3)}</span></div>`; };
+  return `<div class="kpis">
+      <div class="kpi"><div class="v">${S.n}</div><div class="l">games ${label}</div></div>
+      <div class="kpi"><div class="v">${pct(S.win_acc)}</div><div class="l">winner right (average chance given: ${pct(S.win_p)})</div></div>
+      ${S.calls ? `<div class="kpi"><div class="v">${pct(S.calls.hit)}</div><div class="l">of ${S.calls.n} calls came true (average chance: ${pct(S.calls.p)})</div></div>` : ""}
+      <div class="kpi"><div class="v">${pct(S.spread_acc)}</div><div class="l">favourite won by more than the margin line</div></div></div>
+    <div class="grid2" style="margin-top:14px"><div class="card"><h3>Win probability error</h3>${duel(S.brier, S.base_brier, "Home court only")}
+      <p class="sub small" style="margin-top:8px">Brier score: lower is better. The baseline gives every home team the same chance (the league's home win rate).</p></div>
+      <div class="card"><h3>Calibration</h3>${calibSvg(S.calib || [])}</div></div>
+    <div class="tbl-wrap" style="margin-top:14px"><table class="t"><thead><tr><th class="l">Stat (game total)</th><th>Model avg error</th><th>League-average error</th><th>Bias</th><th>Calls</th><th>Hit rate</th><th>Avg chance</th></tr></thead><tbody>
+      ${["win", ...STATS].map(k => { const st = S.stats[k], c = S.calls && S.calls.by[k];
+        return `<tr><td class="l">${SN[k]}</td><td>${st ? fx(st.mae) : "–"}</td><td>${st ? fx(st.base_mae) : "–"}</td><td>${st ? sgn(st.bias) : "–"}</td><td>${c ? c.n : "–"}</td><td>${c ? pct(c.hit) : "–"}</td><td>${c ? pct(c.p) : "–"}</td></tr>`; }).join("")}
+    </tbody></table></div>`;
+}
+async function renderAccuracy() {
+  setNav("historial"); title("Track record");
+  const A = await get("accuracy.json");
+  const rows = (A.recent || []).map(r => `<tr><td class="l">${sFmt.format(new Date(r.date))}</td><td class="l">${lgPill(r.league)}</td><td class="l"><a href="#/partido/${encodeURIComponent(r.id)}">${esc(r.home)} ${r.score[0]}-${r.score[1]} ${esc(r.away)}</a></td><td>${r.win_ok ? '<span class="pos">✓</span>' : '<span class="neg">✗</span>'} ${pct(r.p_pick)}</td><td>${r.stats.pts ? sgn(r.stats.pts.err) : "–"}</td><td>${callScore(r.calls_hit, r.calls.length)}</td></tr>`).join("");
+  const bt = Object.entries(A.backtest || {});
+  app.innerHTML = `<div class="wrap"><section class="hero"><h1>Track record</h1><p>Every estimate is frozen at tip-off and compared with what happened. This is where you see whether the chances are worth what they say.</p></section>
+    <section class="section"><h2>All leagues</h2>${summaryBlock(A.overall, "scored")}</section>
+    ${Object.entries(A.leagues || {}).filter(([, S]) => S && S.n).map(([lg, S]) => `<section class="section"><h2>${LEAGUES[lg]}</h2>${summaryBlock(S, "scored")}</section>`).join("")}
+    ${rows ? `<section class="section"><h2>Latest scored games</h2><div class="tbl-wrap"><table class="t"><thead><tr><th class="l">Date</th><th class="l">League</th><th class="l">Game</th><th>Winner</th><th>Points error</th><th>Calls</th></tr></thead><tbody>${rows}</tbody></table></div></section>` : ""}
+    ${bt.length ? `<section class="section"><h2>Test on last season</h2><p class="note">Rather than wait months, the same method was run through last season week by week, using only the games already played at each point. It does not count in the live record above, but it shows what to expect.</p>
+      ${bt.map(([lg, S]) => `<h3 style="margin-top:22px">${LEAGUES[lg]} · season ${esc(S.season)}</h3>${summaryBlock(S, "tested")}`).join("")}</section>` : ""}
+  </div>`;
+}
+
+function renderAbout() {
+  setNav("about"); title("How it works");
+  const L = (META && META.leagues) || {};
+  app.innerHTML = `<div class="wrap"><section class="hero"><h1>How it works</h1></section>
+  <section class="section"><h2>Where the data comes from</h2>
+    <p>Every 3 hours an automatic job downloads the schedule, results and box scores: the <b>NBA</b> from ESPN's public feed (including its injury report), the <b>EuroLeague</b> from its official API and <b>Liga ACB</b> from the pages of acb.com. ACB has no open data feed, so its website is read directly: that is why it is marked beta, and if the site changes it may stop updating until the reader is adjusted. Team names are always shown exactly as each source publishes them.</p></section>
+  <section class="section"><h2>Rating each team</h2>
+    <p>For each stat (points, rebounds, assists and threes) the model fits a regression on every game in the league: what a team does is explained as the <b>league average</b>, plus its <b>offence</b>, plus what the <b>opposing defence</b> usually allows, plus <b>home court</b> and, in the NBA, the effect of the <b>second night of a back-to-back</b>. Home court and fatigue are not assumed: they are measured from each league's data${L.nba && L.nba.home_adv != null ? ` (right now, in the NBA, home court is worth ${sgn(L.nba.home_adv)} points and a back-to-back ${sgn(L.nba.b2b)})` : ""}.</p>
+    <p>Recent games count more (a game loses half its weight every 60 days in the NBA and every 90 in Europe) and last season counts only 35%, because rosters change. Teams are also pulled towards the average while they have few games, so three good results don't make them runaway favourites.</p></section>
+  <section class="section"><h2>From ratings to probabilities</h2>
+    <p>Each team's expected points give the expected margin. Its typical error is measured on this season's games (and widened by 8% to stay cautious), and a normal distribution turns it into a <b>win probability</b>. The same goes for each stat's total: for each line (say, over or under 225.5 points) the model works out the chance of finishing above or below it.</p>
+    <p>A <b>call</b> for a stat is the tightest line with at least an <b>85% chance</b>, on the side where this game differs from a typical game in the league. If no line gets there, there is no call. The winner is a call too when the favourite has at least 85%. So each game has up to 5 calls, and afterwards the site counts how many came true.</p></section>
+  <section class="section"><h2>Absences and players</h2>
+    <p>For NBA games in the next two days the injury report is read. A player who is out takes 35% of his points per game off his team (40% of rebounds, assists and threes), because team-mates cover the rest; if he already missed most of the last 10 games he counts half, because the rating has already seen the team without him. This is a rule of thumb, not measured. Player estimates combine his last 10 games and the season, adjusted to the game, and are not scored.</p></section>
+  <section class="section"><h2>Honesty</h2>
+    <p>Estimates are redone on every update until tip-off; then they are <b>frozen</b> and never touched again. Afterwards they are compared with the result and summarised in the <a href="#/historial">track record</a>, next to a simple baseline (the league average and home court) to show whether the model adds anything. The GitHub repository's history keeps every version, so anyone can check they existed before the game.</p>
+    <p>These are statistical estimates to understand games, not betting advice.</p></section></div>`;
+}
+
+/* ---------- search ---------- */
+let SEARCH = null;
+async function searchData() { if (!SEARCH) SEARCH = await get("search.json"); return SEARCH; }
+const norm = s => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+function runSearch(q, D) {
+  const n = norm(q.trim());
+  if (n.length < 2) return [];
+  const teams = D.teams.filter(t => norm(t.name).includes(n) || norm(t.abbr || "") === n).slice(0, 6).map(t => ({ href: `#/equipo/${encodeURIComponent(t.id)}`, label: t.name, sub: LEAGUES[t.league] }));
+  const matches = D.matches.filter(m => norm(m.name).includes(n)).slice(0, 6).map(m => ({ href: `#/partido/${encodeURIComponent(m.id)}`, label: m.name, sub: sFmt.format(new Date(m.date)) }));
+  return [...teams, ...matches];
+}
+function bindSearch() {
+  const form = document.querySelector("[data-search]"), input = form.querySelector("input"), drop = form.querySelector(".drop");
+  let items = [], on = -1;
+  const draw = () => { drop.hidden = !items.length; drop.innerHTML = items.map((x, i) => `<a href="${x.href}" class="${i === on ? "on" : ""}"><span>${esc(x.label)}</span><span class="sub small">${esc(x.sub)}</span></a>`).join(""); };
+  input.addEventListener("input", async () => { items = runSearch(input.value, await searchData()); on = -1; draw(); });
+  input.addEventListener("keydown", e => {
+    if (e.key === "ArrowDown") { on = Math.min(items.length - 1, on + 1); draw(); e.preventDefault(); }
+    else if (e.key === "ArrowUp") { on = Math.max(0, on - 1); draw(); e.preventDefault(); }
+    else if (e.key === "Escape") { items = []; draw(); }
+  });
+  form.addEventListener("submit", e => { e.preventDefault(); const x = items[Math.max(0, on)]; if (x) { location.hash = x.href; input.value = ""; items = []; draw(); } });
+  drop.addEventListener("click", () => { input.value = ""; items = []; draw(); });
+  document.addEventListener("click", e => { if (!form.contains(e.target)) { items = []; draw(); } });
+}
+
+/* ---------- router ---------- */
+async function route() {
+  const h = decodeURIComponent(location.hash.replace(/^#\/?/, ""));
+  const [page, arg] = [h.split("/")[0], h.split("/").slice(1).join("/")];
+  app.innerHTML = `<div class="wrap"><p class="loading">Loading…</p></div>`;
+  try {
+    if (!page) await renderHome();
+    else if (page === "liga") await renderLeague(arg);
+    else if (page === "equipos") await renderTeams();
+    else if (page === "equipo") await renderTeam(arg);
+    else if (page === "partido") await renderMatch(arg);
+    else if (page === "historial") await renderAccuracy();
+    else if (page === "como-funciona") renderAbout();
+    else await renderHome();
+  } catch (e) {
+    console.error(e);
+    app.innerHTML = `<div class="wrap"><section class="hero"><h1>Not found</h1><p>There is no data for this page yet.</p><p><a href="#/">Back to home</a></p></section></div>`;
+  }
+  window.scrollTo(0, 0);
+  app.focus({ preventScroll: true });
+}
+async function boot() {
+  try {
+    META = await get("meta.json");
+    document.getElementById("freshness").textContent = `Data updated ${ago(META.updated)} (${new Date(META.updated).toLocaleString("en-GB")}).`;
+  } catch (e) { /* first deploy: no data yet */ }
+  bindSearch();
+  window.addEventListener("hashchange", route);
+  route();
+}
+boot();

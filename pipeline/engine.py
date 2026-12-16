@@ -1,0 +1,193 @@
+"""Fit, predict upcoming games, freeze estimates at tip-off and score them after the game."""
+from __future__ import annotations
+
+import math
+from datetime import datetime, timedelta
+
+from model.predict import predict_game
+from model.ratings import LEAGUES, fit_stat, game_spread, rest_flags
+from pipeline.common import DATA, STATS, iso, log, now_utc, parse_iso, read_json, season_label, current_season_start, write_json
+
+PREDICT_DAYS = 14
+
+
+def pred_path(league, gid):
+    return DATA / "predictions" / league / f"{gid}.json"
+
+
+def fit_league(games: list[dict], league: str, ref: datetime, season: str):
+    rest = rest_flags(games)
+    fits = {k: fit_stat(games, k, league, ref, season, rest) for k in STATS}
+    spreads = game_spread(games, fits, ref, season, rest)
+    return fits, spreads, rest
+
+
+def predict_upcoming(league: str, store: dict, ref: datetime | None = None) -> dict:
+    """Write/refresh estimates for games in the next PREDICT_DAYS; freeze the ones that have started."""
+    ref = ref or now_utc()
+    games = list(store.values())
+    season = season_label(current_season_start(ref))
+    fits, spreads, rest = fit_league(games, league, ref, season)
+    made = frozen = 0
+    for g in games:
+        if not g.get("date"):
+            continue
+        p = pred_path(league, g["id"])
+        old = read_json(p)
+        start = parse_iso(g["date"])
+        if old and not old.get("frozen") and (start <= ref or g["status"] != "scheduled"):
+            old["frozen"] = True
+            old["frozen_at"] = iso(ref)
+            write_json(p, old)
+            frozen += 1
+            continue
+        if old and old.get("frozen"):
+            continue
+        if g["status"] != "scheduled" or not (ref < start <= ref + timedelta(days=PREDICT_DAYS)):
+            continue
+        if league == "acb" and not g.get("time_known"):
+            pass  # still estimated; the page notes that the tip-off time is not confirmed
+        pred = predict_game(g, games, fits, spreads, rest, season, out=g.get("out"), ref=ref)
+        if pred:
+            write_json(p, pred)
+            made += 1
+    log(league, f"estimates: {made} updated, {frozen} frozen")
+    return {"fits": fits, "spreads": spreads, "rest": rest, "season": season}
+
+
+def score(pred: dict, g: dict, baseline: dict) -> dict | None:
+    """Compare a frozen estimate with the result."""
+    if not g.get("score") or not g.get("box"):
+        return None
+    sh, sa = g["score"]["home"], g["score"]["away"]
+    if sh == sa:
+        return None
+    y = 1.0 if sh > sa else 0.0
+    ph = pred["win"]["home"]
+    out = {"id": g["id"], "date": g["date"], "league": g["league"],
+           "home": g["home"]["short"], "away": g["away"]["short"], "score": [sh, sa],
+           "win_ok": (ph >= 0.5) == (y == 1.0), "p_pick": max(ph, 1 - ph),
+           "brier": round((ph - y) ** 2, 4), "base_brier": round((baseline["home_win"] - y) ** 2, 4),
+           "stats": {}}
+    for k in STATS:
+        s = pred["stats"].get(k)
+        bh, ba = g["box"]["home"].get(k), g["box"]["away"].get(k)
+        if not s or bh is None or ba is None:
+            continue
+        actual = bh + ba
+        out["stats"][k] = {"actual": actual, "exp": s["total"], "err": round(actual - s["total"], 1),
+                           "base_err": round(actual - (baseline["totals"].get(k) or s["league_total"]), 1)}
+    fav, line = pred["spread"]["fav"], pred["spread"]["line"]
+    fav_margin = (sh - sa) if fav == "home" else (sa - sh)
+    out["spread_ok"] = fav_margin > line
+    calls = []
+    for c in pred.get("calls", []):
+        if c["stat"] == "win":
+            ok = (c["pick"] == "home") == (y == 1.0)
+        else:
+            st = out["stats"].get(c["stat"])
+            if not st:
+                continue
+            ok = st["actual"] > c["line"] if c["side"] == "over" else st["actual"] < c["line"]
+        calls.append({**c, "ok": ok})
+    out["calls"] = calls
+    out["calls_hit"] = sum(1 for c in calls if c["ok"])
+    return out
+
+
+def baseline_at(games: list[dict], when: str, season: str) -> dict:
+    """What a plain average would have said before this game: home win rate and average totals."""
+    prev = [g for g in games if g.get("status") == "final" and g.get("box") and g.get("season") == season
+            and g["date"] < when and g.get("score")]
+    if len(prev) < 10:
+        prev = [g for g in games if g.get("status") == "final" and g.get("box") and g["date"] < when and g.get("score")][-300:]
+    hw = sum(1 for g in prev if g["score"]["home"] > g["score"]["away"]) / len(prev) if prev else 0.6
+    totals = {}
+    for k in STATS:
+        v = [g["box"]["home"][k] + g["box"]["away"][k] for g in prev
+             if g["box"]["home"].get(k) is not None and g["box"]["away"].get(k) is not None]
+        totals[k] = sum(v) / len(v) if v else None
+    return {"home_win": hw, "totals": totals}
+
+
+def score_all(league: str, store: dict) -> list[dict]:
+    games = list(store.values())
+    results = []
+    folder = DATA / "predictions" / league
+    if not folder.exists():
+        return results
+    for p in sorted(folder.glob("*.json")):
+        pred = read_json(p)
+        if not pred or not pred.get("frozen"):
+            continue
+        g = store.get(pred["id"])
+        if not g or g.get("status") != "final":
+            continue
+        r = score(pred, g, baseline_at(games, g["date"], g.get("season")))
+        if r:
+            results.append(r)
+    write_json(DATA / "results" / f"{league}.json", results)
+    return results
+
+
+def summarize(results: list[dict]) -> dict | None:
+    if not results:
+        return None
+    n = len(results)
+    s = {"n": n,
+         "win_acc": sum(r["win_ok"] for r in results) / n,
+         "win_p": sum(r["p_pick"] for r in results) / n,
+         "brier": sum(r["brier"] for r in results) / n,
+         "base_brier": sum(r["base_brier"] for r in results) / n,
+         "spread_acc": sum(r["spread_ok"] for r in results) / n,
+         "stats": {}}
+    for k in STATS:
+        rr = [r["stats"][k] for r in results if k in r["stats"]]
+        if rr:
+            s["stats"][k] = {"n": len(rr), "mae": sum(abs(x["err"]) for x in rr) / len(rr),
+                             "base_mae": sum(abs(x["base_err"]) for x in rr) / len(rr),
+                             "bias": sum(x["err"] for x in rr) / len(rr)}
+    calls = [c for r in results for c in r.get("calls", [])]
+    if calls:
+        s["calls"] = {"n": len(calls), "hit": sum(c["ok"] for c in calls) / len(calls),
+                      "p": sum(c["p"] for c in calls) / len(calls), "by": {}}
+        for st in ["win"] + STATS:
+            cc = [c for c in calls if c["stat"] == st]
+            if cc:
+                s["calls"]["by"][st] = {"n": len(cc), "hit": sum(c["ok"] for c in cc) / len(cc),
+                                        "p": sum(c["p"] for c in cc) / len(cc)}
+    bins = []
+    for lo in (0.5, 0.6, 0.7, 0.8, 0.9):
+        rr = [r for r in results if lo <= r["p_pick"] < lo + 0.1 + (1e-9 if lo == 0.9 else 0)]
+        if rr:
+            bins.append({"lo": lo, "n": len(rr), "p": sum(r["p_pick"] for r in rr) / len(rr),
+                         "hit": sum(r["win_ok"] for r in rr) / len(rr)})
+    s["calib"] = bins
+    return s
+
+
+def backtest(league: str, store: dict, step_days: int = 7) -> list[dict] | None:
+    """Walk-forward test on the last complete season: refit every week, estimate that week's games,
+    score them. Same code as the live estimates; nothing from the future is used."""
+    games = sorted((g for g in store.values() if g.get("date")), key=lambda g: g["date"])
+    cur = current_season_start(now_utc())
+    season = season_label(cur - 1)
+    sg = [g for g in games if g.get("season") == season and g.get("status") == "final" and g.get("box")]
+    if len(sg) < 100:
+        return None
+    start = parse_iso(sg[0]["date"]) + timedelta(days=21)
+    end = parse_iso(sg[-1]["date"])
+    out, t = [], start
+    while t <= end:
+        fits, spreads, rest = fit_league(games, league, t, season)
+        if fits.get("pts"):
+            week = [g for g in sg if t <= parse_iso(g["date"]) < t + timedelta(days=step_days)]
+            for g in week:
+                pred = predict_game(g, games, fits, spreads, rest, season, ref=t)
+                if pred:
+                    r = score(pred, g, baseline_at(games, g["date"], season))
+                    if r:
+                        out.append(r)
+        t += timedelta(days=step_days)
+    log(league, f"backtest on {season}: {len(out)} games")
+    return out

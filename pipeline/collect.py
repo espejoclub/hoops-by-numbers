@@ -1,0 +1,96 @@
+"""Download new games and box scores into data/games/<league>.json (an id -> game store)."""
+from __future__ import annotations
+
+from datetime import timedelta
+
+from pipeline.common import DATA, current_season_start, log, now_utc, parse_iso, read_json, write_json
+from pipeline.sources import acb, espn_nba, euroleague
+
+AHEAD_DAYS = 14
+MAX_BOX_PER_RUN = 2500
+
+
+def store_path(league):
+    return DATA / "games" / f"{league}.json"
+
+
+def load(league) -> dict:
+    return read_json(store_path(league), {}) or {}
+
+
+def merge(store: dict, fresh: list[dict]) -> int:
+    n = 0
+    for g in fresh:
+        old = store.get(g["id"])
+        if old:
+            for k in ("box", "players", "out"):
+                if old.get(k) and not g.get(k):
+                    g[k] = old[k]
+            if old.get("status") == "final" and g["status"] != "final":
+                continue  # never step back from a final result
+            if old.get("score") != g.get("score") and g["status"] == "final":
+                g["box"], g["players"] = None, None  # score corrected: fetch the box again
+        else:
+            n += 1
+        store[g["id"]] = {**(old or {}), **g}
+    return n
+
+
+def collect(league: str, *, bootstrap_seasons: int = 2) -> dict:
+    store = load(league)
+    today = now_utc()
+    cur = current_season_start(today)
+    first_run = not store
+    fresh: list[dict] = []
+    if league == "nba":
+        if first_run:
+            start, _ = espn_nba.season_window(cur - (bootstrap_seasons - 1))
+        else:
+            start = today - timedelta(days=3)
+            pending = [parse_iso(g["date"]) for g in store.values()
+                       if g["status"] in ("scheduled", "live") and g.get("date") and parse_iso(g["date"]) < today]
+            if pending:
+                start = min(start, min(pending) - timedelta(days=1))
+        fresh = espn_nba.fetch_dates(start.replace(hour=0, minute=0, second=0, microsecond=0), today + timedelta(days=AHEAD_DAYS))
+    elif league == "euroliga":
+        years = range(cur - (bootstrap_seasons - 1), cur + 1) if first_run else [cur]
+        for y in years:
+            fresh += euroleague.fetch_season(y)
+    elif league == "acb":
+        if first_run:
+            for y in range(cur - (bootstrap_seasons - 1), cur):
+                fresh += acb.fetch_season(y, current=False)
+        fresh += acb.fetch_season(cur, current=True)
+    added = merge(store, fresh)
+    log(league, f"{len(fresh)} games read, {added} new")
+
+    fetch_box = {"nba": espn_nba.fetch_box, "euroliga": euroleague.fetch_box, "acb": acb.fetch_box}[league]
+    todo = [g for g in store.values() if g["status"] == "final" and not g.get("box") and not g.get("no_box")]
+    todo.sort(key=lambda g: g.get("date") or "", reverse=True)
+    done = fail = 0
+    for g in todo[:MAX_BOX_PER_RUN]:
+        try:
+            fetch_box(g)
+            if g.get("box"):
+                done += 1
+            else:
+                g["box_tries"] = g.get("box_tries", 0) + 1
+                if g["box_tries"] >= 3:
+                    g["no_box"] = True
+        except Exception as e:
+            fail += 1
+            g["box_tries"] = g.get("box_tries", 0) + 1
+            if g["box_tries"] >= 3:
+                g["no_box"] = True
+            if fail <= 3:
+                log(league, "box score", g["id"], "failed:", e)
+    if todo:
+        log(league, f"box scores: {done} new, {fail} failed, {max(0, len(todo) - MAX_BOX_PER_RUN)} pending")
+
+    if league == "nba":  # injury report for games in the next 2 days
+        soon = [g for g in store.values() if g["status"] == "scheduled" and g.get("date")
+                and today <= parse_iso(g["date"]) <= today + timedelta(days=2)]
+        for g in soon:
+            g["out"] = espn_nba.fetch_out(g)
+    write_json(store_path(league), store, compact=True)
+    return store
