@@ -2,22 +2,22 @@
  "id": "el-2026-193",
  "league": "euroliga",
  "date": "2026-12-29T17:45:00Z",
- "made_at": "2026-12-16T23:27:24Z",
- "model": "1.0",
+ "made_at": "2026-12-16T23:51:39Z",
+ "model": "1.1",
  "home": "el-ULK",
  "away": "el-PAN",
  "win": {
-  "home": 0.615,
-  "away": 0.385
+  "home": 0.603,
+  "away": 0.397
  },
  "margin": {
-  "mean": 3.4,
-  "sd": 11.6
+  "mean": 3.1,
+  "sd": 12.0
  },
  "spread": {
   "fav": "home",
   "line": 3.5,
-  "p": 0.497
+  "p": 0.488
  },
  "score": {
   "home": 82,
@@ -25,11 +25,11 @@
  },
  "stats": {
   "pts": {
-   "home": 82.3,
-   "away": 78.9,
+   "home": 82.2,
+   "away": 79.0,
    "total": 161.2,
    "sd_total": 18.88,
-   "sd_margin": 11.6,
+   "sd_margin": 12.0,
    "parts": {
     "home": {
      "average": 85.21,
@@ -87,27 +87,31 @@
     "Panathinaikos AKTOR Athens: 78.9 points expected (the opposing defence allows 5.6 fewer than average).",
     "In total, 161.2: 12.3 below a typical game in this league (173.5).",
     "Call: under 181.5 (86% chance)."
-   ]
+   ],
+   "margin_adj": {
+    "home": -0.13,
+    "away": 0.13
+   }
   },
   "reb": {
-   "home": 36.4,
-   "away": 35.2,
-   "total": 71.6,
-   "sd_total": 8.11,
-   "sd_margin": 7.36,
+   "home": 36.5,
+   "away": 35.3,
+   "total": 71.8,
+   "sd_total": 8.13,
+   "sd_margin": 7.38,
    "parts": {
     "home": {
-     "average": 35.6,
-     "home": 0.75,
-     "attack": 1.23,
-     "opp_defence": -1.17,
+     "average": 35.65,
+     "home": 0.77,
+     "attack": 1.2,
+     "opp_defence": -1.14,
      "fatigue": 0.0
     },
     "away": {
-     "average": 35.6,
+     "average": 35.65,
      "home": 0.0,
-     "attack": -0.16,
-     "opp_defence": -0.24,
+     "attack": -0.13,
+     "opp_defence": -0.2,
      "fatigue": 0.0
     }
    },
@@ -123,34 +127,34 @@
    "lines": [
     {
      "line": 65.5,
-     "over": 0.775
+     "over": 0.78
     },
     {
      "line": 68.5,
-     "over": 0.65
+     "over": 0.657
     },
     {
      "line": 71.5,
-     "over": 0.506
+     "over": 0.514
     },
     {
      "line": 74.5,
-     "over": 0.361
+     "over": 0.369
     },
     {
      "line": 77.5,
-     "over": 0.234
+     "over": 0.241
     }
    ],
    "call": {
     "side": "under",
     "line": 80.5,
-    "p": 0.864
+    "p": 0.858
    },
    "why": [
-    "Fenerbahce Tarfin Istanbul: 36.4 rebounds expected (their offence produces 1.2 more than average; the opposing defence allows 1.2 fewer than average; home court adds +0.8).",
-    "Panathinaikos AKTOR Athens: 35.2 rebounds expected.",
-    "In total, 71.6: 0.5 below a typical game in this league (72.1).",
+    "Fenerbahce Tarfin Istanbul: 36.5 rebounds expected (their offence produces 1.2 more than average; the opposing defence allows 1.1 fewer than average; home court adds +0.8).",
+    "Panathinaikos AKTOR Athens: 35.3 rebounds expected.",
+    "In total, 71.8: 0.3 below a typical game in this league (72.1).",
     "Call: under 80.5 (86% chance)."
    ]
   },
@@ -223,21 +227,21 @@
    "home": 9.7,
    "away": 8.5,
    "total": 18.2,
-   "sd_total": 4.55,
-   "sd_margin": 4.39,
+   "sd_total": 4.67,
+   "sd_margin": 4.54,
    "parts": {
     "home": {
-     "average": 9.52,
-     "home": 0.5,
-     "attack": 0.0,
-     "opp_defence": -0.36,
+     "average": 9.55,
+     "home": 0.45,
+     "attack": 0.03,
+     "opp_defence": -0.35,
      "fatigue": 0.0
     },
     "away": {
-     "average": 9.52,
+     "average": 9.55,
      "home": 0.0,
-     "attack": 0.04,
-     "opp_defence": -1.04,
+     "attack": 0.08,
+     "opp_defence": -1.11,
      "fatigue": 0.0
     }
    },
@@ -253,35 +257,35 @@
    "lines": [
     {
      "line": 14.5,
-     "over": 0.791
+     "over": 0.786
     },
     {
      "line": 16.5,
-     "over": 0.645
+     "over": 0.642
     },
     {
      "line": 18.5,
-     "over": 0.473
+     "over": 0.474
     },
     {
      "line": 20.5,
-     "over": 0.306
+     "over": 0.311
     },
     {
      "line": 22.5,
-     "over": 0.172
+     "over": 0.179
     }
    ],
    "call": {
     "side": "under",
     "line": 23.5,
-    "p": 0.878
+    "p": 0.872
    },
    "why": [
     "Fenerbahce Tarfin Istanbul: 9.7 threes expected (the opposing defence allows 0.4 fewer than average; home court adds +0.5).",
-    "Panathinaikos AKTOR Athens: 8.5 threes expected (the opposing defence allows 1.0 fewer than average).",
+    "Panathinaikos AKTOR Athens: 8.5 threes expected (the opposing defence allows 1.1 fewer than average).",
     "In total, 18.2: 1.4 below a typical game in this league (19.6).",
-    "Call: under 23.5 (88% chance)."
+    "Call: under 23.5 (87% chance)."
    ]
   }
  },
@@ -375,7 +379,7 @@
   }
  },
  "fit": {
-  "home_adv": 2.91,
+  "home_adv": 3.2,
   "b2b": 0.0,
   "n_games": 572
  },
@@ -402,7 +406,7 @@
      "min": 25.2
     },
     "proj": {
-     "pts": 11.5,
+     "pts": 11.4,
      "reb": 3.9,
      "ast": 1.8,
      "fg3m": 1.8
@@ -501,7 +505,7 @@
     },
     "proj": {
      "pts": 11.3,
-     "reb": 3.8,
+     "reb": 3.9,
      "ast": 1.4,
      "fg3m": 2.0
     },
@@ -598,7 +602,7 @@
      "min": 20.4
     },
     "proj": {
-     "pts": 13.3,
+     "pts": 13.2,
      "reb": 3.7,
      "ast": 2.3,
      "fg3m": 0.8
@@ -647,7 +651,7 @@
      "min": 14.9
     },
     "proj": {
-     "pts": 5.6,
+     "pts": 5.5,
      "reb": 3.5,
      "ast": 0.6,
      "fg3m": 0.6
@@ -894,7 +898,7 @@
      "min": 24.2
     },
     "proj": {
-     "pts": 16.1,
+     "pts": 16.2,
      "reb": 2.8,
      "ast": 1.9,
      "fg3m": 1.9
@@ -1278,7 +1282,7 @@
    "stat": "reb",
    "side": "under",
    "line": 80.5,
-   "p": 0.864
+   "p": 0.858
   },
   {
    "stat": "ast",
@@ -1290,7 +1294,7 @@
    "stat": "fg3m",
    "side": "under",
    "line": 23.5,
-   "p": 0.878
+   "p": 0.872
   }
  ]
 }

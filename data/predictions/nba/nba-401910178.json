@@ -2,22 +2,22 @@
  "id": "nba-401910178",
  "league": "nba",
  "date": "2026-12-24T00:30:00Z",
- "made_at": "2026-12-16T23:25:38Z",
- "model": "1.0",
+ "made_at": "2026-12-16T23:51:29Z",
+ "model": "1.1",
  "home": "nba-18",
  "away": "nba-26",
  "win": {
-  "home": 0.651,
-  "away": 0.349
+  "home": 0.681,
+  "away": 0.319
  },
  "margin": {
   "mean": 5.7,
-  "sd": 14.74
+  "sd": 12.13
  },
  "spread": {
   "fav": "home",
   "line": 5.5,
-  "p": 0.505
+  "p": 0.507
  },
  "score": {
   "home": 112,
@@ -25,24 +25,24 @@
  },
  "stats": {
   "pts": {
-   "home": 112.5,
-   "away": 106.8,
-   "total": 219.3,
-   "sd_total": 19.0,
-   "sd_margin": 14.74,
+   "home": 112.4,
+   "away": 106.7,
+   "total": 219.1,
+   "sd_total": 18.96,
+   "sd_margin": 12.13,
    "parts": {
     "home": {
-     "average": 111.67,
+     "average": 111.77,
      "home": 1.62,
-     "attack": -2.49,
-     "opp_defence": 1.73,
+     "attack": -2.54,
+     "opp_defence": 1.86,
      "fatigue": 0.0
     },
     "away": {
-     "average": 111.67,
+     "average": 111.77,
      "home": 0.0,
-     "attack": -0.67,
-     "opp_defence": -4.24,
+     "attack": -0.81,
+     "opp_defence": -4.54,
      "fatigue": 0.0
     }
    },
@@ -58,56 +58,60 @@
    "lines": [
     {
      "line": 209.5,
-     "over": 0.697
+     "over": 0.694
     },
     {
      "line": 214.5,
-     "over": 0.6
+     "over": 0.596
     },
     {
      "line": 219.5,
-     "over": 0.496
+     "over": 0.492
     },
     {
      "line": 224.5,
-     "over": 0.392
+     "over": 0.389
     },
     {
      "line": 229.5,
-     "over": 0.296
+     "over": 0.292
     }
    ],
    "call": {
     "side": "under",
     "line": 239.5,
-    "p": 0.856
+    "p": 0.859
    },
    "why": [
-    "New York Knicks: 112.5 points expected (their offence produces 2.5 fewer than average; the opposing defence allows 1.7 more than average; home court adds +1.6).",
-    "Utah Jazz: 106.8 points expected (the opposing defence allows 4.2 fewer than average).",
-    "In total, 219.3: 6.0 below a typical game in this league (225.3).",
+    "New York Knicks: 112.7 points expected (their offence produces 2.5 fewer than average; the opposing defence allows 1.9 more than average; home court adds +1.6).",
+    "Utah Jazz: 106.4 points expected (the opposing defence allows 4.5 fewer than average).",
+    "In total, 219.1: 6.2 below a typical game in this league (225.3).",
     "Call: under 239.5 (86% chance)."
-   ]
+   ],
+   "margin_adj": {
+    "home": -0.3,
+    "away": 0.3
+   }
   },
   "reb": {
-   "home": 44.2,
-   "away": 43.4,
-   "total": 87.6,
-   "sd_total": 9.09,
-   "sd_margin": 9.12,
+   "home": 45.4,
+   "away": 42.1,
+   "total": 87.5,
+   "sd_total": 8.82,
+   "sd_margin": 8.98,
    "parts": {
     "home": {
-     "average": 43.43,
-     "home": 0.13,
-     "attack": 0.47,
-     "opp_defence": 0.14,
+     "average": 43.57,
+     "home": 0.04,
+     "attack": 0.95,
+     "opp_defence": 0.81,
      "fatigue": 0.0
     },
     "away": {
-     "average": 43.43,
+     "average": 43.57,
      "home": 0.0,
-     "attack": 0.15,
-     "opp_defence": -0.14,
+     "attack": 0.17,
+     "opp_defence": -1.65,
      "fatigue": 0.0
     }
    },
@@ -123,56 +127,56 @@
    "lines": [
     {
      "line": 81.5,
-     "over": 0.749
+     "over": 0.75
     },
     {
      "line": 84.5,
-     "over": 0.634
+     "over": 0.631
     },
     {
      "line": 87.5,
-     "over": 0.505
+     "over": 0.498
     },
     {
      "line": 90.5,
-     "over": 0.375
+     "over": 0.365
     },
     {
      "line": 93.5,
-     "over": 0.258
+     "over": 0.247
     }
    ],
    "call": {
     "side": "over",
     "line": 77.5,
-    "p": 0.867
+    "p": 0.871
    },
    "why": [
-    "New York Knicks: 44.2 rebounds expected (home court adds +0.1).",
-    "Utah Jazz: 43.4 rebounds expected.",
-    "In total, 87.6: 0.5 above a typical game in this league (87.1).",
+    "New York Knicks: 45.4 rebounds expected (their offence produces 0.9 more than average; the opposing defence allows 0.8 more than average; home court adds +0.0).",
+    "Utah Jazz: 42.1 rebounds expected (the opposing defence allows 1.7 fewer than average).",
+    "In total, 87.5: 0.4 above a typical game in this league (87.1).",
     "Call: over 77.5 (87% chance)."
    ]
   },
   "ast": {
-   "home": 26.5,
-   "away": 25.2,
-   "total": 51.7,
-   "sd_total": 7.2,
-   "sd_margin": 6.74,
+   "home": 27.3,
+   "away": 24.9,
+   "total": 52.2,
+   "sd_total": 7.39,
+   "sd_margin": 6.91,
    "parts": {
     "home": {
-     "average": 25.7,
-     "home": 1.04,
-     "attack": 0.25,
-     "opp_defence": -0.45,
+     "average": 25.81,
+     "home": 0.92,
+     "attack": 0.34,
+     "opp_defence": 0.27,
      "fatigue": 0.0
     },
     "away": {
-     "average": 25.7,
+     "average": 25.81,
      "home": 0.0,
-     "attack": 0.37,
-     "opp_defence": -0.91,
+     "attack": 0.82,
+     "opp_defence": -1.77,
      "fatigue": 0.0
     }
    },
@@ -187,57 +191,57 @@
    },
    "lines": [
     {
-     "line": 45.5,
-     "over": 0.806
+     "line": 46.5,
+     "over": 0.78
     },
     {
-     "line": 48.5,
-     "over": 0.672
+     "line": 49.5,
+     "over": 0.642
     },
     {
-     "line": 51.5,
-     "over": 0.511
+     "line": 52.5,
+     "over": 0.484
     },
     {
-     "line": 54.5,
-     "over": 0.349
+     "line": 55.5,
+     "over": 0.327
     },
     {
-     "line": 57.5,
-     "over": 0.21
+     "line": 58.5,
+     "over": 0.197
     }
    ],
    "call": {
     "side": "under",
-    "line": 59.5,
-    "p": 0.861
+    "line": 60.5,
+    "p": 0.87
    },
    "why": [
-    "New York Knicks: 26.5 assists expected (home court adds +1.0).",
-    "Utah Jazz: 25.2 assists expected (the opposing defence allows 0.9 fewer than average).",
-    "In total, 51.7: 0.9 below a typical game in this league (52.6).",
-    "Call: under 59.5 (86% chance)."
+    "New York Knicks: 27.3 assists expected (home court adds +0.9).",
+    "Utah Jazz: 24.9 assists expected (their offence produces 0.8 more than average; the opposing defence allows 1.8 fewer than average).",
+    "In total, 52.2: 0.4 below a typical game in this league (52.6).",
+    "Call: under 60.5 (87% chance)."
    ]
   },
   "fg3m": {
-   "home": 13.8,
-   "away": 13.0,
-   "total": 26.8,
-   "sd_total": 5.05,
-   "sd_margin": 5.25,
+   "home": 14.6,
+   "away": 12.7,
+   "total": 27.3,
+   "sd_total": 5.08,
+   "sd_margin": 5.35,
    "parts": {
     "home": {
-     "average": 13.22,
-     "home": 0.13,
-     "attack": 0.73,
-     "opp_defence": -0.27,
+     "average": 13.07,
+     "home": 0.25,
+     "attack": 0.77,
+     "opp_defence": 0.52,
      "fatigue": 0.0
     },
     "away": {
-     "average": 13.22,
+     "average": 13.07,
      "home": 0.0,
-     "attack": -0.19,
-     "opp_defence": 0.01,
+     "attack": -0.39,
+     "opp_defence": -0.02,
      "fatigue": 0.0
     }
    },
@@ -252,36 +256,36 @@
    },
    "lines": [
     {
-     "line": 22.5,
-     "over": 0.806
+     "line": 23.5,
+     "over": 0.772
     },
     {
-     "line": 24.5,
-     "over": 0.679
+     "line": 25.5,
+     "over": 0.638
     },
     {
-     "line": 26.5,
-     "over": 0.528
+     "line": 27.5,
+     "over": 0.483
     },
     {
-     "line": 28.5,
-     "over": 0.372
+     "line": 29.5,
+     "over": 0.331
     },
     {
-     "line": 30.5,
-     "over": 0.235
+     "line": 31.5,
+     "over": 0.203
     }
    ],
    "call": {
     "side": "over",
     "line": 21.5,
-    "p": 0.855
+    "p": 0.873
    },
    "why": [
-    "New York Knicks: 13.8 threes expected (their offence produces 0.7 more than average; home court adds +0.1).",
-    "Utah Jazz: 13.0 threes expected.",
-    "In total, 26.8: 0.2 above a typical game in this league (26.7).",
-    "Call: over 21.5 (86% chance)."
+    "New York Knicks: 14.6 threes expected (their offence produces 0.8 more than average; the opposing defence allows 0.5 more than average; home court adds +0.2).",
+    "Utah Jazz: 12.7 threes expected (their offence produces 0.4 fewer than average).",
+    "In total, 27.3: 0.6 above a typical game in this league (26.7).",
+    "Call: over 21.5 (87% chance)."
    ]
   }
  },
@@ -378,8 +382,8 @@
   }
  },
  "fit": {
-  "home_adv": 1.62,
-  "b2b": -0.58,
+  "home_adv": 1.63,
+  "b2b": -2.1,
   "n_games": 1705
  },
  "players": {
@@ -406,9 +410,9 @@
     },
     "proj": {
      "pts": 24.5,
-     "reb": 2.8,
-     "ast": 5.8,
-     "fg3m": 1.8
+     "reb": 2.9,
+     "ast": 6.0,
+     "fg3m": 1.9
     },
     "lines": {
      "pts": {
@@ -455,9 +459,9 @@
     },
     "proj": {
      "pts": 14.7,
-     "reb": 4.0,
-     "ast": 3.2,
-     "fg3m": 1.9
+     "reb": 4.1,
+     "ast": 3.3,
+     "fg3m": 2.0
     },
     "lines": {
      "pts": {
@@ -466,8 +470,8 @@
       "n": 10
      },
      "reb": {
-      "line": 3.5,
-      "hits": 5,
+      "line": 4.5,
+      "hits": 3,
       "n": 10
      },
      "ast": {
@@ -504,9 +508,9 @@
     },
     "proj": {
      "pts": 12.1,
-     "reb": 3.0,
-     "ast": 1.9,
-     "fg3m": 2.4
+     "reb": 3.1,
+     "ast": 2.0,
+     "fg3m": 2.6
     },
     "lines": {
      "pts": {
@@ -515,8 +519,8 @@
       "n": 10
      },
      "reb": {
-      "line": 2.5,
-      "hits": 5,
+      "line": 3.5,
+      "hits": 4,
       "n": 10
      },
      "ast": {
@@ -553,9 +557,9 @@
     },
     "proj": {
      "pts": 22.3,
-     "reb": 12.3,
-     "ast": 4.1,
-     "fg3m": 1.6
+     "reb": 12.7,
+     "ast": 4.2,
+     "fg3m": 1.7
     },
     "lines": {
      "pts": {
@@ -602,9 +606,9 @@
     },
     "proj": {
      "pts": 9.3,
-     "reb": 6.6,
-     "ast": 5.6,
-     "fg3m": 1.3
+     "reb": 6.8,
+     "ast": 5.8,
+     "fg3m": 1.4
     },
     "lines": {
      "pts": {
@@ -651,9 +655,9 @@
     },
     "proj": {
      "pts": 17.2,
-     "reb": 5.9,
+     "reb": 6.0,
      "ast": 2.4,
-     "fg3m": 2.5
+     "fg3m": 2.7
     },
     "lines": {
      "pts": {
@@ -662,7 +666,7 @@
       "n": 5
      },
      "reb": {
-      "line": 5.5,
+      "line": 6.5,
       "hits": 2,
       "n": 5
      },
@@ -700,7 +704,7 @@
     },
     "proj": {
      "pts": 5.4,
-     "reb": 1.0,
+     "reb": 1.1,
      "ast": 1.8,
      "fg3m": 1.1
     },
@@ -749,7 +753,7 @@
     },
     "proj": {
      "pts": 3.3,
-     "reb": 1.8,
+     "reb": 1.9,
      "ast": 0.9,
      "fg3m": 0.8
     },
@@ -798,9 +802,9 @@
     },
     "proj": {
      "pts": 6.7,
-     "reb": 2.8,
+     "reb": 2.9,
      "ast": 1.0,
-     "fg3m": 1.6
+     "fg3m": 1.7
     },
     "lines": {
      "pts": {
@@ -814,8 +818,8 @@
       "n": 5
      },
      "ast": {
-      "line": 0.5,
-      "hits": 3,
+      "line": 1.5,
+      "hits": 2,
       "n": 5
      },
      "fg3m": {
@@ -849,8 +853,8 @@
     },
     "proj": {
      "pts": 20.2,
-     "reb": 3.6,
-     "ast": 6.1,
+     "reb": 3.5,
+     "ast": 6.0,
      "fg3m": 2.5
     },
     "lines": {
@@ -898,9 +902,9 @@
     },
     "proj": {
      "pts": 14.8,
-     "reb": 5.0,
+     "reb": 4.8,
      "ast": 1.6,
-     "fg3m": 1.9
+     "fg3m": 1.8
     },
     "lines": {
      "pts": {
@@ -947,7 +951,7 @@
     },
     "proj": {
      "pts": 14.0,
-     "reb": 3.5,
+     "reb": 3.4,
      "ast": 3.7,
      "fg3m": 1.2
     },
@@ -996,7 +1000,7 @@
     },
     "proj": {
      "pts": 13.0,
-     "reb": 3.7,
+     "reb": 3.6,
      "ast": 1.9,
      "fg3m": 2.3
     },
@@ -1044,8 +1048,8 @@
      "min": 22.1
     },
     "proj": {
-     "pts": 10.4,
-     "reb": 6.3,
+     "pts": 10.3,
+     "reb": 6.1,
      "ast": 1.8,
      "fg3m": 0.0
     },
@@ -1094,8 +1098,8 @@
     },
     "proj": {
      "pts": 7.2,
-     "reb": 8.5,
-     "ast": 7.1,
+     "reb": 8.3,
+     "ast": 7.0,
      "fg3m": 0.6
     },
     "lines": {
@@ -1145,7 +1149,7 @@
      "pts": 11.6,
      "reb": 2.2,
      "ast": 1.5,
-     "fg3m": 2.7
+     "fg3m": 2.6
     },
     "lines": {
      "pts": {
@@ -1191,8 +1195,8 @@
      "min": 12.7
     },
     "proj": {
-     "pts": 2.6,
-     "reb": 1.8,
+     "pts": 2.5,
+     "reb": 1.7,
      "ast": 1.0,
      "fg3m": 0.4
     },
@@ -1241,7 +1245,7 @@
     },
     "proj": {
      "pts": 5.7,
-     "reb": 4.5,
+     "reb": 4.4,
      "ast": 1.3,
      "fg3m": 0.4
     },
@@ -1275,25 +1279,25 @@
    "stat": "pts",
    "side": "under",
    "line": 239.5,
-   "p": 0.856
+   "p": 0.859
   },
   {
    "stat": "reb",
    "side": "over",
    "line": 77.5,
-   "p": 0.867
+   "p": 0.871
   },
   {
    "stat": "ast",
    "side": "under",
-   "line": 59.5,
-   "p": 0.861
+   "line": 60.5,
+   "p": 0.87
   },
   {
    "stat": "fg3m",
    "side": "over",
    "line": 21.5,
-   "p": 0.855
+   "p": 0.873
   }
  ]
 }

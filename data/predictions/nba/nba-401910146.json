@@ -2,22 +2,22 @@
  "id": "nba-401910146",
  "league": "nba",
  "date": "2026-12-20T00:00:00Z",
- "made_at": "2026-12-16T23:25:38Z",
- "model": "1.0",
+ "made_at": "2026-12-16T23:51:29Z",
+ "model": "1.1",
  "home": "nba-1",
  "away": "nba-19",
  "win": {
-  "home": 0.599,
-  "away": 0.401
+  "home": 0.624,
+  "away": 0.376
  },
  "margin": {
-  "mean": 3.7,
-  "sd": 14.74
+  "mean": 3.8,
+  "sd": 12.13
  },
  "spread": {
   "fav": "home",
   "line": 3.5,
-  "p": 0.505
+  "p": 0.511
  },
  "score": {
   "home": 113,
@@ -25,25 +25,25 @@
  },
  "stats": {
   "pts": {
-   "home": 112.8,
-   "away": 109.1,
-   "total": 221.9,
-   "sd_total": 19.0,
-   "sd_margin": 14.74,
+   "home": 113.1,
+   "away": 109.3,
+   "total": 222.3,
+   "sd_total": 18.96,
+   "sd_margin": 12.13,
    "parts": {
     "home": {
-     "average": 111.67,
+     "average": 111.77,
      "home": 1.62,
-     "attack": 0.8,
-     "opp_defence": -2.72,
-     "fatigue": 1.47
+     "attack": 0.95,
+     "opp_defence": -2.59,
+     "fatigue": 1.51
     },
     "away": {
-     "average": 111.67,
+     "average": 111.77,
      "home": 0.0,
-     "attack": -1.67,
-     "opp_defence": -0.33,
-     "fatigue": -0.58
+     "attack": -1.82,
+     "opp_defence": -0.26,
+     "fatigue": -0.6
     }
    },
    "out": {
@@ -57,58 +57,62 @@
    },
    "lines": [
     {
-     "line": 211.5,
-     "over": 0.708
+     "line": 212.5,
+     "over": 0.698
     },
     {
-     "line": 216.5,
-     "over": 0.612
+     "line": 217.5,
+     "over": 0.601
     },
     {
-     "line": 221.5,
-     "over": 0.509
+     "line": 222.5,
+     "over": 0.497
     },
     {
-     "line": 226.5,
-     "over": 0.405
+     "line": 227.5,
+     "over": 0.393
     },
     {
-     "line": 231.5,
-     "over": 0.307
+     "line": 232.5,
+     "over": 0.296
     }
    ],
    "call": {
     "side": "under",
     "line": 242.5,
-    "p": 0.861
+    "p": 0.856
    },
    "why": [
-    "Atlanta Hawks: 112.8 points expected (the opposing defence allows 2.7 fewer than average; home court adds +1.6; fatigue (back-to-back games) moves it +1.5).",
-    "Orlando Magic: 109.1 points expected (their offence produces 1.7 fewer than average; fatigue (back-to-back games) moves it -0.6).",
-    "In total, 221.9: 3.4 below a typical game in this league (225.3).",
+    "Atlanta Hawks: 113.3 points expected (the opposing defence allows 2.6 fewer than average; home court adds +1.6; fatigue (back-to-back games) moves it +1.5).",
+    "Orlando Magic: 109.1 points expected (their offence produces 1.8 fewer than average; fatigue (back-to-back games) moves it -0.6).",
+    "In total, 222.3: 3.0 below a typical game in this league (225.3).",
     "Call: under 242.5 (86% chance)."
-   ]
+   ],
+   "margin_adj": {
+    "home": -0.19,
+    "away": 0.19
+   }
   },
   "reb": {
-   "home": 42.0,
-   "away": 44.0,
-   "total": 86.0,
-   "sd_total": 9.09,
-   "sd_margin": 9.12,
+   "home": 42.9,
+   "away": 43.8,
+   "total": 86.7,
+   "sd_total": 8.82,
+   "sd_margin": 8.98,
    "parts": {
     "home": {
-     "average": 43.43,
-     "home": 0.13,
-     "attack": 1.03,
-     "opp_defence": -2.18,
-     "fatigue": -0.43
+     "average": 43.57,
+     "home": 0.04,
+     "attack": 0.62,
+     "opp_defence": -1.32,
+     "fatigue": -0.03
     },
     "away": {
-     "average": 43.43,
+     "average": 43.57,
      "home": 0.0,
-     "attack": 0.48,
-     "opp_defence": 0.32,
-     "fatigue": -0.2
+     "attack": 0.04,
+     "opp_defence": 0.64,
+     "fatigue": -0.44
     }
    },
    "out": {
@@ -123,57 +127,57 @@
    "lines": [
     {
      "line": 80.5,
-     "over": 0.728
+     "over": 0.759
     },
     {
      "line": 83.5,
-     "over": 0.609
+     "over": 0.641
     },
     {
      "line": 86.5,
-     "over": 0.478
+     "over": 0.509
     },
     {
      "line": 89.5,
-     "over": 0.35
+     "over": 0.375
     },
     {
      "line": 92.5,
-     "over": 0.238
+     "over": 0.255
     }
    ],
    "call": {
     "side": "under",
-    "line": 95.5,
-    "p": 0.852
+    "line": 96.5,
+    "p": 0.867
    },
    "why": [
-    "Atlanta Hawks: 42.0 rebounds expected (their offence produces 1.0 more than average; the opposing defence allows 2.2 fewer than average; home court adds +0.1; fatigue (back-to-back games) moves it -0.4).",
-    "Orlando Magic: 44.0 rebounds expected (fatigue (back-to-back games) moves it -0.2).",
-    "In total, 86.0: 1.1 below a typical game in this league (87.1).",
-    "Call: under 95.5 (85% chance)."
+    "Atlanta Hawks: 42.9 rebounds expected (their offence produces 0.6 more than average; the opposing defence allows 1.3 fewer than average; home court adds +0.0; fatigue (back-to-back games) moves it -0.0).",
+    "Orlando Magic: 43.8 rebounds expected (the opposing defence allows 0.6 more than average; fatigue (back-to-back games) moves it -0.4).",
+    "In total, 86.7: 0.4 below a typical game in this league (87.1).",
+    "Call: under 96.5 (87% chance)."
    ]
   },
   "ast": {
-   "home": 28.5,
-   "away": 25.9,
-   "total": 54.4,
-   "sd_total": 7.2,
-   "sd_margin": 6.74,
+   "home": 28.9,
+   "away": 26.0,
+   "total": 54.9,
+   "sd_total": 7.39,
+   "sd_margin": 6.91,
    "parts": {
     "home": {
-     "average": 25.7,
-     "home": 1.04,
-     "attack": 1.53,
-     "opp_defence": -0.6,
-     "fatigue": 0.85
+     "average": 25.81,
+     "home": 0.92,
+     "attack": 2.39,
+     "opp_defence": -1.01,
+     "fatigue": 0.8
     },
     "away": {
-     "average": 25.7,
+     "average": 25.81,
      "home": 0.0,
-     "attack": 0.19,
-     "opp_defence": 0.38,
-     "fatigue": -0.4
+     "attack": 0.08,
+     "opp_defence": 0.43,
+     "fatigue": -0.31
     }
    },
    "out": {
@@ -188,57 +192,57 @@
    "lines": [
     {
      "line": 48.5,
-     "over": 0.793
+     "over": 0.807
     },
     {
      "line": 51.5,
-     "over": 0.656
+     "over": 0.678
     },
     {
      "line": 54.5,
-     "over": 0.494
+     "over": 0.522
     },
     {
      "line": 57.5,
-     "over": 0.333
+     "over": 0.363
     },
     {
      "line": 60.5,
-     "over": 0.198
+     "over": 0.225
     }
    ],
    "call": {
     "side": "over",
     "line": 46.5,
-    "p": 0.863
+    "p": 0.873
    },
    "why": [
-    "Atlanta Hawks: 28.5 assists expected (their offence produces 1.5 more than average; the opposing defence allows 0.6 fewer than average; home court adds +1.0; fatigue (back-to-back games) moves it +0.9).",
-    "Orlando Magic: 25.9 assists expected (fatigue (back-to-back games) moves it -0.4).",
-    "In total, 54.4: 1.8 above a typical game in this league (52.6).",
-    "Call: over 46.5 (86% chance)."
+    "Atlanta Hawks: 28.9 assists expected (their offence produces 2.4 more than average; the opposing defence allows 1.0 fewer than average; home court adds +0.9; fatigue (back-to-back games) moves it +0.8).",
+    "Orlando Magic: 26.0 assists expected (fatigue (back-to-back games) moves it -0.3).",
+    "In total, 54.9: 2.3 above a typical game in this league (52.6).",
+    "Call: over 46.5 (87% chance)."
    ]
   },
   "fg3m": {
-   "home": 14.1,
-   "away": 13.5,
-   "total": 27.6,
-   "sd_total": 5.05,
-   "sd_margin": 5.25,
+   "home": 14.0,
+   "away": 12.5,
+   "total": 26.5,
+   "sd_total": 5.08,
+   "sd_margin": 5.35,
    "parts": {
     "home": {
-     "average": 13.22,
-     "home": 0.13,
-     "attack": 0.33,
-     "opp_defence": 0.06,
+     "average": 13.07,
+     "home": 0.25,
+     "attack": 0.74,
+     "opp_defence": -0.38,
      "fatigue": 0.36
     },
     "away": {
-     "average": 13.22,
+     "average": 13.07,
      "home": 0.0,
-     "attack": 0.71,
-     "opp_defence": -0.34,
-     "fatigue": -0.11
+     "attack": -0.11,
+     "opp_defence": -0.58,
+     "fatigue": 0.08
     }
    },
    "out": {
@@ -252,36 +256,36 @@
    },
    "lines": [
     {
-     "line": 23.5,
-     "over": 0.791
+     "line": 22.5,
+     "over": 0.785
     },
     {
-     "line": 25.5,
-     "over": 0.661
+     "line": 24.5,
+     "over": 0.653
     },
     {
-     "line": 27.5,
-     "over": 0.507
+     "line": 26.5,
+     "over": 0.5
     },
     {
-     "line": 29.5,
-     "over": 0.353
+     "line": 28.5,
+     "over": 0.347
     },
     {
-     "line": 31.5,
-     "over": 0.219
+     "line": 30.5,
+     "over": 0.215
     }
    ],
    "call": {
-    "side": "over",
-    "line": 21.5,
-    "p": 0.886
+    "side": "under",
+    "line": 32.5,
+    "p": 0.881
    },
    "why": [
-    "Atlanta Hawks: 14.1 threes expected (home court adds +0.1; fatigue (back-to-back games) moves it +0.4).",
-    "Orlando Magic: 13.5 threes expected (their offence produces 0.7 more than average; the opposing defence allows 0.3 fewer than average; fatigue (back-to-back games) moves it -0.1).",
-    "In total, 27.6: 0.9 above a typical game in this league (26.7).",
-    "Call: over 21.5 (89% chance)."
+    "Atlanta Hawks: 14.0 threes expected (their offence produces 0.7 more than average; the opposing defence allows 0.4 fewer than average; home court adds +0.2; fatigue (back-to-back games) moves it +0.4).",
+    "Orlando Magic: 12.5 threes expected (the opposing defence allows 0.6 fewer than average; fatigue (back-to-back games) moves it +0.1).",
+    "In total, 26.5: 0.2 below a typical game in this league (26.7).",
+    "Call: under 32.5 (88% chance)."
    ]
   }
  },
@@ -378,8 +382,8 @@
   }
  },
  "fit": {
-  "home_adv": 1.62,
-  "b2b": -0.58,
+  "home_adv": 1.63,
+  "b2b": -2.1,
   "n_games": 1705
  },
  "players": {
@@ -406,8 +410,8 @@
     },
     "proj": {
      "pts": 9.1,
-     "reb": 8.2,
-     "ast": 5.8,
+     "reb": 8.3,
+     "ast": 5.9,
      "fg3m": 0.6
     },
     "lines": {
@@ -454,8 +458,8 @@
      "min": 31.4
     },
     "proj": {
-     "pts": 19.2,
-     "reb": 2.8,
+     "pts": 19.3,
+     "reb": 2.9,
      "ast": 2.6,
      "fg3m": 2.7
     },
@@ -504,7 +508,7 @@
     },
     "proj": {
      "pts": 13.5,
-     "reb": 7.0,
+     "reb": 7.2,
      "ast": 2.7,
      "fg3m": 1.8
     },
@@ -552,9 +556,9 @@
      "min": 31.3
     },
     "proj": {
-     "pts": 19.8,
-     "reb": 7.9,
-     "ast": 4.9,
+     "pts": 19.9,
+     "reb": 8.1,
+     "ast": 5.0,
      "fg3m": 1.0
     },
     "lines": {
@@ -564,12 +568,12 @@
       "n": 9
      },
      "reb": {
-      "line": 7.5,
-      "hits": 6,
+      "line": 8.5,
+      "hits": 5,
       "n": 9
      },
      "ast": {
-      "line": 4.5,
+      "line": 5.5,
       "hits": 4,
       "n": 9
      },
@@ -601,9 +605,9 @@
      "min": 27.1
     },
     "proj": {
-     "pts": 14.2,
-     "reb": 3.0,
-     "ast": 2.0,
+     "pts": 14.3,
+     "reb": 3.1,
+     "ast": 2.1,
      "fg3m": 2.8
     },
     "lines": {
@@ -613,8 +617,8 @@
       "n": 10
      },
      "reb": {
-      "line": 2.5,
-      "hits": 5,
+      "line": 3.5,
+      "hits": 4,
       "n": 10
      },
      "ast": {
@@ -652,7 +656,7 @@
     "proj": {
      "pts": 7.9,
      "reb": 3.0,
-     "ast": 5.6,
+     "ast": 5.7,
      "fg3m": 0.3
     },
     "lines": {
@@ -662,8 +666,8 @@
       "n": 9
      },
      "reb": {
-      "line": 2.5,
-      "hits": 6,
+      "line": 3.5,
+      "hits": 5,
       "n": 9
      },
      "ast": {
@@ -699,8 +703,8 @@
      "min": 25.0
     },
     "proj": {
-     "pts": 9.7,
-     "reb": 2.7,
+     "pts": 9.8,
+     "reb": 2.8,
      "ast": 1.0,
      "fg3m": 1.5
     },
@@ -748,8 +752,8 @@
      "min": 17.7
     },
     "proj": {
-     "pts": 9.2,
-     "reb": 3.4,
+     "pts": 9.3,
+     "reb": 3.5,
      "ast": 1.0,
      "fg3m": 1.7
     },
@@ -851,12 +855,12 @@
      "pts": 19.0,
      "reb": 3.0,
      "ast": 3.2,
-     "fg3m": 3.9
+     "fg3m": 3.6
     },
     "lines": {
      "pts": {
-      "line": 18.5,
-      "hits": 7,
+      "line": 19.5,
+      "hits": 6,
       "n": 10
      },
      "reb": {
@@ -900,7 +904,7 @@
      "pts": 11.2,
      "reb": 8.7,
      "ast": 1.6,
-     "fg3m": 0.7
+     "fg3m": 0.6
     },
     "lines": {
      "pts": {
@@ -946,10 +950,10 @@
      "min": 33.7
     },
     "proj": {
-     "pts": 24.9,
-     "reb": 6.5,
-     "ast": 6.7,
-     "fg3m": 0.9
+     "pts": 25.0,
+     "reb": 6.4,
+     "ast": 6.8,
+     "fg3m": 0.8
     },
     "lines": {
      "pts": {
@@ -996,9 +1000,9 @@
     },
     "proj": {
      "pts": 14.5,
-     "reb": 3.6,
+     "reb": 3.5,
      "ast": 1.6,
-     "fg3m": 3.5
+     "fg3m": 3.3
     },
     "lines": {
      "pts": {
@@ -1044,10 +1048,10 @@
      "min": 27.5
     },
     "proj": {
-     "pts": 10.8,
+     "pts": 10.9,
      "reb": 5.7,
      "ast": 4.4,
-     "fg3m": 1.7
+     "fg3m": 1.5
     },
     "lines": {
      "pts": {
@@ -1096,7 +1100,7 @@
      "pts": 12.2,
      "reb": 5.3,
      "ast": 5.1,
-     "fg3m": 1.4
+     "fg3m": 1.3
     },
     "lines": {
      "pts": {
@@ -1144,7 +1148,7 @@
     "proj": {
      "pts": 5.5,
      "reb": 6.5,
-     "ast": 1.1,
+     "ast": 1.2,
      "fg3m": 0.0
     },
     "lines": {
@@ -1194,7 +1198,7 @@
      "pts": 4.7,
      "reb": 4.2,
      "ast": 1.1,
-     "fg3m": 0.6
+     "fg3m": 0.5
     },
     "lines": {
      "pts": {
@@ -1243,7 +1247,7 @@
      "pts": 4.7,
      "reb": 1.0,
      "ast": 1.3,
-     "fg3m": 1.2
+     "fg3m": 1.1
     },
     "lines": {
      "pts": {
@@ -1275,25 +1279,25 @@
    "stat": "pts",
    "side": "under",
    "line": 242.5,
-   "p": 0.861
+   "p": 0.856
   },
   {
    "stat": "reb",
    "side": "under",
-   "line": 95.5,
-   "p": 0.852
+   "line": 96.5,
+   "p": 0.867
   },
   {
    "stat": "ast",
    "side": "over",
    "line": 46.5,
-   "p": 0.863
+   "p": 0.873
   },
   {
    "stat": "fg3m",
-   "side": "over",
-   "line": 21.5,
-   "p": 0.886
+   "side": "under",
+   "line": 32.5,
+   "p": 0.881
   }
  ]
 }

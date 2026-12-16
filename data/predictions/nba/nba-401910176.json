@@ -2,47 +2,47 @@
  "id": "nba-401910176",
  "league": "nba",
  "date": "2026-12-24T00:30:00Z",
- "made_at": "2026-12-16T23:25:38Z",
- "model": "1.0",
+ "made_at": "2026-12-16T23:51:29Z",
+ "model": "1.1",
  "home": "nba-17",
  "away": "nba-24",
  "win": {
-  "home": 0.305,
-  "away": 0.695
+  "home": 0.254,
+  "away": 0.746
  },
  "margin": {
-  "mean": -7.5,
-  "sd": 14.74
+  "mean": -8.0,
+  "sd": 12.13
  },
  "spread": {
   "fav": "away",
-  "line": 7.5,
-  "p": 0.5
+  "line": 8.5,
+  "p": 0.485
  },
  "score": {
-  "home": 109,
+  "home": 108,
   "away": 116
  },
  "stats": {
   "pts": {
-   "home": 108.6,
-   "away": 116.1,
-   "total": 224.7,
-   "sd_total": 19.0,
-   "sd_margin": 14.74,
+   "home": 108.4,
+   "away": 116.4,
+   "total": 224.8,
+   "sd_total": 18.96,
+   "sd_margin": 12.13,
    "parts": {
     "home": {
-     "average": 111.67,
+     "average": 111.77,
      "home": 1.62,
-     "attack": -0.69,
-     "opp_defence": -4.01,
+     "attack": -0.93,
+     "opp_defence": -4.17,
      "fatigue": 0.0
     },
     "away": {
-     "average": 111.67,
+     "average": 111.77,
      "home": 0.0,
-     "attack": 2.06,
-     "opp_defence": 2.38,
+     "attack": 2.22,
+     "opp_defence": 2.55,
      "fatigue": 0.0
     }
    },
@@ -58,56 +58,60 @@
    "lines": [
     {
      "line": 214.5,
-     "over": 0.704
+     "over": 0.707
     },
     {
      "line": 219.5,
-     "over": 0.608
+     "over": 0.611
     },
     {
      "line": 224.5,
-     "over": 0.504
+     "over": 0.507
     },
     {
      "line": 229.5,
-     "over": 0.4
+     "over": 0.403
     },
     {
      "line": 234.5,
-     "over": 0.303
+     "over": 0.305
     }
    ],
    "call": {
     "side": "under",
     "line": 244.5,
-    "p": 0.851
+    "p": 0.85
    },
    "why": [
-    "Brooklyn Nets: 108.6 points expected (the opposing defence allows 4.0 fewer than average; home court adds +1.6).",
-    "San Antonio Spurs: 116.1 points expected (their offence produces 2.1 more than average; the opposing defence allows 2.4 more than average).",
-    "In total, 224.7: 0.6 below a typical game in this league (225.3).",
+    "Brooklyn Nets: 108.3 points expected (the opposing defence allows 4.2 fewer than average; home court adds +1.6).",
+    "San Antonio Spurs: 116.5 points expected (their offence produces 2.2 more than average; the opposing defence allows 2.5 more than average).",
+    "In total, 224.8: 0.5 below a typical game in this league (225.3).",
     "Call: under 244.5 (85% chance)."
-   ]
+   ],
+   "margin_adj": {
+    "home": 0.08,
+    "away": -0.08
+   }
   },
   "reb": {
-   "home": 42.8,
-   "away": 43.6,
-   "total": 86.4,
-   "sd_total": 9.09,
-   "sd_margin": 9.12,
+   "home": 41.3,
+   "away": 44.9,
+   "total": 86.2,
+   "sd_total": 8.82,
+   "sd_margin": 8.98,
    "parts": {
     "home": {
-     "average": 43.43,
-     "home": 0.13,
-     "attack": -1.34,
-     "opp_defence": 0.56,
+     "average": 43.57,
+     "home": 0.04,
+     "attack": -2.22,
+     "opp_defence": -0.1,
      "fatigue": 0.0
     },
     "away": {
-     "average": 43.43,
+     "average": 43.57,
      "home": 0.0,
-     "attack": 1.93,
-     "opp_defence": -1.72,
+     "attack": 2.43,
+     "opp_defence": -1.09,
      "fatigue": 0.0
     }
    },
@@ -123,56 +127,56 @@
    "lines": [
     {
      "line": 80.5,
-     "over": 0.742
+     "over": 0.741
     },
     {
      "line": 83.5,
-     "over": 0.626
+     "over": 0.62
     },
     {
      "line": 86.5,
-     "over": 0.496
+     "over": 0.486
     },
     {
      "line": 89.5,
-     "over": 0.367
+     "over": 0.354
     },
     {
      "line": 92.5,
-     "over": 0.252
+     "over": 0.238
     }
    ],
    "call": {
     "side": "under",
-    "line": 96.5,
-    "p": 0.866
+    "line": 95.5,
+    "p": 0.854
    },
    "why": [
-    "Brooklyn Nets: 42.8 rebounds expected (their offence produces 1.3 fewer than average; home court adds +0.1).",
-    "San Antonio Spurs: 43.6 rebounds expected (their offence produces 1.9 more than average; the opposing defence allows 1.7 fewer than average).",
-    "In total, 86.4: 0.6 below a typical game in this league (87.1).",
-    "Call: under 96.5 (87% chance)."
+    "Brooklyn Nets: 41.3 rebounds expected (their offence produces 2.2 fewer than average; home court adds +0.0).",
+    "San Antonio Spurs: 44.9 rebounds expected (their offence produces 2.4 more than average; the opposing defence allows 1.1 fewer than average).",
+    "In total, 86.2: 0.9 below a typical game in this league (87.1).",
+    "Call: under 95.5 (85% chance)."
    ]
   },
   "ast": {
-   "home": 25.8,
-   "away": 27.2,
+   "home": 25.2,
+   "away": 27.9,
    "total": 53.1,
-   "sd_total": 7.2,
-   "sd_margin": 6.74,
+   "sd_total": 7.39,
+   "sd_margin": 6.91,
    "parts": {
     "home": {
-     "average": 25.7,
-     "home": 1.04,
-     "attack": -0.43,
-     "opp_defence": -0.48,
+     "average": 25.81,
+     "home": 0.92,
+     "attack": -0.77,
+     "opp_defence": -0.75,
      "fatigue": 0.0
     },
     "away": {
-     "average": 25.7,
+     "average": 25.81,
      "home": 0.0,
-     "attack": 1.02,
-     "opp_defence": 0.53,
+     "attack": 1.3,
+     "opp_defence": 0.82,
      "fatigue": 0.0
     }
    },
@@ -188,56 +192,56 @@
    "lines": [
     {
      "line": 47.5,
-     "over": 0.781
+     "over": 0.777
     },
     {
      "line": 50.5,
-     "over": 0.64
+     "over": 0.639
     },
     {
      "line": 53.5,
-     "over": 0.477
+     "over": 0.48
     },
     {
      "line": 56.5,
-     "over": 0.317
+     "over": 0.324
     },
     {
      "line": 59.5,
-     "over": 0.186
+     "over": 0.194
     }
    ],
    "call": {
     "side": "over",
-    "line": 45.5,
-    "p": 0.854
+    "line": 44.5,
+    "p": 0.879
    },
    "why": [
-    "Brooklyn Nets: 25.8 assists expected (the opposing defence allows 0.5 fewer than average; home court adds +1.0).",
-    "San Antonio Spurs: 27.2 assists expected (their offence produces 1.0 more than average; the opposing defence allows 0.5 more than average).",
-    "In total, 53.1: 0.5 above a typical game in this league (52.6).",
-    "Call: over 45.5 (85% chance)."
+    "Brooklyn Nets: 25.2 assists expected (their offence produces 0.8 fewer than average; the opposing defence allows 0.7 fewer than average; home court adds +0.9).",
+    "San Antonio Spurs: 27.9 assists expected (their offence produces 1.3 more than average; the opposing defence allows 0.8 more than average).",
+    "In total, 53.1: 0.6 above a typical game in this league (52.6).",
+    "Call: over 44.5 (88% chance)."
    ]
   },
   "fg3m": {
-   "home": 14.0,
-   "away": 13.4,
-   "total": 27.3,
-   "sd_total": 5.05,
-   "sd_margin": 5.25,
+   "home": 13.5,
+   "away": 13.0,
+   "total": 26.4,
+   "sd_total": 5.08,
+   "sd_margin": 5.35,
    "parts": {
     "home": {
-     "average": 13.22,
-     "home": 0.13,
-     "attack": 0.98,
-     "opp_defence": -0.38,
+     "average": 13.07,
+     "home": 0.25,
+     "attack": 0.58,
+     "opp_defence": -0.42,
      "fatigue": 0.0
     },
     "away": {
-     "average": 13.22,
+     "average": 13.07,
      "home": 0.0,
-     "attack": -0.24,
-     "opp_defence": 0.4,
+     "attack": -0.12,
+     "opp_defence": 0.01,
      "fatigue": 0.0
     }
    },
@@ -252,36 +256,36 @@
    },
    "lines": [
     {
-     "line": 23.5,
-     "over": 0.777
+     "line": 22.5,
+     "over": 0.781
     },
     {
-     "line": 25.5,
-     "over": 0.642
+     "line": 24.5,
+     "over": 0.649
     },
     {
-     "line": 27.5,
-     "over": 0.488
+     "line": 26.5,
+     "over": 0.496
     },
     {
-     "line": 29.5,
-     "over": 0.335
+     "line": 28.5,
+     "over": 0.343
     },
     {
-     "line": 31.5,
-     "over": 0.205
+     "line": 30.5,
+     "over": 0.212
     }
    ],
    "call": {
-    "side": "over",
-    "line": 21.5,
-    "p": 0.876
+    "side": "under",
+    "line": 32.5,
+    "p": 0.884
    },
    "why": [
-    "Brooklyn Nets: 14.0 threes expected (their offence produces 1.0 more than average; the opposing defence allows 0.4 fewer than average; home court adds +0.1).",
-    "San Antonio Spurs: 13.4 threes expected (the opposing defence allows 0.4 more than average).",
-    "In total, 27.3: 0.7 above a typical game in this league (26.7).",
-    "Call: over 21.5 (88% chance)."
+    "Brooklyn Nets: 13.5 threes expected (their offence produces 0.6 more than average; the opposing defence allows 0.4 fewer than average; home court adds +0.2).",
+    "San Antonio Spurs: 13.0 threes expected.",
+    "In total, 26.4: 0.2 below a typical game in this league (26.7).",
+    "Call: under 32.5 (88% chance)."
    ]
   }
  },
@@ -378,8 +382,8 @@
   }
  },
  "fit": {
-  "home_adv": 1.62,
-  "b2b": -0.58,
+  "home_adv": 1.63,
+  "b2b": -2.1,
   "n_games": 1705
  },
  "players": {
@@ -406,8 +410,8 @@
     },
     "proj": {
      "pts": 23.6,
-     "reb": 6.8,
-     "ast": 4.2,
+     "reb": 6.5,
+     "ast": 4.1,
      "fg3m": 1.7
     },
     "lines": {
@@ -454,10 +458,10 @@
      "min": 28.7
     },
     "proj": {
-     "pts": 15.4,
-     "reb": 2.5,
-     "ast": 4.4,
-     "fg3m": 2.5
+     "pts": 15.3,
+     "reb": 2.4,
+     "ast": 4.3,
+     "fg3m": 2.4
     },
     "lines": {
      "pts": {
@@ -504,9 +508,9 @@
     },
     "proj": {
      "pts": 20.0,
-     "reb": 7.5,
-     "ast": 2.3,
-     "fg3m": 3.3
+     "reb": 7.2,
+     "ast": 2.2,
+     "fg3m": 3.2
     },
     "lines": {
      "pts": {
@@ -553,8 +557,8 @@
     },
     "proj": {
      "pts": 8.8,
-     "reb": 8.4,
-     "ast": 4.1,
+     "reb": 8.1,
+     "ast": 4.0,
      "fg3m": 0.3
     },
     "lines": {
@@ -569,8 +573,8 @@
       "n": 10
      },
      "ast": {
-      "line": 4.5,
-      "hits": 5,
+      "line": 3.5,
+      "hits": 6,
       "n": 10
      },
      "fg3m": {
@@ -601,8 +605,8 @@
      "min": 27.0
     },
     "proj": {
-     "pts": 10.4,
-     "reb": 3.9,
+     "pts": 10.3,
+     "reb": 3.8,
      "ast": 1.5,
      "fg3m": 1.7
     },
@@ -651,8 +655,8 @@
     },
     "proj": {
      "pts": 9.0,
-     "reb": 5.9,
-     "ast": 2.5,
+     "reb": 5.7,
+     "ast": 2.4,
      "fg3m": 2.1
     },
     "lines": {
@@ -700,8 +704,8 @@
     },
     "proj": {
      "pts": 10.0,
-     "reb": 2.1,
-     "ast": 3.3,
+     "reb": 2.0,
+     "ast": 3.2,
      "fg3m": 1.3
     },
     "lines": {
@@ -711,8 +715,8 @@
       "n": 10
      },
      "reb": {
-      "line": 2.5,
-      "hits": 4,
+      "line": 1.5,
+      "hits": 6,
       "n": 10
      },
      "ast": {
@@ -750,7 +754,7 @@
     "proj": {
      "pts": 4.0,
      "reb": 1.9,
-     "ast": 1.5,
+     "ast": 1.4,
      "fg3m": 0.8
     },
     "lines": {
@@ -798,8 +802,8 @@
     },
     "proj": {
      "pts": 2.7,
-     "reb": 3.4,
-     "ast": 2.1,
+     "reb": 3.3,
+     "ast": 2.0,
      "fg3m": 0.0
     },
     "lines": {
@@ -849,9 +853,9 @@
     },
     "proj": {
      "pts": 12.6,
-     "reb": 3.4,
-     "ast": 2.9,
-     "fg3m": 2.3
+     "reb": 3.5,
+     "ast": 3.0,
+     "fg3m": 2.2
     },
     "lines": {
      "pts": {
@@ -898,8 +902,8 @@
     },
     "proj": {
      "pts": 35.2,
-     "reb": 11.7,
-     "ast": 2.9,
+     "reb": 12.1,
+     "ast": 3.0,
      "fg3m": 2.4
     },
     "lines": {
@@ -909,8 +913,8 @@
       "n": 9
      },
      "reb": {
-      "line": 11.5,
-      "hits": 6,
+      "line": 12.5,
+      "hits": 5,
       "n": 9
      },
      "ast": {
@@ -946,10 +950,10 @@
      "min": 35.0
     },
     "proj": {
-     "pts": 19.0,
-     "reb": 5.5,
-     "ast": 7.0,
-     "fg3m": 2.9
+     "pts": 19.1,
+     "reb": 5.7,
+     "ast": 7.2,
+     "fg3m": 2.8
     },
     "lines": {
      "pts": {
@@ -996,7 +1000,7 @@
     },
     "proj": {
      "pts": 9.1,
-     "reb": 4.5,
+     "reb": 4.6,
      "ast": 1.8,
      "fg3m": 2.1
     },
@@ -1044,8 +1048,8 @@
      "min": 21.2
     },
     "proj": {
-     "pts": 4.5,
-     "reb": 3.2,
+     "pts": 4.6,
+     "reb": 3.3,
      "ast": 1.1,
      "fg3m": 1.1
     },
@@ -1094,8 +1098,8 @@
     },
     "proj": {
      "pts": 12.2,
-     "reb": 4.0,
-     "ast": 5.6,
+     "reb": 4.1,
+     "ast": 5.7,
      "fg3m": 1.0
     },
     "lines": {
@@ -1105,8 +1109,8 @@
       "n": 7
      },
      "reb": {
-      "line": 3.5,
-      "hits": 5,
+      "line": 4.5,
+      "hits": 3,
       "n": 7
      },
      "ast": {
@@ -1115,8 +1119,8 @@
       "n": 7
      },
      "fg3m": {
-      "line": 1.5,
-      "hits": 2,
+      "line": 0.5,
+      "hits": 5,
       "n": 7
      }
     }
@@ -1143,8 +1147,8 @@
     },
     "proj": {
      "pts": 18.7,
-     "reb": 3.8,
-     "ast": 4.1,
+     "reb": 3.9,
+     "ast": 4.2,
      "fg3m": 0.9
     },
     "lines": {
@@ -1191,9 +1195,9 @@
      "min": 21.3
     },
     "proj": {
-     "pts": 7.3,
-     "reb": 4.5,
-     "ast": 1.6,
+     "pts": 7.4,
+     "reb": 4.6,
+     "ast": 1.7,
      "fg3m": 0.5
     },
     "lines": {
@@ -1240,7 +1244,7 @@
      "min": 11.7
     },
     "proj": {
-     "pts": 3.6,
+     "pts": 3.7,
      "reb": 1.2,
      "ast": 0.9,
      "fg3m": 0.7
@@ -1275,25 +1279,25 @@
    "stat": "pts",
    "side": "under",
    "line": 244.5,
-   "p": 0.851
+   "p": 0.85
   },
   {
    "stat": "reb",
    "side": "under",
-   "line": 96.5,
-   "p": 0.866
+   "line": 95.5,
+   "p": 0.854
   },
   {
    "stat": "ast",
    "side": "over",
-   "line": 45.5,
-   "p": 0.854
+   "line": 44.5,
+   "p": 0.879
   },
   {
    "stat": "fg3m",
-   "side": "over",
-   "line": 21.5,
-   "p": 0.876
+   "side": "under",
+   "line": 32.5,
+   "p": 0.884
   }
  ]
 }

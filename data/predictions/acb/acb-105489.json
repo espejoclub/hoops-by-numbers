@@ -2,22 +2,22 @@
  "id": "acb-105489",
  "league": "acb",
  "date": "2026-12-20T18:00:00Z",
- "made_at": "2026-12-16T23:29:09Z",
- "model": "1.0",
+ "made_at": "2026-12-16T23:51:43Z",
+ "model": "1.1",
  "home": "acb-surne-bilbao",
  "away": "acb-barca",
  "win": {
-  "home": 0.463,
-  "away": 0.537
+  "home": 0.479,
+  "away": 0.521
  },
  "margin": {
-  "mean": -1.2,
-  "sd": 12.83
+  "mean": -0.7,
+  "sd": 13.17
  },
  "spread": {
   "fav": "away",
-  "line": 1.5,
-  "p": 0.491
+  "line": 0.5,
+  "p": 0.506
  },
  "score": {
   "home": 92,
@@ -25,11 +25,11 @@
  },
  "stats": {
   "pts": {
-   "home": 91.7,
-   "away": 92.9,
+   "home": 91.9,
+   "away": 92.7,
    "total": 184.6,
    "sd_total": 17.2,
-   "sd_margin": 12.83,
+   "sd_margin": 13.17,
    "parts": {
     "home": {
      "average": 91.27,
@@ -87,27 +87,31 @@
     "Barça: 92.9 points expected (their offence produces 2.9 more than average; the opposing defence allows 1.2 fewer than average).",
     "In total, 184.6: 0.6 below a typical game in this league (185.2).",
     "Call: under 202.5 (85% chance)."
-   ]
+   ],
+   "margin_adj": {
+    "home": 0.25,
+    "away": -0.25
+   }
   },
   "reb": {
-   "home": 36.0,
+   "home": 36.1,
    "away": 37.0,
    "total": 73.0,
-   "sd_total": 8.29,
-   "sd_margin": 7.88,
+   "sd_total": 8.34,
+   "sd_margin": 7.92,
    "parts": {
     "home": {
-     "average": 36.83,
+     "average": 36.84,
      "home": 0.22,
-     "attack": -0.01,
-     "opp_defence": -1.04,
+     "attack": -0.0,
+     "opp_defence": -0.99,
      "fatigue": 0.0
     },
     "away": {
-     "average": 36.83,
+     "average": 36.84,
      "home": 0.0,
-     "attack": -0.16,
-     "opp_defence": 0.28,
+     "attack": -0.15,
+     "opp_defence": 0.27,
      "fatigue": 0.0
     }
    },
@@ -122,36 +126,36 @@
    },
    "lines": [
     {
-     "line": 66.5,
-     "over": 0.782
+     "line": 67.5,
+     "over": 0.746
     },
     {
-     "line": 69.5,
-     "over": 0.662
+     "line": 70.5,
+     "over": 0.619
     },
     {
-     "line": 72.5,
-     "over": 0.522
+     "line": 73.5,
+     "over": 0.477
     },
     {
-     "line": 75.5,
-     "over": 0.38
+     "line": 76.5,
+     "over": 0.339
     },
     {
-     "line": 78.5,
-     "over": 0.252
+     "line": 79.5,
+     "over": 0.219
     }
    ],
    "call": {
     "side": "under",
     "line": 82.5,
-    "p": 0.875
+    "p": 0.872
    },
    "why": [
-    "Surne Bilbao: 36.0 rebounds expected (the opposing defence allows 1.0 fewer than average; home court adds +0.2).",
+    "Surne Bilbao: 36.1 rebounds expected (the opposing defence allows 1.0 fewer than average; home court adds +0.2).",
     "Barça: 37.0 rebounds expected.",
-    "In total, 73.0: 0.8 below a typical game in this league (73.7).",
-    "Call: under 82.5 (88% chance)."
+    "In total, 73.0: 0.7 below a typical game in this league (73.7).",
+    "Call: under 82.5 (87% chance)."
    ]
   },
   "ast": {
@@ -221,23 +225,23 @@
   },
   "fg3m": {
    "home": 10.9,
-   "away": 11.1,
-   "total": 22.0,
-   "sd_total": 4.79,
-   "sd_margin": 4.62,
+   "away": 11.2,
+   "total": 22.1,
+   "sd_total": 4.91,
+   "sd_margin": 4.71,
    "parts": {
     "home": {
-     "average": 10.89,
-     "home": -0.15,
-     "attack": 0.38,
-     "opp_defence": -0.22,
+     "average": 10.92,
+     "home": -0.18,
+     "attack": 0.4,
+     "opp_defence": -0.28,
      "fatigue": 0.0
     },
     "away": {
-     "average": 10.89,
+     "average": 10.92,
      "home": 0.0,
-     "attack": 0.17,
-     "opp_defence": 0.07,
+     "attack": 0.18,
+     "opp_defence": 0.1,
      "fatigue": 0.0
     }
    },
@@ -253,35 +257,35 @@
    "lines": [
     {
      "line": 18.5,
-     "over": 0.77
+     "over": 0.765
     },
     {
      "line": 20.5,
-     "over": 0.626
+     "over": 0.624
     },
     {
      "line": 22.5,
-     "over": 0.462
+     "over": 0.464
     },
     {
      "line": 24.5,
-     "over": 0.304
+     "over": 0.309
     },
     {
      "line": 26.5,
-     "over": 0.176
+     "over": 0.183
     }
    ],
    "call": {
     "side": "over",
     "line": 16.5,
-    "p": 0.876
+    "p": 0.871
    },
    "why": [
     "Surne Bilbao: 10.9 threes expected (their offence produces 0.4 more than average; home court adds -0.2).",
-    "Barça: 11.1 threes expected.",
-    "In total, 22.0: 0.5 above a typical game in this league (21.6).",
-    "Call: over 16.5 (88% chance)."
+    "Barça: 11.2 threes expected.",
+    "In total, 22.1: 0.5 above a typical game in this league (21.6).",
+    "Call: over 16.5 (87% chance)."
    ]
   }
  },
@@ -375,7 +379,7 @@
   }
  },
  "fit": {
-  "home_adv": 2.62,
+  "home_adv": 2.88,
   "b2b": 0.0,
   "n_games": 108
  },
@@ -598,7 +602,7 @@
      "min": 21.2
     },
     "proj": {
-     "pts": 9.9,
+     "pts": 10.0,
      "reb": 2.5,
      "ast": 2.4,
      "fg3m": 1.7
@@ -648,7 +652,7 @@
     },
     "proj": {
      "pts": 6.0,
-     "reb": 3.8,
+     "reb": 3.9,
      "ast": 4.2,
      "fg3m": 0.6
     },
@@ -943,7 +947,7 @@
      "min": 21.8
     },
     "proj": {
-     "pts": 10.6,
+     "pts": 10.5,
      "reb": 6.4,
      "ast": 2.0,
      "fg3m": 1.8
@@ -1146,7 +1150,7 @@
     },
     "lines": {
      "pts": {
-      "line": 5.5,
+      "line": 4.5,
       "hits": 5,
       "n": 10
      },
@@ -1188,7 +1192,7 @@
      "min": 16.8
     },
     "proj": {
-     "pts": 6.8,
+     "pts": 6.7,
      "reb": 4.0,
      "ast": 1.2,
      "fg3m": 0.4
@@ -1237,7 +1241,7 @@
      "min": 16.7
     },
     "proj": {
-     "pts": 8.4,
+     "pts": 8.3,
      "reb": 3.4,
      "ast": 1.2,
      "fg3m": 0.0
@@ -1278,7 +1282,7 @@
    "stat": "reb",
    "side": "under",
    "line": 82.5,
-   "p": 0.875
+   "p": 0.872
   },
   {
    "stat": "ast",
@@ -1290,7 +1294,7 @@
    "stat": "fg3m",
    "side": "over",
    "line": 16.5,
-   "p": 0.876
+   "p": 0.871
   }
  ]
 }

@@ -2,22 +2,22 @@
  "id": "nba-401910131",
  "league": "nba",
  "date": "2026-12-18T00:00:00Z",
- "made_at": "2026-12-16T23:25:38Z",
- "model": "1.0",
+ "made_at": "2026-12-16T23:51:29Z",
+ "model": "1.1",
  "home": "nba-20",
  "away": "nba-6",
  "win": {
-  "home": 0.538,
-  "away": 0.462
+  "home": 0.539,
+  "away": 0.461
  },
  "margin": {
-  "mean": 1.4,
-  "sd": 14.74
+  "mean": 1.2,
+  "sd": 12.13
  },
  "spread": {
   "fav": "home",
   "line": 1.5,
-  "p": 0.497
+  "p": 0.49
  },
  "score": {
   "home": 108,
@@ -26,24 +26,24 @@
  "stats": {
   "pts": {
    "home": 108.5,
-   "away": 107.1,
-   "total": 215.6,
-   "sd_total": 19.0,
-   "sd_margin": 14.74,
+   "away": 107.3,
+   "total": 215.9,
+   "sd_total": 18.96,
+   "sd_margin": 12.13,
    "parts": {
     "home": {
-     "average": 111.67,
+     "average": 111.77,
      "home": 1.62,
-     "attack": -0.97,
-     "opp_defence": -0.67,
-     "fatigue": 1.47
+     "attack": -0.91,
+     "opp_defence": -0.59,
+     "fatigue": 1.51
     },
     "away": {
-     "average": 111.67,
+     "average": 111.77,
      "home": 0.0,
-     "attack": 0.58,
-     "opp_defence": 0.32,
-     "fatigue": -0.58
+     "attack": 0.54,
+     "opp_defence": 0.22,
+     "fatigue": -0.6
     }
    },
    "out": {
@@ -58,59 +58,63 @@
    "lines": [
     {
      "line": 205.5,
-     "over": 0.703
+     "over": 0.708
     },
     {
      "line": 210.5,
-     "over": 0.606
+     "over": 0.611
     },
     {
      "line": 215.5,
-     "over": 0.503
+     "over": 0.508
     },
     {
      "line": 220.5,
-     "over": 0.399
+     "over": 0.404
     },
     {
      "line": 225.5,
-     "over": 0.302
+     "over": 0.306
     }
    ],
    "call": {
     "side": "under",
-    "line": 235.5,
-    "p": 0.852
+    "line": 236.5,
+    "p": 0.862
    },
    "why": [
-    "Philadelphia 76ers: 113.1 points expected (home court adds +1.6; fatigue (back-to-back games) moves it +1.5).",
-    "Dallas Mavericks: 112.0 points expected (fatigue (back-to-back games) moves it -0.6).",
+    "Philadelphia 76ers: 113.4 points expected (home court adds +1.6; fatigue (back-to-back games) moves it +1.5).",
+    "Dallas Mavericks: 111.9 points expected (fatigue (back-to-back games) moves it -0.6).",
     "Philadelphia 76ers absences: -4.6 points.",
     "Dallas Mavericks absences: -4.9 points.",
-    "In total, 215.6: 9.7 below a typical game in this league (225.3).",
-    "Call: under 235.5 (85% chance)."
-   ]
+    "In total, 215.9: 9.5 below a typical game in this league (225.3).",
+    "Call: under 236.5 (86% chance)."
+   ],
+   "margin_adj": {
+    "home": -0.3,
+    "away": 0.3
+   }
   },
   "reb": {
-   "home": 40.0,
-   "away": 41.4,
-   "total": 81.4,
-   "sd_total": 9.09,
-   "sd_margin": 9.12,
+   "home": 41.6,
+   "away": 41.8,
+   "total": 83.4,
+   "sd_total": 8.82,
+   "sd_margin": 8.98,
    "parts": {
     "home": {
-     "average": 43.43,
-     "home": 0.13,
-     "attack": -1.21,
-     "opp_defence": 0.14,
-     "fatigue": -0.43
+     "average": 43.57,
+     "home": 0.04,
+     "attack": -0.92,
+     "opp_defence": 0.97,
+     "fatigue": -0.03
     },
     "away": {
-     "average": 43.43,
+     "average": 43.57,
      "home": 0.0,
-     "attack": -0.21,
-     "opp_defence": 1.06,
-     "fatigue": -0.2
+     "attack": 0.25,
+     "opp_defence": 1.15,
+     "fatigue": -0.44
     }
    },
    "out": {
@@ -124,60 +128,60 @@
    },
    "lines": [
     {
-     "line": 75.5,
-     "over": 0.742
+     "line": 77.5,
+     "over": 0.749
     },
     {
-     "line": 78.5,
-     "over": 0.625
+     "line": 80.5,
+     "over": 0.629
     },
     {
-     "line": 81.5,
-     "over": 0.495
+     "line": 83.5,
+     "over": 0.496
     },
     {
-     "line": 84.5,
-     "over": 0.366
+     "line": 86.5,
+     "over": 0.363
     },
     {
-     "line": 87.5,
-     "over": 0.251
+     "line": 89.5,
+     "over": 0.245
     }
    ],
    "call": {
     "side": "under",
-    "line": 91.5,
-    "p": 0.867
+    "line": 93.5,
+    "p": 0.874
    },
    "why": [
-    "Philadelphia 76ers: 42.1 rebounds expected (their offence produces 1.2 fewer than average; home court adds +0.1; fatigue (back-to-back games) moves it -0.4).",
-    "Dallas Mavericks: 44.1 rebounds expected (the opposing defence allows 1.1 more than average; fatigue (back-to-back games) moves it -0.2).",
+    "Philadelphia 76ers: 43.6 rebounds expected (their offence produces 0.9 fewer than average; the opposing defence allows 1.0 more than average; home court adds +0.0; fatigue (back-to-back games) moves it -0.0).",
+    "Dallas Mavericks: 44.5 rebounds expected (the opposing defence allows 1.1 more than average; fatigue (back-to-back games) moves it -0.4).",
     "Philadelphia 76ers absences: -2.1 rebounds.",
     "Dallas Mavericks absences: -2.7 rebounds.",
-    "In total, 81.4: 5.7 below a typical game in this league (87.1).",
-    "Call: under 91.5 (87% chance)."
+    "In total, 83.4: 3.7 below a typical game in this league (87.1).",
+    "Call: under 93.5 (87% chance)."
    ]
   },
   "ast": {
    "home": 26.7,
    "away": 25.3,
-   "total": 51.9,
-   "sd_total": 7.2,
-   "sd_margin": 6.74,
+   "total": 52.0,
+   "sd_total": 7.39,
+   "sd_margin": 6.91,
    "parts": {
     "home": {
-     "average": 25.7,
-     "home": 1.04,
-     "attack": -0.29,
-     "opp_defence": 0.37,
-     "fatigue": 0.85
+     "average": 25.81,
+     "home": 0.92,
+     "attack": -0.69,
+     "opp_defence": 0.92,
+     "fatigue": 0.8
     },
     "away": {
-     "average": 25.7,
+     "average": 25.81,
      "home": 0.0,
-     "attack": 0.13,
-     "opp_defence": 0.33,
-     "fatigue": -0.4
+     "attack": -0.02,
+     "opp_defence": 0.29,
+     "fatigue": -0.31
     }
    },
    "out": {
@@ -191,60 +195,60 @@
    },
    "lines": [
     {
-     "line": 45.5,
-     "over": 0.814
+     "line": 46.5,
+     "over": 0.772
     },
     {
-     "line": 48.5,
-     "over": 0.683
+     "line": 49.5,
+     "over": 0.633
     },
     {
-     "line": 51.5,
-     "over": 0.524
+     "line": 52.5,
+     "over": 0.473
     },
     {
-     "line": 54.5,
-     "over": 0.361
+     "line": 55.5,
+     "over": 0.318
     },
     {
-     "line": 57.5,
-     "over": 0.22
+     "line": 58.5,
+     "over": 0.19
     }
    ],
    "call": {
     "side": "under",
-    "line": 59.5,
-    "p": 0.853
+    "line": 60.5,
+    "p": 0.875
    },
    "why": [
-    "Philadelphia 76ers: 27.7 assists expected (home court adds +1.0; fatigue (back-to-back games) moves it +0.9).",
-    "Dallas Mavericks: 25.8 assists expected (fatigue (back-to-back games) moves it -0.4).",
+    "Philadelphia 76ers: 27.7 assists expected (their offence produces 0.7 fewer than average; the opposing defence allows 0.9 more than average; home court adds +0.9; fatigue (back-to-back games) moves it +0.8).",
+    "Dallas Mavericks: 25.8 assists expected (fatigue (back-to-back games) moves it -0.3).",
     "Philadelphia 76ers absences: -1.0 assists.",
     "Dallas Mavericks absences: -0.5 assists.",
-    "In total, 51.9: 0.6 below a typical game in this league (52.6).",
-    "Call: under 59.5 (85% chance)."
+    "In total, 52.0: 0.6 below a typical game in this league (52.6).",
+    "Call: under 60.5 (88% chance)."
    ]
   },
   "fg3m": {
-   "home": 11.9,
-   "away": 11.1,
-   "total": 23.0,
-   "sd_total": 5.05,
-   "sd_margin": 5.25,
+   "home": 11.7,
+   "away": 10.7,
+   "total": 22.5,
+   "sd_total": 5.08,
+   "sd_margin": 5.35,
    "parts": {
     "home": {
-     "average": 13.22,
-     "home": 0.13,
-     "attack": -1.37,
-     "opp_defence": 0.08,
+     "average": 13.07,
+     "home": 0.25,
+     "attack": -1.38,
+     "opp_defence": -0.05,
      "fatigue": 0.36
     },
     "away": {
-     "average": 13.22,
+     "average": 13.07,
      "home": 0.0,
-     "attack": -0.7,
-     "opp_defence": -0.35,
-     "fatigue": -0.11
+     "attack": -1.26,
+     "opp_defence": -0.22,
+     "fatigue": 0.08
     }
    },
    "out": {
@@ -258,38 +262,38 @@
    },
    "lines": [
     {
-     "line": 19.5,
-     "over": 0.758
+     "line": 18.5,
+     "over": 0.782
     },
     {
-     "line": 21.5,
-     "over": 0.619
+     "line": 20.5,
+     "over": 0.65
     },
     {
-     "line": 23.5,
-     "over": 0.463
+     "line": 22.5,
+     "over": 0.497
     },
     {
-     "line": 25.5,
-     "over": 0.312
+     "line": 24.5,
+     "over": 0.344
     },
     {
-     "line": 27.5,
-     "over": 0.188
+     "line": 26.5,
+     "over": 0.213
     }
    ],
    "call": {
     "side": "under",
     "line": 28.5,
-    "p": 0.861
+    "p": 0.883
    },
    "why": [
-    "Philadelphia 76ers: 12.4 threes expected (their offence produces 1.4 fewer than average; home court adds +0.1; fatigue (back-to-back games) moves it +0.4).",
-    "Dallas Mavericks: 12.1 threes expected (their offence produces 0.7 fewer than average; the opposing defence allows 0.3 fewer than average; fatigue (back-to-back games) moves it -0.1).",
+    "Philadelphia 76ers: 12.3 threes expected (their offence produces 1.4 fewer than average; home court adds +0.2; fatigue (back-to-back games) moves it +0.4).",
+    "Dallas Mavericks: 11.7 threes expected (their offence produces 1.3 fewer than average; fatigue (back-to-back games) moves it +0.1).",
     "Philadelphia 76ers absences: -0.5 threes.",
     "Dallas Mavericks absences: -0.9 threes.",
-    "In total, 23.0: 3.6 below a typical game in this league (26.7).",
-    "Call: under 28.5 (86% chance)."
+    "In total, 22.5: 4.2 below a typical game in this league (26.7).",
+    "Call: under 28.5 (88% chance)."
    ]
   }
  },
@@ -475,8 +479,8 @@
   }
  },
  "fit": {
-  "home_adv": 1.62,
-  "b2b": -0.58,
+  "home_adv": 1.63,
+  "b2b": -2.1,
   "n_games": 1705
  },
  "players": {
@@ -503,7 +507,7 @@
     },
     "proj": {
      "pts": 12.6,
-     "reb": 5.0,
+     "reb": 5.2,
      "ast": 5.3,
      "fg3m": 1.6
     },
@@ -514,8 +518,8 @@
       "n": 10
      },
      "reb": {
-      "line": 4.5,
-      "hits": 6,
+      "line": 5.5,
+      "hits": 4,
       "n": 10
      },
      "ast": {
@@ -552,7 +556,7 @@
     },
     "proj": {
      "pts": 22.1,
-     "reb": 3.2,
+     "reb": 3.4,
      "ast": 5.1,
      "fg3m": 1.5
     },
@@ -601,9 +605,9 @@
     },
     "proj": {
      "pts": 18.5,
-     "reb": 5.9,
+     "reb": 6.1,
      "ast": 6.3,
-     "fg3m": 2.6
+     "fg3m": 2.5
     },
     "lines": {
      "pts": {
@@ -612,8 +616,8 @@
       "n": 8
      },
      "reb": {
-      "line": 5.5,
-      "hits": 5,
+      "line": 6.5,
+      "hits": 4,
       "n": 8
      },
      "ast": {
@@ -701,7 +705,7 @@
      "pts": 8.1,
      "reb": 1.3,
      "ast": 1.1,
-     "fg3m": 2.1
+     "fg3m": 2.0
     },
     "lines": {
      "pts": {
@@ -748,7 +752,7 @@
     },
     "proj": {
      "pts": 18.0,
-     "reb": 9.0,
+     "reb": 9.4,
      "ast": 5.1,
      "fg3m": 0.5
     },
@@ -797,7 +801,7 @@
     },
     "proj": {
      "pts": 9.3,
-     "reb": 4.9,
+     "reb": 5.1,
      "ast": 0.7,
      "fg3m": 0.1
     },
@@ -808,8 +812,8 @@
       "n": 8
      },
      "reb": {
-      "line": 4.5,
-      "hits": 5,
+      "line": 5.5,
+      "hits": 3,
       "n": 8
      },
      "ast": {
@@ -846,7 +850,7 @@
     },
     "proj": {
      "pts": 4.9,
-     "reb": 3.7,
+     "reb": 3.9,
      "ast": 0.7,
      "fg3m": 0.4
     },
@@ -895,7 +899,7 @@
     },
     "proj": {
      "pts": 3.2,
-     "reb": 4.7,
+     "reb": 4.9,
      "ast": 0.7,
      "fg3m": 0.0
     },
@@ -945,8 +949,8 @@
      "min": 36.1
     },
     "proj": {
-     "pts": 25.9,
-     "reb": 6.2,
+     "pts": 26.0,
+     "reb": 6.3,
      "ast": 7.6,
      "fg3m": 1.5
     },
@@ -1046,7 +1050,7 @@
      "pts": 17.1,
      "reb": 3.8,
      "ast": 5.3,
-     "fg3m": 1.8
+     "fg3m": 1.7
     },
     "lines": {
      "pts": {
@@ -1142,7 +1146,7 @@
     },
     "proj": {
      "pts": 7.9,
-     "reb": 2.2,
+     "reb": 2.3,
      "ast": 2.3,
      "fg3m": 0.7
     },
@@ -1191,7 +1195,7 @@
     },
     "proj": {
      "pts": 6.1,
-     "reb": 4.5,
+     "reb": 4.6,
      "ast": 1.5,
      "fg3m": 0.2
     },
@@ -1242,7 +1246,7 @@
      "pts": 7.0,
      "reb": 1.8,
      "ast": 2.3,
-     "fg3m": 1.1
+     "fg3m": 1.0
     },
     "lines": {
      "pts": {
@@ -1291,7 +1295,7 @@
      "pts": 6.5,
      "reb": 3.6,
      "ast": 3.1,
-     "fg3m": 1.2
+     "fg3m": 1.1
     },
     "lines": {
      "pts": {
@@ -1371,26 +1375,26 @@
   {
    "stat": "pts",
    "side": "under",
-   "line": 235.5,
-   "p": 0.852
+   "line": 236.5,
+   "p": 0.862
   },
   {
    "stat": "reb",
    "side": "under",
-   "line": 91.5,
-   "p": 0.867
+   "line": 93.5,
+   "p": 0.874
   },
   {
    "stat": "ast",
    "side": "under",
-   "line": 59.5,
-   "p": 0.853
+   "line": 60.5,
+   "p": 0.875
   },
   {
    "stat": "fg3m",
    "side": "under",
    "line": 28.5,
-   "p": 0.861
+   "p": 0.883
   }
  ]
 }

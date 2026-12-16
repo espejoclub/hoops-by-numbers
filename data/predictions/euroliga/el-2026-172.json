@@ -2,34 +2,34 @@
  "id": "el-2026-172",
  "league": "euroliga",
  "date": "2026-12-17T19:00:00Z",
- "made_at": "2026-12-16T23:27:24Z",
- "model": "1.0",
+ "made_at": "2026-12-16T23:51:39Z",
+ "model": "1.1",
  "home": "el-ASV",
  "away": "el-DUB",
  "win": {
-  "home": 0.318,
-  "away": 0.682
+  "home": 0.358,
+  "away": 0.642
  },
  "margin": {
-  "mean": -5.5,
-  "sd": 11.6
+  "mean": -4.4,
+  "sd": 12.0
  },
  "spread": {
   "fav": "away",
-  "line": 5.5,
-  "p": 0.5
+  "line": 4.5,
+  "p": 0.495
  },
  "score": {
-  "home": 87,
+  "home": 88,
   "away": 92
  },
  "stats": {
   "pts": {
-   "home": 86.9,
-   "away": 92.4,
+   "home": 87.5,
+   "away": 91.8,
    "total": 179.4,
    "sd_total": 18.88,
-   "sd_margin": 11.6,
+   "sd_margin": 12.0,
    "parts": {
     "home": {
      "average": 85.21,
@@ -87,27 +87,31 @@
     "Dubai Basketball: 92.4 points expected (the opposing defence allows 6.8 more than average).",
     "In total, 179.4: 5.9 above a typical game in this league (173.5).",
     "Call: over 159.5 (85% chance)."
-   ]
+   ],
+   "margin_adj": {
+    "home": 0.57,
+    "away": -0.57
+   }
   },
   "reb": {
-   "home": 31.5,
+   "home": 31.7,
    "away": 36.2,
-   "total": 67.7,
-   "sd_total": 8.11,
-   "sd_margin": 7.36,
+   "total": 67.9,
+   "sd_total": 8.13,
+   "sd_margin": 7.38,
    "parts": {
     "home": {
-     "average": 35.6,
-     "home": 0.75,
-     "attack": -3.33,
-     "opp_defence": -1.53,
+     "average": 35.65,
+     "home": 0.77,
+     "attack": -3.23,
+     "opp_defence": -1.51,
      "fatigue": 0.0
     },
     "away": {
-     "average": 35.6,
+     "average": 35.65,
      "home": 0.0,
-     "attack": 0.38,
-     "opp_defence": 0.27,
+     "attack": 0.36,
+     "opp_defence": 0.23,
      "fatigue": 0.0
     }
    },
@@ -123,34 +127,34 @@
    "lines": [
     {
      "line": 61.5,
-     "over": 0.779
+     "over": 0.785
     },
     {
      "line": 64.5,
-     "over": 0.656
+     "over": 0.663
     },
     {
      "line": 67.5,
-     "over": 0.512
+     "over": 0.52
     },
     {
      "line": 70.5,
-     "over": 0.367
+     "over": 0.375
     },
     {
      "line": 73.5,
-     "over": 0.239
+     "over": 0.246
     }
    ],
    "call": {
     "side": "under",
     "line": 76.5,
-    "p": 0.86
+    "p": 0.855
    },
    "why": [
-    "LDLC ASVEL Villeurbanne: 31.5 rebounds expected (their offence produces 3.3 fewer than average; the opposing defence allows 1.5 fewer than average; home court adds +0.8).",
+    "LDLC ASVEL Villeurbanne: 31.7 rebounds expected (their offence produces 3.2 fewer than average; the opposing defence allows 1.5 fewer than average; home court adds +0.8).",
     "Dubai Basketball: 36.2 rebounds expected.",
-    "In total, 67.7: 4.3 below a typical game in this league (72.1).",
+    "In total, 67.9: 4.2 below a typical game in this league (72.1).",
     "Call: under 76.5 (86% chance)."
    ]
   },
@@ -220,24 +224,24 @@
    ]
   },
   "fg3m": {
-   "home": 9.8,
+   "home": 9.7,
    "away": 9.8,
-   "total": 19.6,
-   "sd_total": 4.55,
-   "sd_margin": 4.39,
+   "total": 19.5,
+   "sd_total": 4.67,
+   "sd_margin": 4.54,
    "parts": {
     "home": {
-     "average": 9.52,
-     "home": 0.5,
+     "average": 9.55,
+     "home": 0.45,
      "attack": 0.38,
-     "opp_defence": -0.6,
+     "opp_defence": -0.69,
      "fatigue": 0.0
     },
     "away": {
-     "average": 9.52,
+     "average": 9.55,
      "home": 0.0,
-     "attack": -0.93,
-     "opp_defence": 1.18,
+     "attack": -1.03,
+     "opp_defence": 1.3,
      "fatigue": 0.0
     }
    },
@@ -253,35 +257,35 @@
    "lines": [
     {
      "line": 15.5,
-     "over": 0.815
+     "over": 0.805
     },
     {
      "line": 17.5,
-     "over": 0.676
+     "over": 0.667
     },
     {
      "line": 19.5,
-     "over": 0.507
+     "over": 0.502
     },
     {
      "line": 21.5,
-     "over": 0.337
+     "over": 0.336
     },
     {
      "line": 23.5,
-     "over": 0.195
+     "over": 0.197
     }
    ],
    "call": {
-    "side": "over",
-    "line": 14.5,
-    "p": 0.868
+    "side": "under",
+    "line": 24.5,
+    "p": 0.857
    },
    "why": [
-    "LDLC ASVEL Villeurbanne: 9.8 threes expected (their offence produces 0.4 more than average; the opposing defence allows 0.6 fewer than average; home court adds +0.5).",
-    "Dubai Basketball: 9.8 threes expected (their offence produces 0.9 fewer than average; the opposing defence allows 1.2 more than average).",
-    "In total, 19.6: 0.0 above a typical game in this league (19.6).",
-    "Call: over 14.5 (87% chance)."
+    "LDLC ASVEL Villeurbanne: 9.7 threes expected (their offence produces 0.4 more than average; the opposing defence allows 0.7 fewer than average; home court adds +0.5).",
+    "Dubai Basketball: 9.8 threes expected (their offence produces 1.0 fewer than average; the opposing defence allows 1.3 more than average).",
+    "In total, 19.5: 0.1 below a typical game in this league (19.6).",
+    "Call: under 24.5 (86% chance)."
    ]
   }
  },
@@ -375,7 +379,7 @@
   }
  },
  "fit": {
-  "home_adv": 2.91,
+  "home_adv": 3.2,
   "b2b": 0.0,
   "n_games": 572
  },
@@ -403,7 +407,7 @@
     },
     "proj": {
      "pts": 9.8,
-     "reb": 3.0,
+     "reb": 3.1,
      "ast": 1.7,
      "fg3m": 0.7
     },
@@ -451,7 +455,7 @@
      "min": 21.0
     },
     "proj": {
-     "pts": 10.7,
+     "pts": 10.8,
      "reb": 3.2,
      "ast": 2.6,
      "fg3m": 1.1
@@ -500,14 +504,14 @@
      "min": 18.1
     },
     "proj": {
-     "pts": 9.0,
+     "pts": 9.1,
      "reb": 1.0,
      "ast": 4.0,
      "fg3m": 1.3
     },
     "lines": {
      "pts": {
-      "line": 8.5,
+      "line": 9.5,
       "hits": 3,
       "n": 10
      },
@@ -549,7 +553,7 @@
      "min": 18.3
     },
     "proj": {
-     "pts": 9.9,
+     "pts": 10.0,
      "reb": 2.9,
      "ast": 2.0,
      "fg3m": 1.5
@@ -598,7 +602,7 @@
      "min": 19.3
     },
     "proj": {
-     "pts": 6.7,
+     "pts": 6.8,
      "reb": 3.6,
      "ast": 0.7,
      "fg3m": 0.0
@@ -696,8 +700,8 @@
      "min": 14.7
     },
     "proj": {
-     "pts": 5.6,
-     "reb": 2.3,
+     "pts": 5.7,
+     "reb": 2.4,
      "ast": 1.2,
      "fg3m": 1.1
     },
@@ -794,7 +798,7 @@
      "min": 22.8
     },
     "proj": {
-     "pts": 9.2,
+     "pts": 9.3,
      "reb": 3.5,
      "ast": 3.3,
      "fg3m": 1.1
@@ -845,7 +849,7 @@
      "min": 27.7
     },
     "proj": {
-     "pts": 16.9,
+     "pts": 16.8,
      "reb": 4.2,
      "ast": 2.7,
      "fg3m": 1.1
@@ -943,7 +947,7 @@
      "min": 23.6
     },
     "proj": {
-     "pts": 13.9,
+     "pts": 13.8,
      "reb": 9.1,
      "ast": 1.0,
      "fg3m": 0.8
@@ -1041,7 +1045,7 @@
      "min": 18.7
     },
     "proj": {
-     "pts": 9.7,
+     "pts": 9.6,
      "reb": 2.6,
      "ast": 3.3,
      "fg3m": 1.4
@@ -1278,7 +1282,7 @@
    "stat": "reb",
    "side": "under",
    "line": 76.5,
-   "p": 0.86
+   "p": 0.855
   },
   {
    "stat": "ast",
@@ -1288,9 +1292,9 @@
   },
   {
    "stat": "fg3m",
-   "side": "over",
-   "line": 14.5,
-   "p": 0.868
+   "side": "under",
+   "line": 24.5,
+   "p": 0.857
   }
  ]
 }

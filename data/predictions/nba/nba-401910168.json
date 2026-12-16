@@ -2,22 +2,22 @@
  "id": "nba-401910168",
  "league": "nba",
  "date": "2026-12-22T03:30:00Z",
- "made_at": "2026-12-16T23:25:38Z",
- "model": "1.0",
+ "made_at": "2026-12-16T23:51:29Z",
+ "model": "1.1",
  "home": "nba-12",
  "away": "nba-7",
  "win": {
-  "home": 0.419,
-  "away": 0.581
+  "home": 0.397,
+  "away": 0.603
  },
  "margin": {
-  "mean": -3.0,
-  "sd": 14.74
+  "mean": -3.2,
+  "sd": 12.13
  },
  "spread": {
   "fav": "away",
   "line": 3.5,
-  "p": 0.486
+  "p": 0.489
  },
  "score": {
   "home": 113,
@@ -26,24 +26,24 @@
  "stats": {
   "pts": {
    "home": 113.3,
-   "away": 116.3,
-   "total": 229.5,
-   "sd_total": 19.0,
-   "sd_margin": 14.74,
+   "away": 116.5,
+   "total": 229.7,
+   "sd_total": 18.96,
+   "sd_margin": 12.13,
    "parts": {
     "home": {
-     "average": 111.67,
+     "average": 111.77,
      "home": 1.62,
-     "attack": -1.71,
-     "opp_defence": 2.26,
-     "fatigue": -0.58
+     "attack": -1.73,
+     "opp_defence": 2.19,
+     "fatigue": -0.6
     },
     "away": {
-     "average": 111.67,
+     "average": 111.77,
      "home": 0.0,
-     "attack": 2.17,
-     "opp_defence": 0.94,
-     "fatigue": 1.47
+     "attack": 2.22,
+     "opp_defence": 0.95,
+     "fatigue": 1.51
     }
    },
    "out": {
@@ -58,57 +58,61 @@
    "lines": [
     {
      "line": 219.5,
-     "over": 0.701
+     "over": 0.705
     },
     {
      "line": 224.5,
-     "over": 0.604
+     "over": 0.608
     },
     {
      "line": 229.5,
-     "over": 0.5
+     "over": 0.504
     },
     {
      "line": 234.5,
-     "over": 0.396
+     "over": 0.4
     },
     {
      "line": 239.5,
-     "over": 0.299
+     "over": 0.303
     }
    ],
    "call": {
     "side": "over",
     "line": 209.5,
-    "p": 0.854
+    "p": 0.857
    },
    "why": [
-    "LA Clippers: 113.3 points expected (their offence produces 1.7 fewer than average; the opposing defence allows 2.3 more than average; home court adds +1.6; fatigue (back-to-back games) moves it -0.6).",
-    "Denver Nuggets: 116.3 points expected (their offence produces 2.2 more than average; fatigue (back-to-back games) moves it +1.5).",
-    "In total, 229.5: 4.2 above a typical game in this league (225.3).",
-    "Call: over 209.5 (85% chance)."
-   ]
+    "LA Clippers: 113.3 points expected (their offence produces 1.7 fewer than average; the opposing defence allows 2.2 more than average; home court adds +1.6; fatigue (back-to-back games) moves it -0.6).",
+    "Denver Nuggets: 116.5 points expected (their offence produces 2.2 more than average; fatigue (back-to-back games) moves it +1.5).",
+    "In total, 229.7: 4.4 above a typical game in this league (225.3).",
+    "Call: over 209.5 (86% chance)."
+   ],
+   "margin_adj": {
+    "home": 0.02,
+    "away": -0.02
+   }
   },
   "reb": {
-   "home": 42.3,
-   "away": 42.1,
-   "total": 84.4,
-   "sd_total": 9.09,
-   "sd_margin": 9.12,
+   "home": 41.3,
+   "away": 42.6,
+   "total": 83.8,
+   "sd_total": 8.82,
+   "sd_margin": 8.98,
    "parts": {
     "home": {
-     "average": 43.43,
-     "home": 0.13,
-     "attack": -1.31,
-     "opp_defence": 0.27,
-     "fatigue": -0.2
+     "average": 43.57,
+     "home": 0.04,
+     "attack": -1.86,
+     "opp_defence": -0.02,
+     "fatigue": -0.44
     },
     "away": {
-     "average": 43.43,
+     "average": 43.57,
      "home": 0.0,
-     "attack": -1.58,
-     "opp_defence": 0.64,
-     "fatigue": -0.43
+     "attack": -0.98,
+     "opp_defence": -0.01,
+     "fatigue": -0.03
     }
    },
    "out": {
@@ -122,58 +126,58 @@
    },
    "lines": [
     {
-     "line": 78.5,
-     "over": 0.741
+     "line": 77.5,
+     "over": 0.764
     },
     {
-     "line": 81.5,
-     "over": 0.624
+     "line": 80.5,
+     "over": 0.648
     },
     {
-     "line": 84.5,
-     "over": 0.495
+     "line": 83.5,
+     "over": 0.516
     },
     {
-     "line": 87.5,
-     "over": 0.366
+     "line": 86.5,
+     "over": 0.382
     },
     {
-     "line": 90.5,
-     "over": 0.25
+     "line": 89.5,
+     "over": 0.261
     }
    ],
    "call": {
     "side": "under",
-    "line": 94.5,
-    "p": 0.867
+    "line": 93.5,
+    "p": 0.863
    },
    "why": [
-    "LA Clippers: 42.3 rebounds expected (their offence produces 1.3 fewer than average; home court adds +0.1; fatigue (back-to-back games) moves it -0.2).",
-    "Denver Nuggets: 42.1 rebounds expected (their offence produces 1.6 fewer than average; the opposing defence allows 0.6 more than average; fatigue (back-to-back games) moves it -0.4).",
-    "In total, 84.4: 2.7 below a typical game in this league (87.1).",
-    "Call: under 94.5 (87% chance)."
+    "LA Clippers: 41.3 rebounds expected (their offence produces 1.9 fewer than average; home court adds +0.0; fatigue (back-to-back games) moves it -0.4).",
+    "Denver Nuggets: 42.6 rebounds expected (their offence produces 1.0 fewer than average; fatigue (back-to-back games) moves it -0.0).",
+    "In total, 83.8: 3.2 below a typical game in this league (87.1).",
+    "Call: under 93.5 (86% chance)."
    ]
   },
   "ast": {
    "home": 27.8,
-   "away": 28.1,
-   "total": 55.9,
-   "sd_total": 7.2,
-   "sd_margin": 6.74,
+   "away": 28.9,
+   "total": 56.7,
+   "sd_total": 7.39,
+   "sd_margin": 6.91,
    "parts": {
     "home": {
-     "average": 25.7,
-     "home": 1.04,
-     "attack": -0.09,
-     "opp_defence": 1.55,
-     "fatigue": -0.4
+     "average": 25.81,
+     "home": 0.92,
+     "attack": -0.61,
+     "opp_defence": 2.01,
+     "fatigue": -0.31
     },
     "away": {
-     "average": 25.7,
+     "average": 25.81,
      "home": 0.0,
-     "attack": 1.0,
-     "opp_defence": 0.53,
-     "fatigue": 0.85
+     "attack": 1.63,
+     "opp_defence": 0.64,
+     "fatigue": 0.8
     }
    },
    "out": {
@@ -187,57 +191,57 @@
    },
    "lines": [
     {
-     "line": 49.5,
-     "over": 0.812
+     "line": 50.5,
+     "over": 0.799
     },
     {
-     "line": 52.5,
-     "over": 0.68
+     "line": 53.5,
+     "over": 0.667
     },
     {
-     "line": 55.5,
-     "over": 0.521
+     "line": 56.5,
+     "over": 0.51
     },
     {
-     "line": 58.5,
-     "over": 0.358
+     "line": 59.5,
+     "over": 0.351
     },
     {
-     "line": 61.5,
-     "over": 0.217
+     "line": 62.5,
+     "over": 0.215
     }
    ],
    "call": {
     "side": "over",
-    "line": 47.5,
-    "p": 0.878
+    "line": 48.5,
+    "p": 0.866
    },
    "why": [
-    "LA Clippers: 27.8 assists expected (the opposing defence allows 1.5 more than average; home court adds +1.0; fatigue (back-to-back games) moves it -0.4).",
-    "Denver Nuggets: 28.1 assists expected (their offence produces 1.0 more than average; the opposing defence allows 0.5 more than average; fatigue (back-to-back games) moves it +0.9).",
-    "In total, 55.9: 3.3 above a typical game in this league (52.6).",
-    "Call: over 47.5 (88% chance)."
+    "LA Clippers: 27.8 assists expected (their offence produces 0.6 fewer than average; the opposing defence allows 2.0 more than average; home court adds +0.9; fatigue (back-to-back games) moves it -0.3).",
+    "Denver Nuggets: 28.9 assists expected (their offence produces 1.6 more than average; the opposing defence allows 0.6 more than average; fatigue (back-to-back games) moves it +0.8).",
+    "In total, 56.7: 4.1 above a typical game in this league (52.6).",
+    "Call: over 48.5 (87% chance)."
    ]
   },
   "fg3m": {
-   "home": 14.0,
-   "away": 12.4,
-   "total": 26.4,
-   "sd_total": 5.05,
-   "sd_margin": 5.25,
+   "home": 13.8,
+   "away": 12.9,
+   "total": 26.7,
+   "sd_total": 5.08,
+   "sd_margin": 5.35,
    "parts": {
     "home": {
-     "average": 13.22,
-     "home": 0.13,
-     "attack": 0.03,
-     "opp_defence": 0.74,
-     "fatigue": -0.11
+     "average": 13.07,
+     "home": 0.25,
+     "attack": -0.22,
+     "opp_defence": 0.63,
+     "fatigue": 0.08
     },
     "away": {
-     "average": 13.22,
+     "average": 13.07,
      "home": 0.0,
-     "attack": -1.21,
-     "opp_defence": -0.02,
+     "attack": -0.59,
+     "opp_defence": 0.03,
      "fatigue": 0.36
     }
    },
@@ -253,35 +257,35 @@
    "lines": [
     {
      "line": 22.5,
-     "over": 0.778
+     "over": 0.795
     },
     {
      "line": 24.5,
-     "over": 0.644
+     "over": 0.666
     },
     {
      "line": 26.5,
-     "over": 0.489
+     "over": 0.514
     },
     {
      "line": 28.5,
-     "over": 0.336
+     "over": 0.36
     },
     {
      "line": 30.5,
-     "over": 0.206
+     "over": 0.226
     }
    ],
    "call": {
-    "side": "under",
-    "line": 32.5,
+    "side": "over",
+    "line": 20.5,
     "p": 0.888
    },
    "why": [
-    "LA Clippers: 14.0 threes expected (the opposing defence allows 0.7 more than average; home court adds +0.1; fatigue (back-to-back games) moves it -0.1).",
-    "Denver Nuggets: 12.4 threes expected (their offence produces 1.2 fewer than average; fatigue (back-to-back games) moves it +0.4).",
-    "In total, 26.4: 0.3 below a typical game in this league (26.7).",
-    "Call: under 32.5 (89% chance)."
+    "LA Clippers: 13.8 threes expected (the opposing defence allows 0.6 more than average; home court adds +0.2; fatigue (back-to-back games) moves it +0.1).",
+    "Denver Nuggets: 12.9 threes expected (their offence produces 0.6 fewer than average; fatigue (back-to-back games) moves it +0.4).",
+    "In total, 26.7: 0.0 above a typical game in this league (26.7).",
+    "Call: over 20.5 (89% chance)."
    ]
   }
  },
@@ -378,8 +382,8 @@
   }
  },
  "fit": {
-  "home_adv": 1.62,
-  "b2b": -0.58,
+  "home_adv": 1.63,
+  "b2b": -2.1,
   "n_games": 1705
  },
  "players": {
@@ -455,9 +459,9 @@
     },
     "proj": {
      "pts": 15.5,
-     "reb": 6.8,
+     "reb": 6.6,
      "ast": 1.9,
-     "fg3m": 2.6
+     "fg3m": 2.5
     },
     "lines": {
      "pts": {
@@ -504,7 +508,7 @@
     },
     "proj": {
      "pts": 11.5,
-     "reb": 4.8,
+     "reb": 4.7,
      "ast": 1.2,
      "fg3m": 1.4
     },
@@ -553,9 +557,9 @@
     },
     "proj": {
      "pts": 19.5,
-     "reb": 5.7,
+     "reb": 5.6,
      "ast": 5.6,
-     "fg3m": 1.5
+     "fg3m": 1.4
     },
     "lines": {
      "pts": {
@@ -602,7 +606,7 @@
     },
     "proj": {
      "pts": 6.7,
-     "reb": 4.7,
+     "reb": 4.6,
      "ast": 2.9,
      "fg3m": 1.6
     },
@@ -651,7 +655,7 @@
     },
     "proj": {
      "pts": 11.8,
-     "reb": 5.3,
+     "reb": 5.2,
      "ast": 1.7,
      "fg3m": 1.4
     },
@@ -700,7 +704,7 @@
     },
     "proj": {
      "pts": 5.8,
-     "reb": 4.2,
+     "reb": 4.1,
      "ast": 3.6,
      "fg3m": 0.4
     },
@@ -749,7 +753,7 @@
     },
     "proj": {
      "pts": 10.4,
-     "reb": 3.4,
+     "reb": 3.3,
      "ast": 2.3,
      "fg3m": 1.0
     },
@@ -798,7 +802,7 @@
     },
     "proj": {
      "pts": 7.8,
-     "reb": 4.4,
+     "reb": 4.3,
      "ast": 1.3,
      "fg3m": 0.1
     },
@@ -848,9 +852,9 @@
      "min": 35.6
     },
     "proj": {
-     "pts": 24.1,
-     "reb": 10.7,
-     "ast": 8.7,
+     "pts": 24.2,
+     "reb": 10.8,
+     "ast": 9.0,
      "fg3m": 1.5
     },
     "lines": {
@@ -898,9 +902,9 @@
     },
     "proj": {
      "pts": 26.5,
-     "reb": 3.8,
-     "ast": 4.6,
-     "fg3m": 3.4
+     "reb": 3.9,
+     "ast": 4.7,
+     "fg3m": 3.6
     },
     "lines": {
      "pts": {
@@ -947,9 +951,9 @@
     },
     "proj": {
      "pts": 13.3,
-     "reb": 4.8,
-     "ast": 2.8,
-     "fg3m": 1.9
+     "reb": 4.9,
+     "ast": 2.9,
+     "fg3m": 2.0
     },
     "lines": {
      "pts": {
@@ -996,9 +1000,9 @@
     },
     "proj": {
      "pts": 12.4,
-     "reb": 3.2,
+     "reb": 3.3,
      "ast": 2.9,
-     "fg3m": 2.5
+     "fg3m": 2.6
     },
     "lines": {
      "pts": {
@@ -1046,7 +1050,7 @@
     "proj": {
      "pts": 8.5,
      "reb": 5.2,
-     "ast": 2.9,
+     "ast": 3.0,
      "fg3m": 0.8
     },
     "lines": {
@@ -1144,7 +1148,7 @@
     "proj": {
      "pts": 5.6,
      "reb": 3.8,
-     "ast": 0.2,
+     "ast": 0.3,
      "fg3m": 0.9
     },
     "lines": {
@@ -1193,8 +1197,8 @@
     "proj": {
      "pts": 11.1,
      "reb": 3.3,
-     "ast": 2.2,
-     "fg3m": 1.8
+     "ast": 2.3,
+     "fg3m": 1.9
     },
     "lines": {
      "pts": {
@@ -1241,9 +1245,9 @@
     },
     "proj": {
      "pts": 6.3,
-     "reb": 3.4,
+     "reb": 3.5,
      "ast": 0.6,
-     "fg3m": 0.5
+     "fg3m": 0.6
     },
     "lines": {
      "pts": {
@@ -1275,24 +1279,24 @@
    "stat": "pts",
    "side": "over",
    "line": 209.5,
-   "p": 0.854
+   "p": 0.857
   },
   {
    "stat": "reb",
    "side": "under",
-   "line": 94.5,
-   "p": 0.867
+   "line": 93.5,
+   "p": 0.863
   },
   {
    "stat": "ast",
    "side": "over",
-   "line": 47.5,
-   "p": 0.878
+   "line": 48.5,
+   "p": 0.866
   },
   {
    "stat": "fg3m",
-   "side": "under",
-   "line": 32.5,
+   "side": "over",
+   "line": 20.5,
    "p": 0.888
   }
  ]

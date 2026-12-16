@@ -2,47 +2,47 @@
  "id": "nba-401909098",
  "league": "nba",
  "date": "2026-12-25T19:30:00Z",
- "made_at": "2026-12-16T23:25:38Z",
- "model": "1.0",
+ "made_at": "2026-12-16T23:51:29Z",
+ "model": "1.1",
  "home": "nba-2",
  "away": "nba-14",
  "win": {
-  "home": 0.668,
-  "away": 0.332
+  "home": 0.712,
+  "away": 0.288
  },
  "margin": {
-  "mean": 6.4,
-  "sd": 14.74
+  "mean": 6.8,
+  "sd": 12.13
  },
  "spread": {
   "fav": "home",
   "line": 6.5,
-  "p": 0.497
+  "p": 0.509
  },
  "score": {
-  "home": 115,
+  "home": 116,
   "away": 109
  },
  "stats": {
   "pts": {
-   "home": 115.1,
+   "home": 115.5,
    "away": 108.7,
-   "total": 223.8,
-   "sd_total": 19.0,
-   "sd_margin": 14.74,
+   "total": 224.2,
+   "sd_total": 18.96,
+   "sd_margin": 12.13,
    "parts": {
     "home": {
-     "average": 111.67,
+     "average": 111.77,
      "home": 1.62,
-     "attack": -0.57,
-     "opp_defence": 2.39,
+     "attack": -0.62,
+     "opp_defence": 2.65,
      "fatigue": 0.0
     },
     "away": {
-     "average": 111.67,
+     "average": 111.77,
      "home": 0.0,
-     "attack": 4.08,
-     "opp_defence": -7.06,
+     "attack": 4.25,
+     "opp_defence": -7.24,
      "fatigue": 0.0
     }
    },
@@ -57,57 +57,61 @@
    },
    "lines": [
     {
-     "line": 213.5,
-     "over": 0.706
+     "line": 214.5,
+     "over": 0.696
     },
     {
-     "line": 218.5,
-     "over": 0.61
+     "line": 219.5,
+     "over": 0.598
     },
     {
-     "line": 223.5,
-     "over": 0.506
+     "line": 224.5,
+     "over": 0.494
     },
     {
-     "line": 228.5,
-     "over": 0.402
+     "line": 229.5,
+     "over": 0.39
     },
     {
-     "line": 233.5,
-     "over": 0.305
+     "line": 234.5,
+     "over": 0.294
     }
    ],
    "call": {
     "side": "under",
-    "line": 243.5,
-    "p": 0.85
+    "line": 244.5,
+    "p": 0.858
    },
    "why": [
-    "Boston Celtics: 115.1 points expected (the opposing defence allows 2.4 more than average; home court adds +1.6).",
-    "Miami Heat: 108.7 points expected (their offence produces 4.1 more than average; the opposing defence allows 7.1 fewer than average).",
-    "In total, 223.8: 1.5 below a typical game in this league (225.3).",
-    "Call: under 243.5 (85% chance)."
-   ]
+    "Boston Celtics: 115.4 points expected (the opposing defence allows 2.6 more than average; home court adds +1.6).",
+    "Miami Heat: 108.8 points expected (their offence produces 4.3 more than average; the opposing defence allows 7.2 fewer than average).",
+    "In total, 224.2: 1.1 below a typical game in this league (225.3).",
+    "Call: under 244.5 (86% chance)."
+   ],
+   "margin_adj": {
+    "home": 0.09,
+    "away": -0.09
+   }
   },
   "reb": {
-   "home": 45.0,
-   "away": 42.7,
-   "total": 87.7,
-   "sd_total": 9.09,
-   "sd_margin": 9.12,
+   "home": 46.2,
+   "away": 43.1,
+   "total": 89.3,
+   "sd_total": 8.82,
+   "sd_margin": 8.98,
    "parts": {
     "home": {
-     "average": 43.43,
-     "home": 0.13,
-     "attack": 0.83,
-     "opp_defence": 0.59,
+     "average": 43.57,
+     "home": 0.04,
+     "attack": 1.44,
+     "opp_defence": 1.15,
      "fatigue": 0.0
     },
     "away": {
-     "average": 43.43,
+     "average": 43.57,
      "home": 0.0,
-     "attack": -0.29,
-     "opp_defence": -0.45,
+     "attack": 0.63,
+     "opp_defence": -1.07,
      "fatigue": 0.0
     }
    },
@@ -122,57 +126,57 @@
    },
    "lines": [
     {
-     "line": 81.5,
-     "over": 0.751
+     "line": 83.5,
+     "over": 0.746
     },
     {
-     "line": 84.5,
-     "over": 0.636
+     "line": 86.5,
+     "over": 0.626
     },
     {
-     "line": 87.5,
-     "over": 0.507
+     "line": 89.5,
+     "over": 0.492
     },
     {
-     "line": 90.5,
-     "over": 0.378
+     "line": 92.5,
+     "over": 0.36
     },
     {
-     "line": 93.5,
-     "over": 0.261
+     "line": 95.5,
+     "over": 0.242
     }
    ],
    "call": {
     "side": "over",
-    "line": 77.5,
-    "p": 0.868
+    "line": 79.5,
+    "p": 0.867
    },
    "why": [
-    "Boston Celtics: 45.0 rebounds expected (their offence produces 0.8 more than average; home court adds +0.1).",
-    "Miami Heat: 42.7 rebounds expected.",
-    "In total, 87.7: 0.6 above a typical game in this league (87.1).",
-    "Call: over 77.5 (87% chance)."
+    "Boston Celtics: 46.2 rebounds expected (their offence produces 1.4 more than average; the opposing defence allows 1.1 more than average; home court adds +0.0).",
+    "Miami Heat: 43.1 rebounds expected (their offence produces 0.6 more than average; the opposing defence allows 1.1 fewer than average).",
+    "In total, 89.3: 2.3 above a typical game in this league (87.1).",
+    "Call: over 79.5 (87% chance)."
    ]
   },
   "ast": {
-   "home": 27.9,
-   "away": 26.0,
-   "total": 53.9,
-   "sd_total": 7.2,
-   "sd_margin": 6.74,
+   "home": 27.8,
+   "away": 26.3,
+   "total": 54.1,
+   "sd_total": 7.39,
+   "sd_margin": 6.91,
    "parts": {
     "home": {
-     "average": 25.7,
-     "home": 1.04,
-     "attack": 0.41,
-     "opp_defence": 0.71,
+     "average": 25.81,
+     "home": 0.92,
+     "attack": 0.02,
+     "opp_defence": 1.06,
      "fatigue": 0.0
     },
     "away": {
-     "average": 25.7,
+     "average": 25.81,
      "home": 0.0,
-     "attack": 1.62,
-     "opp_defence": -1.3,
+     "attack": 2.4,
+     "opp_defence": -1.89,
      "fatigue": 0.0
     }
    },
@@ -187,57 +191,57 @@
    },
    "lines": [
     {
-     "line": 47.5,
-     "over": 0.812
+     "line": 48.5,
+     "over": 0.777
     },
     {
-     "line": 50.5,
-     "over": 0.681
+     "line": 51.5,
+     "over": 0.639
     },
     {
-     "line": 53.5,
-     "over": 0.521
+     "line": 54.5,
+     "over": 0.48
     },
     {
-     "line": 56.5,
-     "over": 0.358
+     "line": 57.5,
+     "over": 0.324
     },
     {
-     "line": 59.5,
-     "over": 0.217
+     "line": 60.5,
+     "over": 0.194
     }
    ],
    "call": {
     "side": "over",
     "line": 45.5,
-    "p": 0.878
+    "p": 0.879
    },
    "why": [
-    "Boston Celtics: 27.9 assists expected (the opposing defence allows 0.7 more than average; home court adds +1.0).",
-    "Miami Heat: 26.0 assists expected (their offence produces 1.6 more than average; the opposing defence allows 1.3 fewer than average).",
-    "In total, 53.9: 1.3 above a typical game in this league (52.6).",
+    "Boston Celtics: 27.8 assists expected (the opposing defence allows 1.1 more than average; home court adds +0.9).",
+    "Miami Heat: 26.3 assists expected (their offence produces 2.4 more than average; the opposing defence allows 1.9 fewer than average).",
+    "In total, 54.1: 1.6 above a typical game in this league (52.6).",
     "Call: over 45.5 (88% chance)."
    ]
   },
   "fg3m": {
-   "home": 15.9,
-   "away": 13.8,
-   "total": 29.7,
-   "sd_total": 5.05,
-   "sd_margin": 5.25,
+   "home": 16.3,
+   "away": 14.0,
+   "total": 30.3,
+   "sd_total": 5.08,
+   "sd_margin": 5.35,
    "parts": {
     "home": {
-     "average": 13.22,
-     "home": 0.13,
-     "attack": 1.92,
-     "opp_defence": 0.62,
+     "average": 13.07,
+     "home": 0.25,
+     "attack": 2.22,
+     "opp_defence": 0.8,
      "fatigue": 0.0
     },
     "away": {
-     "average": 13.22,
+     "average": 13.07,
      "home": 0.0,
-     "attack": 0.65,
-     "opp_defence": -0.08,
+     "attack": 0.7,
+     "opp_defence": 0.23,
      "fatigue": 0.0
     }
    },
@@ -252,36 +256,36 @@
    },
    "lines": [
     {
-     "line": 25.5,
-     "over": 0.796
+     "line": 26.5,
+     "over": 0.776
     },
     {
-     "line": 27.5,
-     "over": 0.667
+     "line": 28.5,
+     "over": 0.642
     },
     {
-     "line": 29.5,
-     "over": 0.515
+     "line": 30.5,
+     "over": 0.488
     },
     {
-     "line": 31.5,
-     "over": 0.36
+     "line": 32.5,
+     "over": 0.336
     },
     {
-     "line": 33.5,
-     "over": 0.225
+     "line": 34.5,
+     "over": 0.207
     }
    ],
    "call": {
     "side": "over",
-    "line": 23.5,
-    "p": 0.89
+    "line": 24.5,
+    "p": 0.875
    },
    "why": [
-    "Boston Celtics: 15.9 threes expected (their offence produces 1.9 more than average; the opposing defence allows 0.6 more than average; home court adds +0.1).",
-    "Miami Heat: 13.8 threes expected (their offence produces 0.6 more than average).",
-    "In total, 29.7: 3.0 above a typical game in this league (26.7).",
-    "Call: over 23.5 (89% chance)."
+    "Boston Celtics: 16.3 threes expected (their offence produces 2.2 more than average; the opposing defence allows 0.8 more than average; home court adds +0.2).",
+    "Miami Heat: 14.0 threes expected (their offence produces 0.7 more than average).",
+    "In total, 30.3: 3.7 above a typical game in this league (26.7).",
+    "Call: over 24.5 (88% chance)."
    ]
   }
  },
@@ -378,8 +382,8 @@
   }
  },
  "fit": {
-  "home_adv": 1.62,
-  "b2b": -0.58,
+  "home_adv": 1.63,
+  "b2b": -2.1,
   "n_games": 1705
  },
  "players": {
@@ -405,10 +409,10 @@
      "min": 36.7
     },
     "proj": {
-     "pts": 26.8,
-     "reb": 8.4,
-     "ast": 7.3,
-     "fg3m": 2.8
+     "pts": 26.9,
+     "reb": 8.7,
+     "ast": 7.2,
+     "fg3m": 2.9
     },
     "lines": {
      "pts": {
@@ -455,7 +459,7 @@
     },
     "proj": {
      "pts": 15.3,
-     "reb": 3.2,
+     "reb": 3.3,
      "ast": 5.2,
      "fg3m": 2.4
     },
@@ -504,9 +508,9 @@
     },
     "proj": {
      "pts": 17.4,
-     "reb": 4.8,
+     "reb": 4.9,
      "ast": 4.4,
-     "fg3m": 2.6
+     "fg3m": 2.7
     },
     "lines": {
      "pts": {
@@ -553,7 +557,7 @@
     },
     "proj": {
      "pts": 14.5,
-     "reb": 2.4,
+     "reb": 2.5,
      "ast": 4.3,
      "fg3m": 2.3
     },
@@ -601,8 +605,8 @@
      "min": 24.3
     },
     "proj": {
-     "pts": 11.9,
-     "reb": 7.3,
+     "pts": 12.0,
+     "reb": 7.5,
      "ast": 2.1,
      "fg3m": 0.4
     },
@@ -651,9 +655,9 @@
     },
     "proj": {
      "pts": 9.1,
-     "reb": 5.0,
+     "reb": 5.1,
      "ast": 1.9,
-     "fg3m": 1.8
+     "fg3m": 1.9
     },
     "lines": {
      "pts": {
@@ -662,8 +666,8 @@
       "n": 10
      },
      "reb": {
-      "line": 4.5,
-      "hits": 5,
+      "line": 5.5,
+      "hits": 3,
       "n": 10
      },
      "ast": {
@@ -721,8 +725,8 @@
       "n": 10
      },
      "fg3m": {
-      "line": 1.5,
-      "hits": 6,
+      "line": 2.5,
+      "hits": 3,
       "n": 10
      }
     }
@@ -749,7 +753,7 @@
     },
     "proj": {
      "pts": 4.3,
-     "reb": 3.2,
+     "reb": 3.3,
      "ast": 1.0,
      "fg3m": 0.6
     },
@@ -798,7 +802,7 @@
     },
     "proj": {
      "pts": 5.4,
-     "reb": 7.1,
+     "reb": 7.3,
      "ast": 0.4,
      "fg3m": 0.0
     },
@@ -850,7 +854,7 @@
     "proj": {
      "pts": 13.1,
      "reb": 2.4,
-     "ast": 7.7,
+     "ast": 7.8,
      "fg3m": 1.8
     },
     "lines": {
@@ -898,8 +902,8 @@
     },
     "proj": {
      "pts": 17.8,
-     "reb": 9.3,
-     "ast": 3.5,
+     "reb": 9.4,
+     "ast": 3.6,
      "fg3m": 1.1
     },
     "lines": {
@@ -947,8 +951,8 @@
     },
     "proj": {
      "pts": 25.1,
-     "reb": 12.7,
-     "ast": 4.8,
+     "reb": 12.8,
+     "ast": 4.9,
      "fg3m": 0.5
     },
     "lines": {
@@ -998,7 +1002,7 @@
      "pts": 12.4,
      "reb": 2.4,
      "ast": 2.3,
-     "fg3m": 3.1
+     "fg3m": 3.2
     },
     "lines": {
      "pts": {
@@ -1045,9 +1049,9 @@
     },
     "proj": {
      "pts": 9.8,
-     "reb": 2.7,
+     "reb": 2.8,
      "ast": 2.6,
-     "fg3m": 0.9
+     "fg3m": 1.0
     },
     "lines": {
      "pts": {
@@ -1096,7 +1100,7 @@
      "pts": 8.6,
      "reb": 2.0,
      "ast": 1.3,
-     "fg3m": 2.0
+     "fg3m": 2.1
     },
     "lines": {
      "pts": {
@@ -1105,8 +1109,8 @@
       "n": 10
      },
      "reb": {
-      "line": 1.5,
-      "hits": 6,
+      "line": 2.5,
+      "hits": 3,
       "n": 10
      },
      "ast": {
@@ -1145,7 +1149,7 @@
      "pts": 7.3,
      "reb": 2.7,
      "ast": 1.2,
-     "fg3m": 1.0
+     "fg3m": 1.1
     },
     "lines": {
      "pts": {
@@ -1192,7 +1196,7 @@
     },
     "proj": {
      "pts": 7.1,
-     "reb": 5.8,
+     "reb": 5.9,
      "ast": 0.6,
      "fg3m": 1.4
     },
@@ -1241,9 +1245,9 @@
     },
     "proj": {
      "pts": 6.3,
-     "reb": 3.1,
-     "ast": 2.1,
-     "fg3m": 1.4
+     "reb": 3.2,
+     "ast": 2.2,
+     "fg3m": 1.5
     },
     "lines": {
      "pts": {
@@ -1274,26 +1278,26 @@
   {
    "stat": "pts",
    "side": "under",
-   "line": 243.5,
-   "p": 0.85
+   "line": 244.5,
+   "p": 0.858
   },
   {
    "stat": "reb",
    "side": "over",
-   "line": 77.5,
-   "p": 0.868
+   "line": 79.5,
+   "p": 0.867
   },
   {
    "stat": "ast",
    "side": "over",
    "line": 45.5,
-   "p": 0.878
+   "p": 0.879
   },
   {
    "stat": "fg3m",
    "side": "over",
-   "line": 23.5,
-   "p": 0.89
+   "line": 24.5,
+   "p": 0.875
   }
  ]
 }

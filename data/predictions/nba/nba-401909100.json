@@ -2,47 +2,47 @@
  "id": "nba-401909100",
  "league": "nba",
  "date": "2026-12-26T01:00:00Z",
- "made_at": "2026-12-16T23:25:38Z",
- "model": "1.0",
+ "made_at": "2026-12-16T23:51:29Z",
+ "model": "1.1",
  "home": "nba-16",
  "away": "nba-25",
  "win": {
-  "home": 0.63,
-  "away": 0.37
+  "home": 0.671,
+  "away": 0.329
  },
  "margin": {
-  "mean": 4.9,
-  "sd": 14.74
+  "mean": 5.4,
+  "sd": 12.13
  },
  "spread": {
   "fav": "home",
-  "line": 4.5,
-  "p": 0.511
+  "line": 5.5,
+  "p": 0.495
  },
  "score": {
   "home": 114,
-  "away": 109
+  "away": 108
  },
  "stats": {
   "pts": {
-   "home": 113.7,
-   "away": 108.8,
-   "total": 222.6,
-   "sd_total": 19.0,
-   "sd_margin": 14.74,
+   "home": 113.8,
+   "away": 108.5,
+   "total": 222.3,
+   "sd_total": 18.96,
+   "sd_margin": 12.13,
    "parts": {
     "home": {
-     "average": 111.67,
+     "average": 111.77,
      "home": 1.62,
-     "attack": 1.78,
-     "opp_defence": -1.32,
+     "attack": 1.84,
+     "opp_defence": -1.65,
      "fatigue": 0.0
     },
     "away": {
-     "average": 111.67,
+     "average": 111.77,
      "home": 0.0,
-     "attack": 0.21,
-     "opp_defence": -3.03,
+     "attack": 0.19,
+     "opp_defence": -3.23,
      "fatigue": 0.0
     }
    },
@@ -58,56 +58,60 @@
    "lines": [
     {
      "line": 212.5,
-     "over": 0.702
+     "over": 0.698
     },
     {
      "line": 217.5,
-     "over": 0.606
+     "over": 0.6
     },
     {
      "line": 222.5,
-     "over": 0.502
+     "over": 0.496
     },
     {
      "line": 227.5,
-     "over": 0.398
+     "over": 0.392
     },
     {
      "line": 232.5,
-     "over": 0.301
+     "over": 0.296
     }
    ],
    "call": {
     "side": "under",
     "line": 242.5,
-    "p": 0.853
+    "p": 0.857
    },
    "why": [
-    "Minnesota Timberwolves: 113.7 points expected (their offence produces 1.8 more than average; the opposing defence allows 1.3 fewer than average; home court adds +1.6).",
-    "Oklahoma City Thunder: 108.8 points expected (the opposing defence allows 3.0 fewer than average).",
-    "In total, 222.6: 2.7 below a typical game in this league (225.3).",
-    "Call: under 242.5 (85% chance)."
-   ]
+    "Minnesota Timberwolves: 113.6 points expected (their offence produces 1.8 more than average; the opposing defence allows 1.7 fewer than average; home court adds +1.6).",
+    "Oklahoma City Thunder: 108.7 points expected (the opposing defence allows 3.2 fewer than average).",
+    "In total, 222.3: 3.0 below a typical game in this league (225.3).",
+    "Call: under 242.5 (86% chance)."
+   ],
+   "margin_adj": {
+    "home": 0.23,
+    "away": -0.23
+   }
   },
   "reb": {
-   "home": 46.2,
-   "away": 43.8,
-   "total": 90.1,
-   "sd_total": 9.09,
-   "sd_margin": 9.12,
+   "home": 45.8,
+   "away": 44.0,
+   "total": 89.8,
+   "sd_total": 8.82,
+   "sd_margin": 8.98,
    "parts": {
     "home": {
-     "average": 43.43,
-     "home": 0.13,
-     "attack": 1.62,
-     "opp_defence": 1.03,
+     "average": 43.57,
+     "home": 0.04,
+     "attack": 1.26,
+     "opp_defence": 0.93,
      "fatigue": 0.0
     },
     "away": {
-     "average": 43.43,
+     "average": 43.57,
      "home": 0.0,
-     "attack": 1.07,
-     "opp_defence": -0.65,
+     "attack": 0.68,
+     "opp_defence": -0.27,
      "fatigue": 0.0
     }
    },
@@ -122,24 +126,24 @@
    },
    "lines": [
     {
-     "line": 84.5,
-     "over": 0.729
+     "line": 83.5,
+     "over": 0.762
     },
     {
-     "line": 87.5,
-     "over": 0.611
+     "line": 86.5,
+     "over": 0.645
     },
     {
-     "line": 90.5,
-     "over": 0.481
+     "line": 89.5,
+     "over": 0.512
     },
     {
-     "line": 93.5,
-     "over": 0.352
+     "line": 92.5,
+     "over": 0.379
     },
     {
-     "line": 96.5,
-     "over": 0.239
+     "line": 95.5,
+     "over": 0.258
     }
    ],
    "call": {
@@ -148,31 +152,31 @@
     "p": 0.853
    },
    "why": [
-    "Minnesota Timberwolves: 46.2 rebounds expected (their offence produces 1.6 more than average; the opposing defence allows 1.0 more than average; home court adds +0.1).",
-    "Oklahoma City Thunder: 43.8 rebounds expected (their offence produces 1.1 more than average; the opposing defence allows 0.6 fewer than average).",
-    "In total, 90.1: 3.0 above a typical game in this league (87.1).",
+    "Minnesota Timberwolves: 45.8 rebounds expected (their offence produces 1.3 more than average; the opposing defence allows 0.9 more than average; home court adds +0.0).",
+    "Oklahoma City Thunder: 44.0 rebounds expected (their offence produces 0.7 more than average).",
+    "In total, 89.8: 2.7 above a typical game in this league (87.1).",
     "Call: over 80.5 (85% chance)."
    ]
   },
   "ast": {
-   "home": 26.0,
-   "away": 22.5,
-   "total": 48.6,
-   "sd_total": 7.2,
-   "sd_margin": 6.74,
+   "home": 25.2,
+   "away": 22.1,
+   "total": 47.3,
+   "sd_total": 7.39,
+   "sd_margin": 6.91,
    "parts": {
     "home": {
-     "average": 25.7,
-     "home": 1.04,
-     "attack": -0.61,
-     "opp_defence": -0.11,
+     "average": 25.81,
+     "home": 0.92,
+     "attack": -0.98,
+     "opp_defence": -0.53,
      "fatigue": 0.0
     },
     "away": {
-     "average": 25.7,
+     "average": 25.81,
      "home": 0.0,
-     "attack": -1.77,
-     "opp_defence": -1.4,
+     "attack": -2.06,
+     "opp_defence": -1.65,
      "fatigue": 0.0
     }
    },
@@ -187,57 +191,57 @@
    },
    "lines": [
     {
-     "line": 42.5,
-     "over": 0.8
+     "line": 41.5,
+     "over": 0.785
     },
     {
-     "line": 45.5,
-     "over": 0.664
+     "line": 44.5,
+     "over": 0.649
     },
     {
-     "line": 48.5,
-     "over": 0.503
+     "line": 47.5,
+     "over": 0.49
     },
     {
-     "line": 51.5,
-     "over": 0.341
+     "line": 50.5,
+     "over": 0.333
     },
     {
-     "line": 54.5,
-     "over": 0.204
+     "line": 53.5,
+     "over": 0.201
     }
    ],
    "call": {
     "side": "under",
-    "line": 56.5,
-    "p": 0.865
+    "line": 55.5,
+    "p": 0.866
    },
    "why": [
-    "Minnesota Timberwolves: 26.0 assists expected (their offence produces 0.6 fewer than average; home court adds +1.0).",
-    "Oklahoma City Thunder: 22.5 assists expected (their offence produces 1.8 fewer than average; the opposing defence allows 1.4 fewer than average).",
-    "In total, 48.6: 4.0 below a typical game in this league (52.6).",
-    "Call: under 56.5 (86% chance)."
+    "Minnesota Timberwolves: 25.2 assists expected (their offence produces 1.0 fewer than average; the opposing defence allows 0.5 fewer than average; home court adds +0.9).",
+    "Oklahoma City Thunder: 22.1 assists expected (their offence produces 2.1 fewer than average; the opposing defence allows 1.7 fewer than average).",
+    "In total, 47.3: 5.3 below a typical game in this league (52.6).",
+    "Call: under 55.5 (87% chance)."
    ]
   },
   "fg3m": {
-   "home": 15.0,
-   "away": 11.2,
+   "home": 14.7,
+   "away": 11.6,
    "total": 26.2,
-   "sd_total": 5.05,
-   "sd_margin": 5.25,
+   "sd_total": 5.08,
+   "sd_margin": 5.35,
    "parts": {
     "home": {
-     "average": 13.22,
-     "home": 0.13,
-     "attack": 0.49,
-     "opp_defence": 1.15,
+     "average": 13.07,
+     "home": 0.25,
+     "attack": 0.25,
+     "opp_defence": 1.13,
      "fatigue": 0.0
     },
     "away": {
-     "average": 13.22,
+     "average": 13.07,
      "home": 0.0,
-     "attack": -0.9,
-     "opp_defence": -1.1,
+     "attack": -0.31,
+     "opp_defence": -1.21,
      "fatigue": 0.0
     }
    },
@@ -253,35 +257,35 @@
    "lines": [
     {
      "line": 22.5,
-     "over": 0.769
+     "over": 0.77
     },
     {
      "line": 24.5,
-     "over": 0.633
+     "over": 0.635
     },
     {
      "line": 26.5,
-     "over": 0.478
+     "over": 0.48
     },
     {
      "line": 28.5,
-     "over": 0.325
+     "over": 0.329
     },
     {
      "line": 30.5,
-     "over": 0.198
+     "over": 0.201
     }
    ],
    "call": {
     "side": "under",
-    "line": 31.5,
-    "p": 0.852
+    "line": 32.5,
+    "p": 0.891
    },
    "why": [
-    "Minnesota Timberwolves: 15.0 threes expected (their offence produces 0.5 more than average; the opposing defence allows 1.1 more than average; home court adds +0.1).",
-    "Oklahoma City Thunder: 11.2 threes expected (their offence produces 0.9 fewer than average; the opposing defence allows 1.1 fewer than average).",
+    "Minnesota Timberwolves: 14.7 threes expected (the opposing defence allows 1.1 more than average; home court adds +0.2).",
+    "Oklahoma City Thunder: 11.6 threes expected (the opposing defence allows 1.2 fewer than average).",
     "In total, 26.2: 0.4 below a typical game in this league (26.7).",
-    "Call: under 31.5 (85% chance)."
+    "Call: under 32.5 (89% chance)."
    ]
   }
  },
@@ -378,8 +382,8 @@
   }
  },
  "fit": {
-  "home_adv": 1.62,
-  "b2b": -0.58,
+  "home_adv": 1.63,
+  "b2b": -2.1,
   "n_games": 1705
  },
  "players": {
@@ -407,7 +411,7 @@
     "proj": {
      "pts": 18.2,
      "reb": 3.7,
-     "ast": 4.0,
+     "ast": 3.8,
      "fg3m": 2.5
     },
     "lines": {
@@ -455,8 +459,8 @@
     },
     "proj": {
      "pts": 14.5,
-     "reb": 5.5,
-     "ast": 2.7,
+     "reb": 5.4,
+     "ast": 2.6,
      "fg3m": 1.7
     },
     "lines": {
@@ -505,7 +509,7 @@
     "proj": {
      "pts": 16.7,
      "reb": 7.4,
-     "ast": 4.5,
+     "ast": 4.4,
      "fg3m": 1.8
     },
     "lines": {
@@ -553,8 +557,8 @@
     },
     "proj": {
      "pts": 9.9,
-     "reb": 9.5,
-     "ast": 2.6,
+     "reb": 9.4,
+     "ast": 2.5,
      "fg3m": 0.0
     },
     "lines": {
@@ -603,8 +607,8 @@
     "proj": {
      "pts": 16.1,
      "reb": 3.2,
-     "ast": 4.1,
-     "fg3m": 3.9
+     "ast": 3.9,
+     "fg3m": 3.8
     },
     "lines": {
      "pts": {
@@ -618,8 +622,8 @@
       "n": 10
      },
      "ast": {
-      "line": 4.5,
-      "hits": 4,
+      "line": 3.5,
+      "hits": 7,
       "n": 10
      },
      "fg3m": {
@@ -651,9 +655,9 @@
     },
     "proj": {
      "pts": 8.0,
-     "reb": 5.5,
+     "reb": 5.4,
      "ast": 1.1,
-     "fg3m": 1.6
+     "fg3m": 1.5
     },
     "lines": {
      "pts": {
@@ -701,8 +705,8 @@
     "proj": {
      "pts": 14.2,
      "reb": 2.5,
-     "ast": 3.2,
-     "fg3m": 1.8
+     "ast": 3.1,
+     "fg3m": 1.7
     },
     "lines": {
      "pts": {
@@ -748,9 +752,9 @@
      "min": 19.0
     },
     "proj": {
-     "pts": 5.5,
+     "pts": 5.6,
      "reb": 6.1,
-     "ast": 0.9,
+     "ast": 0.8,
      "fg3m": 0.0
     },
     "lines": {
@@ -848,10 +852,10 @@
      "min": 36.2
     },
     "proj": {
-     "pts": 30.3,
+     "pts": 30.2,
      "reb": 4.1,
-     "ast": 6.0,
-     "fg3m": 2.2
+     "ast": 5.9,
+     "fg3m": 2.3
     },
     "lines": {
      "pts": {
@@ -897,7 +901,7 @@
      "min": 32.1
     },
     "proj": {
-     "pts": 16.6,
+     "pts": 16.5,
      "reb": 3.4,
      "ast": 4.0,
      "fg3m": 1.2
@@ -914,8 +918,8 @@
       "n": 10
      },
      "ast": {
-      "line": 4.5,
-      "hits": 3,
+      "line": 3.5,
+      "hits": 6,
       "n": 10
      },
      "fg3m": {
@@ -946,10 +950,10 @@
      "min": 30.3
     },
     "proj": {
-     "pts": 14.8,
+     "pts": 14.7,
      "reb": 2.6,
      "ast": 1.4,
-     "fg3m": 2.1
+     "fg3m": 2.2
     },
     "lines": {
      "pts": {
@@ -996,7 +1000,7 @@
     },
     "proj": {
      "pts": 6.9,
-     "reb": 10.8,
+     "reb": 10.9,
      "ast": 3.1,
      "fg3m": 0.0
     },
@@ -1044,7 +1048,7 @@
      "min": 24.7
     },
     "proj": {
-     "pts": 9.1,
+     "pts": 9.0,
      "reb": 4.4,
      "ast": 1.4,
      "fg3m": 1.9
@@ -1093,7 +1097,7 @@
      "min": 22.1
     },
     "proj": {
-     "pts": 10.0,
+     "pts": 9.9,
      "reb": 2.2,
      "ast": 1.6,
      "fg3m": 2.3
@@ -1144,7 +1148,7 @@
     "proj": {
      "pts": 10.4,
      "reb": 3.5,
-     "ast": 2.9,
+     "ast": 2.8,
      "fg3m": 1.8
     },
     "lines": {
@@ -1192,7 +1196,7 @@
     },
     "proj": {
      "pts": 2.9,
-     "reb": 3.6,
+     "reb": 3.7,
      "ast": 0.7,
      "fg3m": 0.4
     },
@@ -1240,7 +1244,7 @@
      "min": 26.8
     },
     "proj": {
-     "pts": 12.8,
+     "pts": 12.7,
      "reb": 10.3,
      "ast": 2.0,
      "fg3m": 0.0
@@ -1257,8 +1261,8 @@
       "n": 5
      },
      "ast": {
-      "line": 2.5,
-      "hits": 1,
+      "line": 1.5,
+      "hits": 4,
       "n": 5
      },
      "fg3m": {
@@ -1275,7 +1279,7 @@
    "stat": "pts",
    "side": "under",
    "line": 242.5,
-   "p": 0.853
+   "p": 0.857
   },
   {
    "stat": "reb",
@@ -1286,14 +1290,14 @@
   {
    "stat": "ast",
    "side": "under",
-   "line": 56.5,
-   "p": 0.865
+   "line": 55.5,
+   "p": 0.866
   },
   {
    "stat": "fg3m",
    "side": "under",
-   "line": 31.5,
-   "p": 0.852
+   "line": 32.5,
+   "p": 0.891
   }
  ]
 }

@@ -2,22 +2,22 @@
  "id": "nba-401910191",
  "league": "nba",
  "date": "2026-12-27T00:00:00Z",
- "made_at": "2026-12-16T23:25:38Z",
- "model": "1.0",
+ "made_at": "2026-12-16T23:51:29Z",
+ "model": "1.1",
  "home": "nba-19",
  "away": "nba-28",
  "win": {
-  "home": 0.565,
-  "away": 0.435
+  "home": 0.583,
+  "away": 0.417
  },
  "margin": {
-  "mean": 2.4,
-  "sd": 14.74
+  "mean": 2.5,
+  "sd": 12.13
  },
  "spread": {
   "fav": "home",
   "line": 2.5,
-  "p": 0.497
+  "p": 0.501
  },
  "score": {
   "home": 112,
@@ -25,24 +25,24 @@
  },
  "stats": {
   "pts": {
-   "home": 111.6,
+   "home": 111.7,
    "away": 109.2,
-   "total": 220.8,
-   "sd_total": 19.0,
-   "sd_margin": 14.74,
+   "total": 220.9,
+   "sd_total": 18.96,
+   "sd_margin": 12.13,
    "parts": {
     "home": {
-     "average": 111.67,
+     "average": 111.77,
      "home": 1.62,
-     "attack": -1.67,
-     "opp_defence": -0.01,
+     "attack": -1.82,
+     "opp_defence": -0.13,
      "fatigue": 0.0
     },
     "away": {
-     "average": 111.67,
+     "average": 111.77,
      "home": 0.0,
-     "attack": 0.24,
-     "opp_defence": -2.72,
+     "attack": 0.25,
+     "opp_defence": -2.59,
      "fatigue": 0.0
     }
    },
@@ -58,56 +58,60 @@
    "lines": [
     {
      "line": 210.5,
-     "over": 0.706
+     "over": 0.708
     },
     {
      "line": 215.5,
-     "over": 0.61
+     "over": 0.612
     },
     {
      "line": 220.5,
-     "over": 0.506
+     "over": 0.508
     },
     {
      "line": 225.5,
-     "over": 0.402
+     "over": 0.404
     },
     {
      "line": 230.5,
-     "over": 0.305
+     "over": 0.306
     }
    ],
    "call": {
     "side": "under",
-    "line": 240.5,
-    "p": 0.85
+    "line": 241.5,
+    "p": 0.862
    },
    "why": [
-    "Orlando Magic: 111.6 points expected (their offence produces 1.7 fewer than average; home court adds +1.6).",
-    "Toronto Raptors: 109.2 points expected (the opposing defence allows 2.7 fewer than average).",
-    "In total, 220.8: 4.5 below a typical game in this league (225.3).",
-    "Call: under 240.5 (85% chance)."
-   ]
+    "Orlando Magic: 111.5 points expected (their offence produces 1.8 fewer than average; home court adds +1.6).",
+    "Toronto Raptors: 109.4 points expected (the opposing defence allows 2.6 fewer than average).",
+    "In total, 220.9: 4.4 below a typical game in this league (225.3).",
+    "Call: under 241.5 (86% chance)."
+   ],
+   "margin_adj": {
+    "home": 0.22,
+    "away": -0.22
+   }
   },
   "reb": {
-   "home": 42.9,
-   "away": 39.9,
-   "total": 82.7,
-   "sd_total": 9.09,
-   "sd_margin": 9.12,
+   "home": 42.7,
+   "away": 40.8,
+   "total": 83.5,
+   "sd_total": 8.82,
+   "sd_margin": 8.98,
    "parts": {
     "home": {
-     "average": 43.43,
-     "home": 0.13,
-     "attack": 0.48,
-     "opp_defence": -1.15,
+     "average": 43.57,
+     "home": 0.04,
+     "attack": 0.04,
+     "opp_defence": -0.94,
      "fatigue": 0.0
     },
     "away": {
-     "average": 43.43,
+     "average": 43.57,
      "home": 0.0,
-     "attack": -1.39,
-     "opp_defence": -2.18,
+     "attack": -1.41,
+     "opp_defence": -1.32,
      "fatigue": 0.0
     }
    },
@@ -122,57 +126,57 @@
    },
    "lines": [
     {
-     "line": 76.5,
-     "over": 0.754
+     "line": 77.5,
+     "over": 0.753
     },
     {
-     "line": 79.5,
-     "over": 0.639
+     "line": 80.5,
+     "over": 0.635
     },
     {
-     "line": 82.5,
-     "over": 0.511
+     "line": 83.5,
+     "over": 0.502
     },
     {
-     "line": 85.5,
-     "over": 0.381
+     "line": 86.5,
+     "over": 0.369
     },
     {
-     "line": 88.5,
-     "over": 0.263
+     "line": 89.5,
+     "over": 0.25
     }
    ],
    "call": {
     "side": "under",
-    "line": 92.5,
-    "p": 0.858
+    "line": 93.5,
+    "p": 0.87
    },
    "why": [
-    "Orlando Magic: 42.9 rebounds expected (the opposing defence allows 1.1 fewer than average; home court adds +0.1).",
-    "Toronto Raptors: 39.9 rebounds expected (their offence produces 1.4 fewer than average; the opposing defence allows 2.2 fewer than average).",
-    "In total, 82.7: 4.3 below a typical game in this league (87.1).",
-    "Call: under 92.5 (86% chance)."
+    "Orlando Magic: 42.7 rebounds expected (the opposing defence allows 0.9 fewer than average; home court adds +0.0).",
+    "Toronto Raptors: 40.8 rebounds expected (their offence produces 1.4 fewer than average; the opposing defence allows 1.3 fewer than average).",
+    "In total, 83.5: 3.5 below a typical game in this league (87.1).",
+    "Call: under 93.5 (87% chance)."
    ]
   },
   "ast": {
-   "home": 25.9,
-   "away": 26.1,
-   "total": 51.9,
-   "sd_total": 7.2,
-   "sd_margin": 6.74,
+   "home": 25.2,
+   "away": 26.5,
+   "total": 51.6,
+   "sd_total": 7.39,
+   "sd_margin": 6.91,
    "parts": {
     "home": {
-     "average": 25.7,
-     "home": 1.04,
-     "attack": 0.19,
-     "opp_defence": -1.08,
+     "average": 25.81,
+     "home": 0.92,
+     "attack": 0.08,
+     "opp_defence": -1.65,
      "fatigue": 0.0
     },
     "away": {
-     "average": 25.7,
+     "average": 25.81,
      "home": 0.0,
-     "attack": 0.98,
-     "opp_defence": -0.6,
+     "attack": 1.66,
+     "opp_defence": -1.01,
      "fatigue": 0.0
     }
    },
@@ -188,56 +192,56 @@
    "lines": [
     {
      "line": 45.5,
-     "over": 0.814
+     "over": 0.797
     },
     {
      "line": 48.5,
-     "over": 0.683
+     "over": 0.664
     },
     {
      "line": 51.5,
-     "over": 0.524
+     "over": 0.507
     },
     {
      "line": 54.5,
-     "over": 0.361
+     "over": 0.349
     },
     {
      "line": 57.5,
-     "over": 0.22
+     "over": 0.213
     }
    ],
    "call": {
     "side": "under",
     "line": 59.5,
-    "p": 0.853
+    "p": 0.857
    },
    "why": [
-    "Orlando Magic: 25.9 assists expected (the opposing defence allows 1.1 fewer than average; home court adds +1.0).",
-    "Toronto Raptors: 26.1 assists expected (their offence produces 1.0 more than average; the opposing defence allows 0.6 fewer than average).",
-    "In total, 51.9: 0.6 below a typical game in this league (52.6).",
-    "Call: under 59.5 (85% chance)."
+    "Orlando Magic: 25.2 assists expected (the opposing defence allows 1.6 fewer than average; home court adds +0.9).",
+    "Toronto Raptors: 26.5 assists expected (their offence produces 1.7 more than average; the opposing defence allows 1.0 fewer than average).",
+    "In total, 51.6: 0.9 below a typical game in this league (52.6).",
+    "Call: under 59.5 (86% chance)."
    ]
   },
   "fg3m": {
-   "home": 13.3,
-   "away": 11.9,
-   "total": 25.2,
-   "sd_total": 5.05,
-   "sd_margin": 5.25,
+   "home": 12.3,
+   "away": 11.0,
+   "total": 23.3,
+   "sd_total": 5.08,
+   "sd_margin": 5.35,
    "parts": {
     "home": {
-     "average": 13.22,
-     "home": 0.13,
-     "attack": 0.71,
-     "opp_defence": -0.76,
+     "average": 13.07,
+     "home": 0.25,
+     "attack": -0.11,
+     "opp_defence": -0.89,
      "fatigue": 0.0
     },
     "away": {
-     "average": 13.22,
+     "average": 13.07,
      "home": 0.0,
-     "attack": -1.35,
-     "opp_defence": 0.06,
+     "attack": -1.71,
+     "opp_defence": -0.38,
      "fatigue": 0.0
     }
    },
@@ -252,36 +256,36 @@
    },
    "lines": [
     {
+     "line": 19.5,
+     "over": 0.773
+    },
+    {
      "line": 21.5,
-     "over": 0.77
+     "over": 0.639
     },
     {
      "line": 23.5,
-     "over": 0.634
+     "over": 0.485
     },
     {
      "line": 25.5,
-     "over": 0.479
+     "over": 0.333
     },
     {
      "line": 27.5,
-     "over": 0.327
-    },
-    {
-     "line": 29.5,
-     "over": 0.199
+     "over": 0.204
     }
    ],
    "call": {
     "side": "under",
-    "line": 30.5,
-    "p": 0.852
+    "line": 29.5,
+    "p": 0.889
    },
    "why": [
-    "Orlando Magic: 13.3 threes expected (their offence produces 0.7 more than average; the opposing defence allows 0.8 fewer than average; home court adds +0.1).",
-    "Toronto Raptors: 11.9 threes expected (their offence produces 1.4 fewer than average).",
-    "In total, 25.2: 1.4 below a typical game in this league (26.7).",
-    "Call: under 30.5 (85% chance)."
+    "Orlando Magic: 12.3 threes expected (the opposing defence allows 0.9 fewer than average; home court adds +0.2).",
+    "Toronto Raptors: 11.0 threes expected (their offence produces 1.7 fewer than average; the opposing defence allows 0.4 fewer than average).",
+    "In total, 23.3: 3.4 below a typical game in this league (26.7).",
+    "Call: under 29.5 (89% chance)."
    ]
   }
  },
@@ -378,8 +382,8 @@
   }
  },
  "fit": {
-  "home_adv": 1.62,
-  "b2b": -0.58,
+  "home_adv": 1.63,
+  "b2b": -2.1,
   "n_games": 1705
  },
  "players": {
@@ -405,10 +409,10 @@
      "min": 33.0
     },
     "proj": {
-     "pts": 19.4,
+     "pts": 19.5,
      "reb": 3.0,
-     "ast": 3.2,
-     "fg3m": 3.8
+     "ast": 3.1,
+     "fg3m": 3.6
     },
     "lines": {
      "pts": {
@@ -457,7 +461,7 @@
      "pts": 11.4,
      "reb": 8.5,
      "ast": 1.6,
-     "fg3m": 0.7
+     "fg3m": 0.6
     },
     "lines": {
      "pts": {
@@ -505,8 +509,8 @@
     "proj": {
      "pts": 25.5,
      "reb": 6.3,
-     "ast": 6.7,
-     "fg3m": 0.9
+     "ast": 6.5,
+     "fg3m": 0.8
     },
     "lines": {
      "pts": {
@@ -554,8 +558,8 @@
     "proj": {
      "pts": 14.8,
      "reb": 3.5,
-     "ast": 1.6,
-     "fg3m": 3.5
+     "ast": 1.5,
+     "fg3m": 3.2
     },
     "lines": {
      "pts": {
@@ -603,8 +607,8 @@
     "proj": {
      "pts": 11.1,
      "reb": 5.5,
-     "ast": 4.4,
-     "fg3m": 1.6
+     "ast": 4.3,
+     "fg3m": 1.5
     },
     "lines": {
      "pts": {
@@ -651,9 +655,9 @@
     },
     "proj": {
      "pts": 12.5,
-     "reb": 5.2,
-     "ast": 5.1,
-     "fg3m": 1.4
+     "reb": 5.1,
+     "ast": 4.9,
+     "fg3m": 1.3
     },
     "lines": {
      "pts": {
@@ -667,8 +671,8 @@
       "n": 9
      },
      "ast": {
-      "line": 5.5,
-      "hits": 5,
+      "line": 4.5,
+      "hits": 6,
       "n": 9
      },
      "fg3m": {
@@ -749,9 +753,9 @@
     },
     "proj": {
      "pts": 4.8,
-     "reb": 4.1,
-     "ast": 1.1,
-     "fg3m": 0.6
+     "reb": 4.0,
+     "ast": 1.0,
+     "fg3m": 0.5
     },
     "lines": {
      "pts": {
@@ -799,7 +803,7 @@
     "proj": {
      "pts": 4.8,
      "reb": 1.0,
-     "ast": 1.3,
+     "ast": 1.2,
      "fg3m": 1.1
     },
     "lines": {
@@ -849,9 +853,9 @@
     },
     "proj": {
      "pts": 31.0,
-     "reb": 6.4,
-     "ast": 5.9,
-     "fg3m": 1.0
+     "reb": 6.6,
+     "ast": 6.0,
+     "fg3m": 0.9
     },
     "lines": {
      "pts": {
@@ -865,13 +869,13 @@
       "n": 9
      },
      "ast": {
-      "line": 5.5,
-      "hits": 6,
+      "line": 6.5,
+      "hits": 4,
       "n": 9
      },
      "fg3m": {
-      "line": 1.5,
-      "hits": 4,
+      "line": 0.5,
+      "hits": 5,
       "n": 9
      }
     }
@@ -898,9 +902,9 @@
     },
     "proj": {
      "pts": 9.8,
-     "reb": 3.6,
+     "reb": 3.7,
      "ast": 1.8,
-     "fg3m": 1.8
+     "fg3m": 1.6
     },
     "lines": {
      "pts": {
@@ -947,9 +951,9 @@
     },
     "proj": {
      "pts": 15.7,
-     "reb": 4.2,
-     "ast": 8.1,
-     "fg3m": 2.4
+     "reb": 4.3,
+     "ast": 8.3,
+     "fg3m": 2.2
     },
     "lines": {
      "pts": {
@@ -996,8 +1000,8 @@
     },
     "proj": {
      "pts": 11.3,
-     "reb": 7.9,
-     "ast": 1.8,
+     "reb": 8.1,
+     "ast": 1.9,
      "fg3m": 0.0
     },
     "lines": {
@@ -1007,8 +1011,8 @@
       "n": 10
      },
      "reb": {
-      "line": 7.5,
-      "hits": 8,
+      "line": 8.5,
+      "hits": 7,
       "n": 10
      },
      "ast": {
@@ -1045,9 +1049,9 @@
     },
     "proj": {
      "pts": 7.6,
-     "reb": 4.4,
+     "reb": 4.5,
      "ast": 0.7,
-     "fg3m": 1.3
+     "fg3m": 1.2
     },
     "lines": {
      "pts": {
@@ -1094,9 +1098,9 @@
     },
     "proj": {
      "pts": 10.1,
-     "reb": 3.9,
+     "reb": 4.0,
      "ast": 0.5,
-     "fg3m": 2.3
+     "fg3m": 2.1
     },
     "lines": {
      "pts": {
@@ -1105,8 +1109,8 @@
       "n": 10
      },
      "reb": {
-      "line": 3.5,
-      "hits": 7,
+      "line": 4.5,
+      "hits": 4,
       "n": 10
      },
      "ast": {
@@ -1144,7 +1148,7 @@
     "proj": {
      "pts": 7.6,
      "reb": 1.6,
-     "ast": 5.0,
+     "ast": 5.1,
      "fg3m": 1.0
     },
     "lines": {
@@ -1159,13 +1163,13 @@
       "n": 10
      },
      "ast": {
-      "line": 4.5,
+      "line": 5.5,
       "hits": 5,
       "n": 10
      },
      "fg3m": {
-      "line": 1.5,
-      "hits": 3,
+      "line": 0.5,
+      "hits": 6,
       "n": 10
      }
     }
@@ -1192,7 +1196,7 @@
     },
     "proj": {
      "pts": 10.7,
-     "reb": 5.5,
+     "reb": 5.6,
      "ast": 1.2,
      "fg3m": 0.5
     },
@@ -1242,7 +1246,7 @@
     "proj": {
      "pts": 4.4,
      "reb": 1.8,
-     "ast": 0.7,
+     "ast": 0.8,
      "fg3m": 0.5
     },
     "lines": {
@@ -1274,26 +1278,26 @@
   {
    "stat": "pts",
    "side": "under",
-   "line": 240.5,
-   "p": 0.85
+   "line": 241.5,
+   "p": 0.862
   },
   {
    "stat": "reb",
    "side": "under",
-   "line": 92.5,
-   "p": 0.858
+   "line": 93.5,
+   "p": 0.87
   },
   {
    "stat": "ast",
    "side": "under",
    "line": 59.5,
-   "p": 0.853
+   "p": 0.857
   },
   {
    "stat": "fg3m",
    "side": "under",
-   "line": 30.5,
-   "p": 0.852
+   "line": 29.5,
+   "p": 0.889
   }
  ]
 }

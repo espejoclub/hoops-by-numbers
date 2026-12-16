@@ -2,22 +2,22 @@
  "id": "acb-105503",
  "league": "acb",
  "date": "2026-12-30T18:00:00Z",
- "made_at": "2026-12-16T23:29:09Z",
- "model": "1.0",
+ "made_at": "2026-12-16T23:51:43Z",
+ "model": "1.1",
  "home": "acb-fiatc-girona",
  "away": "acb-morabanc-andorra",
  "win": {
-  "home": 0.756,
-  "away": 0.244
+  "home": 0.734,
+  "away": 0.266
  },
  "margin": {
-  "mean": 8.9,
-  "sd": 12.83
+  "mean": 8.2,
+  "sd": 13.17
  },
  "spread": {
   "fav": "home",
   "line": 8.5,
-  "p": 0.512
+  "p": 0.491
  },
  "score": {
   "home": 98,
@@ -25,11 +25,11 @@
  },
  "stats": {
   "pts": {
-   "home": 97.8,
-   "away": 88.9,
+   "home": 97.5,
+   "away": 89.2,
    "total": 186.7,
    "sd_total": 17.2,
-   "sd_margin": 12.83,
+   "sd_margin": 13.17,
    "parts": {
     "home": {
      "average": 91.27,
@@ -87,27 +87,31 @@
     "MoraBanc Andorra: 88.9 points expected (their offence produces 2.3 fewer than average).",
     "In total, 186.7: 1.5 above a typical game in this league (185.2).",
     "Call: over 168.5 (86% chance)."
-   ]
+   ],
+   "margin_adj": {
+    "home": -0.34,
+    "away": 0.34
+   }
   },
   "reb": {
    "home": 37.2,
-   "away": 34.5,
-   "total": 71.7,
-   "sd_total": 8.29,
-   "sd_margin": 7.88,
+   "away": 34.6,
+   "total": 71.8,
+   "sd_total": 8.34,
+   "sd_margin": 7.92,
    "parts": {
     "home": {
-     "average": 36.83,
+     "average": 36.84,
      "home": 0.22,
      "attack": -0.07,
      "opp_defence": 0.19,
      "fatigue": 0.0
     },
     "away": {
-     "average": 36.83,
+     "average": 36.84,
      "home": 0.0,
-     "attack": -1.68,
-     "opp_defence": -0.65,
+     "attack": -1.59,
+     "opp_defence": -0.62,
      "fatigue": 0.0
     }
    },
@@ -123,35 +127,35 @@
    "lines": [
     {
      "line": 65.5,
-     "over": 0.772
+     "over": 0.775
     },
     {
      "line": 68.5,
-     "over": 0.649
+     "over": 0.654
     },
     {
      "line": 71.5,
-     "over": 0.509
+     "over": 0.514
     },
     {
      "line": 74.5,
-     "over": 0.367
+     "over": 0.373
     },
     {
      "line": 77.5,
-     "over": 0.242
+     "over": 0.247
     }
    ],
    "call": {
     "side": "under",
     "line": 80.5,
-    "p": 0.856
+    "p": 0.852
    },
    "why": [
     "FIATC Girona: 37.2 rebounds expected (home court adds +0.2).",
-    "MoraBanc Andorra: 34.5 rebounds expected (their offence produces 1.7 fewer than average; the opposing defence allows 0.6 fewer than average).",
-    "In total, 71.7: 2.0 below a typical game in this league (73.7).",
-    "Call: under 80.5 (86% chance)."
+    "MoraBanc Andorra: 34.6 rebounds expected (their offence produces 1.6 fewer than average; the opposing defence allows 0.6 fewer than average).",
+    "In total, 71.8: 1.9 below a typical game in this league (73.7).",
+    "Call: under 80.5 (85% chance)."
    ]
   },
   "ast": {
@@ -220,24 +224,24 @@
    ]
   },
   "fg3m": {
-   "home": 11.8,
-   "away": 11.6,
-   "total": 23.4,
-   "sd_total": 4.79,
-   "sd_margin": 4.62,
+   "home": 12.0,
+   "away": 11.8,
+   "total": 23.8,
+   "sd_total": 4.91,
+   "sd_margin": 4.71,
    "parts": {
     "home": {
-     "average": 10.89,
-     "home": -0.15,
-     "attack": 0.19,
-     "opp_defence": 0.85,
+     "average": 10.92,
+     "home": -0.18,
+     "attack": 0.22,
+     "opp_defence": 1.03,
      "fatigue": 0.0
     },
     "away": {
-     "average": 10.89,
+     "average": 10.92,
      "home": 0.0,
-     "attack": -0.18,
-     "opp_defence": 0.91,
+     "attack": -0.15,
+     "opp_defence": 1.04,
      "fatigue": 0.0
     }
    },
@@ -253,35 +257,35 @@
    "lines": [
     {
      "line": 19.5,
-     "over": 0.792
+     "over": 0.809
     },
     {
      "line": 21.5,
-     "over": 0.654
+     "over": 0.68
     },
     {
      "line": 23.5,
-     "over": 0.492
+     "over": 0.524
     },
     {
      "line": 25.5,
-     "over": 0.331
+     "over": 0.364
     },
     {
      "line": 27.5,
-     "over": 0.196
+     "over": 0.226
     }
    ],
    "call": {
     "side": "over",
-    "line": 17.5,
-    "p": 0.891
+    "line": 18.5,
+    "p": 0.859
    },
    "why": [
-    "FIATC Girona: 11.8 threes expected (the opposing defence allows 0.8 more than average; home court adds -0.2).",
-    "MoraBanc Andorra: 11.6 threes expected (the opposing defence allows 0.9 more than average).",
-    "In total, 23.4: 1.8 above a typical game in this league (21.6).",
-    "Call: over 17.5 (89% chance)."
+    "FIATC Girona: 12.0 threes expected (the opposing defence allows 1.0 more than average; home court adds -0.2).",
+    "MoraBanc Andorra: 11.8 threes expected (the opposing defence allows 1.0 more than average).",
+    "In total, 23.8: 2.2 above a typical game in this league (21.6).",
+    "Call: over 18.5 (86% chance)."
    ]
   }
  },
@@ -375,7 +379,7 @@
   }
  },
  "fit": {
-  "home_adv": 2.62,
+  "home_adv": 2.88,
   "b2b": 0.0,
   "n_games": 108
  },
@@ -402,7 +406,7 @@
      "min": 25.3
     },
     "proj": {
-     "pts": 10.2,
+     "pts": 10.1,
      "reb": 5.2,
      "ast": 1.5,
      "fg3m": 0.6
@@ -451,7 +455,7 @@
      "min": 23.8
     },
     "proj": {
-     "pts": 11.3,
+     "pts": 11.2,
      "reb": 6.3,
      "ast": 1.8,
      "fg3m": 1.1
@@ -598,10 +602,10 @@
      "min": 22.8
     },
     "proj": {
-     "pts": 21.7,
+     "pts": 21.6,
      "reb": 3.5,
      "ast": 2.5,
-     "fg3m": 2.8
+     "fg3m": 2.9
     },
     "lines": {
      "pts": {
@@ -696,7 +700,7 @@
      "min": 21.8
     },
     "proj": {
-     "pts": 9.6,
+     "pts": 9.5,
      "reb": 2.9,
      "ast": 2.5,
      "fg3m": 0.9
@@ -794,7 +798,7 @@
      "min": 14.9
     },
     "proj": {
-     "pts": 6.5,
+     "pts": 6.4,
      "reb": 2.5,
      "ast": 0.7,
      "fg3m": 1.6
@@ -845,10 +849,10 @@
      "min": 24.4
     },
     "proj": {
-     "pts": 10.5,
+     "pts": 10.6,
      "reb": 4.7,
      "ast": 1.0,
-     "fg3m": 2.1
+     "fg3m": 2.2
     },
     "lines": {
      "pts": {
@@ -897,7 +901,7 @@
      "pts": 9.5,
      "reb": 2.2,
      "ast": 1.9,
-     "fg3m": 1.7
+     "fg3m": 1.8
     },
     "lines": {
      "pts": {
@@ -993,7 +997,7 @@
     },
     "proj": {
      "pts": 12.7,
-     "reb": 3.4,
+     "reb": 3.5,
      "ast": 8.1,
      "fg3m": 1.2
     },
@@ -1090,10 +1094,10 @@
      "min": 18.9
     },
     "proj": {
-     "pts": 9.9,
+     "pts": 10.0,
      "reb": 1.9,
      "ast": 1.9,
-     "fg3m": 1.9
+     "fg3m": 2.0
     },
     "lines": {
      "pts": {
@@ -1278,7 +1282,7 @@
    "stat": "reb",
    "side": "under",
    "line": 80.5,
-   "p": 0.856
+   "p": 0.852
   },
   {
    "stat": "ast",
@@ -1289,8 +1293,8 @@
   {
    "stat": "fg3m",
    "side": "over",
-   "line": 17.5,
-   "p": 0.891
+   "line": 18.5,
+   "p": 0.859
   }
  ]
 }

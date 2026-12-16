@@ -2,47 +2,47 @@
  "id": "nba-401910192",
  "league": "nba",
  "date": "2026-12-27T01:00:00Z",
- "made_at": "2026-12-16T23:25:38Z",
- "model": "1.0",
+ "made_at": "2026-12-16T23:51:29Z",
+ "model": "1.1",
  "home": "nba-4",
  "away": "nba-8",
  "win": {
-  "home": 0.398,
-  "away": 0.602
+  "home": 0.367,
+  "away": 0.633
  },
  "margin": {
-  "mean": -3.8,
-  "sd": 14.74
+  "mean": -4.1,
+  "sd": 12.13
  },
  "spread": {
   "fav": "away",
-  "line": 3.5,
-  "p": 0.508
+  "line": 4.5,
+  "p": 0.487
  },
  "score": {
   "home": 111,
-  "away": 114
+  "away": 115
  },
  "stats": {
   "pts": {
-   "home": 110.6,
-   "away": 114.4,
-   "total": 225.0,
-   "sd_total": 19.0,
-   "sd_margin": 14.74,
+   "home": 110.7,
+   "away": 114.9,
+   "total": 225.6,
+   "sd_total": 18.96,
+   "sd_margin": 12.13,
    "parts": {
     "home": {
-     "average": 111.67,
+     "average": 111.77,
      "home": 1.62,
-     "attack": 1.24,
-     "opp_defence": -3.94,
+     "attack": 1.35,
+     "opp_defence": -4.12,
      "fatigue": 0.0
     },
     "away": {
-     "average": 111.67,
+     "average": 111.77,
      "home": 0.0,
-     "attack": -1.51,
-     "opp_defence": 4.23,
+     "attack": -1.42,
+     "opp_defence": 4.66,
      "fatigue": 0.0
     }
    },
@@ -57,57 +57,61 @@
    },
    "lines": [
     {
-     "line": 214.5,
-     "over": 0.709
+     "line": 215.5,
+     "over": 0.704
     },
     {
-     "line": 219.5,
-     "over": 0.613
+     "line": 220.5,
+     "over": 0.607
     },
     {
-     "line": 224.5,
-     "over": 0.51
+     "line": 225.5,
+     "over": 0.503
     },
     {
-     "line": 229.5,
-     "over": 0.406
+     "line": 230.5,
+     "over": 0.399
     },
     {
-     "line": 234.5,
-     "over": 0.308
+     "line": 235.5,
+     "over": 0.301
     }
    ],
    "call": {
-    "side": "under",
-    "line": 245.5,
-    "p": 0.86
+    "side": "over",
+    "line": 205.5,
+    "p": 0.856
    },
    "why": [
-    "Chicago Bulls: 110.6 points expected (their offence produces 1.2 more than average; the opposing defence allows 3.9 fewer than average; home court adds +1.6).",
-    "Detroit Pistons: 114.4 points expected (their offence produces 1.5 fewer than average; the opposing defence allows 4.2 more than average).",
-    "In total, 225.0: 0.4 below a typical game in this league (225.3).",
-    "Call: under 245.5 (86% chance)."
-   ]
+    "Chicago Bulls: 110.6 points expected (their offence produces 1.3 more than average; the opposing defence allows 4.1 fewer than average; home court adds +1.6).",
+    "Detroit Pistons: 115.0 points expected (their offence produces 1.4 fewer than average; the opposing defence allows 4.7 more than average).",
+    "In total, 225.6: 0.3 above a typical game in this league (225.3).",
+    "Call: over 205.5 (86% chance)."
+   ],
+   "margin_adj": {
+    "home": 0.15,
+    "away": -0.15
+   }
   },
   "reb": {
-   "home": 44.3,
-   "away": 42.8,
-   "total": 87.1,
-   "sd_total": 9.09,
-   "sd_margin": 9.12,
+   "home": 43.5,
+   "away": 44.5,
+   "total": 88.0,
+   "sd_total": 8.82,
+   "sd_margin": 8.98,
    "parts": {
     "home": {
-     "average": 43.43,
-     "home": 0.13,
-     "attack": -0.56,
-     "opp_defence": 1.32,
+     "average": 43.57,
+     "home": 0.04,
+     "attack": 0.13,
+     "opp_defence": -0.26,
      "fatigue": 0.0
     },
     "away": {
-     "average": 43.43,
+     "average": 43.57,
      "home": 0.0,
-     "attack": -1.4,
-     "opp_defence": 0.73,
+     "attack": -0.28,
+     "opp_defence": 1.22,
      "fatigue": 0.0
     }
    },
@@ -123,56 +127,56 @@
    "lines": [
     {
      "line": 81.5,
-     "over": 0.73
+     "over": 0.769
     },
     {
      "line": 84.5,
-     "over": 0.612
+     "over": 0.654
     },
     {
      "line": 87.5,
-     "over": 0.481
+     "over": 0.522
     },
     {
      "line": 90.5,
-     "over": 0.353
+     "over": 0.388
     },
     {
      "line": 93.5,
-     "over": 0.24
+     "over": 0.266
     }
    ],
    "call": {
     "side": "over",
-    "line": 77.5,
-    "p": 0.854
+    "line": 78.5,
+    "p": 0.859
    },
    "why": [
-    "Chicago Bulls: 44.3 rebounds expected (the opposing defence allows 1.3 more than average; home court adds +0.1).",
-    "Detroit Pistons: 42.8 rebounds expected (their offence produces 1.4 fewer than average; the opposing defence allows 0.7 more than average).",
-    "In total, 87.1: 0.0 above a typical game in this league (87.1).",
-    "Call: over 77.5 (85% chance)."
+    "Chicago Bulls: 43.5 rebounds expected (home court adds +0.0).",
+    "Detroit Pistons: 44.5 rebounds expected (the opposing defence allows 1.2 more than average).",
+    "In total, 88.0: 0.9 above a typical game in this league (87.1).",
+    "Call: over 78.5 (86% chance)."
    ]
   },
   "ast": {
-   "home": 25.9,
-   "away": 27.1,
-   "total": 53.0,
-   "sd_total": 7.2,
-   "sd_margin": 6.74,
+   "home": 25.5,
+   "away": 27.9,
+   "total": 53.5,
+   "sd_total": 7.39,
+   "sd_margin": 6.91,
    "parts": {
     "home": {
-     "average": 25.7,
-     "home": 1.04,
-     "attack": 0.74,
-     "opp_defence": -1.54,
+     "average": 25.81,
+     "home": 0.92,
+     "attack": 1.25,
+     "opp_defence": -2.44,
      "fatigue": 0.0
     },
     "away": {
-     "average": 25.7,
+     "average": 25.81,
      "home": 0.0,
-     "attack": 0.5,
-     "opp_defence": 0.86,
+     "attack": 0.63,
+     "opp_defence": 1.5,
      "fatigue": 0.0
     }
    },
@@ -187,57 +191,57 @@
    },
    "lines": [
     {
-     "line": 46.5,
-     "over": 0.817
+     "line": 47.5,
+     "over": 0.79
     },
     {
-     "line": 49.5,
-     "over": 0.686
+     "line": 50.5,
+     "over": 0.656
     },
     {
-     "line": 52.5,
-     "over": 0.527
+     "line": 53.5,
+     "over": 0.498
     },
     {
-     "line": 55.5,
-     "over": 0.364
+     "line": 56.5,
+     "over": 0.341
     },
     {
-     "line": 58.5,
-     "over": 0.222
+     "line": 59.5,
+     "over": 0.207
     }
    ],
    "call": {
     "side": "over",
     "line": 45.5,
-    "p": 0.851
+    "p": 0.86
    },
    "why": [
-    "Chicago Bulls: 25.9 assists expected (their offence produces 0.7 more than average; the opposing defence allows 1.5 fewer than average; home court adds +1.0).",
-    "Detroit Pistons: 27.1 assists expected (their offence produces 0.5 more than average; the opposing defence allows 0.9 more than average).",
-    "In total, 53.0: 0.4 above a typical game in this league (52.6).",
-    "Call: over 45.5 (85% chance)."
+    "Chicago Bulls: 25.5 assists expected (their offence produces 1.2 more than average; the opposing defence allows 2.4 fewer than average; home court adds +0.9).",
+    "Detroit Pistons: 27.9 assists expected (their offence produces 0.6 more than average; the opposing defence allows 1.5 more than average).",
+    "In total, 53.5: 0.9 above a typical game in this league (52.6).",
+    "Call: over 45.5 (86% chance)."
    ]
   },
   "fg3m": {
-   "home": 12.8,
-   "away": 12.2,
-   "total": 25.0,
-   "sd_total": 5.05,
-   "sd_margin": 5.25,
+   "home": 12.9,
+   "away": 11.8,
+   "total": 24.7,
+   "sd_total": 5.08,
+   "sd_margin": 5.35,
    "parts": {
     "home": {
-     "average": 13.22,
-     "home": 0.13,
-     "attack": 0.6,
-     "opp_defence": -1.18,
+     "average": 13.07,
+     "home": 0.25,
+     "attack": 0.75,
+     "opp_defence": -1.16,
      "fatigue": 0.0
     },
     "away": {
-     "average": 13.22,
+     "average": 13.07,
      "home": 0.0,
-     "attack": -0.41,
-     "opp_defence": -0.6,
+     "attack": -1.15,
+     "opp_defence": -0.1,
      "fatigue": 0.0
     }
    },
@@ -253,35 +257,35 @@
    "lines": [
     {
      "line": 20.5,
-     "over": 0.813
+     "over": 0.797
     },
     {
      "line": 22.5,
-     "over": 0.689
+     "over": 0.67
     },
     {
      "line": 24.5,
-     "over": 0.538
+     "over": 0.518
     },
     {
      "line": 26.5,
-     "over": 0.382
+     "over": 0.363
     },
     {
      "line": 28.5,
-     "over": 0.243
+     "over": 0.229
     }
    ],
    "call": {
     "side": "under",
     "line": 30.5,
-    "p": 0.863
+    "p": 0.872
    },
    "why": [
-    "Chicago Bulls: 12.8 threes expected (their offence produces 0.6 more than average; the opposing defence allows 1.2 fewer than average; home court adds +0.1).",
-    "Detroit Pistons: 12.2 threes expected (their offence produces 0.4 fewer than average; the opposing defence allows 0.6 fewer than average).",
-    "In total, 25.0: 1.7 below a typical game in this league (26.7).",
-    "Call: under 30.5 (86% chance)."
+    "Chicago Bulls: 12.9 threes expected (their offence produces 0.7 more than average; the opposing defence allows 1.2 fewer than average; home court adds +0.2).",
+    "Detroit Pistons: 11.8 threes expected (their offence produces 1.2 fewer than average).",
+    "In total, 24.7: 1.9 below a typical game in this league (26.7).",
+    "Call: under 30.5 (87% chance)."
    ]
   }
  },
@@ -378,8 +382,8 @@
   }
  },
  "fit": {
-  "home_adv": 1.62,
-  "b2b": -0.58,
+  "home_adv": 1.63,
+  "b2b": -2.1,
   "n_games": 1705
  },
  "players": {
@@ -405,8 +409,8 @@
      "min": 30.2
     },
     "proj": {
-     "pts": 16.0,
-     "reb": 5.2,
+     "pts": 16.1,
+     "reb": 5.1,
      "ast": 1.8,
      "fg3m": 1.9
     },
@@ -455,7 +459,7 @@
     },
     "proj": {
      "pts": 7.9,
-     "reb": 3.3,
+     "reb": 3.2,
      "ast": 1.7,
      "fg3m": 1.0
     },
@@ -504,8 +508,8 @@
     },
     "proj": {
      "pts": 11.2,
-     "reb": 7.1,
-     "ast": 8.9,
+     "reb": 6.9,
+     "ast": 8.8,
      "fg3m": 1.1
     },
     "lines": {
@@ -515,8 +519,8 @@
       "n": 8
      },
      "reb": {
-      "line": 7.5,
-      "hits": 4,
+      "line": 6.5,
+      "hits": 5,
       "n": 8
      },
      "ast": {
@@ -602,13 +606,13 @@
     },
     "proj": {
      "pts": 12.0,
-     "reb": 7.6,
-     "ast": 2.5,
+     "reb": 7.5,
+     "ast": 2.4,
      "fg3m": 2.0
     },
     "lines": {
      "pts": {
-      "line": 11.5,
+      "line": 12.5,
       "hits": 4,
       "n": 9
      },
@@ -651,8 +655,8 @@
     },
     "proj": {
      "pts": 12.4,
-     "reb": 2.9,
-     "ast": 4.6,
+     "reb": 2.8,
+     "ast": 4.5,
      "fg3m": 0.2
     },
     "lines": {
@@ -700,7 +704,7 @@
     },
     "proj": {
      "pts": 7.6,
-     "reb": 4.4,
+     "reb": 4.3,
      "ast": 1.0,
      "fg3m": 0.0
     },
@@ -749,7 +753,7 @@
     },
     "proj": {
      "pts": 5.7,
-     "reb": 2.8,
+     "reb": 2.7,
      "ast": 1.1,
      "fg3m": 1.1
     },
@@ -798,7 +802,7 @@
     },
     "proj": {
      "pts": 9.0,
-     "reb": 1.8,
+     "reb": 1.7,
      "ast": 1.3,
      "fg3m": 1.7
     },
@@ -848,10 +852,10 @@
      "min": 33.6
     },
     "proj": {
-     "pts": 16.2,
-     "reb": 3.2,
-     "ast": 4.2,
-     "fg3m": 2.4
+     "pts": 16.3,
+     "reb": 3.3,
+     "ast": 4.4,
+     "fg3m": 2.3
     },
     "lines": {
      "pts": {
@@ -898,14 +902,14 @@
     },
     "proj": {
      "pts": 12.0,
-     "reb": 8.6,
-     "ast": 5.8,
+     "reb": 9.0,
+     "ast": 5.9,
      "fg3m": 0.0
     },
     "lines": {
      "pts": {
-      "line": 11.5,
-      "hits": 5,
+      "line": 12.5,
+      "hits": 2,
       "n": 10
      },
      "reb": {
@@ -947,9 +951,9 @@
     },
     "proj": {
      "pts": 16.5,
-     "reb": 2.9,
-     "ast": 3.6,
-     "fg3m": 3.1
+     "reb": 3.0,
+     "ast": 3.7,
+     "fg3m": 3.0
     },
     "lines": {
      "pts": {
@@ -958,8 +962,8 @@
       "n": 10
      },
      "reb": {
-      "line": 2.5,
-      "hits": 5,
+      "line": 3.5,
+      "hits": 4,
       "n": 10
      },
      "ast": {
@@ -996,9 +1000,9 @@
     },
     "proj": {
      "pts": 14.2,
-     "reb": 5.0,
-     "ast": 0.8,
-     "fg3m": 1.8
+     "reb": 5.2,
+     "ast": 0.9,
+     "fg3m": 1.7
     },
     "lines": {
      "pts": {
@@ -1007,7 +1011,7 @@
       "n": 10
      },
      "reb": {
-      "line": 4.5,
+      "line": 5.5,
       "hits": 3,
       "n": 10
      },
@@ -1045,8 +1049,8 @@
     },
     "proj": {
      "pts": 9.2,
-     "reb": 3.7,
-     "ast": 3.1,
+     "reb": 3.8,
+     "ast": 3.2,
      "fg3m": 0.9
     },
     "lines": {
@@ -1094,9 +1098,9 @@
     },
     "proj": {
      "pts": 13.8,
-     "reb": 2.0,
-     "ast": 2.0,
-     "fg3m": 2.2
+     "reb": 2.1,
+     "ast": 2.1,
+     "fg3m": 2.1
     },
     "lines": {
      "pts": {
@@ -1143,7 +1147,7 @@
     },
     "proj": {
      "pts": 7.2,
-     "reb": 3.6,
+     "reb": 3.8,
      "ast": 1.6,
      "fg3m": 0.5
     },
@@ -1192,8 +1196,8 @@
     },
     "proj": {
      "pts": 11.5,
-     "reb": 6.0,
-     "ast": 1.8,
+     "reb": 6.2,
+     "ast": 1.9,
      "fg3m": 0.4
     },
     "lines": {
@@ -1203,8 +1207,8 @@
       "n": 6
      },
      "reb": {
-      "line": 5.5,
-      "hits": 3,
+      "line": 6.5,
+      "hits": 2,
       "n": 6
      },
      "ast": {
@@ -1241,9 +1245,9 @@
     },
     "proj": {
      "pts": 6.9,
-     "reb": 3.3,
+     "reb": 3.5,
      "ast": 0.4,
-     "fg3m": 1.1
+     "fg3m": 1.0
     },
     "lines": {
      "pts": {
@@ -1273,27 +1277,27 @@
  "calls": [
   {
    "stat": "pts",
-   "side": "under",
-   "line": 245.5,
-   "p": 0.86
+   "side": "over",
+   "line": 205.5,
+   "p": 0.856
   },
   {
    "stat": "reb",
    "side": "over",
-   "line": 77.5,
-   "p": 0.854
+   "line": 78.5,
+   "p": 0.859
   },
   {
    "stat": "ast",
    "side": "over",
    "line": 45.5,
-   "p": 0.851
+   "p": 0.86
   },
   {
    "stat": "fg3m",
    "side": "under",
    "line": 30.5,
-   "p": 0.863
+   "p": 0.872
   }
  ]
 }

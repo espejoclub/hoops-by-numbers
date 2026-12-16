@@ -2,22 +2,22 @@
  "id": "acb-105487",
  "league": "acb",
  "date": "2026-12-20T18:00:00Z",
- "made_at": "2026-12-16T23:29:09Z",
- "model": "1.0",
+ "made_at": "2026-12-16T23:51:43Z",
+ "model": "1.1",
  "home": "acb-monbus-obradoiro",
  "away": "acb-leyma-coruna",
  "win": {
-  "home": 0.622,
-  "away": 0.378
+  "home": 0.626,
+  "away": 0.374
  },
  "margin": {
-  "mean": 4.0,
-  "sd": 12.83
+  "mean": 4.2,
+  "sd": 13.17
  },
  "spread": {
   "fav": "home",
   "line": 4.5,
-  "p": 0.484
+  "p": 0.492
  },
  "score": {
   "home": 96,
@@ -25,11 +25,11 @@
  },
  "stats": {
   "pts": {
-   "home": 96.4,
-   "away": 92.4,
+   "home": 96.5,
+   "away": 92.3,
    "total": 188.8,
    "sd_total": 17.2,
-   "sd_margin": 12.83,
+   "sd_margin": 13.17,
    "parts": {
     "home": {
      "average": 91.27,
@@ -87,27 +87,31 @@
     "Leyma Coruña: 92.4 points expected (the opposing defence allows 1.2 more than average).",
     "In total, 188.8: 3.6 above a typical game in this league (185.2).",
     "Call: over 170.5 (86% chance)."
-   ]
+   ],
+   "margin_adj": {
+    "home": 0.11,
+    "away": -0.11
+   }
   },
   "reb": {
-   "home": 39.4,
-   "away": 39.4,
-   "total": 78.7,
-   "sd_total": 8.29,
-   "sd_margin": 7.88,
+   "home": 39.2,
+   "away": 39.2,
+   "total": 78.5,
+   "sd_total": 8.34,
+   "sd_margin": 7.92,
    "parts": {
     "home": {
-     "average": 36.83,
+     "average": 36.84,
      "home": 0.22,
-     "attack": 1.7,
-     "opp_defence": 0.59,
+     "attack": 1.61,
+     "opp_defence": 0.56,
      "fatigue": 0.0
     },
     "away": {
-     "average": 36.83,
+     "average": 36.84,
      "home": 0.0,
-     "attack": 0.69,
-     "opp_defence": 1.87,
+     "attack": 0.65,
+     "opp_defence": 1.76,
      "fatigue": 0.0
     }
    },
@@ -123,35 +127,35 @@
    "lines": [
     {
      "line": 72.5,
-     "over": 0.774
+     "over": 0.763
     },
     {
      "line": 75.5,
-     "over": 0.652
+     "over": 0.639
     },
     {
      "line": 78.5,
-     "over": 0.512
+     "over": 0.499
     },
     {
      "line": 81.5,
-     "over": 0.37
+     "over": 0.358
     },
     {
      "line": 84.5,
-     "over": 0.244
+     "over": 0.235
     }
    ],
    "call": {
     "side": "over",
     "line": 69.5,
-    "p": 0.867
+    "p": 0.859
    },
    "why": [
-    "Monbus Obradoiro: 39.4 rebounds expected (their offence produces 1.7 more than average; the opposing defence allows 0.6 more than average; home court adds +0.2).",
-    "Leyma Coruña: 39.4 rebounds expected (their offence produces 0.7 more than average; the opposing defence allows 1.9 more than average).",
-    "In total, 78.7: 5.0 above a typical game in this league (73.7).",
-    "Call: over 69.5 (87% chance)."
+    "Monbus Obradoiro: 39.2 rebounds expected (their offence produces 1.6 more than average; the opposing defence allows 0.6 more than average; home court adds +0.2).",
+    "Leyma Coruña: 39.2 rebounds expected (their offence produces 0.6 more than average; the opposing defence allows 1.8 more than average).",
+    "In total, 78.5: 4.7 above a typical game in this league (73.7).",
+    "Call: over 69.5 (86% chance)."
    ]
   },
   "ast": {
@@ -220,24 +224,24 @@
    ]
   },
   "fg3m": {
-   "home": 10.9,
-   "away": 11.0,
+   "home": 10.8,
+   "away": 11.1,
    "total": 21.9,
-   "sd_total": 4.79,
-   "sd_margin": 4.62,
+   "sd_total": 4.91,
+   "sd_margin": 4.71,
    "parts": {
     "home": {
-     "average": 10.89,
-     "home": -0.15,
-     "attack": -0.91,
-     "opp_defence": 1.06,
+     "average": 10.92,
+     "home": -0.18,
+     "attack": -1.03,
+     "opp_defence": 1.12,
      "fatigue": 0.0
     },
     "away": {
-     "average": 10.89,
+     "average": 10.92,
      "home": 0.0,
-     "attack": -0.76,
-     "opp_defence": 0.9,
+     "attack": -0.86,
+     "opp_defence": 1.02,
      "fatigue": 0.0
     }
    },
@@ -253,35 +257,35 @@
    "lines": [
     {
      "line": 17.5,
-     "over": 0.822
+     "over": 0.815
     },
     {
      "line": 19.5,
-     "over": 0.693
+     "over": 0.688
     },
     {
      "line": 21.5,
-     "over": 0.535
+     "over": 0.533
     },
     {
      "line": 23.5,
-     "over": 0.371
+     "over": 0.373
     },
     {
      "line": 25.5,
-     "over": 0.228
+     "over": 0.232
     }
    ],
    "call": {
     "side": "over",
     "line": 16.5,
-    "p": 0.871
+    "p": 0.864
    },
    "why": [
-    "Monbus Obradoiro: 10.9 threes expected (their offence produces 0.9 fewer than average; the opposing defence allows 1.1 more than average; home court adds -0.2).",
-    "Leyma Coruña: 11.0 threes expected (their offence produces 0.8 fewer than average; the opposing defence allows 0.9 more than average).",
+    "Monbus Obradoiro: 10.8 threes expected (their offence produces 1.0 fewer than average; the opposing defence allows 1.1 more than average; home court adds -0.2).",
+    "Leyma Coruña: 11.1 threes expected (their offence produces 0.9 fewer than average; the opposing defence allows 1.0 more than average).",
     "In total, 21.9: 0.3 above a typical game in this league (21.6).",
-    "Call: over 16.5 (87% chance)."
+    "Call: over 16.5 (86% chance)."
    ]
   }
  },
@@ -375,7 +379,7 @@
   }
  },
  "fit": {
-  "home_adv": 2.62,
+  "home_adv": 2.88,
   "b2b": 0.0,
   "n_games": 108
  },
@@ -403,7 +407,7 @@
     },
     "proj": {
      "pts": 12.6,
-     "reb": 3.8,
+     "reb": 3.7,
      "ast": 1.9,
      "fg3m": 2.2
     },
@@ -512,7 +516,7 @@
       "n": 10
      },
      "reb": {
-      "line": 6.5,
+      "line": 5.5,
       "hits": 6,
       "n": 10
      },
@@ -598,7 +602,7 @@
      "min": 21.3
     },
     "proj": {
-     "pts": 10.3,
+     "pts": 10.4,
      "reb": 2.7,
      "ast": 1.0,
      "fg3m": 2.1
@@ -697,7 +701,7 @@
     },
     "proj": {
      "pts": 9.4,
-     "reb": 2.6,
+     "reb": 2.5,
      "ast": 3.4,
      "fg3m": 0.9
     },
@@ -993,7 +997,7 @@
     },
     "proj": {
      "pts": 9.4,
-     "reb": 7.5,
+     "reb": 7.4,
      "ast": 0.8,
      "fg3m": 1.1
     },
@@ -1090,7 +1094,7 @@
      "min": 19.1
     },
     "proj": {
-     "pts": 9.0,
+     "pts": 8.9,
      "reb": 2.2,
      "ast": 1.2,
      "fg3m": 2.0
@@ -1278,7 +1282,7 @@
    "stat": "reb",
    "side": "over",
    "line": 69.5,
-   "p": 0.867
+   "p": 0.859
   },
   {
    "stat": "ast",
@@ -1290,7 +1294,7 @@
    "stat": "fg3m",
    "side": "over",
    "line": 16.5,
-   "p": 0.871
+   "p": 0.864
   }
  ]
 }

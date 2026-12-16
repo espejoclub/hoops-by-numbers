@@ -2,22 +2,22 @@
  "id": "nba-401910193",
  "league": "nba",
  "date": "2026-12-27T01:00:00Z",
- "made_at": "2026-12-16T23:25:38Z",
- "model": "1.0",
+ "made_at": "2026-12-16T23:51:29Z",
+ "model": "1.1",
  "home": "nba-6",
  "away": "nba-21",
  "win": {
-  "home": 0.604,
-  "away": 0.396
+  "home": 0.637,
+  "away": 0.363
  },
  "margin": {
-  "mean": 3.9,
-  "sd": 14.74
+  "mean": 4.2,
+  "sd": 12.13
  },
  "spread": {
   "fav": "home",
-  "line": 3.5,
-  "p": 0.511
+  "line": 4.5,
+  "p": 0.492
  },
  "score": {
   "home": 115,
@@ -25,24 +25,24 @@
  },
  "stats": {
   "pts": {
-   "home": 114.9,
+   "home": 115.2,
    "away": 111.0,
-   "total": 226.0,
-   "sd_total": 19.0,
-   "sd_margin": 14.74,
+   "total": 226.1,
+   "sd_total": 18.96,
+   "sd_margin": 12.13,
    "parts": {
     "home": {
-     "average": 111.67,
+     "average": 111.77,
      "home": 1.62,
-     "attack": 0.58,
-     "opp_defence": 1.09,
+     "attack": 0.54,
+     "opp_defence": 1.04,
      "fatigue": 0.0
     },
     "away": {
-     "average": 111.67,
+     "average": 111.77,
      "home": 0.0,
-     "attack": 0.03,
-     "opp_defence": -0.67,
+     "attack": -0.03,
+     "opp_defence": -0.59,
      "fatigue": 0.0
     }
    },
@@ -57,57 +57,61 @@
    },
    "lines": [
     {
-     "line": 215.5,
-     "over": 0.709
+     "line": 216.5,
+     "over": 0.694
     },
     {
-     "line": 220.5,
-     "over": 0.613
+     "line": 221.5,
+     "over": 0.596
     },
     {
-     "line": 225.5,
-     "over": 0.51
+     "line": 226.5,
+     "over": 0.492
     },
     {
-     "line": 230.5,
-     "over": 0.406
+     "line": 231.5,
+     "over": 0.388
     },
     {
-     "line": 235.5,
-     "over": 0.308
+     "line": 236.5,
+     "over": 0.292
     }
    ],
    "call": {
     "side": "over",
     "line": 205.5,
-    "p": 0.859
+    "p": 0.862
    },
    "why": [
-    "Dallas Mavericks: 114.9 points expected (home court adds +1.6).",
-    "Phoenix Suns: 111.0 points expected.",
-    "In total, 226.0: 0.6 above a typical game in this league (225.3).",
+    "Dallas Mavericks: 115.0 points expected (home court adds +1.6).",
+    "Phoenix Suns: 111.2 points expected.",
+    "In total, 226.1: 0.8 above a typical game in this league (225.3).",
     "Call: over 205.5 (86% chance)."
-   ]
+   ],
+   "margin_adj": {
+    "home": 0.22,
+    "away": -0.22
+   }
   },
   "reb": {
-   "home": 43.6,
-   "away": 42.2,
-   "total": 85.8,
-   "sd_total": 9.09,
-   "sd_margin": 9.12,
+   "home": 44.0,
+   "away": 43.4,
+   "total": 87.5,
+   "sd_total": 8.82,
+   "sd_margin": 8.98,
    "parts": {
     "home": {
-     "average": 43.43,
-     "home": 0.13,
-     "attack": -0.21,
-     "opp_defence": 0.24,
+     "average": 43.57,
+     "home": 0.04,
+     "attack": 0.25,
+     "opp_defence": 0.17,
      "fatigue": 0.0
     },
     "away": {
-     "average": 43.43,
+     "average": 43.57,
      "home": 0.0,
-     "attack": -1.34,
-     "opp_defence": 0.14,
+     "attack": -1.1,
+     "opp_defence": 0.97,
      "fatigue": 0.0
     }
    },
@@ -122,57 +126,57 @@
    },
    "lines": [
     {
-     "line": 79.5,
-     "over": 0.757
+     "line": 81.5,
+     "over": 0.751
     },
     {
-     "line": 82.5,
-     "over": 0.643
+     "line": 84.5,
+     "over": 0.632
     },
     {
-     "line": 85.5,
-     "over": 0.514
+     "line": 87.5,
+     "over": 0.499
     },
     {
-     "line": 88.5,
-     "over": 0.384
+     "line": 90.5,
+     "over": 0.366
     },
     {
-     "line": 91.5,
-     "over": 0.266
+     "line": 93.5,
+     "over": 0.247
     }
    ],
    "call": {
-    "side": "under",
-    "line": 95.5,
-    "p": 0.856
+    "side": "over",
+    "line": 77.5,
+    "p": 0.871
    },
    "why": [
-    "Dallas Mavericks: 43.6 rebounds expected (home court adds +0.1).",
-    "Phoenix Suns: 42.2 rebounds expected (their offence produces 1.3 fewer than average).",
-    "In total, 85.8: 1.2 below a typical game in this league (87.1).",
-    "Call: under 95.5 (86% chance)."
+    "Dallas Mavericks: 44.0 rebounds expected (home court adds +0.0).",
+    "Phoenix Suns: 43.4 rebounds expected (their offence produces 1.1 fewer than average; the opposing defence allows 1.0 more than average).",
+    "In total, 87.5: 0.4 above a typical game in this league (87.1).",
+    "Call: over 77.5 (87% chance)."
    ]
   },
   "ast": {
-   "home": 26.9,
-   "away": 25.7,
-   "total": 52.6,
-   "sd_total": 7.2,
-   "sd_margin": 6.74,
+   "home": 26.5,
+   "away": 25.9,
+   "total": 52.4,
+   "sd_total": 7.39,
+   "sd_margin": 6.91,
    "parts": {
     "home": {
-     "average": 25.7,
-     "home": 1.04,
-     "attack": 0.13,
-     "opp_defence": 0.01,
+     "average": 25.81,
+     "home": 0.92,
+     "attack": -0.02,
+     "opp_defence": -0.16,
      "fatigue": 0.0
     },
     "away": {
-     "average": 25.7,
+     "average": 25.81,
      "home": 0.0,
-     "attack": -0.36,
-     "opp_defence": 0.37,
+     "attack": -0.83,
+     "opp_defence": 0.92,
      "fatigue": 0.0
     }
    },
@@ -188,19 +192,19 @@
    "lines": [
     {
      "line": 46.5,
-     "over": 0.802
+     "over": 0.789
     },
     {
      "line": 49.5,
-     "over": 0.667
+     "over": 0.655
     },
     {
      "line": 52.5,
-     "over": 0.506
+     "over": 0.497
     },
     {
      "line": 55.5,
-     "over": 0.344
+     "over": 0.339
     },
     {
      "line": 58.5,
@@ -208,36 +212,36 @@
     }
    ],
    "call": {
-    "side": "over",
-    "line": 44.5,
-    "p": 0.87
+    "side": "under",
+    "line": 60.5,
+    "p": 0.862
    },
    "why": [
-    "Dallas Mavericks: 26.9 assists expected (home court adds +1.0).",
-    "Phoenix Suns: 25.7 assists expected.",
-    "In total, 52.6: 0.0 above a typical game in this league (52.6).",
-    "Call: over 44.5 (87% chance)."
+    "Dallas Mavericks: 26.5 assists expected (home court adds +0.9).",
+    "Phoenix Suns: 25.9 assists expected (their offence produces 0.8 fewer than average; the opposing defence allows 0.9 more than average).",
+    "In total, 52.4: 0.1 below a typical game in this league (52.6).",
+    "Call: under 60.5 (86% chance)."
    ]
   },
   "fg3m": {
-   "home": 12.8,
-   "away": 13.0,
-   "total": 25.8,
-   "sd_total": 5.05,
-   "sd_margin": 5.25,
+   "home": 11.9,
+   "away": 13.3,
+   "total": 25.2,
+   "sd_total": 5.08,
+   "sd_margin": 5.35,
    "parts": {
     "home": {
-     "average": 13.22,
-     "home": 0.13,
-     "attack": -0.7,
-     "opp_defence": 0.12,
+     "average": 13.07,
+     "home": 0.25,
+     "attack": -1.26,
+     "opp_defence": -0.15,
      "fatigue": 0.0
     },
     "away": {
-     "average": 13.22,
+     "average": 13.07,
      "home": 0.0,
-     "attack": -0.3,
-     "opp_defence": 0.08,
+     "attack": 0.29,
+     "opp_defence": -0.05,
      "fatigue": 0.0
     }
    },
@@ -253,35 +257,35 @@
    "lines": [
     {
      "line": 21.5,
-     "over": 0.802
+     "over": 0.768
     },
     {
      "line": 23.5,
-     "over": 0.674
+     "over": 0.632
     },
     {
      "line": 25.5,
-     "over": 0.522
+     "over": 0.478
     },
     {
      "line": 27.5,
-     "over": 0.367
+     "over": 0.326
     },
     {
      "line": 29.5,
-     "over": 0.231
+     "over": 0.199
     }
    ],
    "call": {
     "side": "under",
-    "line": 31.5,
-    "p": 0.871
+    "line": 30.5,
+    "p": 0.851
    },
    "why": [
-    "Dallas Mavericks: 12.8 threes expected (their offence produces 0.7 fewer than average; home court adds +0.1).",
-    "Phoenix Suns: 13.0 threes expected.",
-    "In total, 25.8: 0.9 below a typical game in this league (26.7).",
-    "Call: under 31.5 (87% chance)."
+    "Dallas Mavericks: 11.9 threes expected (their offence produces 1.3 fewer than average; home court adds +0.2).",
+    "Phoenix Suns: 13.3 threes expected.",
+    "In total, 25.2: 1.4 below a typical game in this league (26.7).",
+    "Call: under 30.5 (85% chance)."
    ]
   }
  },
@@ -378,8 +382,8 @@
   }
  },
  "fit": {
-  "home_adv": 1.62,
-  "b2b": -0.58,
+  "home_adv": 1.63,
+  "b2b": -2.1,
   "n_games": 1705
  },
  "players": {
@@ -405,10 +409,10 @@
      "min": 36.1
     },
     "proj": {
-     "pts": 27.8,
+     "pts": 27.9,
      "reb": 6.6,
-     "ast": 8.1,
-     "fg3m": 1.7
+     "ast": 8.0,
+     "fg3m": 1.6
     },
     "lines": {
      "pts": {
@@ -422,8 +426,8 @@
       "n": 10
      },
      "ast": {
-      "line": 8.5,
-      "hits": 5,
+      "line": 7.5,
+      "hits": 8,
       "n": 10
      },
      "fg3m": {
@@ -455,7 +459,7 @@
     },
     "proj": {
      "pts": 11.7,
-     "reb": 6.9,
+     "reb": 7.0,
      "ast": 2.2,
      "fg3m": 0.5
     },
@@ -505,8 +509,8 @@
     "proj": {
      "pts": 18.4,
      "reb": 4.0,
-     "ast": 5.6,
-     "fg3m": 2.0
+     "ast": 5.5,
+     "fg3m": 1.9
     },
     "lines": {
      "pts": {
@@ -515,8 +519,8 @@
       "n": 8
      },
      "reb": {
-      "line": 3.5,
-      "hits": 6,
+      "line": 4.5,
+      "hits": 4,
       "n": 8
      },
      "ast": {
@@ -525,8 +529,8 @@
       "n": 8
      },
      "fg3m": {
-      "line": 2.5,
-      "hits": 2,
+      "line": 1.5,
+      "hits": 3,
       "n": 8
      }
     }
@@ -553,9 +557,9 @@
     },
     "proj": {
      "pts": 8.9,
-     "reb": 4.3,
+     "reb": 4.4,
      "ast": 1.0,
-     "fg3m": 0.9
+     "fg3m": 0.8
     },
     "lines": {
      "pts": {
@@ -604,7 +608,7 @@
      "pts": 14.8,
      "reb": 6.7,
      "ast": 1.1,
-     "fg3m": 2.6
+     "fg3m": 2.4
     },
     "lines": {
      "pts": {
@@ -748,9 +752,9 @@
      "min": 16.5
     },
     "proj": {
-     "pts": 7.5,
-     "reb": 1.8,
-     "ast": 2.5,
+     "pts": 7.6,
+     "reb": 1.9,
+     "ast": 2.4,
      "fg3m": 1.2
     },
     "lines": {
@@ -797,10 +801,10 @@
      "min": 22.4
     },
     "proj": {
-     "pts": 6.9,
+     "pts": 7.0,
      "reb": 3.8,
      "ast": 3.3,
-     "fg3m": 1.4
+     "fg3m": 1.3
     },
     "lines": {
      "pts": {
@@ -849,9 +853,9 @@
     },
     "proj": {
      "pts": 24.6,
-     "reb": 2.6,
+     "reb": 2.7,
      "ast": 4.8,
-     "fg3m": 2.2
+     "fg3m": 2.3
     },
     "lines": {
      "pts": {
@@ -898,9 +902,9 @@
     },
     "proj": {
      "pts": 19.1,
-     "reb": 3.6,
+     "reb": 3.7,
      "ast": 2.4,
-     "fg3m": 2.1
+     "fg3m": 2.2
     },
     "lines": {
      "pts": {
@@ -947,9 +951,9 @@
     },
     "proj": {
      "pts": 14.2,
-     "reb": 7.0,
+     "reb": 7.1,
      "ast": 2.7,
-     "fg3m": 1.6
+     "fg3m": 1.7
     },
     "lines": {
      "pts": {
@@ -958,8 +962,8 @@
       "n": 10
      },
      "reb": {
-      "line": 6.5,
-      "hits": 5,
+      "line": 7.5,
+      "hits": 4,
       "n": 10
      },
      "ast": {
@@ -996,7 +1000,7 @@
     },
     "proj": {
      "pts": 10.9,
-     "reb": 4.1,
+     "reb": 4.2,
      "ast": 3.9,
      "fg3m": 2.4
     },
@@ -1045,7 +1049,7 @@
     },
     "proj": {
      "pts": 5.7,
-     "reb": 4.6,
+     "reb": 4.8,
      "ast": 2.8,
      "fg3m": 0.0
     },
@@ -1094,7 +1098,7 @@
     },
     "proj": {
      "pts": 7.4,
-     "reb": 7.2,
+     "reb": 7.4,
      "ast": 0.7,
      "fg3m": 0.0
     },
@@ -1143,8 +1147,8 @@
     },
     "proj": {
      "pts": 7.0,
-     "reb": 4.4,
-     "ast": 2.4,
+     "reb": 4.5,
+     "ast": 2.5,
      "fg3m": 1.5
     },
     "lines": {
@@ -1192,9 +1196,9 @@
     },
     "proj": {
      "pts": 3.6,
-     "reb": 3.6,
+     "reb": 3.7,
      "ast": 1.1,
-     "fg3m": 0.6
+     "fg3m": 0.7
     },
     "lines": {
      "pts": {
@@ -1241,7 +1245,7 @@
     },
     "proj": {
      "pts": 13.9,
-     "reb": 3.6,
+     "reb": 3.7,
      "ast": 2.6,
      "fg3m": 1.2
     },
@@ -1275,25 +1279,25 @@
    "stat": "pts",
    "side": "over",
    "line": 205.5,
-   "p": 0.859
+   "p": 0.862
   },
   {
    "stat": "reb",
-   "side": "under",
-   "line": 95.5,
-   "p": 0.856
+   "side": "over",
+   "line": 77.5,
+   "p": 0.871
   },
   {
    "stat": "ast",
-   "side": "over",
-   "line": 44.5,
-   "p": 0.87
+   "side": "under",
+   "line": 60.5,
+   "p": 0.862
   },
   {
    "stat": "fg3m",
    "side": "under",
-   "line": 31.5,
-   "p": 0.871
+   "line": 30.5,
+   "p": 0.851
   }
  ]
 }

@@ -2,48 +2,48 @@
  "id": "nba-401910166",
  "league": "nba",
  "date": "2026-12-22T01:00:00Z",
- "made_at": "2026-12-16T23:25:38Z",
- "model": "1.0",
+ "made_at": "2026-12-16T23:51:29Z",
+ "model": "1.1",
  "home": "nba-24",
  "away": "nba-15",
  "win": {
-  "home": 0.825,
-  "away": 0.175
+  "home": 0.886,
+  "away": 0.114
  },
  "margin": {
-  "mean": 13.8,
-  "sd": 14.74
+  "mean": 14.6,
+  "sd": 12.13
  },
  "spread": {
   "fav": "home",
-  "line": 13.5,
-  "p": 0.508
+  "line": 14.5,
+  "p": 0.503
  },
  "score": {
-  "home": 121,
-  "away": 108
+  "home": 122,
+  "away": 107
  },
  "stats": {
   "pts": {
-   "home": 121.4,
-   "away": 107.6,
-   "total": 229.0,
-   "sd_total": 19.0,
-   "sd_margin": 14.74,
+   "home": 121.9,
+   "away": 107.3,
+   "total": 229.2,
+   "sd_total": 18.96,
+   "sd_margin": 12.13,
    "parts": {
     "home": {
-     "average": 111.67,
+     "average": 111.77,
      "home": 1.62,
-     "attack": 2.06,
-     "opp_defence": 5.2,
-     "fatigue": 0.89
+     "attack": 2.22,
+     "opp_defence": 5.26,
+     "fatigue": 0.9
     },
     "away": {
-     "average": 111.67,
+     "average": 111.77,
      "home": 0.0,
-     "attack": -0.96,
-     "opp_defence": -4.01,
-     "fatigue": 0.89
+     "attack": -1.12,
+     "opp_defence": -4.17,
+     "fatigue": 0.9
     }
    },
    "out": {
@@ -58,57 +58,61 @@
    "lines": [
     {
      "line": 219.5,
-     "over": 0.692
+     "over": 0.695
     },
     {
      "line": 224.5,
-     "over": 0.594
+     "over": 0.597
     },
     {
      "line": 229.5,
-     "over": 0.49
+     "over": 0.493
     },
     {
      "line": 234.5,
-     "over": 0.386
+     "over": 0.389
     },
     {
      "line": 239.5,
-     "over": 0.291
+     "over": 0.293
     }
    ],
    "call": {
     "side": "over",
-    "line": 208.5,
-    "p": 0.86
+    "line": 209.5,
+    "p": 0.85
    },
    "why": [
-    "San Antonio Spurs: 121.4 points expected (their offence produces 2.1 more than average; the opposing defence allows 5.2 more than average; home court adds +1.6; fatigue (back-to-back games) moves it +0.9).",
-    "Milwaukee Bucks: 107.6 points expected (the opposing defence allows 4.0 fewer than average; fatigue (back-to-back games) moves it +0.9).",
-    "In total, 229.0: 3.7 above a typical game in this league (225.3).",
-    "Call: over 208.5 (86% chance)."
-   ]
+    "San Antonio Spurs: 121.8 points expected (their offence produces 2.2 more than average; the opposing defence allows 5.3 more than average; home court adds +1.6; fatigue (back-to-back games) moves it +0.9).",
+    "Milwaukee Bucks: 107.4 points expected (their offence produces 1.1 fewer than average; the opposing defence allows 4.2 fewer than average; fatigue (back-to-back games) moves it +0.9).",
+    "In total, 229.2: 3.8 above a typical game in this league (225.3).",
+    "Call: over 209.5 (85% chance)."
+   ],
+   "margin_adj": {
+    "home": 0.1,
+    "away": -0.1
+   }
   },
   "reb": {
-   "home": 46.5,
-   "away": 43.8,
-   "total": 90.3,
-   "sd_total": 9.09,
-   "sd_margin": 9.12,
+   "home": 46.9,
+   "away": 42.6,
+   "total": 89.5,
+   "sd_total": 8.82,
+   "sd_margin": 8.98,
    "parts": {
     "home": {
-     "average": 43.43,
-     "home": 0.13,
-     "attack": 1.93,
-     "opp_defence": 1.69,
-     "fatigue": -0.63
+     "average": 43.57,
+     "home": 0.04,
+     "attack": 2.43,
+     "opp_defence": 1.36,
+     "fatigue": -0.46
     },
     "away": {
-     "average": 43.43,
+     "average": 43.57,
      "home": 0.0,
-     "attack": 0.4,
-     "opp_defence": 0.56,
-     "fatigue": -0.63
+     "attack": -0.44,
+     "opp_defence": -0.1,
+     "fatigue": -0.46
     }
    },
    "out": {
@@ -122,58 +126,58 @@
    },
    "lines": [
     {
-     "line": 84.5,
-     "over": 0.739
+     "line": 83.5,
+     "over": 0.752
     },
     {
-     "line": 87.5,
-     "over": 0.621
+     "line": 86.5,
+     "over": 0.633
     },
     {
-     "line": 90.5,
-     "over": 0.492
+     "line": 89.5,
+     "over": 0.5
     },
     {
-     "line": 93.5,
-     "over": 0.363
+     "line": 92.5,
+     "over": 0.367
     },
     {
-     "line": 96.5,
+     "line": 95.5,
      "over": 0.248
     }
    ],
    "call": {
     "side": "over",
-    "line": 80.5,
-    "p": 0.86
+    "line": 79.5,
+    "p": 0.872
    },
    "why": [
-    "San Antonio Spurs: 46.5 rebounds expected (their offence produces 1.9 more than average; the opposing defence allows 1.7 more than average; home court adds +0.1; fatigue (back-to-back games) moves it -0.6).",
-    "Milwaukee Bucks: 43.8 rebounds expected (fatigue (back-to-back games) moves it -0.6).",
-    "In total, 90.3: 3.2 above a typical game in this league (87.1).",
-    "Call: over 80.5 (86% chance)."
+    "San Antonio Spurs: 46.9 rebounds expected (their offence produces 2.4 more than average; the opposing defence allows 1.4 more than average; home court adds +0.0; fatigue (back-to-back games) moves it -0.5).",
+    "Milwaukee Bucks: 42.6 rebounds expected (fatigue (back-to-back games) moves it -0.5).",
+    "In total, 89.5: 2.4 above a typical game in this league (87.1).",
+    "Call: over 79.5 (87% chance)."
    ]
   },
   "ast": {
-   "home": 29.5,
-   "away": 25.5,
-   "total": 55.0,
-   "sd_total": 7.2,
-   "sd_margin": 6.74,
+   "home": 30.1,
+   "away": 25.3,
+   "total": 55.4,
+   "sd_total": 7.39,
+   "sd_margin": 6.91,
    "parts": {
     "home": {
-     "average": 25.7,
-     "home": 1.04,
-     "attack": 1.02,
-     "opp_defence": 1.28,
-     "fatigue": 0.45
+     "average": 25.81,
+     "home": 0.92,
+     "attack": 1.3,
+     "opp_defence": 1.64,
+     "fatigue": 0.48
     },
     "away": {
-     "average": 25.7,
+     "average": 25.81,
      "home": 0.0,
-     "attack": -0.18,
-     "opp_defence": -0.48,
-     "fatigue": 0.45
+     "attack": -0.29,
+     "opp_defence": -0.75,
+     "fatigue": 0.48
     }
    },
    "out": {
@@ -187,58 +191,58 @@
    },
    "lines": [
     {
-     "line": 48.5,
-     "over": 0.816
+     "line": 49.5,
+     "over": 0.788
     },
     {
-     "line": 51.5,
-     "over": 0.685
+     "line": 52.5,
+     "over": 0.653
     },
     {
-     "line": 54.5,
-     "over": 0.526
+     "line": 55.5,
+     "over": 0.495
     },
     {
-     "line": 57.5,
-     "over": 0.363
+     "line": 58.5,
+     "over": 0.337
     },
     {
-     "line": 60.5,
-     "over": 0.221
+     "line": 61.5,
+     "over": 0.204
     }
    ],
    "call": {
     "side": "over",
     "line": 47.5,
-    "p": 0.85
+    "p": 0.858
    },
    "why": [
-    "San Antonio Spurs: 29.5 assists expected (their offence produces 1.0 more than average; the opposing defence allows 1.3 more than average; home court adds +1.0; fatigue (back-to-back games) moves it +0.4).",
-    "Milwaukee Bucks: 25.5 assists expected (the opposing defence allows 0.5 fewer than average; fatigue (back-to-back games) moves it +0.4).",
-    "In total, 55.0: 2.4 above a typical game in this league (52.6).",
-    "Call: over 47.5 (85% chance)."
+    "San Antonio Spurs: 30.1 assists expected (their offence produces 1.3 more than average; the opposing defence allows 1.6 more than average; home court adds +0.9; fatigue (back-to-back games) moves it +0.5).",
+    "Milwaukee Bucks: 25.3 assists expected (the opposing defence allows 0.7 fewer than average; fatigue (back-to-back games) moves it +0.5).",
+    "In total, 55.4: 2.8 above a typical game in this league (52.6).",
+    "Call: over 47.5 (86% chance)."
    ]
   },
   "fg3m": {
-   "home": 14.7,
-   "away": 14.5,
-   "total": 29.2,
-   "sd_total": 5.05,
-   "sd_margin": 5.25,
+   "home": 15.3,
+   "away": 14.8,
+   "total": 30.1,
+   "sd_total": 5.08,
+   "sd_margin": 5.35,
    "parts": {
     "home": {
-     "average": 13.22,
-     "home": 0.13,
-     "attack": -0.24,
-     "opp_defence": 1.35,
-     "fatigue": 0.25
+     "average": 13.07,
+     "home": 0.25,
+     "attack": -0.12,
+     "opp_defence": 1.64,
+     "fatigue": 0.44
     },
     "away": {
-     "average": 13.22,
+     "average": 13.07,
      "home": 0.0,
-     "attack": 1.37,
-     "opp_defence": -0.38,
-     "fatigue": 0.25
+     "attack": 1.71,
+     "opp_defence": -0.42,
+     "fatigue": 0.44
     }
    },
    "out": {
@@ -252,36 +256,36 @@
    },
    "lines": [
     {
-     "line": 25.5,
-     "over": 0.767
+     "line": 26.5,
+     "over": 0.76
     },
     {
-     "line": 27.5,
-     "over": 0.631
+     "line": 28.5,
+     "over": 0.623
     },
     {
-     "line": 29.5,
-     "over": 0.475
+     "line": 30.5,
+     "over": 0.467
     },
     {
-     "line": 31.5,
-     "over": 0.323
+     "line": 32.5,
+     "over": 0.317
     },
     {
-     "line": 33.5,
-     "over": 0.196
+     "line": 34.5,
+     "over": 0.192
     }
    ],
    "call": {
     "side": "over",
-    "line": 23.5,
-    "p": 0.87
+    "line": 24.5,
+    "p": 0.864
    },
    "why": [
-    "San Antonio Spurs: 14.7 threes expected (the opposing defence allows 1.4 more than average; home court adds +0.1; fatigue (back-to-back games) moves it +0.3).",
-    "Milwaukee Bucks: 14.5 threes expected (their offence produces 1.4 more than average; the opposing defence allows 0.4 fewer than average; fatigue (back-to-back games) moves it +0.3).",
-    "In total, 29.2: 2.5 above a typical game in this league (26.7).",
-    "Call: over 23.5 (87% chance)."
+    "San Antonio Spurs: 15.3 threes expected (the opposing defence allows 1.6 more than average; home court adds +0.2; fatigue (back-to-back games) moves it +0.4).",
+    "Milwaukee Bucks: 14.8 threes expected (their offence produces 1.7 more than average; the opposing defence allows 0.4 fewer than average; fatigue (back-to-back games) moves it +0.4).",
+    "In total, 30.1: 3.4 above a typical game in this league (26.7).",
+    "Call: over 24.5 (86% chance)."
    ]
   }
  },
@@ -378,8 +382,8 @@
   }
  },
  "fit": {
-  "home_adv": 1.62,
-  "b2b": -0.58,
+  "home_adv": 1.63,
+  "b2b": -2.1,
   "n_games": 1705
  },
  "players": {
@@ -407,8 +411,8 @@
     "proj": {
      "pts": 13.2,
      "reb": 3.6,
-     "ast": 3.1,
-     "fg3m": 2.5
+     "ast": 3.2,
+     "fg3m": 2.6
     },
     "lines": {
      "pts": {
@@ -454,10 +458,10 @@
      "min": 35.1
     },
     "proj": {
-     "pts": 36.8,
-     "reb": 12.5,
-     "ast": 3.1,
-     "fg3m": 2.7
+     "pts": 36.9,
+     "reb": 12.6,
+     "ast": 3.2,
+     "fg3m": 2.8
     },
     "lines": {
      "pts": {
@@ -503,10 +507,10 @@
      "min": 35.0
     },
     "proj": {
-     "pts": 19.9,
+     "pts": 20.0,
      "reb": 5.9,
-     "ast": 7.6,
-     "fg3m": 3.2
+     "ast": 7.8,
+     "fg3m": 3.3
     },
     "lines": {
      "pts": {
@@ -554,8 +558,8 @@
     "proj": {
      "pts": 9.5,
      "reb": 4.8,
-     "ast": 1.9,
-     "fg3m": 2.3
+     "ast": 2.0,
+     "fg3m": 2.4
     },
     "lines": {
      "pts": {
@@ -604,7 +608,7 @@
      "pts": 4.8,
      "reb": 3.4,
      "ast": 1.2,
-     "fg3m": 1.2
+     "fg3m": 1.3
     },
     "lines": {
      "pts": {
@@ -650,9 +654,9 @@
      "min": 29.9
     },
     "proj": {
-     "pts": 12.7,
-     "reb": 4.2,
-     "ast": 6.0,
+     "pts": 12.8,
+     "reb": 4.3,
+     "ast": 6.1,
      "fg3m": 1.1
     },
     "lines": {
@@ -699,10 +703,10 @@
      "min": 26.2
     },
     "proj": {
-     "pts": 19.5,
-     "reb": 4.0,
-     "ast": 4.4,
-     "fg3m": 1.0
+     "pts": 19.6,
+     "reb": 4.1,
+     "ast": 4.5,
+     "fg3m": 1.1
     },
     "lines": {
      "pts": {
@@ -848,10 +852,10 @@
      "min": 33.7
     },
     "proj": {
-     "pts": 20.6,
-     "reb": 3.7,
+     "pts": 20.5,
+     "reb": 3.6,
      "ast": 5.1,
-     "fg3m": 2.9
+     "fg3m": 3.0
     },
     "lines": {
      "pts": {
@@ -897,10 +901,10 @@
      "min": 27.4
     },
     "proj": {
-     "pts": 12.0,
-     "reb": 3.4,
+     "pts": 11.9,
+     "reb": 3.3,
      "ast": 4.3,
-     "fg3m": 1.8
+     "fg3m": 1.9
     },
     "lines": {
      "pts": {
@@ -947,7 +951,7 @@
     },
     "proj": {
      "pts": 12.3,
-     "reb": 8.8,
+     "reb": 8.5,
      "ast": 1.5,
      "fg3m": 1.1
     },
@@ -996,9 +1000,9 @@
     },
     "proj": {
      "pts": 12.4,
-     "reb": 5.6,
+     "reb": 5.5,
      "ast": 3.0,
-     "fg3m": 1.1
+     "fg3m": 1.2
     },
     "lines": {
      "pts": {
@@ -1045,7 +1049,7 @@
     },
     "proj": {
      "pts": 14.6,
-     "reb": 5.2,
+     "reb": 5.0,
      "ast": 3.2,
      "fg3m": 1.4
     },
@@ -1094,9 +1098,9 @@
     },
     "proj": {
      "pts": 6.3,
-     "reb": 3.3,
+     "reb": 3.2,
      "ast": 0.7,
-     "fg3m": 0.6
+     "fg3m": 0.7
     },
     "lines": {
      "pts": {
@@ -1143,9 +1147,9 @@
     },
     "proj": {
      "pts": 13.1,
-     "reb": 4.5,
+     "reb": 4.4,
      "ast": 2.3,
-     "fg3m": 1.8
+     "fg3m": 1.9
     },
     "lines": {
      "pts": {
@@ -1192,7 +1196,7 @@
     },
     "proj": {
      "pts": 6.5,
-     "reb": 2.8,
+     "reb": 2.7,
      "ast": 1.8,
      "fg3m": 1.4
     },
@@ -1241,7 +1245,7 @@
     },
     "proj": {
      "pts": 6.9,
-     "reb": 3.4,
+     "reb": 3.3,
      "ast": 4.1,
      "fg3m": 1.1
     },
@@ -1272,28 +1276,33 @@
  },
  "calls": [
   {
+   "stat": "win",
+   "pick": "home",
+   "p": 0.886
+  },
+  {
    "stat": "pts",
    "side": "over",
-   "line": 208.5,
-   "p": 0.86
+   "line": 209.5,
+   "p": 0.85
   },
   {
    "stat": "reb",
    "side": "over",
-   "line": 80.5,
-   "p": 0.86
+   "line": 79.5,
+   "p": 0.872
   },
   {
    "stat": "ast",
    "side": "over",
    "line": 47.5,
-   "p": 0.85
+   "p": 0.858
   },
   {
    "stat": "fg3m",
    "side": "over",
-   "line": 23.5,
-   "p": 0.87
+   "line": 24.5,
+   "p": 0.864
   }
  ]
 }

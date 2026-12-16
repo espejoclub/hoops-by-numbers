@@ -2,22 +2,22 @@
  "id": "nba-401910198",
  "league": "nba",
  "date": "2026-12-27T23:00:00Z",
- "made_at": "2026-12-16T23:25:38Z",
- "model": "1.0",
+ "made_at": "2026-12-16T23:51:29Z",
+ "model": "1.1",
  "home": "nba-18",
  "away": "nba-17",
  "win": {
-  "home": 0.72,
-  "away": 0.28
+  "home": 0.761,
+  "away": 0.239
  },
  "margin": {
   "mean": 8.6,
-  "sd": 14.74
+  "sd": 12.13
  },
  "spread": {
   "fav": "home",
   "line": 8.5,
-  "p": 0.503
+  "p": 0.504
  },
  "score": {
   "home": 115,
@@ -25,25 +25,25 @@
  },
  "stats": {
   "pts": {
-   "home": 114.7,
-   "away": 106.1,
-   "total": 220.8,
-   "sd_total": 19.0,
-   "sd_margin": 14.74,
+   "home": 114.6,
+   "away": 106.0,
+   "total": 220.6,
+   "sd_total": 18.96,
+   "sd_margin": 12.13,
    "parts": {
     "home": {
-     "average": 111.67,
+     "average": 111.77,
      "home": 1.62,
-     "attack": -2.49,
-     "opp_defence": 2.38,
-     "fatigue": 1.47
+     "attack": -2.54,
+     "opp_defence": 2.55,
+     "fatigue": 1.51
     },
     "away": {
-     "average": 111.67,
+     "average": 111.77,
      "home": 0.0,
-     "attack": -0.69,
-     "opp_defence": -4.24,
-     "fatigue": -0.58
+     "attack": -0.93,
+     "opp_defence": -4.54,
+     "fatigue": -0.6
     }
    },
    "out": {
@@ -58,57 +58,61 @@
    "lines": [
     {
      "line": 210.5,
-     "over": 0.706
+     "over": 0.703
     },
     {
      "line": 215.5,
-     "over": 0.61
+     "over": 0.606
     },
     {
      "line": 220.5,
-     "over": 0.506
+     "over": 0.502
     },
     {
      "line": 225.5,
-     "over": 0.402
+     "over": 0.398
     },
     {
      "line": 230.5,
-     "over": 0.305
+     "over": 0.301
     }
    ],
    "call": {
     "side": "under",
     "line": 240.5,
-    "p": 0.85
+    "p": 0.853
    },
    "why": [
-    "New York Knicks: 114.7 points expected (their offence produces 2.5 fewer than average; the opposing defence allows 2.4 more than average; home court adds +1.6; fatigue (back-to-back games) moves it +1.5).",
-    "Brooklyn Nets: 106.1 points expected (the opposing defence allows 4.2 fewer than average; fatigue (back-to-back games) moves it -0.6).",
-    "In total, 220.8: 4.5 below a typical game in this league (225.3).",
+    "New York Knicks: 114.9 points expected (their offence produces 2.5 fewer than average; the opposing defence allows 2.5 more than average; home court adds +1.6; fatigue (back-to-back games) moves it +1.5).",
+    "Brooklyn Nets: 105.7 points expected (the opposing defence allows 4.5 fewer than average; fatigue (back-to-back games) moves it -0.6).",
+    "In total, 220.6: 4.7 below a typical game in this league (225.3).",
     "Call: under 240.5 (85% chance)."
-   ]
+   ],
+   "margin_adj": {
+    "home": -0.29,
+    "away": 0.29
+   }
   },
   "reb": {
-   "home": 41.9,
-   "away": 41.7,
-   "total": 83.6,
-   "sd_total": 9.09,
-   "sd_margin": 9.12,
+   "home": 43.4,
+   "away": 39.3,
+   "total": 82.7,
+   "sd_total": 8.82,
+   "sd_margin": 8.98,
    "parts": {
     "home": {
-     "average": 43.43,
-     "home": 0.13,
-     "attack": 0.47,
-     "opp_defence": -1.72,
-     "fatigue": -0.43
+     "average": 43.57,
+     "home": 0.04,
+     "attack": 0.95,
+     "opp_defence": -1.09,
+     "fatigue": -0.03
     },
     "away": {
-     "average": 43.43,
+     "average": 43.57,
      "home": 0.0,
-     "attack": -1.34,
-     "opp_defence": -0.14,
-     "fatigue": -0.2
+     "attack": -2.22,
+     "opp_defence": -1.65,
+     "fatigue": -0.44
     }
    },
    "out": {
@@ -122,58 +126,58 @@
    },
    "lines": [
     {
-     "line": 77.5,
-     "over": 0.75
+     "line": 76.5,
+     "over": 0.759
     },
     {
-     "line": 80.5,
-     "over": 0.634
+     "line": 79.5,
+     "over": 0.642
     },
     {
-     "line": 83.5,
-     "over": 0.505
+     "line": 82.5,
+     "over": 0.509
     },
     {
-     "line": 86.5,
+     "line": 85.5,
      "over": 0.376
     },
     {
-     "line": 89.5,
-     "over": 0.259
+     "line": 88.5,
+     "over": 0.256
     }
    ],
    "call": {
     "side": "under",
-    "line": 93.5,
-    "p": 0.862
+    "line": 92.5,
+    "p": 0.867
    },
    "why": [
-    "New York Knicks: 41.9 rebounds expected (the opposing defence allows 1.7 fewer than average; home court adds +0.1; fatigue (back-to-back games) moves it -0.4).",
-    "Brooklyn Nets: 41.7 rebounds expected (their offence produces 1.3 fewer than average; fatigue (back-to-back games) moves it -0.2).",
-    "In total, 83.6: 3.4 below a typical game in this league (87.1).",
-    "Call: under 93.5 (86% chance)."
+    "New York Knicks: 43.4 rebounds expected (their offence produces 0.9 more than average; the opposing defence allows 1.1 fewer than average; home court adds +0.0; fatigue (back-to-back games) moves it -0.0).",
+    "Brooklyn Nets: 39.3 rebounds expected (their offence produces 2.2 fewer than average; the opposing defence allows 1.7 fewer than average; fatigue (back-to-back games) moves it -0.4).",
+    "In total, 82.7: 4.4 below a typical game in this league (87.1).",
+    "Call: under 92.5 (87% chance)."
    ]
   },
   "ast": {
-   "home": 28.4,
-   "away": 24.0,
-   "total": 52.3,
-   "sd_total": 7.2,
-   "sd_margin": 6.74,
+   "home": 28.7,
+   "away": 23.0,
+   "total": 51.6,
+   "sd_total": 7.39,
+   "sd_margin": 6.91,
    "parts": {
     "home": {
-     "average": 25.7,
-     "home": 1.04,
-     "attack": 0.25,
-     "opp_defence": 0.53,
-     "fatigue": 0.85
+     "average": 25.81,
+     "home": 0.92,
+     "attack": 0.34,
+     "opp_defence": 0.82,
+     "fatigue": 0.8
     },
     "away": {
-     "average": 25.7,
+     "average": 25.81,
      "home": 0.0,
-     "attack": -0.43,
-     "opp_defence": -0.91,
-     "fatigue": -0.4
+     "attack": -0.77,
+     "opp_defence": -1.77,
+     "fatigue": -0.31
     }
    },
    "out": {
@@ -187,58 +191,58 @@
    },
    "lines": [
     {
-     "line": 46.5,
-     "over": 0.791
+     "line": 45.5,
+     "over": 0.797
     },
     {
-     "line": 49.5,
-     "over": 0.653
+     "line": 48.5,
+     "over": 0.665
     },
     {
-     "line": 52.5,
-     "over": 0.491
+     "line": 51.5,
+     "over": 0.508
     },
     {
-     "line": 55.5,
-     "over": 0.33
+     "line": 54.5,
+     "over": 0.349
     },
     {
-     "line": 58.5,
-     "over": 0.196
+     "line": 57.5,
+     "over": 0.214
     }
    ],
    "call": {
     "side": "under",
-    "line": 60.5,
-    "p": 0.872
+    "line": 59.5,
+    "p": 0.856
    },
    "why": [
-    "New York Knicks: 28.4 assists expected (the opposing defence allows 0.5 more than average; home court adds +1.0; fatigue (back-to-back games) moves it +0.9).",
-    "Brooklyn Nets: 24.0 assists expected (the opposing defence allows 0.9 fewer than average; fatigue (back-to-back games) moves it -0.4).",
-    "In total, 52.3: 0.2 below a typical game in this league (52.6).",
-    "Call: under 60.5 (87% chance)."
+    "New York Knicks: 28.7 assists expected (the opposing defence allows 0.8 more than average; home court adds +0.9; fatigue (back-to-back games) moves it +0.8).",
+    "Brooklyn Nets: 23.0 assists expected (their offence produces 0.8 fewer than average; the opposing defence allows 1.8 fewer than average; fatigue (back-to-back games) moves it -0.3).",
+    "In total, 51.6: 0.9 below a typical game in this league (52.6).",
+    "Call: under 59.5 (86% chance)."
    ]
   },
   "fg3m": {
-   "home": 14.8,
-   "away": 14.1,
-   "total": 28.9,
-   "sd_total": 5.05,
-   "sd_margin": 5.25,
+   "home": 14.5,
+   "away": 13.7,
+   "total": 28.2,
+   "sd_total": 5.08,
+   "sd_margin": 5.35,
    "parts": {
     "home": {
-     "average": 13.22,
-     "home": 0.13,
-     "attack": 0.73,
-     "opp_defence": 0.4,
+     "average": 13.07,
+     "home": 0.25,
+     "attack": 0.77,
+     "opp_defence": 0.01,
      "fatigue": 0.36
     },
     "away": {
-     "average": 13.22,
+     "average": 13.07,
      "home": 0.0,
-     "attack": 0.98,
-     "opp_defence": 0.01,
-     "fatigue": -0.11
+     "attack": 0.58,
+     "opp_defence": -0.02,
+     "fatigue": 0.08
     }
    },
    "out": {
@@ -253,35 +257,35 @@
    "lines": [
     {
      "line": 24.5,
-     "over": 0.811
+     "over": 0.766
     },
     {
      "line": 26.5,
-     "over": 0.686
+     "over": 0.629
     },
     {
      "line": 28.5,
-     "over": 0.535
+     "over": 0.475
     },
     {
      "line": 30.5,
-     "over": 0.379
+     "over": 0.324
     },
     {
      "line": 32.5,
-     "over": 0.241
+     "over": 0.197
     }
    ],
    "call": {
     "side": "over",
-    "line": 23.5,
-    "p": 0.86
+    "line": 22.5,
+    "p": 0.868
    },
    "why": [
-    "New York Knicks: 14.8 threes expected (their offence produces 0.7 more than average; the opposing defence allows 0.4 more than average; home court adds +0.1; fatigue (back-to-back games) moves it +0.4).",
-    "Brooklyn Nets: 14.1 threes expected (their offence produces 1.0 more than average; fatigue (back-to-back games) moves it -0.1).",
-    "In total, 28.9: 2.3 above a typical game in this league (26.7).",
-    "Call: over 23.5 (86% chance)."
+    "New York Knicks: 14.5 threes expected (their offence produces 0.8 more than average; home court adds +0.2; fatigue (back-to-back games) moves it +0.4).",
+    "Brooklyn Nets: 13.7 threes expected (their offence produces 0.6 more than average; fatigue (back-to-back games) moves it +0.1).",
+    "In total, 28.2: 1.5 above a typical game in this league (26.7).",
+    "Call: over 22.5 (87% chance)."
    ]
   }
  },
@@ -378,8 +382,8 @@
   }
  },
  "fit": {
-  "home_adv": 1.62,
-  "b2b": -0.58,
+  "home_adv": 1.63,
+  "b2b": -2.1,
   "n_games": 1705
  },
  "players": {
@@ -405,9 +409,9 @@
      "min": 36.0
     },
     "proj": {
-     "pts": 25.0,
-     "reb": 2.7,
-     "ast": 6.2,
+     "pts": 24.9,
+     "reb": 2.8,
+     "ast": 6.3,
      "fg3m": 1.9
     },
     "lines": {
@@ -455,7 +459,7 @@
     },
     "proj": {
      "pts": 15.0,
-     "reb": 3.7,
+     "reb": 3.9,
      "ast": 3.5,
      "fg3m": 2.0
     },
@@ -476,8 +480,8 @@
       "n": 10
      },
      "fg3m": {
-      "line": 2.5,
-      "hits": 3,
+      "line": 1.5,
+      "hits": 6,
       "n": 10
      }
     }
@@ -504,7 +508,7 @@
     },
     "proj": {
      "pts": 12.3,
-     "reb": 2.8,
+     "reb": 2.9,
      "ast": 2.1,
      "fg3m": 2.6
     },
@@ -553,7 +557,7 @@
     },
     "proj": {
      "pts": 22.7,
-     "reb": 11.7,
+     "reb": 12.1,
      "ast": 4.4,
      "fg3m": 1.7
     },
@@ -564,7 +568,7 @@
       "n": 9
      },
      "reb": {
-      "line": 11.5,
+      "line": 12.5,
       "hits": 5,
       "n": 9
      },
@@ -602,8 +606,8 @@
     },
     "proj": {
      "pts": 9.5,
-     "reb": 6.3,
-     "ast": 6.0,
+     "reb": 6.5,
+     "ast": 6.1,
      "fg3m": 1.4
     },
     "lines": {
@@ -651,8 +655,8 @@
     },
     "proj": {
      "pts": 17.6,
-     "reb": 5.6,
-     "ast": 2.5,
+     "reb": 5.8,
+     "ast": 2.6,
      "fg3m": 2.7
     },
     "lines": {
@@ -702,7 +706,7 @@
      "pts": 5.5,
      "reb": 1.0,
      "ast": 1.9,
-     "fg3m": 1.2
+     "fg3m": 1.1
     },
     "lines": {
      "pts": {
@@ -711,8 +715,8 @@
       "n": 9
      },
      "reb": {
-      "line": 0.5,
-      "hits": 6,
+      "line": 1.5,
+      "hits": 3,
       "n": 9
      },
      "ast": {
@@ -749,7 +753,7 @@
     },
     "proj": {
      "pts": 3.4,
-     "reb": 1.7,
+     "reb": 1.8,
      "ast": 1.0,
      "fg3m": 0.8
     },
@@ -798,7 +802,7 @@
     },
     "proj": {
      "pts": 6.8,
-     "reb": 2.7,
+     "reb": 2.8,
      "ast": 1.1,
      "fg3m": 1.7
     },
@@ -849,8 +853,8 @@
     },
     "proj": {
      "pts": 23.1,
-     "reb": 6.6,
-     "ast": 3.9,
+     "reb": 6.2,
+     "ast": 3.8,
      "fg3m": 1.7
     },
     "lines": {
@@ -898,9 +902,9 @@
     },
     "proj": {
      "pts": 15.0,
-     "reb": 2.4,
-     "ast": 4.1,
-     "fg3m": 2.6
+     "reb": 2.3,
+     "ast": 3.9,
+     "fg3m": 2.5
     },
     "lines": {
      "pts": {
@@ -914,8 +918,8 @@
       "n": 10
      },
      "ast": {
-      "line": 4.5,
-      "hits": 5,
+      "line": 3.5,
+      "hits": 6,
       "n": 10
      },
      "fg3m": {
@@ -947,9 +951,9 @@
     },
     "proj": {
      "pts": 19.5,
-     "reb": 7.3,
-     "ast": 2.1,
-     "fg3m": 3.3
+     "reb": 6.9,
+     "ast": 2.0,
+     "fg3m": 3.2
     },
     "lines": {
      "pts": {
@@ -958,8 +962,8 @@
       "n": 8
      },
      "reb": {
-      "line": 7.5,
-      "hits": 3,
+      "line": 6.5,
+      "hits": 4,
       "n": 8
      },
      "ast": {
@@ -996,8 +1000,8 @@
     },
     "proj": {
      "pts": 8.6,
-     "reb": 8.2,
-     "ast": 3.8,
+     "reb": 7.7,
+     "ast": 3.6,
      "fg3m": 0.3
     },
     "lines": {
@@ -1007,8 +1011,8 @@
       "n": 10
      },
      "reb": {
-      "line": 8.5,
-      "hits": 5,
+      "line": 7.5,
+      "hits": 6,
       "n": 10
      },
      "ast": {
@@ -1045,7 +1049,7 @@
     },
     "proj": {
      "pts": 10.1,
-     "reb": 3.8,
+     "reb": 3.6,
      "ast": 1.4,
      "fg3m": 1.7
     },
@@ -1094,8 +1098,8 @@
     },
     "proj": {
      "pts": 8.8,
-     "reb": 5.8,
-     "ast": 2.3,
+     "reb": 5.4,
+     "ast": 2.2,
      "fg3m": 2.1
     },
     "lines": {
@@ -1143,8 +1147,8 @@
     },
     "proj": {
      "pts": 9.8,
-     "reb": 2.0,
-     "ast": 3.0,
+     "reb": 1.9,
+     "ast": 2.9,
      "fg3m": 1.3
     },
     "lines": {
@@ -1154,13 +1158,13 @@
       "n": 10
      },
      "reb": {
-      "line": 2.5,
-      "hits": 4,
+      "line": 1.5,
+      "hits": 6,
       "n": 10
      },
      "ast": {
-      "line": 3.5,
-      "hits": 4,
+      "line": 2.5,
+      "hits": 8,
       "n": 10
      },
      "fg3m": {
@@ -1192,8 +1196,8 @@
     },
     "proj": {
      "pts": 3.9,
-     "reb": 1.9,
-     "ast": 1.4,
+     "reb": 1.8,
+     "ast": 1.3,
      "fg3m": 0.8
     },
     "lines": {
@@ -1241,8 +1245,8 @@
     },
     "proj": {
      "pts": 2.7,
-     "reb": 3.3,
-     "ast": 1.9,
+     "reb": 3.1,
+     "ast": 1.8,
      "fg3m": 0.0
     },
     "lines": {
@@ -1275,25 +1279,25 @@
    "stat": "pts",
    "side": "under",
    "line": 240.5,
-   "p": 0.85
+   "p": 0.853
   },
   {
    "stat": "reb",
    "side": "under",
-   "line": 93.5,
-   "p": 0.862
+   "line": 92.5,
+   "p": 0.867
   },
   {
    "stat": "ast",
    "side": "under",
-   "line": 60.5,
-   "p": 0.872
+   "line": 59.5,
+   "p": 0.856
   },
   {
    "stat": "fg3m",
    "side": "over",
-   "line": 23.5,
-   "p": 0.86
+   "line": 22.5,
+   "p": 0.868
   }
  ]
 }

@@ -2,22 +2,22 @@
  "id": "nba-401910125",
  "league": "nba",
  "date": "2026-12-17T01:00:00Z",
- "made_at": "2026-12-16T23:25:38Z",
- "model": "1.0",
+ "made_at": "2026-12-16T23:51:29Z",
+ "model": "1.1",
  "home": "nba-29",
  "away": "nba-14",
  "win": {
-  "home": 0.325,
-  "away": 0.675
+  "home": 0.298,
+  "away": 0.702
  },
  "margin": {
-  "mean": -6.7,
-  "sd": 14.74
+  "mean": -6.4,
+  "sd": 12.13
  },
  "spread": {
   "fav": "away",
   "line": 6.5,
-  "p": 0.505
+  "p": 0.497
  },
  "score": {
   "home": 107,
@@ -25,24 +25,24 @@
  },
  "stats": {
   "pts": {
-   "home": 106.9,
-   "away": 113.6,
-   "total": 220.5,
-   "sd_total": 19.0,
-   "sd_margin": 14.74,
+   "home": 107.4,
+   "away": 113.9,
+   "total": 221.4,
+   "sd_total": 18.96,
+   "sd_margin": 12.13,
    "parts": {
     "home": {
-     "average": 111.67,
+     "average": 111.77,
      "home": 1.62,
-     "attack": 1.78,
-     "opp_defence": 2.39,
+     "attack": 1.87,
+     "opp_defence": 2.65,
      "fatigue": 0.0
     },
     "away": {
-     "average": 111.67,
+     "average": 111.77,
      "home": 0.0,
-     "attack": 4.08,
-     "opp_defence": -2.1,
+     "attack": 4.25,
+     "opp_defence": -2.0,
      "fatigue": 0.0
     }
    },
@@ -57,58 +57,62 @@
    },
    "lines": [
     {
-     "line": 210.5,
-     "over": 0.701
+     "line": 211.5,
+     "over": 0.699
     },
     {
-     "line": 215.5,
-     "over": 0.604
+     "line": 216.5,
+     "over": 0.601
     },
     {
-     "line": 220.5,
-     "over": 0.5
+     "line": 221.5,
+     "over": 0.497
     },
     {
-     "line": 225.5,
-     "over": 0.397
+     "line": 226.5,
+     "over": 0.393
     },
     {
-     "line": 230.5,
-     "over": 0.3
+     "line": 231.5,
+     "over": 0.297
     }
    ],
    "call": {
     "side": "under",
-    "line": 240.5,
-    "p": 0.853
+    "line": 241.5,
+    "p": 0.856
    },
    "why": [
-    "Memphis Grizzlies: 117.5 points expected (their offence produces 1.8 more than average; the opposing defence allows 2.4 more than average; home court adds +1.6).",
-    "Miami Heat: 113.6 points expected (their offence produces 4.1 more than average; the opposing defence allows 2.1 fewer than average).",
+    "Memphis Grizzlies: 117.9 points expected (their offence produces 1.9 more than average; the opposing defence allows 2.6 more than average; home court adds +1.6).",
+    "Miami Heat: 114.0 points expected (their offence produces 4.3 more than average; the opposing defence allows 2.0 fewer than average).",
     "Memphis Grizzlies absences: -10.6 points.",
-    "In total, 220.5: 4.8 below a typical game in this league (225.3).",
-    "Call: under 240.5 (85% chance)."
-   ]
+    "In total, 221.4: 4.0 below a typical game in this league (225.3).",
+    "Call: under 241.5 (86% chance)."
+   ],
+   "margin_adj": {
+    "home": 0.14,
+    "away": -0.14
+   }
   },
   "reb": {
-   "home": 42.0,
-   "away": 41.7,
-   "total": 83.7,
-   "sd_total": 9.09,
-   "sd_margin": 9.12,
+   "home": 41.7,
+   "away": 44.3,
+   "total": 86.0,
+   "sd_total": 8.82,
+   "sd_margin": 8.98,
    "parts": {
     "home": {
-     "average": 43.43,
-     "home": 0.13,
-     "attack": 1.1,
-     "opp_defence": 0.59,
+     "average": 43.57,
+     "home": 0.04,
+     "attack": 0.12,
+     "opp_defence": 1.15,
      "fatigue": 0.0
     },
     "away": {
-     "average": 43.43,
+     "average": 43.57,
      "home": 0.0,
-     "attack": -0.29,
-     "opp_defence": -1.44,
+     "attack": 0.63,
+     "opp_defence": 0.14,
      "fatigue": 0.0
     }
    },
@@ -123,58 +127,58 @@
    },
    "lines": [
     {
-     "line": 77.5,
-     "over": 0.754
-    },
-    {
      "line": 80.5,
-     "over": 0.64
+     "over": 0.734
     },
     {
      "line": 83.5,
-     "over": 0.511
+     "over": 0.612
     },
     {
      "line": 86.5,
-     "over": 0.381
+     "over": 0.478
     },
     {
      "line": 89.5,
-     "over": 0.263
+     "over": 0.347
+    },
+    {
+     "line": 92.5,
+     "over": 0.231
     }
    ],
    "call": {
     "side": "under",
-    "line": 93.5,
-    "p": 0.858
+    "line": 95.5,
+    "p": 0.859
    },
    "why": [
-    "Memphis Grizzlies: 45.2 rebounds expected (their offence produces 1.1 more than average; home court adds +0.1).",
-    "Miami Heat: 41.7 rebounds expected (the opposing defence allows 1.4 fewer than average).",
+    "Memphis Grizzlies: 44.9 rebounds expected (the opposing defence allows 1.1 more than average; home court adds +0.0).",
+    "Miami Heat: 44.3 rebounds expected (their offence produces 0.6 more than average).",
     "Memphis Grizzlies absences: -3.2 rebounds.",
-    "In total, 83.7: 3.3 below a typical game in this league (87.1).",
-    "Call: under 93.5 (86% chance)."
+    "In total, 86.0: 1.0 below a typical game in this league (87.1).",
+    "Call: under 95.5 (86% chance)."
    ]
   },
   "ast": {
-   "home": 24.7,
-   "away": 26.5,
-   "total": 51.2,
-   "sd_total": 7.2,
-   "sd_margin": 6.74,
+   "home": 25.2,
+   "away": 27.7,
+   "total": 52.9,
+   "sd_total": 7.39,
+   "sd_margin": 6.91,
    "parts": {
     "home": {
-     "average": 25.7,
-     "home": 1.04,
-     "attack": 0.26,
-     "opp_defence": 0.71,
+     "average": 25.81,
+     "home": 0.92,
+     "attack": 0.4,
+     "opp_defence": 1.06,
      "fatigue": 0.0
     },
     "away": {
-     "average": 25.7,
+     "average": 25.81,
      "home": 0.0,
-     "attack": 1.62,
-     "opp_defence": -0.86,
+     "attack": 2.4,
+     "opp_defence": -0.52,
      "fatigue": 0.0
     }
    },
@@ -189,58 +193,58 @@
    },
    "lines": [
     {
-     "line": 45.5,
-     "over": 0.785
+     "line": 46.5,
+     "over": 0.807
     },
     {
-     "line": 48.5,
-     "over": 0.645
+     "line": 49.5,
+     "over": 0.678
     },
     {
-     "line": 51.5,
-     "over": 0.482
+     "line": 52.5,
+     "over": 0.522
     },
     {
-     "line": 54.5,
-     "over": 0.322
+     "line": 55.5,
+     "over": 0.363
     },
     {
-     "line": 57.5,
-     "over": 0.19
+     "line": 58.5,
+     "over": 0.224
     }
    ],
    "call": {
-    "side": "under",
-    "line": 59.5,
-    "p": 0.876
+    "side": "over",
+    "line": 44.5,
+    "p": 0.872
    },
    "why": [
-    "Memphis Grizzlies: 27.7 assists expected (the opposing defence allows 0.7 more than average; home court adds +1.0).",
-    "Miami Heat: 26.5 assists expected (their offence produces 1.6 more than average; the opposing defence allows 0.9 fewer than average).",
+    "Memphis Grizzlies: 28.2 assists expected (the opposing defence allows 1.1 more than average; home court adds +0.9).",
+    "Miami Heat: 27.7 assists expected (their offence produces 2.4 more than average; the opposing defence allows 0.5 fewer than average).",
     "Memphis Grizzlies absences: -3.0 assists.",
-    "In total, 51.2: 1.4 below a typical game in this league (52.6).",
-    "Call: under 59.5 (88% chance)."
+    "In total, 52.9: 0.3 above a typical game in this league (52.6).",
+    "Call: over 44.5 (87% chance)."
    ]
   },
   "fg3m": {
-   "home": 13.3,
-   "away": 13.4,
-   "total": 26.7,
-   "sd_total": 5.05,
-   "sd_margin": 5.25,
+   "home": 13.6,
+   "away": 13.7,
+   "total": 27.3,
+   "sd_total": 5.08,
+   "sd_margin": 5.35,
    "parts": {
     "home": {
-     "average": 13.22,
-     "home": 0.13,
-     "attack": 0.59,
-     "opp_defence": 0.62,
+     "average": 13.07,
+     "home": 0.25,
+     "attack": 0.78,
+     "opp_defence": 0.8,
      "fatigue": 0.0
     },
     "away": {
-     "average": 13.22,
+     "average": 13.07,
      "home": 0.0,
-     "attack": 0.65,
-     "opp_defence": -0.42,
+     "attack": 0.7,
+     "opp_defence": -0.04,
      "fatigue": 0.0
     }
    },
@@ -255,37 +259,37 @@
    },
    "lines": [
     {
-     "line": 22.5,
-     "over": 0.799
+     "line": 23.5,
+     "over": 0.776
     },
     {
-     "line": 24.5,
-     "over": 0.671
+     "line": 25.5,
+     "over": 0.642
     },
     {
-     "line": 26.5,
-     "over": 0.519
+     "line": 27.5,
+     "over": 0.488
     },
     {
-     "line": 28.5,
-     "over": 0.364
+     "line": 29.5,
+     "over": 0.336
     },
     {
-     "line": 30.5,
-     "over": 0.228
+     "line": 31.5,
+     "over": 0.206
     }
    ],
    "call": {
     "side": "over",
     "line": 21.5,
-    "p": 0.85
+    "p": 0.875
    },
    "why": [
-    "Memphis Grizzlies: 14.6 threes expected (their offence produces 0.6 more than average; the opposing defence allows 0.6 more than average; home court adds +0.1).",
-    "Miami Heat: 13.4 threes expected (their offence produces 0.6 more than average; the opposing defence allows 0.4 fewer than average).",
+    "Memphis Grizzlies: 14.9 threes expected (their offence produces 0.8 more than average; the opposing defence allows 0.8 more than average; home court adds +0.2).",
+    "Miami Heat: 13.7 threes expected (their offence produces 0.7 more than average).",
     "Memphis Grizzlies absences: -1.3 threes.",
-    "In total, 26.7: 0.1 above a typical game in this league (26.7).",
-    "Call: over 21.5 (85% chance)."
+    "In total, 27.3: 0.7 above a typical game in this league (26.7).",
+    "Call: over 21.5 (88% chance)."
    ]
   }
  },
@@ -427,8 +431,8 @@
   }
  },
  "fit": {
-  "home_adv": 1.62,
-  "b2b": -0.58,
+  "home_adv": 1.63,
+  "b2b": -2.1,
   "n_games": 1705
  },
  "players": {
@@ -455,9 +459,9 @@
     },
     "proj": {
      "pts": 17.3,
-     "reb": 7.4,
-     "ast": 3.3,
-     "fg3m": 2.2
+     "reb": 7.3,
+     "ast": 3.4,
+     "fg3m": 2.3
     },
     "lines": {
      "pts": {
@@ -505,7 +509,7 @@
     "proj": {
      "pts": 5.7,
      "reb": 3.8,
-     "ast": 1.8,
+     "ast": 1.9,
      "fg3m": 0.5
     },
     "lines": {
@@ -552,9 +556,9 @@
      "min": 28.7
     },
     "proj": {
-     "pts": 14.2,
+     "pts": 14.3,
      "reb": 3.0,
-     "ast": 5.3,
+     "ast": 5.5,
      "fg3m": 2.2
     },
     "lines": {
@@ -601,7 +605,7 @@
      "min": 24.4
     },
     "proj": {
-     "pts": 9.1,
+     "pts": 9.2,
      "reb": 3.2,
      "ast": 1.2,
      "fg3m": 1.7
@@ -650,10 +654,10 @@
      "min": 21.8
     },
     "proj": {
-     "pts": 7.7,
+     "pts": 7.8,
      "reb": 3.3,
      "ast": 0.6,
-     "fg3m": 1.0
+     "fg3m": 1.1
     },
     "lines": {
      "pts": {
@@ -748,8 +752,8 @@
      "min": 19.5
     },
     "proj": {
-     "pts": 8.2,
-     "reb": 6.6,
+     "pts": 8.3,
+     "reb": 6.5,
      "ast": 1.0,
      "fg3m": 0.0
     },
@@ -799,7 +803,7 @@
     "proj": {
      "pts": 7.7,
      "reb": 2.5,
-     "ast": 3.6,
+     "ast": 3.7,
      "fg3m": 1.1
     },
     "lines": {
@@ -848,7 +852,7 @@
     "proj": {
      "pts": 0.9,
      "reb": 1.9,
-     "ast": 1.0,
+     "ast": 1.1,
      "fg3m": 0.1
     },
     "lines": {
@@ -897,10 +901,10 @@
      "min": 35.2
     },
     "proj": {
-     "pts": 13.7,
-     "reb": 2.3,
-     "ast": 7.9,
-     "fg3m": 1.7
+     "pts": 13.8,
+     "reb": 2.5,
+     "ast": 8.2,
+     "fg3m": 1.8
     },
     "lines": {
      "pts": {
@@ -914,8 +918,8 @@
       "n": 10
      },
      "ast": {
-      "line": 7.5,
-      "hits": 7,
+      "line": 8.5,
+      "hits": 6,
       "n": 10
      },
      "fg3m": {
@@ -946,9 +950,9 @@
      "min": 34.1
     },
     "proj": {
-     "pts": 18.6,
-     "reb": 9.1,
-     "ast": 3.6,
+     "pts": 18.7,
+     "reb": 9.6,
+     "ast": 3.7,
      "fg3m": 1.1
     },
     "lines": {
@@ -995,9 +999,9 @@
      "min": 32.4
     },
     "proj": {
-     "pts": 26.2,
-     "reb": 12.4,
-     "ast": 4.9,
+     "pts": 26.3,
+     "reb": 13.2,
+     "ast": 5.1,
      "fg3m": 0.5
     },
     "lines": {
@@ -1007,13 +1011,13 @@
       "n": 8
      },
      "reb": {
-      "line": 12.5,
-      "hits": 5,
+      "line": 13.5,
+      "hits": 3,
       "n": 8
      },
      "ast": {
-      "line": 4.5,
-      "hits": 4,
+      "line": 5.5,
+      "hits": 3,
       "n": 8
      },
      "fg3m": {
@@ -1045,9 +1049,9 @@
     },
     "proj": {
      "pts": 13.0,
-     "reb": 2.3,
-     "ast": 2.3,
-     "fg3m": 3.0
+     "reb": 2.5,
+     "ast": 2.4,
+     "fg3m": 3.1
     },
     "lines": {
      "pts": {
@@ -1094,8 +1098,8 @@
     },
     "proj": {
      "pts": 10.2,
-     "reb": 2.7,
-     "ast": 2.6,
+     "reb": 2.8,
+     "ast": 2.8,
      "fg3m": 0.9
     },
     "lines": {
@@ -1142,9 +1146,9 @@
      "min": 22.7
     },
     "proj": {
-     "pts": 9.0,
-     "reb": 1.9,
-     "ast": 1.3,
+     "pts": 9.1,
+     "reb": 2.1,
+     "ast": 1.4,
      "fg3m": 2.0
     },
     "lines": {
@@ -1154,8 +1158,8 @@
       "n": 10
      },
      "reb": {
-      "line": 1.5,
-      "hits": 6,
+      "line": 2.5,
+      "hits": 3,
       "n": 10
      },
      "ast": {
@@ -1164,8 +1168,8 @@
       "n": 10
      },
      "fg3m": {
-      "line": 1.5,
-      "hits": 8,
+      "line": 2.5,
+      "hits": 3,
       "n": 10
      }
     }
@@ -1192,8 +1196,8 @@
     },
     "proj": {
      "pts": 7.6,
-     "reb": 2.6,
-     "ast": 1.2,
+     "reb": 2.8,
+     "ast": 1.3,
      "fg3m": 1.0
     },
     "lines": {
@@ -1241,7 +1245,7 @@
     },
     "proj": {
      "pts": 7.4,
-     "reb": 5.7,
+     "reb": 6.0,
      "ast": 0.6,
      "fg3m": 1.4
     },
@@ -1252,8 +1256,8 @@
       "n": 10
      },
      "reb": {
-      "line": 5.5,
-      "hits": 6,
+      "line": 6.5,
+      "hits": 4,
       "n": 10
      },
      "ast": {
@@ -1289,9 +1293,9 @@
      "min": 15.7
     },
     "proj": {
-     "pts": 6.5,
-     "reb": 3.1,
-     "ast": 2.2,
+     "pts": 6.6,
+     "reb": 3.3,
+     "ast": 2.3,
      "fg3m": 1.4
     },
     "lines": {
@@ -1323,26 +1327,26 @@
   {
    "stat": "pts",
    "side": "under",
-   "line": 240.5,
-   "p": 0.853
+   "line": 241.5,
+   "p": 0.856
   },
   {
    "stat": "reb",
    "side": "under",
-   "line": 93.5,
-   "p": 0.858
+   "line": 95.5,
+   "p": 0.859
   },
   {
    "stat": "ast",
-   "side": "under",
-   "line": 59.5,
-   "p": 0.876
+   "side": "over",
+   "line": 44.5,
+   "p": 0.872
   },
   {
    "stat": "fg3m",
    "side": "over",
    "line": 21.5,
-   "p": 0.85
+   "p": 0.875
   }
  ]
 }

@@ -2,47 +2,47 @@
  "id": "nba-401910136",
  "league": "nba",
  "date": "2026-12-19T00:30:00Z",
- "made_at": "2026-12-16T23:25:38Z",
- "model": "1.0",
+ "made_at": "2026-12-16T23:51:29Z",
+ "model": "1.1",
  "home": "nba-2",
  "away": "nba-26",
  "win": {
-  "home": 0.762,
-  "away": 0.238
+  "home": 0.817,
+  "away": 0.183
  },
  "margin": {
-  "mean": 10.5,
-  "sd": 14.74
+  "mean": 11.0,
+  "sd": 12.13
  },
  "spread": {
   "fav": "home",
   "line": 10.5,
-  "p": 0.5
+  "p": 0.515
  },
  "score": {
-  "home": 114,
+  "home": 115,
   "away": 104
  },
  "stats": {
   "pts": {
-   "home": 114.4,
-   "away": 103.9,
+   "home": 114.6,
+   "away": 103.7,
    "total": 218.4,
-   "sd_total": 19.0,
-   "sd_margin": 14.74,
+   "sd_total": 18.96,
+   "sd_margin": 12.13,
    "parts": {
     "home": {
-     "average": 111.67,
+     "average": 111.77,
      "home": 1.62,
-     "attack": -0.57,
-     "opp_defence": 1.73,
+     "attack": -0.62,
+     "opp_defence": 1.86,
      "fatigue": 0.0
     },
     "away": {
-     "average": 111.67,
+     "average": 111.77,
      "home": 0.0,
-     "attack": -0.67,
-     "opp_defence": -7.06,
+     "attack": -0.81,
+     "opp_defence": -7.24,
      "fatigue": 0.0
     }
    },
@@ -66,48 +66,52 @@
     },
     {
      "line": 218.5,
-     "over": 0.498
+     "over": 0.497
     },
     {
      "line": 223.5,
-     "over": 0.394
+     "over": 0.393
     },
     {
      "line": 228.5,
-     "over": 0.297
+     "over": 0.296
     }
    ],
    "call": {
     "side": "under",
     "line": 238.5,
-    "p": 0.855
+    "p": 0.856
    },
    "why": [
-    "Boston Celtics: 114.4 points expected (the opposing defence allows 1.7 more than average; home court adds +1.6).",
-    "Utah Jazz: 103.9 points expected (the opposing defence allows 7.1 fewer than average).",
-    "In total, 218.4: 6.9 below a typical game in this league (225.3).",
+    "Boston Celtics: 114.6 points expected (the opposing defence allows 1.9 more than average; home court adds +1.6).",
+    "Utah Jazz: 103.7 points expected (the opposing defence allows 7.2 fewer than average).",
+    "In total, 218.4: 7.0 below a typical game in this league (225.3).",
     "Call: under 238.5 (86% chance)."
-   ]
+   ],
+   "margin_adj": {
+    "home": 0.03,
+    "away": -0.03
+   }
   },
   "reb": {
-   "home": 44.5,
-   "away": 43.1,
-   "total": 87.7,
-   "sd_total": 9.09,
-   "sd_margin": 9.12,
+   "home": 45.9,
+   "away": 42.7,
+   "total": 88.5,
+   "sd_total": 8.82,
+   "sd_margin": 8.98,
    "parts": {
     "home": {
-     "average": 43.43,
-     "home": 0.13,
-     "attack": 0.83,
-     "opp_defence": 0.14,
+     "average": 43.57,
+     "home": 0.04,
+     "attack": 1.44,
+     "opp_defence": 0.81,
      "fatigue": 0.0
     },
     "away": {
-     "average": 43.43,
+     "average": 43.57,
      "home": 0.0,
-     "attack": 0.15,
-     "opp_defence": -0.45,
+     "attack": 0.17,
+     "opp_defence": -1.07,
      "fatigue": 0.0
     }
    },
@@ -122,57 +126,57 @@
    },
    "lines": [
     {
-     "line": 81.5,
-     "over": 0.751
+     "line": 82.5,
+     "over": 0.753
     },
     {
-     "line": 84.5,
-     "over": 0.636
+     "line": 85.5,
+     "over": 0.635
     },
     {
-     "line": 87.5,
-     "over": 0.507
+     "line": 88.5,
+     "over": 0.502
     },
     {
-     "line": 90.5,
-     "over": 0.377
+     "line": 91.5,
+     "over": 0.368
     },
     {
-     "line": 93.5,
-     "over": 0.26
+     "line": 94.5,
+     "over": 0.249
     }
    ],
    "call": {
     "side": "over",
-    "line": 77.5,
-    "p": 0.868
+    "line": 78.5,
+    "p": 0.872
    },
    "why": [
-    "Boston Celtics: 44.5 rebounds expected (their offence produces 0.8 more than average; home court adds +0.1).",
-    "Utah Jazz: 43.1 rebounds expected.",
-    "In total, 87.7: 0.6 above a typical game in this league (87.1).",
-    "Call: over 77.5 (87% chance)."
+    "Boston Celtics: 45.9 rebounds expected (their offence produces 1.4 more than average; the opposing defence allows 0.8 more than average; home court adds +0.0).",
+    "Utah Jazz: 42.7 rebounds expected (the opposing defence allows 1.1 fewer than average).",
+    "In total, 88.5: 1.5 above a typical game in this league (87.1).",
+    "Call: over 78.5 (87% chance)."
    ]
   },
   "ast": {
-   "home": 26.7,
-   "away": 24.8,
-   "total": 51.5,
-   "sd_total": 7.2,
-   "sd_margin": 6.74,
+   "home": 27.0,
+   "away": 24.7,
+   "total": 51.8,
+   "sd_total": 7.39,
+   "sd_margin": 6.91,
    "parts": {
     "home": {
-     "average": 25.7,
-     "home": 1.04,
-     "attack": 0.41,
-     "opp_defence": -0.45,
+     "average": 25.81,
+     "home": 0.92,
+     "attack": 0.02,
+     "opp_defence": 0.27,
      "fatigue": 0.0
     },
     "away": {
-     "average": 25.7,
+     "average": 25.81,
      "home": 0.0,
-     "attack": 0.37,
-     "opp_defence": -1.3,
+     "attack": 0.82,
+     "opp_defence": -1.89,
      "fatigue": 0.0
     }
    },
@@ -188,56 +192,56 @@
    "lines": [
     {
      "line": 45.5,
-     "over": 0.797
+     "over": 0.801
     },
     {
      "line": 48.5,
-     "over": 0.66
+     "over": 0.67
     },
     {
      "line": 51.5,
-     "over": 0.499
+     "over": 0.514
     },
     {
      "line": 54.5,
-     "over": 0.337
+     "over": 0.355
     },
     {
      "line": 57.5,
-     "over": 0.201
+     "over": 0.218
     }
    ],
    "call": {
     "side": "under",
     "line": 59.5,
-    "p": 0.867
+    "p": 0.853
    },
    "why": [
-    "Boston Celtics: 26.7 assists expected (home court adds +1.0).",
-    "Utah Jazz: 24.8 assists expected (the opposing defence allows 1.3 fewer than average).",
-    "In total, 51.5: 1.1 below a typical game in this league (52.6).",
-    "Call: under 59.5 (87% chance)."
+    "Boston Celtics: 27.0 assists expected (home court adds +0.9).",
+    "Utah Jazz: 24.7 assists expected (their offence produces 0.8 more than average; the opposing defence allows 1.9 fewer than average).",
+    "In total, 51.8: 0.8 below a typical game in this league (52.6).",
+    "Call: under 59.5 (85% chance)."
    ]
   },
   "fg3m": {
-   "home": 15.0,
-   "away": 13.0,
-   "total": 28.0,
-   "sd_total": 5.05,
-   "sd_margin": 5.25,
+   "home": 16.1,
+   "away": 12.9,
+   "total": 29.0,
+   "sd_total": 5.08,
+   "sd_margin": 5.35,
    "parts": {
     "home": {
-     "average": 13.22,
-     "home": 0.13,
-     "attack": 1.92,
-     "opp_defence": -0.27,
+     "average": 13.07,
+     "home": 0.25,
+     "attack": 2.22,
+     "opp_defence": 0.52,
      "fatigue": 0.0
     },
     "away": {
-     "average": 13.22,
+     "average": 13.07,
      "home": 0.0,
-     "attack": -0.19,
-     "opp_defence": -0.08,
+     "attack": -0.39,
+     "opp_defence": 0.23,
      "fatigue": 0.0
     }
    },
@@ -252,36 +256,36 @@
    },
    "lines": [
     {
-     "line": 23.5,
-     "over": 0.811
+     "line": 24.5,
+     "over": 0.812
     },
     {
-     "line": 25.5,
-     "over": 0.687
+     "line": 26.5,
+     "over": 0.688
     },
     {
-     "line": 27.5,
-     "over": 0.536
+     "line": 28.5,
+     "over": 0.538
     },
     {
-     "line": 29.5,
-     "over": 0.38
+     "line": 30.5,
+     "over": 0.383
     },
     {
-     "line": 31.5,
-     "over": 0.241
+     "line": 32.5,
+     "over": 0.244
     }
    ],
    "call": {
     "side": "over",
-    "line": 22.5,
+    "line": 23.5,
     "p": 0.86
    },
    "why": [
-    "Boston Celtics: 15.0 threes expected (their offence produces 1.9 more than average; home court adds +0.1).",
-    "Utah Jazz: 13.0 threes expected.",
-    "In total, 28.0: 1.3 above a typical game in this league (26.7).",
-    "Call: over 22.5 (86% chance)."
+    "Boston Celtics: 16.1 threes expected (their offence produces 2.2 more than average; the opposing defence allows 0.5 more than average; home court adds +0.2).",
+    "Utah Jazz: 12.9 threes expected (their offence produces 0.4 fewer than average).",
+    "In total, 29.0: 2.3 above a typical game in this league (26.7).",
+    "Call: over 23.5 (86% chance)."
    ]
   }
  },
@@ -378,8 +382,8 @@
   }
  },
  "fit": {
-  "home_adv": 1.62,
-  "b2b": -0.58,
+  "home_adv": 1.63,
+  "b2b": -2.1,
   "n_games": 1705
  },
  "players": {
@@ -406,9 +410,9 @@
     },
     "proj": {
      "pts": 26.7,
-     "reb": 8.3,
+     "reb": 8.6,
      "ast": 7.0,
-     "fg3m": 2.6
+     "fg3m": 2.8
     },
     "lines": {
      "pts": {
@@ -422,8 +426,8 @@
       "n": 9
      },
      "ast": {
-      "line": 6.5,
-      "hits": 6,
+      "line": 7.5,
+      "hits": 3,
       "n": 9
      },
      "fg3m": {
@@ -455,9 +459,9 @@
     },
     "proj": {
      "pts": 15.2,
-     "reb": 3.2,
+     "reb": 3.3,
      "ast": 5.0,
-     "fg3m": 2.2
+     "fg3m": 2.4
     },
     "lines": {
      "pts": {
@@ -471,8 +475,8 @@
       "n": 10
      },
      "ast": {
-      "line": 4.5,
-      "hits": 6,
+      "line": 5.5,
+      "hits": 3,
       "n": 10
      },
      "fg3m": {
@@ -504,9 +508,9 @@
     },
     "proj": {
      "pts": 17.3,
-     "reb": 4.7,
+     "reb": 4.8,
      "ast": 4.3,
-     "fg3m": 2.4
+     "fg3m": 2.6
     },
     "lines": {
      "pts": {
@@ -554,8 +558,8 @@
     "proj": {
      "pts": 14.4,
      "reb": 2.4,
-     "ast": 4.1,
-     "fg3m": 2.1
+     "ast": 4.2,
+     "fg3m": 2.3
     },
     "lines": {
      "pts": {
@@ -601,9 +605,9 @@
      "min": 24.3
     },
     "proj": {
-     "pts": 11.8,
-     "reb": 7.2,
-     "ast": 2.0,
+     "pts": 11.9,
+     "reb": 7.5,
+     "ast": 2.1,
      "fg3m": 0.4
     },
     "lines": {
@@ -651,19 +655,19 @@
     },
     "proj": {
      "pts": 9.0,
-     "reb": 4.9,
+     "reb": 5.1,
      "ast": 1.8,
-     "fg3m": 1.7
+     "fg3m": 1.8
     },
     "lines": {
      "pts": {
-      "line": 8.5,
+      "line": 9.5,
       "hits": 5,
       "n": 10
      },
      "reb": {
-      "line": 4.5,
-      "hits": 5,
+      "line": 5.5,
+      "hits": 3,
       "n": 10
      },
      "ast": {
@@ -700,9 +704,9 @@
     },
     "proj": {
      "pts": 7.7,
-     "reb": 2.6,
+     "reb": 2.7,
      "ast": 1.3,
-     "fg3m": 1.9
+     "fg3m": 2.0
     },
     "lines": {
      "pts": {
@@ -721,8 +725,8 @@
       "n": 10
      },
      "fg3m": {
-      "line": 1.5,
-      "hits": 6,
+      "line": 2.5,
+      "hits": 3,
       "n": 10
      }
     }
@@ -749,7 +753,7 @@
     },
     "proj": {
      "pts": 4.3,
-     "reb": 3.2,
+     "reb": 3.3,
      "ast": 1.0,
      "fg3m": 0.6
     },
@@ -798,7 +802,7 @@
     },
     "proj": {
      "pts": 5.3,
-     "reb": 7.0,
+     "reb": 7.2,
      "ast": 0.4,
      "fg3m": 0.0
     },
@@ -809,8 +813,8 @@
       "n": 6
      },
      "reb": {
-      "line": 6.5,
-      "hits": 3,
+      "line": 7.5,
+      "hits": 2,
       "n": 6
      },
      "ast": {
@@ -898,7 +902,7 @@
     },
     "proj": {
      "pts": 14.4,
-     "reb": 5.0,
+     "reb": 4.9,
      "ast": 1.6,
      "fg3m": 1.9
     },
@@ -947,7 +951,7 @@
     },
     "proj": {
      "pts": 13.6,
-     "reb": 3.5,
+     "reb": 3.4,
      "ast": 3.6,
      "fg3m": 1.2
     },
@@ -997,7 +1001,7 @@
     "proj": {
      "pts": 12.6,
      "reb": 3.7,
-     "ast": 1.9,
+     "ast": 1.8,
      "fg3m": 2.3
     },
     "lines": {
@@ -1045,7 +1049,7 @@
     },
     "proj": {
      "pts": 10.1,
-     "reb": 6.3,
+     "reb": 6.2,
      "ast": 1.8,
      "fg3m": 0.0
     },
@@ -1094,7 +1098,7 @@
     },
     "proj": {
      "pts": 7.0,
-     "reb": 8.5,
+     "reb": 8.4,
      "ast": 7.0,
      "fg3m": 0.6
     },
@@ -1110,8 +1114,8 @@
       "n": 8
      },
      "ast": {
-      "line": 7.5,
-      "hits": 3,
+      "line": 6.5,
+      "hits": 4,
       "n": 8
      },
      "fg3m": {
@@ -1241,7 +1245,7 @@
     },
     "proj": {
      "pts": 5.5,
-     "reb": 4.5,
+     "reb": 4.4,
      "ast": 1.3,
      "fg3m": 0.4
     },
@@ -1275,24 +1279,24 @@
    "stat": "pts",
    "side": "under",
    "line": 238.5,
-   "p": 0.855
+   "p": 0.856
   },
   {
    "stat": "reb",
    "side": "over",
-   "line": 77.5,
-   "p": 0.868
+   "line": 78.5,
+   "p": 0.872
   },
   {
    "stat": "ast",
    "side": "under",
    "line": 59.5,
-   "p": 0.867
+   "p": 0.853
   },
   {
    "stat": "fg3m",
    "side": "over",
-   "line": 22.5,
+   "line": 23.5,
    "p": 0.86
   }
  ]

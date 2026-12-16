@@ -2,47 +2,47 @@
  "id": "nba-401910204",
  "league": "nba",
  "date": "2026-12-28T01:30:00Z",
- "made_at": "2026-12-16T23:25:38Z",
- "model": "1.0",
+ "made_at": "2026-12-16T23:51:29Z",
+ "model": "1.1",
  "home": "nba-9",
  "away": "nba-16",
  "win": {
-  "home": 0.425,
-  "away": 0.575
+  "home": 0.402,
+  "away": 0.598
  },
  "margin": {
-  "mean": -2.8,
-  "sd": 14.74
+  "mean": -3.0,
+  "sd": 12.13
  },
  "spread": {
   "fav": "away",
-  "line": 2.5,
-  "p": 0.508
+  "line": 3.5,
+  "p": 0.484
  },
  "score": {
-  "home": 111,
+  "home": 110,
   "away": 114
  },
  "stats": {
   "pts": {
-   "home": 110.7,
-   "away": 113.5,
-   "total": 224.2,
-   "sd_total": 19.0,
-   "sd_margin": 14.74,
+   "home": 110.5,
+   "away": 113.6,
+   "total": 224.1,
+   "sd_total": 18.96,
+   "sd_margin": 12.13,
    "parts": {
     "home": {
-     "average": 111.67,
+     "average": 111.77,
      "home": 1.62,
-     "attack": 0.47,
-     "opp_defence": -3.03,
+     "attack": 0.39,
+     "opp_defence": -3.23,
      "fatigue": 0.0
     },
     "away": {
-     "average": 111.67,
+     "average": 111.77,
      "home": 0.0,
-     "attack": 1.78,
-     "opp_defence": 0.03,
+     "attack": 1.84,
+     "opp_defence": -0.08,
      "fatigue": 0.0
     }
    },
@@ -58,56 +58,60 @@
    "lines": [
     {
      "line": 214.5,
-     "over": 0.695
+     "over": 0.693
     },
     {
      "line": 219.5,
-     "over": 0.598
+     "over": 0.596
     },
     {
      "line": 224.5,
-     "over": 0.494
+     "over": 0.491
     },
     {
      "line": 229.5,
-     "over": 0.39
+     "over": 0.388
     },
     {
      "line": 234.5,
-     "over": 0.294
+     "over": 0.291
     }
    ],
    "call": {
     "side": "under",
     "line": 244.5,
-    "p": 0.857
+    "p": 0.859
    },
    "why": [
-    "Golden State Warriors: 110.7 points expected (the opposing defence allows 3.0 fewer than average; home court adds +1.6).",
+    "Golden State Warriors: 110.6 points expected (the opposing defence allows 3.2 fewer than average; home court adds +1.6).",
     "Minnesota Timberwolves: 113.5 points expected (their offence produces 1.8 more than average).",
-    "In total, 224.2: 1.1 below a typical game in this league (225.3).",
+    "In total, 224.1: 1.2 below a typical game in this league (225.3).",
     "Call: under 244.5 (86% chance)."
-   ]
+   ],
+   "margin_adj": {
+    "home": -0.06,
+    "away": 0.06
+   }
   },
   "reb": {
-   "home": 43.2,
-   "away": 44.1,
+   "home": 43.0,
+   "away": 44.4,
    "total": 87.4,
-   "sd_total": 9.09,
-   "sd_margin": 9.12,
+   "sd_total": 8.82,
+   "sd_margin": 8.98,
    "parts": {
     "home": {
-     "average": 43.43,
-     "home": 0.13,
-     "attack": 0.32,
-     "opp_defence": -0.65,
+     "average": 43.57,
+     "home": 0.04,
+     "attack": -0.29,
+     "opp_defence": -0.27,
      "fatigue": 0.0
     },
     "away": {
-     "average": 43.43,
+     "average": 43.57,
      "home": 0.0,
-     "attack": 1.62,
-     "opp_defence": -0.9,
+     "attack": 1.26,
+     "opp_defence": -0.45,
      "fatigue": 0.0
     }
    },
@@ -123,56 +127,56 @@
    "lines": [
     {
      "line": 81.5,
-     "over": 0.741
+     "over": 0.749
     },
     {
      "line": 84.5,
-     "over": 0.624
+     "over": 0.63
     },
     {
      "line": 87.5,
-     "over": 0.495
+     "over": 0.496
     },
     {
      "line": 90.5,
-     "over": 0.366
+     "over": 0.364
     },
     {
      "line": 93.5,
-     "over": 0.25
+     "over": 0.245
     }
    ],
    "call": {
     "side": "over",
     "line": 77.5,
-    "p": 0.861
+    "p": 0.87
    },
    "why": [
-    "Golden State Warriors: 43.2 rebounds expected (the opposing defence allows 0.6 fewer than average; home court adds +0.1).",
-    "Minnesota Timberwolves: 44.1 rebounds expected (their offence produces 1.6 more than average; the opposing defence allows 0.9 fewer than average).",
-    "In total, 87.4: 0.3 above a typical game in this league (87.1).",
-    "Call: over 77.5 (86% chance)."
+    "Golden State Warriors: 43.0 rebounds expected (home court adds +0.0).",
+    "Minnesota Timberwolves: 44.4 rebounds expected (their offence produces 1.3 more than average).",
+    "In total, 87.4: 0.4 above a typical game in this league (87.1).",
+    "Call: over 77.5 (87% chance)."
    ]
   },
   "ast": {
-   "home": 26.5,
-   "away": 26.3,
-   "total": 52.8,
-   "sd_total": 7.2,
-   "sd_margin": 6.74,
+   "home": 26.7,
+   "away": 26.4,
+   "total": 53.1,
+   "sd_total": 7.39,
+   "sd_margin": 6.91,
    "parts": {
     "home": {
-     "average": 25.7,
-     "home": 1.04,
-     "attack": 1.16,
-     "opp_defence": -1.4,
+     "average": 25.81,
+     "home": 0.92,
+     "attack": 1.66,
+     "opp_defence": -1.65,
      "fatigue": 0.0
     },
     "away": {
-     "average": 25.7,
+     "average": 25.81,
      "home": 0.0,
-     "attack": -0.61,
-     "opp_defence": 1.16,
+     "attack": -0.98,
+     "opp_defence": 1.57,
      "fatigue": 0.0
     }
    },
@@ -187,57 +191,57 @@
    },
    "lines": [
     {
-     "line": 46.5,
-     "over": 0.808
+     "line": 47.5,
+     "over": 0.777
     },
     {
-     "line": 49.5,
-     "over": 0.674
+     "line": 50.5,
+     "over": 0.639
     },
     {
-     "line": 52.5,
-     "over": 0.514
+     "line": 53.5,
+     "over": 0.48
     },
     {
-     "line": 55.5,
-     "over": 0.352
+     "line": 56.5,
+     "over": 0.324
     },
     {
-     "line": 58.5,
-     "over": 0.212
+     "line": 59.5,
+     "over": 0.194
     }
    ],
    "call": {
     "side": "over",
     "line": 44.5,
-    "p": 0.874
+    "p": 0.879
    },
    "why": [
-    "Golden State Warriors: 26.5 assists expected (their offence produces 1.2 more than average; the opposing defence allows 1.4 fewer than average; home court adds +1.0).",
-    "Minnesota Timberwolves: 26.3 assists expected (their offence produces 0.6 fewer than average; the opposing defence allows 1.2 more than average).",
-    "In total, 52.8: 0.2 above a typical game in this league (52.6).",
-    "Call: over 44.5 (87% chance)."
+    "Golden State Warriors: 26.7 assists expected (their offence produces 1.7 more than average; the opposing defence allows 1.7 fewer than average; home court adds +0.9).",
+    "Minnesota Timberwolves: 26.4 assists expected (their offence produces 1.0 fewer than average; the opposing defence allows 1.6 more than average).",
+    "In total, 53.1: 0.6 above a typical game in this league (52.6).",
+    "Call: over 44.5 (88% chance)."
    ]
   },
   "fg3m": {
-   "home": 13.6,
-   "away": 14.0,
-   "total": 27.5,
-   "sd_total": 5.05,
-   "sd_margin": 5.25,
+   "home": 13.9,
+   "away": 13.6,
+   "total": 27.4,
+   "sd_total": 5.08,
+   "sd_margin": 5.35,
    "parts": {
     "home": {
-     "average": 13.22,
-     "home": 0.13,
-     "attack": 1.31,
-     "opp_defence": -1.1,
+     "average": 13.07,
+     "home": 0.25,
+     "attack": 1.75,
+     "opp_defence": -1.21,
      "fatigue": 0.0
     },
     "away": {
-     "average": 13.22,
+     "average": 13.07,
      "home": 0.0,
-     "attack": 0.49,
-     "opp_defence": 0.25,
+     "attack": 0.25,
+     "opp_defence": 0.24,
      "fatigue": 0.0
     }
    },
@@ -253,34 +257,34 @@
    "lines": [
     {
      "line": 23.5,
-     "over": 0.788
+     "over": 0.78
     },
     {
      "line": 25.5,
-     "over": 0.656
+     "over": 0.648
     },
     {
      "line": 27.5,
-     "over": 0.502
+     "over": 0.494
     },
     {
      "line": 29.5,
-     "over": 0.348
+     "over": 0.341
     },
     {
      "line": 31.5,
-     "over": 0.216
+     "over": 0.211
     }
    ],
    "call": {
     "side": "over",
     "line": 21.5,
-    "p": 0.884
+    "p": 0.878
    },
    "why": [
-    "Golden State Warriors: 13.6 threes expected (their offence produces 1.3 more than average; the opposing defence allows 1.1 fewer than average; home court adds +0.1).",
-    "Minnesota Timberwolves: 14.0 threes expected (their offence produces 0.5 more than average).",
-    "In total, 27.5: 0.9 above a typical game in this league (26.7).",
+    "Golden State Warriors: 13.9 threes expected (their offence produces 1.8 more than average; the opposing defence allows 1.2 fewer than average; home court adds +0.2).",
+    "Minnesota Timberwolves: 13.6 threes expected.",
+    "In total, 27.4: 0.8 above a typical game in this league (26.7).",
     "Call: over 21.5 (88% chance)."
    ]
   }
@@ -378,8 +382,8 @@
   }
  },
  "fit": {
-  "home_adv": 1.62,
-  "b2b": -0.58,
+  "home_adv": 1.63,
+  "b2b": -2.1,
   "n_games": 1705
  },
  "players": {
@@ -407,7 +411,7 @@
     "proj": {
      "pts": 16.3,
      "reb": 4.8,
-     "ast": 3.7,
+     "ast": 3.8,
      "fg3m": 2.5
     },
     "lines": {
@@ -455,9 +459,9 @@
     },
     "proj": {
      "pts": 17.8,
-     "reb": 7.7,
+     "reb": 7.6,
      "ast": 4.2,
-     "fg3m": 1.4
+     "fg3m": 1.5
     },
     "lines": {
      "pts": {
@@ -506,7 +510,7 @@
      "pts": 10.6,
      "reb": 3.5,
      "ast": 3.9,
-     "fg3m": 2.1
+     "fg3m": 2.2
     },
     "lines": {
      "pts": {
@@ -651,9 +655,9 @@
     },
     "proj": {
      "pts": 5.5,
-     "reb": 4.8,
+     "reb": 4.7,
      "ast": 5.1,
-     "fg3m": 0.9
+     "fg3m": 1.0
     },
     "lines": {
      "pts": {
@@ -750,7 +754,7 @@
     "proj": {
      "pts": 4.0,
      "reb": 3.8,
-     "ast": 1.8,
+     "ast": 1.9,
      "fg3m": 0.8
     },
     "lines": {
@@ -800,7 +804,7 @@
      "pts": 4.2,
      "reb": 2.0,
      "ast": 1.0,
-     "fg3m": 0.2
+     "fg3m": 0.3
     },
     "lines": {
      "pts": {
@@ -849,9 +853,9 @@
     },
     "proj": {
      "pts": 18.2,
-     "reb": 3.5,
+     "reb": 3.6,
      "ast": 4.0,
-     "fg3m": 2.4
+     "fg3m": 2.3
     },
     "lines": {
      "pts": {
@@ -865,8 +869,8 @@
       "n": 10
      },
      "ast": {
-      "line": 3.5,
-      "hits": 5,
+      "line": 4.5,
+      "hits": 4,
       "n": 10
      },
      "fg3m": {
@@ -900,7 +904,7 @@
      "pts": 14.5,
      "reb": 5.2,
      "ast": 2.7,
-     "fg3m": 1.6
+     "fg3m": 1.5
     },
     "lines": {
      "pts": {
@@ -995,8 +999,8 @@
      "min": 32.0
     },
     "proj": {
-     "pts": 9.8,
-     "reb": 9.0,
+     "pts": 9.9,
+     "reb": 9.1,
      "ast": 2.6,
      "fg3m": 0.0
     },
@@ -1047,7 +1051,7 @@
      "pts": 16.1,
      "reb": 3.1,
      "ast": 4.1,
-     "fg3m": 3.6
+     "fg3m": 3.5
     },
     "lines": {
      "pts": {
@@ -1093,10 +1097,10 @@
      "min": 24.1
     },
     "proj": {
-     "pts": 7.9,
-     "reb": 5.2,
+     "pts": 8.0,
+     "reb": 5.3,
      "ast": 1.1,
-     "fg3m": 1.5
+     "fg3m": 1.4
     },
     "lines": {
      "pts": {
@@ -1144,8 +1148,8 @@
     "proj": {
      "pts": 14.1,
      "reb": 2.4,
-     "ast": 3.2,
-     "fg3m": 1.7
+     "ast": 3.3,
+     "fg3m": 1.6
     },
     "lines": {
      "pts": {
@@ -1275,25 +1279,25 @@
    "stat": "pts",
    "side": "under",
    "line": 244.5,
-   "p": 0.857
+   "p": 0.859
   },
   {
    "stat": "reb",
    "side": "over",
    "line": 77.5,
-   "p": 0.861
+   "p": 0.87
   },
   {
    "stat": "ast",
    "side": "over",
    "line": 44.5,
-   "p": 0.874
+   "p": 0.879
   },
   {
    "stat": "fg3m",
    "side": "over",
    "line": 21.5,
-   "p": 0.884
+   "p": 0.878
   }
  ]
 }

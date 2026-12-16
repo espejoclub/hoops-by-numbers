@@ -2,22 +2,22 @@
  "id": "acb-105484",
  "league": "acb",
  "date": "2026-12-19T18:00:00Z",
- "made_at": "2026-12-16T23:29:09Z",
- "model": "1.0",
+ "made_at": "2026-12-16T23:51:43Z",
+ "model": "1.1",
  "home": "acb-unicaja",
  "away": "acb-asisa-joventut",
  "win": {
-  "home": 0.607,
-  "away": 0.393
+  "home": 0.619,
+  "away": 0.381
  },
  "margin": {
-  "mean": 3.5,
-  "sd": 12.83
+  "mean": 4.0,
+  "sd": 13.17
  },
  "spread": {
   "fav": "home",
   "line": 3.5,
-  "p": 0.5
+  "p": 0.515
  },
  "score": {
   "home": 87,
@@ -25,11 +25,11 @@
  },
  "stats": {
   "pts": {
-   "home": 86.8,
-   "away": 83.3,
+   "home": 87.0,
+   "away": 83.1,
    "total": 170.0,
    "sd_total": 17.2,
-   "sd_margin": 12.83,
+   "sd_margin": 13.17,
    "parts": {
     "home": {
      "average": 91.27,
@@ -42,7 +42,7 @@
      "average": 91.27,
      "home": 0.0,
      "attack": -3.1,
-     "opp_defence": -4.93,
+     "opp_defence": -4.92,
      "fatigue": 0.0
     }
    },
@@ -87,27 +87,31 @@
     "Asisa Joventut: 83.3 points expected (their offence produces 3.1 fewer than average; the opposing defence allows 4.9 fewer than average).",
     "In total, 170.0: 15.2 below a typical game in this league (185.2).",
     "Call: under 188.5 (86% chance)."
-   ]
+   ],
+   "margin_adj": {
+    "home": 0.24,
+    "away": -0.24
+   }
   },
   "reb": {
-   "home": 36.1,
+   "home": 36.2,
    "away": 36.0,
-   "total": 72.1,
-   "sd_total": 8.29,
-   "sd_margin": 7.88,
+   "total": 72.2,
+   "sd_total": 8.34,
+   "sd_margin": 7.92,
    "parts": {
     "home": {
-     "average": 36.83,
+     "average": 36.84,
      "home": 0.22,
-     "attack": -1.07,
+     "attack": -1.02,
      "opp_defence": 0.13,
      "fatigue": 0.0
     },
     "away": {
-     "average": 36.83,
+     "average": 36.84,
      "home": 0.0,
-     "attack": 0.69,
-     "opp_defence": -1.54,
+     "attack": 0.65,
+     "opp_defence": -1.46,
      "fatigue": 0.0
     }
    },
@@ -123,34 +127,34 @@
    "lines": [
     {
      "line": 66.5,
-     "over": 0.75
+     "over": 0.753
     },
     {
      "line": 69.5,
-     "over": 0.623
+     "over": 0.627
     },
     {
      "line": 72.5,
-     "over": 0.481
+     "over": 0.486
     },
     {
      "line": 75.5,
-     "over": 0.341
+     "over": 0.346
     },
     {
      "line": 78.5,
-     "over": 0.22
+     "over": 0.225
     }
    ],
    "call": {
     "side": "under",
     "line": 81.5,
-    "p": 0.871
+    "p": 0.868
    },
    "why": [
-    "Unicaja: 36.1 rebounds expected (their offence produces 1.1 fewer than average; home court adds +0.2).",
+    "Unicaja: 36.2 rebounds expected (their offence produces 1.0 fewer than average; home court adds +0.2).",
     "Asisa Joventut: 36.0 rebounds expected (their offence produces 0.7 more than average; the opposing defence allows 1.5 fewer than average).",
-    "In total, 72.1: 1.6 below a typical game in this league (73.7).",
+    "In total, 72.2: 1.5 below a typical game in this league (73.7).",
     "Call: under 81.5 (87% chance)."
    ]
   },
@@ -220,24 +224,24 @@
    ]
   },
   "fg3m": {
-   "home": 10.2,
-   "away": 9.9,
-   "total": 20.1,
-   "sd_total": 4.79,
-   "sd_margin": 4.62,
+   "home": 10.1,
+   "away": 9.8,
+   "total": 19.9,
+   "sd_total": 4.91,
+   "sd_margin": 4.71,
    "parts": {
     "home": {
-     "average": 10.89,
-     "home": -0.15,
-     "attack": -0.51,
-     "opp_defence": -0.02,
+     "average": 10.92,
+     "home": -0.18,
+     "attack": -0.56,
+     "opp_defence": -0.1,
      "fatigue": 0.0
     },
     "away": {
-     "average": 10.89,
+     "average": 10.92,
      "home": 0.0,
-     "attack": -0.37,
-     "opp_defence": -0.59,
+     "attack": -0.53,
+     "opp_defence": -0.62,
      "fatigue": 0.0
     }
    },
@@ -252,36 +256,36 @@
    },
    "lines": [
     {
-     "line": 16.5,
-     "over": 0.776
+     "line": 15.5,
+     "over": 0.812
     },
     {
-     "line": 18.5,
-     "over": 0.634
+     "line": 17.5,
+     "over": 0.684
     },
     {
-     "line": 20.5,
-     "over": 0.47
+     "line": 19.5,
+     "over": 0.529
     },
     {
-     "line": 22.5,
-     "over": 0.311
+     "line": 21.5,
+     "over": 0.369
     },
     {
-     "line": 24.5,
-     "over": 0.182
+     "line": 23.5,
+     "over": 0.229
     }
    ],
    "call": {
     "side": "under",
     "line": 25.5,
-    "p": 0.868
+    "p": 0.875
    },
    "why": [
-    "Unicaja: 10.2 threes expected (their offence produces 0.5 fewer than average; home court adds -0.2).",
-    "Asisa Joventut: 9.9 threes expected (their offence produces 0.4 fewer than average; the opposing defence allows 0.6 fewer than average).",
-    "In total, 20.1: 1.4 below a typical game in this league (21.6).",
-    "Call: under 25.5 (87% chance)."
+    "Unicaja: 10.1 threes expected (their offence produces 0.6 fewer than average; home court adds -0.2).",
+    "Asisa Joventut: 9.8 threes expected (their offence produces 0.5 fewer than average; the opposing defence allows 0.6 fewer than average).",
+    "In total, 19.9: 1.7 below a typical game in this league (21.6).",
+    "Call: under 25.5 (88% chance)."
    ]
   }
  },
@@ -375,7 +379,7 @@
   }
  },
  "fit": {
-  "home_adv": 2.62,
+  "home_adv": 2.88,
   "b2b": 0.0,
   "n_games": 108
  },
@@ -405,7 +409,7 @@
      "pts": 15.9,
      "reb": 2.7,
      "ast": 3.0,
-     "fg3m": 2.0
+     "fg3m": 1.9
     },
     "lines": {
      "pts": {
@@ -451,7 +455,7 @@
      "min": 24.8
     },
     "proj": {
-     "pts": 14.1,
+     "pts": 14.2,
      "reb": 6.7,
      "ast": 0.4,
      "fg3m": 1.1
@@ -500,7 +504,7 @@
      "min": 24.7
     },
     "proj": {
-     "pts": 15.7,
+     "pts": 15.8,
      "reb": 2.1,
      "ast": 5.2,
      "fg3m": 2.4
@@ -561,8 +565,8 @@
       "n": 10
      },
      "reb": {
-      "line": 4.5,
-      "hits": 6,
+      "line": 5.5,
+      "hits": 2,
       "n": 10
      },
      "ast": {
@@ -696,8 +700,8 @@
      "min": 14.7
     },
     "proj": {
-     "pts": 4.5,
-     "reb": 1.7,
+     "pts": 4.6,
+     "reb": 1.8,
      "ast": 0.6,
      "fg3m": 1.2
     },
@@ -746,7 +750,7 @@
     },
     "proj": {
      "pts": 7.3,
-     "reb": 2.8,
+     "reb": 2.9,
      "ast": 1.9,
      "fg3m": 0.4
     },
@@ -845,7 +849,7 @@
      "min": 27.2
     },
     "proj": {
-     "pts": 17.2,
+     "pts": 17.1,
      "reb": 2.7,
      "ast": 5.2,
      "fg3m": 3.1
@@ -897,7 +901,7 @@
      "pts": 9.5,
      "reb": 3.5,
      "ast": 6.0,
-     "fg3m": 1.0
+     "fg3m": 0.9
     },
     "lines": {
      "pts": {
@@ -943,7 +947,7 @@
      "min": 24.4
     },
     "proj": {
-     "pts": 10.8,
+     "pts": 10.7,
      "reb": 3.0,
      "ast": 0.3,
      "fg3m": 2.0
@@ -1278,7 +1282,7 @@
    "stat": "reb",
    "side": "under",
    "line": 81.5,
-   "p": 0.871
+   "p": 0.868
   },
   {
    "stat": "ast",
@@ -1290,7 +1294,7 @@
    "stat": "fg3m",
    "side": "under",
    "line": 25.5,
-   "p": 0.868
+   "p": 0.875
   }
  ]
 }

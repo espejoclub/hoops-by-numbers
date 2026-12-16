@@ -2,34 +2,34 @@
  "id": "el-2026-179",
  "league": "euroliga",
  "date": "2026-12-18T19:00:00Z",
- "made_at": "2026-12-16T23:27:24Z",
- "model": "1.0",
+ "made_at": "2026-12-16T23:51:39Z",
+ "model": "1.1",
  "home": "el-MUN",
  "away": "el-PAN",
  "win": {
-  "home": 0.352,
-  "away": 0.648
+  "home": 0.397,
+  "away": 0.603
  },
  "margin": {
-  "mean": -4.4,
-  "sd": 11.6
+  "mean": -3.1,
+  "sd": 12.0
  },
  "spread": {
   "fav": "away",
-  "line": 4.5,
-  "p": 0.497
+  "line": 3.5,
+  "p": 0.487
  },
  "score": {
-  "home": 84,
-  "away": 89
+  "home": 85,
+  "away": 88
  },
  "stats": {
   "pts": {
-   "home": 84.3,
-   "away": 88.7,
+   "home": 84.9,
+   "away": 88.1,
    "total": 173.0,
    "sd_total": 18.88,
-   "sd_margin": 11.6,
+   "sd_margin": 12.0,
    "parts": {
     "home": {
      "average": 85.21,
@@ -87,27 +87,31 @@
     "Panathinaikos AKTOR Athens: 88.7 points expected (the opposing defence allows 4.2 more than average).",
     "In total, 173.0: 0.4 below a typical game in this league (173.5).",
     "Call: under 193.5 (86% chance)."
-   ]
+   ],
+   "margin_adj": {
+    "home": 0.64,
+    "away": -0.64
+   }
   },
   "reb": {
-   "home": 34.0,
-   "away": 35.1,
-   "total": 69.1,
-   "sd_total": 8.11,
-   "sd_margin": 7.36,
+   "home": 34.1,
+   "away": 35.2,
+   "total": 69.3,
+   "sd_total": 8.13,
+   "sd_margin": 7.38,
    "parts": {
     "home": {
-     "average": 35.6,
-     "home": 0.75,
-     "attack": -1.21,
-     "opp_defence": -1.17,
+     "average": 35.65,
+     "home": 0.77,
+     "attack": -1.15,
+     "opp_defence": -1.14,
      "fatigue": 0.0
     },
     "away": {
-     "average": 35.6,
+     "average": 35.65,
      "home": 0.0,
-     "attack": -0.16,
-     "opp_defence": -0.33,
+     "attack": -0.13,
+     "opp_defence": -0.32,
      "fatigue": 0.0
     }
    },
@@ -123,35 +127,35 @@
    "lines": [
     {
      "line": 63.5,
-     "over": 0.755
+     "over": 0.763
     },
     {
      "line": 66.5,
-     "over": 0.625
+     "over": 0.635
     },
     {
      "line": 69.5,
-     "over": 0.48
+     "over": 0.491
     },
     {
      "line": 72.5,
-     "over": 0.337
+     "over": 0.348
     },
     {
      "line": 75.5,
-     "over": 0.215
+     "over": 0.223
     }
    ],
    "call": {
     "side": "under",
-    "line": 77.5,
-    "p": 0.85
+    "line": 78.5,
+    "p": 0.871
    },
    "why": [
-    "FC Bayern Munich: 34.0 rebounds expected (their offence produces 1.2 fewer than average; the opposing defence allows 1.2 fewer than average; home court adds +0.8).",
-    "Panathinaikos AKTOR Athens: 35.1 rebounds expected.",
-    "In total, 69.1: 3.0 below a typical game in this league (72.1).",
-    "Call: under 77.5 (85% chance)."
+    "FC Bayern Munich: 34.1 rebounds expected (their offence produces 1.1 fewer than average; the opposing defence allows 1.1 fewer than average; home court adds +0.8).",
+    "Panathinaikos AKTOR Athens: 35.2 rebounds expected.",
+    "In total, 69.3: 2.8 below a typical game in this league (72.1).",
+    "Call: under 78.5 (87% chance)."
    ]
   },
   "ast": {
@@ -220,24 +224,24 @@
    ]
   },
   "fg3m": {
-   "home": 10.0,
-   "away": 9.8,
-   "total": 19.9,
-   "sd_total": 4.55,
-   "sd_margin": 4.39,
+   "home": 10.1,
+   "away": 9.9,
+   "total": 20.0,
+   "sd_total": 4.67,
+   "sd_margin": 4.54,
    "parts": {
     "home": {
-     "average": 9.52,
-     "home": 0.5,
-     "attack": 0.35,
-     "opp_defence": -0.36,
+     "average": 9.55,
+     "home": 0.45,
+     "attack": 0.44,
+     "opp_defence": -0.35,
      "fatigue": 0.0
     },
     "away": {
-     "average": 9.52,
+     "average": 9.55,
      "home": 0.0,
-     "attack": 0.04,
-     "opp_defence": 0.28,
+     "attack": 0.08,
+     "opp_defence": 0.26,
      "fatigue": 0.0
     }
    },
@@ -257,30 +261,30 @@
     },
     {
      "line": 17.5,
-     "over": 0.698
+     "over": 0.702
     },
     {
      "line": 19.5,
-     "over": 0.532
+     "over": 0.541
     },
     {
      "line": 21.5,
-     "over": 0.359
+     "over": 0.373
     },
     {
      "line": 23.5,
-     "over": 0.212
+     "over": 0.226
     }
    ],
    "call": {
     "side": "over",
     "line": 14.5,
-    "p": 0.88
+    "p": 0.879
    },
    "why": [
-    "FC Bayern Munich: 10.0 threes expected (their offence produces 0.3 more than average; the opposing defence allows 0.4 fewer than average; home court adds +0.5).",
-    "Panathinaikos AKTOR Athens: 9.8 threes expected.",
-    "In total, 19.9: 0.3 above a typical game in this league (19.6).",
+    "FC Bayern Munich: 10.1 threes expected (their offence produces 0.4 more than average; the opposing defence allows 0.4 fewer than average; home court adds +0.5).",
+    "Panathinaikos AKTOR Athens: 9.9 threes expected.",
+    "In total, 20.0: 0.4 above a typical game in this league (19.6).",
     "Call: over 14.5 (88% chance)."
    ]
   }
@@ -375,7 +379,7 @@
   }
  },
  "fit": {
-  "home_adv": 2.91,
+  "home_adv": 3.2,
   "b2b": 0.0,
   "n_games": 572
  },
@@ -402,7 +406,7 @@
      "min": 27.3
     },
     "proj": {
-     "pts": 11.4,
+     "pts": 11.5,
      "reb": 1.5,
      "ast": 2.9,
      "fg3m": 2.6
@@ -451,7 +455,7 @@
      "min": 21.0
     },
     "proj": {
-     "pts": 7.7,
+     "pts": 7.8,
      "reb": 1.2,
      "ast": 4.4,
      "fg3m": 0.7
@@ -500,7 +504,7 @@
      "min": 20.7
     },
     "proj": {
-     "pts": 10.5,
+     "pts": 10.6,
      "reb": 4.0,
      "ast": 1.8,
      "fg3m": 0.8
@@ -549,7 +553,7 @@
      "min": 21.4
     },
     "proj": {
-     "pts": 15.2,
+     "pts": 15.4,
      "reb": 2.7,
      "ast": 2.9,
      "fg3m": 2.3
@@ -598,7 +602,7 @@
      "min": 19.1
     },
     "proj": {
-     "pts": 8.8,
+     "pts": 8.9,
      "reb": 2.0,
      "ast": 1.2,
      "fg3m": 1.5
@@ -696,7 +700,7 @@
      "min": 21.1
     },
     "proj": {
-     "pts": 6.4,
+     "pts": 6.5,
      "reb": 2.5,
      "ast": 2.3,
      "fg3m": 0.5
@@ -794,10 +798,10 @@
      "min": 21.6
     },
     "proj": {
-     "pts": 7.4,
+     "pts": 7.5,
      "reb": 4.1,
      "ast": 1.1,
-     "fg3m": 0.9
+     "fg3m": 1.0
     },
     "lines": {
      "pts": {
@@ -845,7 +849,7 @@
      "min": 28.3
     },
     "proj": {
-     "pts": 10.7,
+     "pts": 10.6,
      "reb": 3.7,
      "ast": 1.7,
      "fg3m": 1.3
@@ -894,10 +898,10 @@
      "min": 24.2
     },
     "proj": {
-     "pts": 18.1,
+     "pts": 18.0,
      "reb": 2.8,
      "ast": 2.2,
-     "fg3m": 2.2
+     "fg3m": 2.3
     },
     "lines": {
      "pts": {
@@ -943,7 +947,7 @@
      "min": 23.6
     },
     "proj": {
-     "pts": 8.2,
+     "pts": 8.1,
      "reb": 4.6,
      "ast": 1.2,
      "fg3m": 1.1
@@ -992,7 +996,7 @@
      "min": 22.9
     },
     "proj": {
-     "pts": 13.0,
+     "pts": 12.9,
      "reb": 2.4,
      "ast": 4.2,
      "fg3m": 1.9
@@ -1041,7 +1045,7 @@
      "min": 22.7
     },
     "proj": {
-     "pts": 10.6,
+     "pts": 10.5,
      "reb": 5.7,
      "ast": 1.6,
      "fg3m": 0.0
@@ -1090,7 +1094,7 @@
      "min": 19.0
     },
     "proj": {
-     "pts": 7.3,
+     "pts": 7.2,
      "reb": 2.9,
      "ast": 0.8,
      "fg3m": 1.1
@@ -1188,7 +1192,7 @@
      "min": 13.7
     },
     "proj": {
-     "pts": 5.6,
+     "pts": 5.5,
      "reb": 1.0,
      "ast": 3.1,
      "fg3m": 0.9
@@ -1277,8 +1281,8 @@
   {
    "stat": "reb",
    "side": "under",
-   "line": 77.5,
-   "p": 0.85
+   "line": 78.5,
+   "p": 0.871
   },
   {
    "stat": "ast",
@@ -1290,7 +1294,7 @@
    "stat": "fg3m",
    "side": "over",
    "line": 14.5,
-   "p": 0.88
+   "p": 0.879
   }
  ]
 }

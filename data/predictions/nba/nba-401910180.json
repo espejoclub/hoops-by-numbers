@@ -2,48 +2,48 @@
  "id": "nba-401910180",
  "league": "nba",
  "date": "2026-12-24T01:00:00Z",
- "made_at": "2026-12-16T23:25:38Z",
- "model": "1.0",
+ "made_at": "2026-12-16T23:51:29Z",
+ "model": "1.1",
  "home": "nba-29",
  "away": "nba-28",
  "win": {
-  "home": 0.69,
-  "away": 0.31
+  "home": 0.74,
+  "away": 0.26
  },
  "margin": {
-  "mean": 7.3,
-  "sd": 14.74
+  "mean": 7.8,
+  "sd": 12.13
  },
  "spread": {
   "fav": "home",
   "line": 7.5,
-  "p": 0.495
+  "p": 0.51
  },
  "score": {
-  "home": 116,
+  "home": 117,
   "away": 109
  },
  "stats": {
   "pts": {
-   "home": 116.5,
-   "away": 109.2,
-   "total": 225.7,
-   "sd_total": 19.0,
-   "sd_margin": 14.74,
+   "home": 116.9,
+   "away": 109.1,
+   "total": 226.1,
+   "sd_total": 18.96,
+   "sd_margin": 12.13,
    "parts": {
     "home": {
-     "average": 111.67,
+     "average": 111.77,
      "home": 1.62,
-     "attack": 1.78,
-     "opp_defence": -0.01,
-     "fatigue": 1.47
+     "attack": 1.87,
+     "opp_defence": -0.13,
+     "fatigue": 1.51
     },
     "away": {
-     "average": 111.67,
+     "average": 111.77,
      "home": 0.0,
-     "attack": 0.24,
-     "opp_defence": -2.1,
-     "fatigue": -0.58
+     "attack": 0.25,
+     "opp_defence": -2.0,
+     "fatigue": -0.6
     }
    },
    "out": {
@@ -57,58 +57,62 @@
    },
    "lines": [
     {
-     "line": 215.5,
-     "over": 0.705
+     "line": 216.5,
+     "over": 0.693
     },
     {
-     "line": 220.5,
-     "over": 0.609
+     "line": 221.5,
+     "over": 0.595
     },
     {
-     "line": 225.5,
-     "over": 0.505
+     "line": 226.5,
+     "over": 0.491
     },
     {
-     "line": 230.5,
-     "over": 0.401
+     "line": 231.5,
+     "over": 0.387
     },
     {
-     "line": 235.5,
-     "over": 0.304
+     "line": 236.5,
+     "over": 0.291
     }
    ],
    "call": {
     "side": "over",
     "line": 205.5,
-    "p": 0.857
+    "p": 0.861
    },
    "why": [
-    "Memphis Grizzlies: 116.5 points expected (their offence produces 1.8 more than average; home court adds +1.6; fatigue (back-to-back games) moves it +1.5).",
-    "Toronto Raptors: 109.2 points expected (the opposing defence allows 2.1 fewer than average; fatigue (back-to-back games) moves it -0.6).",
-    "In total, 225.7: 0.4 above a typical game in this league (225.3).",
+    "Memphis Grizzlies: 116.6 points expected (their offence produces 1.9 more than average; home court adds +1.6; fatigue (back-to-back games) moves it +1.5).",
+    "Toronto Raptors: 109.4 points expected (the opposing defence allows 2.0 fewer than average; fatigue (back-to-back games) moves it -0.6).",
+    "In total, 226.1: 0.7 above a typical game in this league (225.3).",
     "Call: over 205.5 (86% chance)."
-   ]
+   ],
+   "margin_adj": {
+    "home": 0.31,
+    "away": -0.31
+   }
   },
   "reb": {
-   "home": 43.1,
-   "away": 40.4,
-   "total": 83.5,
-   "sd_total": 9.09,
-   "sd_margin": 9.12,
+   "home": 42.8,
+   "away": 41.9,
+   "total": 84.6,
+   "sd_total": 8.82,
+   "sd_margin": 8.98,
    "parts": {
     "home": {
-     "average": 43.43,
-     "home": 0.13,
-     "attack": 1.1,
-     "opp_defence": -1.15,
-     "fatigue": -0.43
+     "average": 43.57,
+     "home": 0.04,
+     "attack": 0.12,
+     "opp_defence": -0.94,
+     "fatigue": -0.03
     },
     "away": {
-     "average": 43.43,
+     "average": 43.57,
      "home": 0.0,
-     "attack": -1.39,
-     "opp_defence": -1.44,
-     "fatigue": -0.2
+     "attack": -1.41,
+     "opp_defence": 0.14,
+     "fatigue": -0.44
     }
    },
    "out": {
@@ -122,58 +126,58 @@
    },
    "lines": [
     {
-     "line": 77.5,
-     "over": 0.744
+     "line": 78.5,
+     "over": 0.756
     },
     {
-     "line": 80.5,
-     "over": 0.628
+     "line": 81.5,
+     "over": 0.639
     },
     {
-     "line": 83.5,
-     "over": 0.499
+     "line": 84.5,
+     "over": 0.506
     },
     {
-     "line": 86.5,
-     "over": 0.369
+     "line": 87.5,
+     "over": 0.372
     },
     {
-     "line": 89.5,
-     "over": 0.254
+     "line": 90.5,
+     "over": 0.253
     }
    ],
    "call": {
     "side": "under",
-    "line": 93.5,
-    "p": 0.865
+    "line": 94.5,
+    "p": 0.868
    },
    "why": [
-    "Memphis Grizzlies: 43.1 rebounds expected (their offence produces 1.1 more than average; the opposing defence allows 1.1 fewer than average; home court adds +0.1; fatigue (back-to-back games) moves it -0.4).",
-    "Toronto Raptors: 40.4 rebounds expected (their offence produces 1.4 fewer than average; the opposing defence allows 1.4 fewer than average; fatigue (back-to-back games) moves it -0.2).",
-    "In total, 83.5: 3.6 below a typical game in this league (87.1).",
-    "Call: under 93.5 (86% chance)."
+    "Memphis Grizzlies: 42.8 rebounds expected (the opposing defence allows 0.9 fewer than average; home court adds +0.0; fatigue (back-to-back games) moves it -0.0).",
+    "Toronto Raptors: 41.9 rebounds expected (their offence produces 1.4 fewer than average; fatigue (back-to-back games) moves it -0.4).",
+    "In total, 84.6: 2.4 below a typical game in this league (87.1).",
+    "Call: under 94.5 (87% chance)."
    ]
   },
   "ast": {
-   "home": 26.8,
-   "away": 25.4,
-   "total": 52.2,
-   "sd_total": 7.2,
-   "sd_margin": 6.74,
+   "home": 26.3,
+   "away": 26.6,
+   "total": 52.9,
+   "sd_total": 7.39,
+   "sd_margin": 6.91,
    "parts": {
     "home": {
-     "average": 25.7,
-     "home": 1.04,
-     "attack": 0.26,
-     "opp_defence": -1.08,
-     "fatigue": 0.85
+     "average": 25.81,
+     "home": 0.92,
+     "attack": 0.4,
+     "opp_defence": -1.65,
+     "fatigue": 0.8
     },
     "away": {
-     "average": 25.7,
+     "average": 25.81,
      "home": 0.0,
-     "attack": 0.98,
-     "opp_defence": -0.86,
-     "fatigue": -0.4
+     "attack": 1.66,
+     "opp_defence": -0.52,
+     "fatigue": -0.31
     }
    },
    "out": {
@@ -188,57 +192,57 @@
    "lines": [
     {
      "line": 46.5,
-     "over": 0.785
+     "over": 0.807
     },
     {
      "line": 49.5,
-     "over": 0.646
+     "over": 0.678
     },
     {
      "line": 52.5,
-     "over": 0.483
+     "over": 0.522
     },
     {
      "line": 55.5,
-     "over": 0.323
+     "over": 0.363
     },
     {
      "line": 58.5,
-     "over": 0.19
+     "over": 0.225
     }
    ],
    "call": {
-    "side": "under",
-    "line": 60.5,
-    "p": 0.876
+    "side": "over",
+    "line": 44.5,
+    "p": 0.873
    },
    "why": [
-    "Memphis Grizzlies: 26.8 assists expected (the opposing defence allows 1.1 fewer than average; home court adds +1.0; fatigue (back-to-back games) moves it +0.9).",
-    "Toronto Raptors: 25.4 assists expected (their offence produces 1.0 more than average; the opposing defence allows 0.9 fewer than average; fatigue (back-to-back games) moves it -0.4).",
-    "In total, 52.2: 0.4 below a typical game in this league (52.6).",
-    "Call: under 60.5 (88% chance)."
+    "Memphis Grizzlies: 26.3 assists expected (the opposing defence allows 1.6 fewer than average; home court adds +0.9; fatigue (back-to-back games) moves it +0.8).",
+    "Toronto Raptors: 26.6 assists expected (their offence produces 1.7 more than average; the opposing defence allows 0.5 fewer than average; fatigue (back-to-back games) moves it -0.3).",
+    "In total, 52.9: 0.3 above a typical game in this league (52.6).",
+    "Call: over 44.5 (87% chance)."
    ]
   },
   "fg3m": {
-   "home": 13.5,
-   "away": 11.3,
-   "total": 24.9,
-   "sd_total": 5.05,
-   "sd_margin": 5.25,
+   "home": 13.6,
+   "away": 11.4,
+   "total": 25.0,
+   "sd_total": 5.08,
+   "sd_margin": 5.35,
    "parts": {
     "home": {
-     "average": 13.22,
-     "home": 0.13,
-     "attack": 0.59,
-     "opp_defence": -0.76,
+     "average": 13.07,
+     "home": 0.25,
+     "attack": 0.78,
+     "opp_defence": -0.89,
      "fatigue": 0.36
     },
     "away": {
-     "average": 13.22,
+     "average": 13.07,
      "home": 0.0,
-     "attack": -1.35,
-     "opp_defence": -0.42,
-     "fatigue": -0.11
+     "attack": -1.71,
+     "opp_defence": -0.04,
+     "fatigue": 0.08
     }
    },
    "out": {
@@ -253,35 +257,35 @@
    "lines": [
     {
      "line": 20.5,
-     "over": 0.808
+     "over": 0.811
     },
     {
      "line": 22.5,
-     "over": 0.682
+     "over": 0.687
     },
     {
      "line": 24.5,
-     "over": 0.531
+     "over": 0.537
     },
     {
      "line": 26.5,
-     "over": 0.375
+     "over": 0.382
     },
     {
      "line": 28.5,
-     "over": 0.237
+     "over": 0.244
     }
    ],
    "call": {
     "side": "under",
     "line": 30.5,
-    "p": 0.867
+    "p": 0.862
    },
    "why": [
-    "Memphis Grizzlies: 13.5 threes expected (their offence produces 0.6 more than average; the opposing defence allows 0.8 fewer than average; home court adds +0.1; fatigue (back-to-back games) moves it +0.4).",
-    "Toronto Raptors: 11.3 threes expected (their offence produces 1.4 fewer than average; the opposing defence allows 0.4 fewer than average; fatigue (back-to-back games) moves it -0.1).",
-    "In total, 24.9: 1.8 below a typical game in this league (26.7).",
-    "Call: under 30.5 (87% chance)."
+    "Memphis Grizzlies: 13.6 threes expected (their offence produces 0.8 more than average; the opposing defence allows 0.9 fewer than average; home court adds +0.2; fatigue (back-to-back games) moves it +0.4).",
+    "Toronto Raptors: 11.4 threes expected (their offence produces 1.7 fewer than average; fatigue (back-to-back games) moves it +0.1).",
+    "In total, 25.0: 1.7 below a typical game in this league (26.7).",
+    "Call: under 30.5 (86% chance)."
    ]
   }
  },
@@ -378,8 +382,8 @@
   }
  },
  "fit": {
-  "home_adv": 1.62,
-  "b2b": -0.58,
+  "home_adv": 1.63,
+  "b2b": -2.1,
   "n_games": 1705
  },
  "players": {
@@ -405,10 +409,10 @@
      "min": 30.4
     },
     "proj": {
-     "pts": 18.8,
-     "reb": 7.6,
+     "pts": 18.9,
+     "reb": 7.5,
      "ast": 3.6,
-     "fg3m": 2.2
+     "fg3m": 2.3
     },
     "lines": {
      "pts": {
@@ -504,8 +508,8 @@
     },
     "proj": {
      "pts": 15.5,
-     "reb": 3.1,
-     "ast": 5.8,
+     "reb": 3.0,
+     "ast": 5.7,
      "fg3m": 2.2
     },
     "lines": {
@@ -650,14 +654,14 @@
      "min": 27.1
     },
     "proj": {
-     "pts": 19.0,
+     "pts": 19.1,
      "reb": 3.2,
-     "ast": 4.3,
+     "ast": 4.2,
      "fg3m": 1.9
     },
     "lines": {
      "pts": {
-      "line": 18.5,
+      "line": 19.5,
       "hits": 1,
       "n": 7
      },
@@ -750,7 +754,7 @@
     "proj": {
      "pts": 9.0,
      "reb": 6.7,
-     "ast": 1.1,
+     "ast": 1.0,
      "fg3m": 0.0
     },
     "lines": {
@@ -799,7 +803,7 @@
     "proj": {
      "pts": 8.4,
      "reb": 2.6,
-     "ast": 3.9,
+     "ast": 3.8,
      "fg3m": 1.1
     },
     "lines": {
@@ -849,14 +853,14 @@
     },
     "proj": {
      "pts": 31.0,
-     "reb": 6.5,
-     "ast": 5.8,
+     "reb": 6.8,
+     "ast": 6.0,
      "fg3m": 1.0
     },
     "lines": {
      "pts": {
-      "line": 31.5,
-      "hits": 4,
+      "line": 30.5,
+      "hits": 5,
       "n": 9
      },
      "reb": {
@@ -865,8 +869,8 @@
       "n": 9
      },
      "ast": {
-      "line": 5.5,
-      "hits": 6,
+      "line": 6.5,
+      "hits": 4,
       "n": 9
      },
      "fg3m": {
@@ -898,8 +902,8 @@
     },
     "proj": {
      "pts": 9.8,
-     "reb": 3.6,
-     "ast": 1.7,
+     "reb": 3.8,
+     "ast": 1.8,
      "fg3m": 1.7
     },
     "lines": {
@@ -947,8 +951,8 @@
     },
     "proj": {
      "pts": 15.7,
-     "reb": 4.3,
-     "ast": 7.9,
+     "reb": 4.5,
+     "ast": 8.3,
      "fg3m": 2.3
     },
     "lines": {
@@ -963,7 +967,7 @@
       "n": 9
      },
      "ast": {
-      "line": 7.5,
+      "line": 8.5,
       "hits": 7,
       "n": 9
      },
@@ -996,8 +1000,8 @@
     },
     "proj": {
      "pts": 11.3,
-     "reb": 8.0,
-     "ast": 1.8,
+     "reb": 8.3,
+     "ast": 1.9,
      "fg3m": 0.0
     },
     "lines": {
@@ -1045,7 +1049,7 @@
     },
     "proj": {
      "pts": 7.6,
-     "reb": 4.5,
+     "reb": 4.6,
      "ast": 0.7,
      "fg3m": 1.2
     },
@@ -1094,9 +1098,9 @@
     },
     "proj": {
      "pts": 10.1,
-     "reb": 4.0,
+     "reb": 4.1,
      "ast": 0.5,
-     "fg3m": 2.1
+     "fg3m": 2.2
     },
     "lines": {
      "pts": {
@@ -1105,8 +1109,8 @@
       "n": 10
      },
      "reb": {
-      "line": 3.5,
-      "hits": 7,
+      "line": 4.5,
+      "hits": 4,
       "n": 10
      },
      "ast": {
@@ -1143,8 +1147,8 @@
     },
     "proj": {
      "pts": 7.6,
-     "reb": 1.6,
-     "ast": 4.9,
+     "reb": 1.7,
+     "ast": 5.1,
      "fg3m": 1.0
     },
     "lines": {
@@ -1159,13 +1163,13 @@
       "n": 10
      },
      "ast": {
-      "line": 4.5,
+      "line": 5.5,
       "hits": 5,
       "n": 10
      },
      "fg3m": {
-      "line": 0.5,
-      "hits": 6,
+      "line": 1.5,
+      "hits": 3,
       "n": 10
      }
     }
@@ -1192,8 +1196,8 @@
     },
     "proj": {
      "pts": 10.7,
-     "reb": 5.5,
-     "ast": 1.1,
+     "reb": 5.7,
+     "ast": 1.2,
      "fg3m": 0.5
     },
     "lines": {
@@ -1241,8 +1245,8 @@
     },
     "proj": {
      "pts": 4.4,
-     "reb": 1.8,
-     "ast": 0.7,
+     "reb": 1.9,
+     "ast": 0.8,
      "fg3m": 0.5
     },
     "lines": {
@@ -1275,25 +1279,25 @@
    "stat": "pts",
    "side": "over",
    "line": 205.5,
-   "p": 0.857
+   "p": 0.861
   },
   {
    "stat": "reb",
    "side": "under",
-   "line": 93.5,
-   "p": 0.865
+   "line": 94.5,
+   "p": 0.868
   },
   {
    "stat": "ast",
-   "side": "under",
-   "line": 60.5,
-   "p": 0.876
+   "side": "over",
+   "line": 44.5,
+   "p": 0.873
   },
   {
    "stat": "fg3m",
    "side": "under",
    "line": 30.5,
-   "p": 0.867
+   "p": 0.862
   }
  ]
 }

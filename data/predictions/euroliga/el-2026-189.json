@@ -2,34 +2,34 @@
  "id": "el-2026-189",
  "league": "euroliga",
  "date": "2026-12-23T19:05:00Z",
- "made_at": "2026-12-16T23:27:24Z",
- "model": "1.0",
+ "made_at": "2026-12-16T23:51:39Z",
+ "model": "1.1",
  "home": "el-TEL",
  "away": "el-IST",
  "win": {
-  "home": 0.405,
-  "away": 0.595
+  "home": 0.516,
+  "away": 0.484
  },
  "margin": {
-  "mean": -2.8,
-  "sd": 11.6
+  "mean": 0.5,
+  "sd": 12.0
  },
  "spread": {
-  "fav": "away",
-  "line": 2.5,
-  "p": 0.51
+  "fav": "home",
+  "line": 0.5,
+  "p": 0.499
  },
  "score": {
-  "home": 84,
-  "away": 87
+  "home": 86,
+  "away": 86
  },
  "stats": {
   "pts": {
-   "home": 84.4,
-   "away": 87.2,
+   "home": 86.0,
+   "away": 85.6,
    "total": 171.6,
    "sd_total": 18.88,
-   "sd_margin": 11.6,
+   "sd_margin": 12.0,
    "parts": {
     "home": {
      "average": 85.21,
@@ -87,26 +87,30 @@
     "Anadolu Efes Istanbul: 87.2 points expected (the opposing defence allows 2.9 more than average).",
     "In total, 171.6: 1.9 below a typical game in this league (173.5).",
     "Call: under 191.5 (85% chance)."
-   ]
+   ],
+   "margin_adj": {
+    "home": 1.64,
+    "away": -1.64
+   }
   },
   "reb": {
-   "home": 34.3,
-   "away": 34.7,
-   "total": 69.0,
-   "sd_total": 8.11,
-   "sd_margin": 7.36,
+   "home": 34.4,
+   "away": 34.8,
+   "total": 69.2,
+   "sd_total": 8.13,
+   "sd_margin": 7.38,
    "parts": {
     "home": {
-     "average": 35.6,
-     "home": 0.75,
-     "attack": -1.87,
-     "opp_defence": -0.17,
+     "average": 35.65,
+     "home": 0.77,
+     "attack": -1.86,
+     "opp_defence": -0.16,
      "fatigue": 0.0
     },
     "away": {
-     "average": 35.6,
+     "average": 35.65,
      "home": 0.0,
-     "attack": -0.18,
+     "attack": -0.12,
      "opp_defence": -0.72,
      "fatigue": 0.0
     }
@@ -123,35 +127,35 @@
    "lines": [
     {
      "line": 63.5,
-     "over": 0.751
+     "over": 0.758
     },
     {
      "line": 66.5,
-     "over": 0.621
+     "over": 0.63
     },
     {
      "line": 69.5,
-     "over": 0.476
+     "over": 0.485
     },
     {
      "line": 72.5,
-     "over": 0.333
+     "over": 0.342
     },
     {
      "line": 75.5,
-     "over": 0.211
+     "over": 0.219
     }
    ],
    "call": {
     "side": "under",
-    "line": 77.5,
-    "p": 0.853
+    "line": 78.5,
+    "p": 0.874
    },
    "why": [
-    "Maccabi Rapyd Tel Aviv: 34.3 rebounds expected (their offence produces 1.9 fewer than average; home court adds +0.8).",
-    "Anadolu Efes Istanbul: 34.7 rebounds expected (the opposing defence allows 0.7 fewer than average).",
-    "In total, 69.0: 3.1 below a typical game in this league (72.1).",
-    "Call: under 77.5 (85% chance)."
+    "Maccabi Rapyd Tel Aviv: 34.4 rebounds expected (their offence produces 1.9 fewer than average; home court adds +0.8).",
+    "Anadolu Efes Istanbul: 34.8 rebounds expected (the opposing defence allows 0.7 fewer than average).",
+    "In total, 69.2: 2.9 below a typical game in this league (72.1).",
+    "Call: under 78.5 (87% chance)."
    ]
   },
   "ast": {
@@ -221,23 +225,23 @@
   },
   "fg3m": {
    "home": 10.0,
-   "away": 10.9,
-   "total": 20.9,
-   "sd_total": 4.55,
-   "sd_margin": 4.39,
+   "away": 11.1,
+   "total": 21.2,
+   "sd_total": 4.67,
+   "sd_margin": 4.54,
    "parts": {
     "home": {
-     "average": 9.52,
-     "home": 0.5,
-     "attack": -0.38,
-     "opp_defence": 0.37,
+     "average": 9.55,
+     "home": 0.45,
+     "attack": -0.41,
+     "opp_defence": 0.43,
      "fatigue": 0.0
     },
     "away": {
-     "average": 9.52,
+     "average": 9.55,
      "home": 0.0,
-     "attack": -0.22,
-     "opp_defence": 1.61,
+     "attack": -0.16,
+     "opp_defence": 1.74,
      "fatigue": 0.0
     }
    },
@@ -252,36 +256,36 @@
    },
    "lines": [
     {
-     "line": 16.5,
-     "over": 0.835
+     "line": 17.5,
+     "over": 0.783
     },
     {
-     "line": 18.5,
-     "over": 0.704
+     "line": 19.5,
+     "over": 0.638
     },
     {
-     "line": 20.5,
-     "over": 0.538
+     "line": 21.5,
+     "over": 0.47
     },
     {
-     "line": 22.5,
-     "over": 0.366
+     "line": 23.5,
+     "over": 0.308
     },
     {
-     "line": 24.5,
-     "over": 0.217
+     "line": 25.5,
+     "over": 0.176
     }
    ],
    "call": {
     "side": "over",
     "line": 15.5,
-    "p": 0.884
+    "p": 0.887
    },
    "why": [
     "Maccabi Rapyd Tel Aviv: 10.0 threes expected (their offence produces 0.4 fewer than average; the opposing defence allows 0.4 more than average; home court adds +0.5).",
-    "Anadolu Efes Istanbul: 10.9 threes expected (the opposing defence allows 1.6 more than average).",
-    "In total, 20.9: 1.4 above a typical game in this league (19.6).",
-    "Call: over 15.5 (88% chance)."
+    "Anadolu Efes Istanbul: 11.1 threes expected (the opposing defence allows 1.7 more than average).",
+    "In total, 21.2: 1.6 above a typical game in this league (19.6).",
+    "Call: over 15.5 (89% chance)."
    ]
   }
  },
@@ -375,7 +379,7 @@
   }
  },
  "fit": {
-  "home_adv": 2.91,
+  "home_adv": 3.2,
   "b2b": 0.0,
   "n_games": 572
  },
@@ -402,7 +406,7 @@
      "min": 25.2
     },
     "proj": {
-     "pts": 7.1,
+     "pts": 7.2,
      "reb": 4.9,
      "ast": 1.2,
      "fg3m": 0.1
@@ -451,15 +455,15 @@
      "min": 23.3
     },
     "proj": {
-     "pts": 13.0,
+     "pts": 13.2,
      "reb": 2.0,
      "ast": 3.9,
      "fg3m": 1.8
     },
     "lines": {
      "pts": {
-      "line": 12.5,
-      "hits": 6,
+      "line": 13.5,
+      "hits": 5,
       "n": 10
      },
      "reb": {
@@ -500,7 +504,7 @@
      "min": 22.5
     },
     "proj": {
-     "pts": 6.5,
+     "pts": 6.6,
      "reb": 5.0,
      "ast": 0.7,
      "fg3m": 0.8
@@ -549,7 +553,7 @@
      "min": 21.0
     },
     "proj": {
-     "pts": 11.3,
+     "pts": 11.5,
      "reb": 2.0,
      "ast": 4.7,
      "fg3m": 1.6
@@ -598,7 +602,7 @@
      "min": 19.6
     },
     "proj": {
-     "pts": 10.4,
+     "pts": 10.5,
      "reb": 3.2,
      "ast": 0.6,
      "fg3m": 2.0
@@ -647,14 +651,14 @@
      "min": 19.0
     },
     "proj": {
-     "pts": 9.8,
+     "pts": 10.0,
      "reb": 2.9,
      "ast": 0.7,
      "fg3m": 1.1
     },
     "lines": {
      "pts": {
-      "line": 9.5,
+      "line": 10.5,
       "hits": 4,
       "n": 10
      },
@@ -696,7 +700,7 @@
      "min": 16.2
     },
     "proj": {
-     "pts": 6.1,
+     "pts": 6.2,
      "reb": 1.8,
      "ast": 2.1,
      "fg3m": 1.0
@@ -745,7 +749,7 @@
      "min": 21.1
     },
     "proj": {
-     "pts": 9.5,
+     "pts": 9.6,
      "reb": 2.1,
      "ast": 2.6,
      "fg3m": 1.1
@@ -845,7 +849,7 @@
      "min": 26.1
     },
     "proj": {
-     "pts": 12.0,
+     "pts": 11.7,
      "reb": 6.4,
      "ast": 2.6,
      "fg3m": 1.6
@@ -894,7 +898,7 @@
      "min": 25.4
     },
     "proj": {
-     "pts": 12.5,
+     "pts": 12.3,
      "reb": 3.3,
      "ast": 1.7,
      "fg3m": 2.4
@@ -943,7 +947,7 @@
      "min": 23.9
     },
     "proj": {
-     "pts": 11.6,
+     "pts": 11.4,
      "reb": 1.6,
      "ast": 5.6,
      "fg3m": 1.7
@@ -992,7 +996,7 @@
      "min": 25.9
     },
     "proj": {
-     "pts": 12.6,
+     "pts": 12.4,
      "reb": 4.4,
      "ast": 2.0,
      "fg3m": 1.1
@@ -1041,15 +1045,15 @@
      "min": 22.0
     },
     "proj": {
-     "pts": 13.2,
+     "pts": 12.9,
      "reb": 1.4,
      "ast": 5.7,
      "fg3m": 2.8
     },
     "lines": {
      "pts": {
-      "line": 13.5,
-      "hits": 4,
+      "line": 12.5,
+      "hits": 5,
       "n": 10
      },
      "reb": {
@@ -1090,7 +1094,7 @@
      "min": 15.3
     },
     "proj": {
-     "pts": 6.6,
+     "pts": 6.5,
      "reb": 1.9,
      "ast": 0.8,
      "fg3m": 1.0
@@ -1139,7 +1143,7 @@
      "min": 13.6
     },
     "proj": {
-     "pts": 3.8,
+     "pts": 3.7,
      "reb": 2.6,
      "ast": 0.5,
      "fg3m": 0.0
@@ -1188,8 +1192,8 @@
      "min": 17.8
     },
     "proj": {
-     "pts": 10.4,
-     "reb": 6.4,
+     "pts": 10.2,
+     "reb": 6.5,
      "ast": 1.1,
      "fg3m": 0.0
     },
@@ -1237,7 +1241,7 @@
      "min": 13.0
     },
     "proj": {
-     "pts": 3.3,
+     "pts": 3.2,
      "reb": 1.9,
      "ast": 1.0,
      "fg3m": 0.2
@@ -1277,8 +1281,8 @@
   {
    "stat": "reb",
    "side": "under",
-   "line": 77.5,
-   "p": 0.853
+   "line": 78.5,
+   "p": 0.874
   },
   {
    "stat": "ast",
@@ -1290,7 +1294,7 @@
    "stat": "fg3m",
    "side": "over",
    "line": 15.5,
-   "p": 0.884
+   "p": 0.887
   }
  ]
 }

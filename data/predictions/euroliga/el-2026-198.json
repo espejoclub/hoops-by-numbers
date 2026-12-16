@@ -2,34 +2,34 @@
  "id": "el-2026-198",
  "league": "euroliga",
  "date": "2026-12-30T19:00:00Z",
- "made_at": "2026-12-16T23:27:24Z",
- "model": "1.0",
+ "made_at": "2026-12-16T23:51:39Z",
+ "model": "1.1",
  "home": "el-MUN",
  "away": "el-BES",
  "win": {
-  "home": 0.595,
-  "away": 0.405
+  "home": 0.609,
+  "away": 0.391
  },
  "margin": {
-  "mean": 2.8,
-  "sd": 11.6
+  "mean": 3.3,
+  "sd": 12.0
  },
  "spread": {
   "fav": "home",
-  "line": 2.5,
-  "p": 0.51
+  "line": 3.5,
+  "p": 0.494
  },
  "score": {
-  "home": 90,
-  "away": 88
+  "home": 91,
+  "away": 87
  },
  "stats": {
   "pts": {
-   "home": 90.5,
-   "away": 87.7,
+   "home": 90.8,
+   "away": 87.4,
    "total": 178.2,
    "sd_total": 18.88,
-   "sd_margin": 11.6,
+   "sd_margin": 12.0,
    "parts": {
     "home": {
      "average": 85.21,
@@ -87,27 +87,31 @@
     "Besiktas Fuzul Istanbul: 87.7 points expected (their offence produces 1.7 fewer than average; the opposing defence allows 4.2 more than average).",
     "In total, 178.2: 4.8 above a typical game in this league (173.5).",
     "Call: over 158.5 (85% chance)."
-   ]
+   ],
+   "margin_adj": {
+    "home": 0.26,
+    "away": -0.26
+   }
   },
   "reb": {
-   "home": 35.3,
-   "away": 33.9,
-   "total": 69.3,
-   "sd_total": 8.11,
-   "sd_margin": 7.36,
+   "home": 35.4,
+   "away": 34.0,
+   "total": 69.5,
+   "sd_total": 8.13,
+   "sd_margin": 7.38,
    "parts": {
     "home": {
-     "average": 35.6,
-     "home": 0.75,
-     "attack": -1.21,
-     "opp_defence": 0.19,
+     "average": 35.65,
+     "home": 0.77,
+     "attack": -1.15,
+     "opp_defence": 0.16,
      "fatigue": 0.0
     },
     "away": {
-     "average": 35.6,
+     "average": 35.65,
      "home": 0.0,
-     "attack": -1.32,
-     "opp_defence": -0.33,
+     "attack": -1.29,
+     "opp_defence": -0.32,
      "fatigue": 0.0
     }
    },
@@ -123,34 +127,34 @@
    "lines": [
     {
      "line": 63.5,
-     "over": 0.763
+     "over": 0.768
     },
     {
      "line": 66.5,
-     "over": 0.635
+     "over": 0.642
     },
     {
      "line": 69.5,
-     "over": 0.49
+     "over": 0.498
     },
     {
      "line": 72.5,
-     "over": 0.346
+     "over": 0.354
     },
     {
      "line": 75.5,
-     "over": 0.222
+     "over": 0.228
     }
    ],
    "call": {
     "side": "under",
     "line": 78.5,
-    "p": 0.872
+    "p": 0.867
    },
    "why": [
-    "FC Bayern Munich: 35.3 rebounds expected (their offence produces 1.2 fewer than average; home court adds +0.8).",
-    "Besiktas Fuzul Istanbul: 33.9 rebounds expected (their offence produces 1.3 fewer than average).",
-    "In total, 69.3: 2.8 below a typical game in this league (72.1).",
+    "FC Bayern Munich: 35.4 rebounds expected (their offence produces 1.1 fewer than average; home court adds +0.8).",
+    "Besiktas Fuzul Istanbul: 34.0 rebounds expected (their offence produces 1.3 fewer than average).",
+    "In total, 69.5: 2.6 below a typical game in this league (72.1).",
     "Call: under 78.5 (87% chance)."
    ]
   },
@@ -221,23 +225,23 @@
   },
   "fg3m": {
    "home": 9.2,
-   "away": 10.5,
+   "away": 10.6,
    "total": 19.8,
-   "sd_total": 4.55,
-   "sd_margin": 4.39,
+   "sd_total": 4.67,
+   "sd_margin": 4.54,
    "parts": {
     "home": {
-     "average": 9.52,
-     "home": 0.5,
-     "attack": 0.35,
-     "opp_defence": -1.14,
+     "average": 9.55,
+     "home": 0.45,
+     "attack": 0.44,
+     "opp_defence": -1.23,
      "fatigue": 0.0
     },
     "away": {
-     "average": 9.52,
+     "average": 9.55,
      "home": 0.0,
-     "attack": 0.73,
-     "opp_defence": 0.28,
+     "attack": 0.82,
+     "opp_defence": 0.26,
      "fatigue": 0.0
     }
    },
@@ -253,35 +257,35 @@
    "lines": [
     {
      "line": 15.5,
-     "over": 0.826
+     "over": 0.824
     },
     {
      "line": 17.5,
-     "over": 0.691
+     "over": 0.692
     },
     {
      "line": 19.5,
-     "over": 0.524
+     "over": 0.53
     },
     {
      "line": 21.5,
-     "over": 0.352
+     "over": 0.362
     },
     {
      "line": 23.5,
-     "over": 0.207
+     "over": 0.217
     }
    ],
    "call": {
     "side": "over",
     "line": 14.5,
-    "p": 0.876
+    "p": 0.874
    },
    "why": [
-    "FC Bayern Munich: 9.2 threes expected (their offence produces 0.3 more than average; the opposing defence allows 1.1 fewer than average; home court adds +0.5).",
-    "Besiktas Fuzul Istanbul: 10.5 threes expected (their offence produces 0.7 more than average).",
-    "In total, 19.8: 0.2 above a typical game in this league (19.6).",
-    "Call: over 14.5 (88% chance)."
+    "FC Bayern Munich: 9.2 threes expected (their offence produces 0.4 more than average; the opposing defence allows 1.2 fewer than average; home court adds +0.5).",
+    "Besiktas Fuzul Istanbul: 10.6 threes expected (their offence produces 0.8 more than average).",
+    "In total, 19.8: 0.3 above a typical game in this league (19.6).",
+    "Call: over 14.5 (87% chance)."
    ]
   }
  },
@@ -375,7 +379,7 @@
   }
  },
  "fit": {
-  "home_adv": 2.91,
+  "home_adv": 3.2,
   "b2b": 0.0,
   "n_games": 572
  },
@@ -402,7 +406,7 @@
      "min": 27.3
     },
     "proj": {
-     "pts": 12.2,
+     "pts": 12.3,
      "reb": 1.6,
      "ast": 2.7,
      "fg3m": 2.4
@@ -648,7 +652,7 @@
     },
     "proj": {
      "pts": 7.0,
-     "reb": 4.4,
+     "reb": 4.5,
      "ast": 0.7,
      "fg3m": 0.1
     },
@@ -943,7 +947,7 @@
      "min": 23.3
     },
     "proj": {
-     "pts": 15.2,
+     "pts": 15.1,
      "reb": 3.0,
      "ast": 2.2,
      "fg3m": 2.8
@@ -992,7 +996,7 @@
      "min": 18.7
     },
     "proj": {
-     "pts": 7.2,
+     "pts": 7.1,
      "reb": 2.9,
      "ast": 1.4,
      "fg3m": 1.2
@@ -1097,8 +1101,8 @@
     },
     "lines": {
      "pts": {
-      "line": 6.5,
-      "hits": 4,
+      "line": 5.5,
+      "hits": 5,
       "n": 9
      },
      "reb": {
@@ -1188,7 +1192,7 @@
      "min": 17.0
     },
     "proj": {
-     "pts": 5.6,
+     "pts": 5.5,
      "reb": 2.5,
      "ast": 2.4,
      "fg3m": 0.6
@@ -1238,7 +1242,7 @@
     },
     "proj": {
      "pts": 9.8,
-     "reb": 4.5,
+     "reb": 4.6,
      "ast": 0.8,
      "fg3m": 0.0
     },
@@ -1278,7 +1282,7 @@
    "stat": "reb",
    "side": "under",
    "line": 78.5,
-   "p": 0.872
+   "p": 0.867
   },
   {
    "stat": "ast",
@@ -1290,7 +1294,7 @@
    "stat": "fg3m",
    "side": "over",
    "line": 14.5,
-   "p": 0.876
+   "p": 0.874
   }
  ]
 }

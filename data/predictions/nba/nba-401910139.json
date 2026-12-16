@@ -2,47 +2,47 @@
  "id": "nba-401910139",
  "league": "nba",
  "date": "2026-12-19T00:00:00Z",
- "made_at": "2026-12-16T23:25:38Z",
- "model": "1.0",
+ "made_at": "2026-12-16T23:51:29Z",
+ "model": "1.1",
  "home": "nba-28",
  "away": "nba-9",
  "win": {
-  "home": 0.541,
-  "away": 0.459
+  "home": 0.542,
+  "away": 0.458
  },
  "margin": {
-  "mean": 1.5,
-  "sd": 14.74
+  "mean": 1.3,
+  "sd": 12.13
  },
  "spread": {
   "fav": "home",
   "line": 1.5,
-  "p": 0.5
+  "p": 0.493
  },
  "score": {
-  "home": 114,
+  "home": 113,
   "away": 112
  },
  "stats": {
   "pts": {
-   "home": 113.6,
-   "away": 112.1,
-   "total": 225.7,
-   "sd_total": 19.0,
-   "sd_margin": 14.74,
+   "home": 113.4,
+   "away": 112.2,
+   "total": 225.6,
+   "sd_total": 18.96,
+   "sd_margin": 12.13,
    "parts": {
     "home": {
-     "average": 111.67,
+     "average": 111.77,
      "home": 1.62,
-     "attack": 0.24,
-     "opp_defence": 0.03,
+     "attack": 0.25,
+     "opp_defence": -0.08,
      "fatigue": 0.0
     },
     "away": {
-     "average": 111.67,
+     "average": 111.77,
      "home": 0.0,
-     "attack": 0.47,
-     "opp_defence": -0.01,
+     "attack": 0.39,
+     "opp_defence": -0.13,
      "fatigue": 0.0
     }
    },
@@ -58,56 +58,60 @@
    "lines": [
     {
      "line": 215.5,
-     "over": 0.704
+     "over": 0.703
     },
     {
      "line": 220.5,
-     "over": 0.607
+     "over": 0.606
     },
     {
      "line": 225.5,
-     "over": 0.504
+     "over": 0.502
     },
     {
      "line": 230.5,
-     "over": 0.4
+     "over": 0.398
     },
     {
      "line": 235.5,
-     "over": 0.303
+     "over": 0.301
     }
    ],
    "call": {
     "side": "over",
     "line": 205.5,
-    "p": 0.856
+    "p": 0.855
    },
    "why": [
     "Toronto Raptors: 113.6 points expected (home court adds +1.6).",
-    "Golden State Warriors: 112.1 points expected.",
-    "In total, 225.7: 0.4 above a typical game in this league (225.3).",
+    "Golden State Warriors: 112.0 points expected.",
+    "In total, 225.6: 0.3 above a typical game in this league (225.3).",
     "Call: over 205.5 (86% chance)."
-   ]
+   ],
+   "margin_adj": {
+    "home": -0.16,
+    "away": 0.16
+   }
   },
   "reb": {
-   "home": 41.3,
-   "away": 42.6,
-   "total": 83.9,
-   "sd_total": 9.09,
-   "sd_margin": 9.12,
+   "home": 41.8,
+   "away": 42.3,
+   "total": 84.1,
+   "sd_total": 8.82,
+   "sd_margin": 8.98,
    "parts": {
     "home": {
-     "average": 43.43,
-     "home": 0.13,
-     "attack": -1.39,
-     "opp_defence": -0.9,
+     "average": 43.57,
+     "home": 0.04,
+     "attack": -1.41,
+     "opp_defence": -0.45,
      "fatigue": 0.0
     },
     "away": {
-     "average": 43.43,
+     "average": 43.57,
      "home": 0.0,
-     "attack": 0.32,
-     "opp_defence": -1.15,
+     "attack": -0.29,
+     "opp_defence": -0.94,
      "fatigue": 0.0
     }
    },
@@ -122,57 +126,57 @@
    },
    "lines": [
     {
-     "line": 77.5,
-     "over": 0.758
+     "line": 78.5,
+     "over": 0.737
     },
     {
-     "line": 80.5,
-     "over": 0.644
+     "line": 81.5,
+     "over": 0.615
     },
     {
-     "line": 83.5,
-     "over": 0.516
+     "line": 84.5,
+     "over": 0.481
     },
     {
-     "line": 86.5,
-     "over": 0.386
+     "line": 87.5,
+     "over": 0.349
     },
     {
-     "line": 89.5,
-     "over": 0.268
+     "line": 90.5,
+     "over": 0.234
     }
    ],
    "call": {
     "side": "under",
     "line": 93.5,
-    "p": 0.855
+    "p": 0.857
    },
    "why": [
-    "Toronto Raptors: 41.3 rebounds expected (their offence produces 1.4 fewer than average; the opposing defence allows 0.9 fewer than average; home court adds +0.1).",
-    "Golden State Warriors: 42.6 rebounds expected (the opposing defence allows 1.1 fewer than average).",
-    "In total, 83.9: 3.2 below a typical game in this league (87.1).",
+    "Toronto Raptors: 41.8 rebounds expected (their offence produces 1.4 fewer than average; home court adds +0.0).",
+    "Golden State Warriors: 42.3 rebounds expected (the opposing defence allows 0.9 fewer than average).",
+    "In total, 84.1: 3.0 below a typical game in this league (87.1).",
     "Call: under 93.5 (86% chance)."
    ]
   },
   "ast": {
-   "home": 28.9,
+   "home": 30.0,
    "away": 25.8,
-   "total": 54.7,
-   "sd_total": 7.2,
-   "sd_margin": 6.74,
+   "total": 55.8,
+   "sd_total": 7.39,
+   "sd_margin": 6.91,
    "parts": {
     "home": {
-     "average": 25.7,
-     "home": 1.04,
-     "attack": 0.98,
-     "opp_defence": 1.16,
+     "average": 25.81,
+     "home": 0.92,
+     "attack": 1.66,
+     "opp_defence": 1.57,
      "fatigue": 0.0
     },
     "away": {
-     "average": 25.7,
+     "average": 25.81,
      "home": 0.0,
-     "attack": 1.16,
-     "opp_defence": -1.08,
+     "attack": 1.66,
+     "opp_defence": -1.65,
      "fatigue": 0.0
     }
    },
@@ -187,57 +191,57 @@
    },
    "lines": [
     {
-     "line": 48.5,
-     "over": 0.804
+     "line": 49.5,
+     "over": 0.802
     },
     {
-     "line": 51.5,
-     "over": 0.67
+     "line": 52.5,
+     "over": 0.671
     },
     {
-     "line": 54.5,
-     "over": 0.509
+     "line": 55.5,
+     "over": 0.515
     },
     {
-     "line": 57.5,
-     "over": 0.347
+     "line": 58.5,
+     "over": 0.356
     },
     {
-     "line": 60.5,
-     "over": 0.209
+     "line": 61.5,
+     "over": 0.219
     }
    ],
    "call": {
     "side": "over",
-    "line": 46.5,
-    "p": 0.872
+    "line": 47.5,
+    "p": 0.869
    },
    "why": [
-    "Toronto Raptors: 28.9 assists expected (their offence produces 1.0 more than average; the opposing defence allows 1.2 more than average; home court adds +1.0).",
-    "Golden State Warriors: 25.8 assists expected (their offence produces 1.2 more than average; the opposing defence allows 1.1 fewer than average).",
-    "In total, 54.7: 2.1 above a typical game in this league (52.6).",
-    "Call: over 46.5 (87% chance)."
+    "Toronto Raptors: 30.0 assists expected (their offence produces 1.7 more than average; the opposing defence allows 1.6 more than average; home court adds +0.9).",
+    "Golden State Warriors: 25.8 assists expected (their offence produces 1.7 more than average; the opposing defence allows 1.6 fewer than average).",
+    "In total, 55.8: 3.2 above a typical game in this league (52.6).",
+    "Call: over 47.5 (87% chance)."
    ]
   },
   "fg3m": {
-   "home": 12.3,
-   "away": 13.8,
-   "total": 26.0,
-   "sd_total": 5.05,
-   "sd_margin": 5.25,
+   "home": 11.8,
+   "away": 13.9,
+   "total": 25.8,
+   "sd_total": 5.08,
+   "sd_margin": 5.35,
    "parts": {
     "home": {
-     "average": 13.22,
-     "home": 0.13,
-     "attack": -1.35,
-     "opp_defence": 0.25,
+     "average": 13.07,
+     "home": 0.25,
+     "attack": -1.71,
+     "opp_defence": 0.24,
      "fatigue": 0.0
     },
     "away": {
-     "average": 13.22,
+     "average": 13.07,
      "home": 0.0,
-     "attack": 1.31,
-     "opp_defence": -0.76,
+     "attack": 1.75,
+     "opp_defence": -0.89,
      "fatigue": 0.0
     }
    },
@@ -252,36 +256,36 @@
    },
    "lines": [
     {
-     "line": 22.5,
-     "over": 0.758
+     "line": 21.5,
+     "over": 0.801
     },
     {
-     "line": 24.5,
-     "over": 0.619
+     "line": 23.5,
+     "over": 0.674
     },
     {
-     "line": 26.5,
-     "over": 0.463
+     "line": 25.5,
+     "over": 0.523
     },
     {
-     "line": 28.5,
-     "over": 0.312
+     "line": 27.5,
+     "over": 0.368
     },
     {
-     "line": 30.5,
-     "over": 0.188
+     "line": 29.5,
+     "over": 0.232
     }
    ],
    "call": {
     "side": "under",
     "line": 31.5,
-    "p": 0.861
+    "p": 0.87
    },
    "why": [
-    "Toronto Raptors: 12.3 threes expected (their offence produces 1.4 fewer than average; home court adds +0.1).",
-    "Golden State Warriors: 13.8 threes expected (their offence produces 1.3 more than average; the opposing defence allows 0.8 fewer than average).",
-    "In total, 26.0: 0.6 below a typical game in this league (26.7).",
-    "Call: under 31.5 (86% chance)."
+    "Toronto Raptors: 11.8 threes expected (their offence produces 1.7 fewer than average; home court adds +0.2).",
+    "Golden State Warriors: 13.9 threes expected (their offence produces 1.8 more than average; the opposing defence allows 0.9 fewer than average).",
+    "In total, 25.8: 0.9 below a typical game in this league (26.7).",
+    "Call: under 31.5 (87% chance)."
    ]
   }
  },
@@ -378,8 +382,8 @@
   }
  },
  "fit": {
-  "home_adv": 1.62,
-  "b2b": -0.58,
+  "home_adv": 1.63,
+  "b2b": -2.1,
   "n_games": 1705
  },
  "players": {
@@ -405,9 +409,9 @@
      "min": 37.2
     },
     "proj": {
-     "pts": 32.3,
+     "pts": 32.2,
      "reb": 6.7,
-     "ast": 6.6,
+     "ast": 6.8,
      "fg3m": 1.0
     },
     "lines": {
@@ -427,8 +431,8 @@
       "n": 9
      },
      "fg3m": {
-      "line": 1.5,
-      "hits": 4,
+      "line": 0.5,
+      "hits": 5,
       "n": 9
      }
     }
@@ -454,10 +458,10 @@
      "min": 31.2
     },
     "proj": {
-     "pts": 10.2,
-     "reb": 3.7,
-     "ast": 1.9,
-     "fg3m": 1.8
+     "pts": 10.1,
+     "reb": 3.8,
+     "ast": 2.0,
+     "fg3m": 1.7
     },
     "lines": {
      "pts": {
@@ -471,8 +475,8 @@
       "n": 10
      },
      "ast": {
-      "line": 1.5,
-      "hits": 6,
+      "line": 2.5,
+      "hits": 3,
       "n": 10
      },
      "fg3m": {
@@ -505,8 +509,8 @@
     "proj": {
      "pts": 16.3,
      "reb": 4.4,
-     "ast": 9.0,
-     "fg3m": 2.5
+     "ast": 9.4,
+     "fg3m": 2.4
     },
     "lines": {
      "pts": {
@@ -552,9 +556,9 @@
      "min": 29.9
     },
     "proj": {
-     "pts": 11.8,
-     "reb": 8.2,
-     "ast": 2.0,
+     "pts": 11.7,
+     "reb": 8.3,
+     "ast": 2.1,
      "fg3m": 0.0
     },
     "lines": {
@@ -604,7 +608,7 @@
      "pts": 7.9,
      "reb": 4.6,
      "ast": 0.8,
-     "fg3m": 1.3
+     "fg3m": 1.2
     },
     "lines": {
      "pts": {
@@ -653,7 +657,7 @@
      "pts": 10.5,
      "reb": 4.1,
      "ast": 0.6,
-     "fg3m": 2.3
+     "fg3m": 2.2
     },
     "lines": {
      "pts": {
@@ -700,9 +704,9 @@
     },
     "proj": {
      "pts": 7.9,
-     "reb": 1.6,
-     "ast": 5.5,
-     "fg3m": 1.1
+     "reb": 1.7,
+     "ast": 5.7,
+     "fg3m": 1.0
     },
     "lines": {
      "pts": {
@@ -749,7 +753,7 @@
     },
     "proj": {
      "pts": 11.1,
-     "reb": 5.6,
+     "reb": 5.7,
      "ast": 1.3,
      "fg3m": 0.5
     },
@@ -799,8 +803,8 @@
     "proj": {
      "pts": 4.6,
      "reb": 1.9,
-     "ast": 0.8,
-     "fg3m": 0.6
+     "ast": 0.9,
+     "fg3m": 0.5
     },
     "lines": {
      "pts": {
@@ -898,9 +902,9 @@
     },
     "proj": {
      "pts": 18.0,
-     "reb": 7.6,
+     "reb": 7.5,
      "ast": 4.1,
-     "fg3m": 1.4
+     "fg3m": 1.5
     },
     "lines": {
      "pts": {
@@ -1045,7 +1049,7 @@
     },
     "proj": {
      "pts": 9.2,
-     "reb": 3.2,
+     "reb": 3.1,
      "ast": 2.0,
      "fg3m": 1.0
     },
@@ -1096,7 +1100,7 @@
      "pts": 5.6,
      "reb": 4.7,
      "ast": 5.0,
-     "fg3m": 0.9
+     "fg3m": 1.0
     },
     "lines": {
      "pts": {
@@ -1143,7 +1147,7 @@
     },
     "proj": {
      "pts": 5.8,
-     "reb": 2.2,
+     "reb": 2.1,
      "ast": 1.0,
      "fg3m": 1.1
     },
@@ -1275,25 +1279,25 @@
    "stat": "pts",
    "side": "over",
    "line": 205.5,
-   "p": 0.856
+   "p": 0.855
   },
   {
    "stat": "reb",
    "side": "under",
    "line": 93.5,
-   "p": 0.855
+   "p": 0.857
   },
   {
    "stat": "ast",
    "side": "over",
-   "line": 46.5,
-   "p": 0.872
+   "line": 47.5,
+   "p": 0.869
   },
   {
    "stat": "fg3m",
    "side": "under",
    "line": 31.5,
-   "p": 0.861
+   "p": 0.87
   }
  ]
 }

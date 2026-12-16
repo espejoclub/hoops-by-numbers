@@ -2,34 +2,34 @@
  "id": "acb-105494",
  "league": "acb",
  "date": "2026-12-27T18:00:00Z",
- "made_at": "2026-12-16T23:29:09Z",
- "model": "1.0",
+ "made_at": "2026-12-16T23:51:43Z",
+ "model": "1.1",
  "home": "acb-la-laguna-tenerife",
  "away": "acb-surne-bilbao",
  "win": {
-  "home": 0.601,
-  "away": 0.399
+  "home": 0.623,
+  "away": 0.377
  },
  "margin": {
-  "mean": 3.3,
-  "sd": 12.83
+  "mean": 4.1,
+  "sd": 13.17
  },
  "spread": {
   "fav": "home",
-  "line": 3.5,
-  "p": 0.494
+  "line": 4.5,
+  "p": 0.489
  },
  "score": {
-  "home": 89,
+  "home": 90,
   "away": 86
  },
  "stats": {
   "pts": {
-   "home": 89.3,
-   "away": 86.0,
+   "home": 89.7,
+   "away": 85.6,
    "total": 175.3,
    "sd_total": 17.2,
-   "sd_margin": 12.83,
+   "sd_margin": 13.17,
    "parts": {
     "home": {
      "average": 91.27,
@@ -87,27 +87,31 @@
     "Surne Bilbao: 86.0 points expected (the opposing defence allows 4.7 fewer than average).",
     "In total, 175.3: 9.9 below a typical game in this league (185.2).",
     "Call: under 193.5 (86% chance)."
-   ]
+   ],
+   "margin_adj": {
+    "home": 0.41,
+    "away": -0.41
+   }
   },
   "reb": {
-   "home": 35.2,
-   "away": 35.8,
-   "total": 71.0,
-   "sd_total": 8.29,
-   "sd_margin": 7.88,
+   "home": 35.3,
+   "away": 35.9,
+   "total": 71.2,
+   "sd_total": 8.34,
+   "sd_margin": 7.92,
    "parts": {
     "home": {
-     "average": 36.83,
+     "average": 36.84,
      "home": 0.22,
-     "attack": -2.19,
-     "opp_defence": 0.28,
+     "attack": -2.07,
+     "opp_defence": 0.27,
      "fatigue": 0.0
     },
     "away": {
-     "average": 36.83,
+     "average": 36.84,
      "home": 0.0,
-     "attack": -0.01,
-     "opp_defence": -0.99,
+     "attack": -0.0,
+     "opp_defence": -0.94,
      "fatigue": 0.0
     }
    },
@@ -122,35 +126,35 @@
    },
    "lines": [
     {
-     "line": 64.5,
-     "over": 0.783
+     "line": 65.5,
+     "over": 0.751
     },
     {
-     "line": 67.5,
-     "over": 0.663
+     "line": 68.5,
+     "over": 0.625
     },
     {
-     "line": 70.5,
-     "over": 0.524
+     "line": 71.5,
+     "over": 0.484
     },
     {
-     "line": 73.5,
-     "over": 0.381
+     "line": 74.5,
+     "over": 0.344
     },
     {
-     "line": 76.5,
-     "over": 0.253
+     "line": 77.5,
+     "over": 0.223
     }
    ],
    "call": {
     "side": "under",
     "line": 80.5,
-    "p": 0.874
+    "p": 0.869
    },
    "why": [
-    "La Laguna Tenerife: 35.2 rebounds expected (their offence produces 2.2 fewer than average; home court adds +0.2).",
-    "Surne Bilbao: 35.8 rebounds expected (the opposing defence allows 1.0 fewer than average).",
-    "In total, 71.0: 2.7 below a typical game in this league (73.7).",
+    "La Laguna Tenerife: 35.3 rebounds expected (their offence produces 2.1 fewer than average; home court adds +0.2).",
+    "Surne Bilbao: 35.9 rebounds expected (the opposing defence allows 0.9 fewer than average).",
+    "In total, 71.2: 2.6 below a typical game in this league (73.7).",
     "Call: under 80.5 (87% chance)."
    ]
   },
@@ -221,23 +225,23 @@
   },
   "fg3m": {
    "home": 11.1,
-   "away": 11.2,
-   "total": 22.3,
-   "sd_total": 4.79,
-   "sd_margin": 4.62,
+   "away": 11.4,
+   "total": 22.5,
+   "sd_total": 4.91,
+   "sd_margin": 4.71,
    "parts": {
     "home": {
-     "average": 10.89,
-     "home": -0.15,
-     "attack": 0.26,
-     "opp_defence": 0.07,
+     "average": 10.92,
+     "home": -0.18,
+     "attack": 0.25,
+     "opp_defence": 0.1,
      "fatigue": 0.0
     },
     "away": {
-     "average": 10.89,
+     "average": 10.92,
      "home": 0.0,
-     "attack": 0.38,
-     "opp_defence": -0.03,
+     "attack": 0.4,
+     "opp_defence": 0.07,
      "fatigue": 0.0
     }
    },
@@ -253,23 +257,23 @@
    "lines": [
     {
      "line": 18.5,
-     "over": 0.787
+     "over": 0.791
     },
     {
      "line": 20.5,
-     "over": 0.648
+     "over": 0.656
     },
     {
      "line": 22.5,
-     "over": 0.485
+     "over": 0.498
     },
     {
      "line": 24.5,
-     "over": 0.324
+     "over": 0.34
     },
     {
      "line": 26.5,
-     "over": 0.191
+     "over": 0.206
     }
    ],
    "call": {
@@ -279,8 +283,8 @@
    },
    "why": [
     "La Laguna Tenerife: 11.1 threes expected (home court adds -0.2).",
-    "Surne Bilbao: 11.2 threes expected (their offence produces 0.4 more than average).",
-    "In total, 22.3: 0.7 above a typical game in this league (21.6).",
+    "Surne Bilbao: 11.4 threes expected (their offence produces 0.4 more than average).",
+    "In total, 22.5: 0.9 above a typical game in this league (21.6).",
     "Call: over 16.5 (89% chance)."
    ]
   }
@@ -375,7 +379,7 @@
   }
  },
  "fit": {
-  "home_adv": 2.62,
+  "home_adv": 2.88,
   "b2b": 0.0,
   "n_games": 108
  },
@@ -402,7 +406,7 @@
      "min": 24.3
     },
     "proj": {
-     "pts": 17.4,
+     "pts": 17.5,
      "reb": 3.0,
      "ast": 3.8,
      "fg3m": 2.5
@@ -500,7 +504,7 @@
      "min": 20.6
     },
     "proj": {
-     "pts": 9.8,
+     "pts": 9.9,
      "reb": 2.1,
      "ast": 4.2,
      "fg3m": 1.2
@@ -795,13 +799,13 @@
     },
     "proj": {
      "pts": 7.0,
-     "reb": 4.5,
+     "reb": 4.6,
      "ast": 0.4,
      "fg3m": 0.0
     },
     "lines": {
      "pts": {
-      "line": 6.5,
+      "line": 7.5,
       "hits": 3,
       "n": 7
      },
@@ -897,7 +901,7 @@
      "pts": 10.5,
      "reb": 2.0,
      "ast": 2.4,
-     "fg3m": 1.8
+     "fg3m": 1.9
     },
     "lines": {
      "pts": {
@@ -944,7 +948,7 @@
     },
     "proj": {
      "pts": 9.6,
-     "reb": 7.3,
+     "reb": 7.4,
      "ast": 1.9,
      "fg3m": 0.0
     },
@@ -995,7 +999,7 @@
      "pts": 9.6,
      "reb": 2.8,
      "ast": 0.4,
-     "fg3m": 1.7
+     "fg3m": 1.8
     },
     "lines": {
      "pts": {
@@ -1189,7 +1193,7 @@
     },
     "proj": {
      "pts": 7.6,
-     "reb": 2.9,
+     "reb": 3.0,
      "ast": 0.6,
      "fg3m": 1.0
     },
@@ -1237,7 +1241,7 @@
      "min": 15.4
     },
     "proj": {
-     "pts": 7.3,
+     "pts": 7.2,
      "reb": 3.5,
      "ast": 1.2,
      "fg3m": 0.1
@@ -1278,7 +1282,7 @@
    "stat": "reb",
    "side": "under",
    "line": 80.5,
-   "p": 0.874
+   "p": 0.869
   },
   {
    "stat": "ast",

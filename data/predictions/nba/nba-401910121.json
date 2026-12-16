@@ -2,22 +2,22 @@
  "id": "nba-401910121",
  "league": "nba",
  "date": "2026-12-17T00:00:00Z",
- "made_at": "2026-12-16T23:25:38Z",
- "model": "1.0",
+ "made_at": "2026-12-16T23:51:29Z",
+ "model": "1.1",
  "home": "nba-19",
  "away": "nba-5",
  "win": {
-  "home": 0.355,
-  "away": 0.645
+  "home": 0.337,
+  "away": 0.663
  },
  "margin": {
-  "mean": -5.5,
-  "sd": 14.74
+  "mean": -5.1,
+  "sd": 12.13
  },
  "spread": {
   "fav": "away",
   "line": 5.5,
-  "p": 0.5
+  "p": 0.487
  },
  "score": {
   "home": 104,
@@ -25,25 +25,25 @@
  },
  "stats": {
   "pts": {
-   "home": 103.7,
+   "home": 104.1,
    "away": 109.2,
-   "total": 212.9,
-   "sd_total": 19.0,
-   "sd_margin": 14.74,
+   "total": 213.3,
+   "sd_total": 18.96,
+   "sd_margin": 12.13,
    "parts": {
     "home": {
-     "average": 111.67,
+     "average": 111.77,
      "home": 1.62,
-     "attack": -1.67,
-     "opp_defence": 3.53,
-     "fatigue": 1.47
+     "attack": -1.82,
+     "opp_defence": 3.5,
+     "fatigue": 1.51
     },
     "away": {
-     "average": 111.67,
+     "average": 111.77,
      "home": 0.0,
-     "attack": 0.84,
-     "opp_defence": -2.72,
-     "fatigue": -0.58
+     "attack": 1.04,
+     "opp_defence": -2.59,
+     "fatigue": -0.6
     }
    },
    "out": {
@@ -57,59 +57,63 @@
    },
    "lines": [
     {
-     "line": 202.5,
-     "over": 0.708
+     "line": 203.5,
+     "over": 0.697
     },
     {
-     "line": 207.5,
-     "over": 0.612
+     "line": 208.5,
+     "over": 0.599
     },
     {
-     "line": 212.5,
-     "over": 0.508
+     "line": 213.5,
+     "over": 0.495
     },
     {
-     "line": 217.5,
-     "over": 0.404
+     "line": 218.5,
+     "over": 0.391
     },
     {
-     "line": 222.5,
-     "over": 0.306
+     "line": 223.5,
+     "over": 0.295
     }
    ],
    "call": {
     "side": "under",
     "line": 233.5,
-    "p": 0.861
+    "p": 0.857
    },
    "why": [
-    "Orlando Magic: 116.6 points expected (their offence produces 1.7 fewer than average; the opposing defence allows 3.5 more than average; home court adds +1.6; fatigue (back-to-back games) moves it +1.5).",
-    "Cleveland Cavaliers: 109.2 points expected (the opposing defence allows 2.7 fewer than average; fatigue (back-to-back games) moves it -0.6).",
+    "Orlando Magic: 116.6 points expected (their offence produces 1.8 fewer than average; the opposing defence allows 3.5 more than average; home court adds +1.6; fatigue (back-to-back games) moves it +1.5).",
+    "Cleveland Cavaliers: 109.6 points expected (the opposing defence allows 2.6 fewer than average; fatigue (back-to-back games) moves it -0.6).",
     "Orlando Magic absences: -12.9 points.",
-    "In total, 212.9: 12.4 below a typical game in this league (225.3).",
+    "In total, 213.3: 12.1 below a typical game in this league (225.3).",
     "Call: under 233.5 (86% chance)."
-   ]
+   ],
+   "margin_adj": {
+    "home": 0.4,
+    "away": -0.4
+   }
   },
   "reb": {
-   "home": 39.5,
-   "away": 40.8,
-   "total": 80.3,
-   "sd_total": 9.09,
-   "sd_margin": 9.12,
+   "home": 39.3,
+   "away": 41.7,
+   "total": 81.0,
+   "sd_total": 8.82,
+   "sd_margin": 8.98,
    "parts": {
     "home": {
-     "average": 43.43,
-     "home": 0.13,
-     "attack": 0.48,
-     "opp_defence": -0.14,
-     "fatigue": -0.43
+     "average": 43.57,
+     "home": 0.04,
+     "attack": 0.04,
+     "opp_defence": -0.38,
+     "fatigue": -0.03
     },
     "away": {
-     "average": 43.43,
+     "average": 43.57,
      "home": 0.0,
-     "attack": -0.24,
-     "opp_defence": -2.18,
-     "fatigue": -0.2
+     "attack": -0.09,
+     "opp_defence": -1.32,
+     "fatigue": -0.44
     }
    },
    "out": {
@@ -124,58 +128,58 @@
    "lines": [
     {
      "line": 74.5,
-     "over": 0.738
+     "over": 0.769
     },
     {
      "line": 77.5,
-     "over": 0.621
+     "over": 0.653
     },
     {
      "line": 80.5,
-     "over": 0.491
+     "over": 0.522
     },
     {
      "line": 83.5,
-     "over": 0.362
+     "over": 0.387
     },
     {
      "line": 86.5,
-     "over": 0.247
+     "over": 0.266
     }
    ],
    "call": {
     "side": "under",
     "line": 90.5,
-    "p": 0.869
+    "p": 0.86
    },
    "why": [
-    "Orlando Magic: 43.5 rebounds expected (home court adds +0.1; fatigue (back-to-back games) moves it -0.4).",
-    "Cleveland Cavaliers: 40.8 rebounds expected (the opposing defence allows 2.2 fewer than average; fatigue (back-to-back games) moves it -0.2).",
+    "Orlando Magic: 43.2 rebounds expected (home court adds +0.0; fatigue (back-to-back games) moves it -0.0).",
+    "Cleveland Cavaliers: 41.7 rebounds expected (the opposing defence allows 1.3 fewer than average; fatigue (back-to-back games) moves it -0.4).",
     "Orlando Magic absences: -4.0 rebounds.",
-    "In total, 80.3: 6.8 below a typical game in this league (87.1).",
-    "Call: under 90.5 (87% chance)."
+    "In total, 81.0: 6.1 below a typical game in this league (87.1).",
+    "Call: under 90.5 (86% chance)."
    ]
   },
   "ast": {
-   "home": 24.4,
-   "away": 24.2,
-   "total": 48.6,
-   "sd_total": 7.2,
-   "sd_margin": 6.74,
+   "home": 24.1,
+   "away": 24.1,
+   "total": 48.2,
+   "sd_total": 7.39,
+   "sd_margin": 6.91,
    "parts": {
     "home": {
-     "average": 25.7,
-     "home": 1.04,
-     "attack": 0.19,
-     "opp_defence": 1.18,
-     "fatigue": 0.85
+     "average": 25.81,
+     "home": 0.92,
+     "attack": 0.08,
+     "opp_defence": 1.04,
+     "fatigue": 0.8
     },
     "away": {
-     "average": 25.7,
+     "average": 25.81,
      "home": 0.0,
-     "attack": -0.47,
-     "opp_defence": -0.6,
-     "fatigue": -0.4
+     "attack": -0.36,
+     "opp_defence": -1.01,
+     "fatigue": -0.31
     }
    },
    "out": {
@@ -190,58 +194,58 @@
    "lines": [
     {
      "line": 42.5,
-     "over": 0.802
+     "over": 0.78
     },
     {
      "line": 45.5,
-     "over": 0.667
+     "over": 0.642
     },
     {
      "line": 48.5,
-     "over": 0.506
+     "over": 0.483
     },
     {
      "line": 51.5,
-     "over": 0.344
+     "over": 0.327
     },
     {
      "line": 54.5,
-     "over": 0.207
+     "over": 0.197
     }
    ],
    "call": {
     "side": "under",
     "line": 56.5,
-    "p": 0.864
+    "p": 0.87
    },
    "why": [
-    "Orlando Magic: 29.0 assists expected (the opposing defence allows 1.2 more than average; home court adds +1.0; fatigue (back-to-back games) moves it +0.9).",
-    "Cleveland Cavaliers: 24.2 assists expected (their offence produces 0.5 fewer than average; the opposing defence allows 0.6 fewer than average; fatigue (back-to-back games) moves it -0.4).",
+    "Orlando Magic: 28.6 assists expected (the opposing defence allows 1.0 more than average; home court adds +0.9; fatigue (back-to-back games) moves it +0.8).",
+    "Cleveland Cavaliers: 24.1 assists expected (the opposing defence allows 1.0 fewer than average; fatigue (back-to-back games) moves it -0.3).",
     "Orlando Magic absences: -4.6 assists.",
-    "In total, 48.6: 4.0 below a typical game in this league (52.6).",
-    "Call: under 56.5 (86% chance)."
+    "In total, 48.2: 4.4 below a typical game in this league (52.6).",
+    "Call: under 56.5 (87% chance)."
    ]
   },
   "fg3m": {
-   "home": 14.3,
-   "away": 13.3,
-   "total": 27.6,
-   "sd_total": 5.05,
-   "sd_margin": 5.25,
+   "home": 13.4,
+   "away": 13.2,
+   "total": 26.7,
+   "sd_total": 5.08,
+   "sd_margin": 5.35,
    "parts": {
     "home": {
-     "average": 13.22,
-     "home": 0.13,
-     "attack": 0.71,
-     "opp_defence": 0.59,
+     "average": 13.07,
+     "home": 0.25,
+     "attack": -0.11,
+     "opp_defence": 0.61,
      "fatigue": 0.36
     },
     "away": {
-     "average": 13.22,
+     "average": 13.07,
      "home": 0.0,
-     "attack": 0.16,
-     "opp_defence": 0.06,
-     "fatigue": -0.11
+     "attack": 0.46,
+     "opp_defence": -0.38,
+     "fatigue": 0.08
     }
    },
    "out": {
@@ -255,37 +259,37 @@
    },
    "lines": [
     {
-     "line": 23.5,
-     "over": 0.792
+     "line": 22.5,
+     "over": 0.794
     },
     {
-     "line": 25.5,
-     "over": 0.662
+     "line": 24.5,
+     "over": 0.665
     },
     {
-     "line": 27.5,
-     "over": 0.509
+     "line": 26.5,
+     "over": 0.513
     },
     {
-     "line": 29.5,
-     "over": 0.354
+     "line": 28.5,
+     "over": 0.359
     },
     {
-     "line": 31.5,
-     "over": 0.221
+     "line": 30.5,
+     "over": 0.225
     }
    ],
    "call": {
     "side": "over",
-    "line": 21.5,
-    "p": 0.887
+    "line": 20.5,
+    "p": 0.888
    },
    "why": [
-    "Orlando Magic: 15.0 threes expected (their offence produces 0.7 more than average; the opposing defence allows 0.6 more than average; home court adds +0.1; fatigue (back-to-back games) moves it +0.4).",
-    "Cleveland Cavaliers: 13.3 threes expected (fatigue (back-to-back games) moves it -0.1).",
+    "Orlando Magic: 14.2 threes expected (the opposing defence allows 0.6 more than average; home court adds +0.2; fatigue (back-to-back games) moves it +0.4).",
+    "Cleveland Cavaliers: 13.2 threes expected (their offence produces 0.5 more than average; the opposing defence allows 0.4 fewer than average; fatigue (back-to-back games) moves it +0.1).",
     "Orlando Magic absences: -0.7 threes.",
-    "In total, 27.6: 1.0 above a typical game in this league (26.7).",
-    "Call: over 21.5 (89% chance)."
+    "In total, 26.7: 0.0 above a typical game in this league (26.7).",
+    "Call: over 20.5 (89% chance)."
    ]
   }
  },
@@ -446,8 +450,8 @@
   }
  },
  "fit": {
-  "home_adv": 1.62,
-  "b2b": -0.58,
+  "home_adv": 1.63,
+  "b2b": -2.1,
   "n_games": 1705
  },
  "players": {
@@ -476,7 +480,7 @@
      "pts": 18.1,
      "reb": 2.7,
      "ast": 3.0,
-     "fg3m": 4.1
+     "fg3m": 3.9
     },
     "lines": {
      "pts": {
@@ -490,13 +494,13 @@
       "n": 10
      },
      "ast": {
-      "line": 3.5,
-      "hits": 5,
+      "line": 2.5,
+      "hits": 7,
       "n": 10
      },
      "fg3m": {
-      "line": 4.5,
-      "hits": 3,
+      "line": 3.5,
+      "hits": 7,
       "n": 10
      }
     }
@@ -573,8 +577,8 @@
     "proj": {
      "pts": 13.8,
      "reb": 3.2,
-     "ast": 1.5,
-     "fg3m": 3.7
+     "ast": 1.4,
+     "fg3m": 3.5
     },
     "lines": {
      "pts": {
@@ -622,8 +626,8 @@
     "proj": {
      "pts": 10.3,
      "reb": 5.1,
-     "ast": 4.2,
-     "fg3m": 1.8
+     "ast": 4.1,
+     "fg3m": 1.6
     },
     "lines": {
      "pts": {
@@ -669,10 +673,10 @@
      "min": 29.7
     },
     "proj": {
-     "pts": 11.6,
+     "pts": 11.7,
      "reb": 4.7,
-     "ast": 4.8,
-     "fg3m": 1.5
+     "ast": 4.7,
+     "fg3m": 1.4
     },
     "lines": {
      "pts": {
@@ -718,7 +722,7 @@
      "min": 23.0
     },
     "proj": {
-     "pts": 5.2,
+     "pts": 5.3,
      "reb": 5.8,
      "ast": 1.1,
      "fg3m": 0.0
@@ -784,8 +788,8 @@
       "n": 9
      },
      "ast": {
-      "line": 1.5,
-      "hits": 3,
+      "line": 0.5,
+      "hits": 6,
       "n": 9
      },
      "fg3m": {
@@ -866,9 +870,9 @@
     },
     "proj": {
      "pts": 10.1,
-     "reb": 3.6,
+     "reb": 3.5,
      "ast": 1.8,
-     "fg3m": 1.0
+     "fg3m": 0.9
     },
     "lines": {
      "pts": {
@@ -917,7 +921,7 @@
     },
     "proj": {
      "pts": 24.9,
-     "reb": 4.0,
+     "reb": 4.1,
      "ast": 4.7,
      "fg3m": 2.3
     },
@@ -928,8 +932,8 @@
       "n": 10
      },
      "reb": {
-      "line": 3.5,
-      "hits": 7,
+      "line": 4.5,
+      "hits": 4,
       "n": 10
      },
      "ast": {
@@ -966,7 +970,7 @@
     },
     "proj": {
      "pts": 20.5,
-     "reb": 4.2,
+     "reb": 4.3,
      "ast": 6.2,
      "fg3m": 2.9
     },
@@ -1015,7 +1019,7 @@
     },
     "proj": {
      "pts": 11.9,
-     "reb": 7.6,
+     "reb": 7.8,
      "ast": 1.6,
      "fg3m": 0.0
     },
@@ -1064,9 +1068,9 @@
     },
     "proj": {
      "pts": 10.7,
-     "reb": 3.9,
+     "reb": 4.0,
      "ast": 1.9,
-     "fg3m": 1.3
+     "fg3m": 1.2
     },
     "lines": {
      "pts": {
@@ -1162,7 +1166,7 @@
     },
     "proj": {
      "pts": 5.3,
-     "reb": 3.1,
+     "reb": 3.2,
      "ast": 1.8,
      "fg3m": 1.0
     },
@@ -1211,7 +1215,7 @@
     },
     "proj": {
      "pts": 5.0,
-     "reb": 1.8,
+     "reb": 1.9,
      "ast": 1.5,
      "fg3m": 0.6
     },
@@ -1260,7 +1264,7 @@
     },
     "proj": {
      "pts": 10.2,
-     "reb": 2.1,
+     "reb": 2.2,
      "ast": 1.8,
      "fg3m": 1.7
     },
@@ -1309,7 +1313,7 @@
     },
     "proj": {
      "pts": 5.5,
-     "reb": 4.4,
+     "reb": 4.5,
      "ast": 0.3,
      "fg3m": 0.7
     },
@@ -1343,25 +1347,25 @@
    "stat": "pts",
    "side": "under",
    "line": 233.5,
-   "p": 0.861
+   "p": 0.857
   },
   {
    "stat": "reb",
    "side": "under",
    "line": 90.5,
-   "p": 0.869
+   "p": 0.86
   },
   {
    "stat": "ast",
    "side": "under",
    "line": 56.5,
-   "p": 0.864
+   "p": 0.87
   },
   {
    "stat": "fg3m",
    "side": "over",
-   "line": 21.5,
-   "p": 0.887
+   "line": 20.5,
+   "p": 0.888
   }
  ]
 }

@@ -2,22 +2,22 @@
  "id": "acb-105496",
  "league": "acb",
  "date": "2026-12-27T18:00:00Z",
- "made_at": "2026-12-16T23:29:09Z",
- "model": "1.0",
+ "made_at": "2026-12-16T23:51:43Z",
+ "model": "1.1",
  "home": "acb-leyma-coruna",
  "away": "acb-unicaja",
  "win": {
-  "home": 0.384,
-  "away": 0.616
+  "home": 0.394,
+  "away": 0.606
  },
  "margin": {
-  "mean": -3.8,
-  "sd": 12.83
+  "mean": -3.6,
+  "sd": 13.17
  },
  "spread": {
   "fav": "away",
   "line": 3.5,
-  "p": 0.509
+  "p": 0.502
  },
  "score": {
   "home": 89,
@@ -25,17 +25,17 @@
  },
  "stats": {
   "pts": {
-   "home": 88.9,
-   "away": 92.7,
+   "home": 89.0,
+   "away": 92.6,
    "total": 181.7,
    "sd_total": 17.2,
-   "sd_margin": 12.83,
+   "sd_margin": 13.17,
    "parts": {
     "home": {
      "average": 91.27,
      "home": 2.62,
      "attack": -0.04,
-     "opp_defence": -4.93,
+     "opp_defence": -4.92,
      "fatigue": 0.0
     },
     "away": {
@@ -87,27 +87,31 @@
     "Unicaja: 92.7 points expected (their offence produces 3.6 fewer than average; the opposing defence allows 5.1 more than average).",
     "In total, 181.7: 3.6 below a typical game in this league (185.2).",
     "Call: under 199.5 (85% chance)."
-   ]
+   ],
+   "margin_adj": {
+    "home": 0.12,
+    "away": -0.12
+   }
   },
   "reb": {
    "home": 36.2,
    "away": 36.4,
    "total": 72.6,
-   "sd_total": 8.29,
-   "sd_margin": 7.88,
+   "sd_total": 8.34,
+   "sd_margin": 7.92,
    "parts": {
     "home": {
-     "average": 36.83,
+     "average": 36.84,
      "home": 0.22,
-     "attack": 0.69,
-     "opp_defence": -1.54,
+     "attack": 0.65,
+     "opp_defence": -1.46,
      "fatigue": 0.0
     },
     "away": {
-     "average": 36.83,
+     "average": 36.84,
      "home": 0.0,
-     "attack": -1.07,
-     "opp_defence": 0.59,
+     "attack": -1.02,
+     "opp_defence": 0.56,
      "fatigue": 0.0
     }
    },
@@ -123,34 +127,34 @@
    "lines": [
     {
      "line": 66.5,
-     "over": 0.768
+     "over": 0.769
     },
     {
      "line": 69.5,
-     "over": 0.644
+     "over": 0.646
     },
     {
      "line": 72.5,
-     "over": 0.503
+     "over": 0.506
     },
     {
      "line": 75.5,
-     "over": 0.362
+     "over": 0.365
     },
     {
      "line": 78.5,
-     "over": 0.237
+     "over": 0.241
     }
    ],
    "call": {
     "side": "under",
     "line": 81.5,
-    "p": 0.859
+    "p": 0.856
    },
    "why": [
-    "Leyma Coruña: 36.2 rebounds expected (their offence produces 0.7 more than average; the opposing defence allows 1.5 fewer than average; home court adds +0.2).",
-    "Unicaja: 36.4 rebounds expected (their offence produces 1.1 fewer than average; the opposing defence allows 0.6 more than average).",
-    "In total, 72.6: 1.2 below a typical game in this league (73.7).",
+    "Leyma Coruña: 36.2 rebounds expected (their offence produces 0.6 more than average; the opposing defence allows 1.5 fewer than average; home court adds +0.2).",
+    "Unicaja: 36.4 rebounds expected (their offence produces 1.0 fewer than average; the opposing defence allows 0.6 more than average).",
+    "In total, 72.6: 1.1 below a typical game in this league (73.7).",
     "Call: under 81.5 (86% chance)."
    ]
   },
@@ -220,24 +224,24 @@
    ]
   },
   "fg3m": {
-   "home": 9.4,
-   "away": 11.4,
-   "total": 20.8,
-   "sd_total": 4.79,
-   "sd_margin": 4.62,
+   "home": 9.3,
+   "away": 11.5,
+   "total": 20.7,
+   "sd_total": 4.91,
+   "sd_margin": 4.71,
    "parts": {
     "home": {
-     "average": 10.89,
-     "home": -0.15,
-     "attack": -0.76,
-     "opp_defence": -0.59,
+     "average": 10.92,
+     "home": -0.18,
+     "attack": -0.86,
+     "opp_defence": -0.62,
      "fatigue": 0.0
     },
     "away": {
-     "average": 10.89,
+     "average": 10.92,
      "home": 0.0,
-     "attack": -0.51,
-     "opp_defence": 1.06,
+     "attack": -0.56,
+     "opp_defence": 1.12,
      "fatigue": 0.0
     }
    },
@@ -253,19 +257,19 @@
    "lines": [
     {
      "line": 16.5,
-     "over": 0.817
+     "over": 0.806
     },
     {
      "line": 18.5,
-     "over": 0.687
+     "over": 0.676
     },
     {
      "line": 20.5,
-     "over": 0.528
+     "over": 0.52
     },
     {
      "line": 22.5,
-     "over": 0.364
+     "over": 0.36
     },
     {
      "line": 24.5,
@@ -275,12 +279,12 @@
    "call": {
     "side": "under",
     "line": 26.5,
-    "p": 0.882
+    "p": 0.879
    },
    "why": [
-    "Leyma Coruña: 9.4 threes expected (their offence produces 0.8 fewer than average; the opposing defence allows 0.6 fewer than average; home court adds -0.2).",
-    "Unicaja: 11.4 threes expected (their offence produces 0.5 fewer than average; the opposing defence allows 1.1 more than average).",
-    "In total, 20.8: 0.7 below a typical game in this league (21.6).",
+    "Leyma Coruña: 9.3 threes expected (their offence produces 0.9 fewer than average; the opposing defence allows 0.6 fewer than average; home court adds -0.2).",
+    "Unicaja: 11.5 threes expected (their offence produces 0.6 fewer than average; the opposing defence allows 1.1 more than average).",
+    "In total, 20.7: 0.8 below a typical game in this league (21.6).",
     "Call: under 26.5 (88% chance)."
    ]
   }
@@ -375,7 +379,7 @@
   }
  },
  "fit": {
-  "home_adv": 2.62,
+  "home_adv": 2.88,
   "b2b": 0.0,
   "n_games": 108
  },
@@ -946,7 +950,7 @@
      "pts": 16.8,
      "reb": 2.1,
      "ast": 5.5,
-     "fg3m": 2.7
+     "fg3m": 2.8
     },
     "lines": {
      "pts": {
@@ -1139,7 +1143,7 @@
      "min": 14.7
     },
     "proj": {
-     "pts": 4.9,
+     "pts": 4.8,
      "reb": 1.8,
      "ast": 0.6,
      "fg3m": 1.4
@@ -1237,7 +1241,7 @@
      "min": 18.9
     },
     "proj": {
-     "pts": 7.9,
+     "pts": 7.8,
      "reb": 2.8,
      "ast": 2.8,
      "fg3m": 0.0
@@ -1278,7 +1282,7 @@
    "stat": "reb",
    "side": "under",
    "line": 81.5,
-   "p": 0.859
+   "p": 0.856
   },
   {
    "stat": "ast",
@@ -1290,7 +1294,7 @@
    "stat": "fg3m",
    "side": "under",
    "line": 26.5,
-   "p": 0.882
+   "p": 0.879
   }
  ]
 }

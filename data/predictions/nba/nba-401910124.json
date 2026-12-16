@@ -2,47 +2,47 @@
  "id": "nba-401910124",
  "league": "nba",
  "date": "2026-12-17T01:00:00Z",
- "made_at": "2026-12-16T23:25:38Z",
- "model": "1.0",
+ "made_at": "2026-12-16T23:51:29Z",
+ "model": "1.1",
  "home": "nba-4",
  "away": "nba-26",
  "win": {
-  "home": 0.607,
-  "away": 0.393
+  "home": 0.622,
+  "away": 0.378
  },
  "margin": {
-  "mean": 4.0,
-  "sd": 14.74
+  "mean": 3.8,
+  "sd": 12.13
  },
  "spread": {
   "fav": "home",
-  "line": 4.5,
-  "p": 0.486
+  "line": 3.5,
+  "p": 0.509
  },
  "score": {
   "home": 113,
-  "away": 109
+  "away": 110
  },
  "stats": {
   "pts": {
-   "home": 113.0,
-   "away": 109.0,
-   "total": 222.0,
-   "sd_total": 19.0,
-   "sd_margin": 14.74,
+   "home": 113.2,
+   "away": 109.5,
+   "total": 222.7,
+   "sd_total": 18.96,
+   "sd_margin": 12.13,
    "parts": {
     "home": {
-     "average": 111.67,
+     "average": 111.77,
      "home": 1.62,
-     "attack": 1.24,
-     "opp_defence": 1.73,
+     "attack": 1.35,
+     "opp_defence": 1.86,
      "fatigue": 0.0
     },
     "away": {
-     "average": 111.67,
+     "average": 111.77,
      "home": 0.0,
-     "attack": -0.67,
-     "opp_defence": 4.23,
+     "attack": -0.81,
+     "opp_defence": 4.66,
      "fatigue": 0.0
     }
    },
@@ -57,59 +57,63 @@
    },
    "lines": [
     {
-     "line": 211.5,
-     "over": 0.709
+     "line": 212.5,
+     "over": 0.705
     },
     {
-     "line": 216.5,
-     "over": 0.613
+     "line": 217.5,
+     "over": 0.608
     },
     {
-     "line": 221.5,
-     "over": 0.51
+     "line": 222.5,
+     "over": 0.504
     },
     {
-     "line": 226.5,
-     "over": 0.405
+     "line": 227.5,
+     "over": 0.4
     },
     {
-     "line": 231.5,
-     "over": 0.308
+     "line": 232.5,
+     "over": 0.302
     }
    ],
    "call": {
     "side": "under",
     "line": 242.5,
-    "p": 0.86
+    "p": 0.852
    },
    "why": [
-    "Chicago Bulls: 116.3 points expected (their offence produces 1.2 more than average; the opposing defence allows 1.7 more than average; home court adds +1.6).",
-    "Utah Jazz: 115.2 points expected (the opposing defence allows 4.2 more than average).",
+    "Chicago Bulls: 116.6 points expected (their offence produces 1.3 more than average; the opposing defence allows 1.9 more than average; home court adds +1.6).",
+    "Utah Jazz: 115.6 points expected (the opposing defence allows 4.7 more than average).",
     "Chicago Bulls absences: -3.3 points.",
     "Utah Jazz absences: -6.2 points.",
-    "In total, 222.0: 3.4 below a typical game in this league (225.3).",
-    "Call: under 242.5 (86% chance)."
-   ]
+    "In total, 222.7: 2.6 below a typical game in this league (225.3).",
+    "Call: under 242.5 (85% chance)."
+   ],
+   "margin_adj": {
+    "home": -0.07,
+    "away": 0.07
+   }
   },
   "reb": {
-   "home": 41.9,
-   "away": 42.4,
-   "total": 84.2,
-   "sd_total": 9.09,
-   "sd_margin": 9.12,
+   "home": 43.3,
+   "away": 43.0,
+   "total": 86.3,
+   "sd_total": 8.82,
+   "sd_margin": 8.98,
    "parts": {
     "home": {
-     "average": 43.43,
-     "home": 0.13,
-     "attack": -0.56,
-     "opp_defence": 0.14,
+     "average": 43.57,
+     "home": 0.04,
+     "attack": 0.13,
+     "opp_defence": 0.81,
      "fatigue": 0.0
     },
     "away": {
-     "average": 43.43,
+     "average": 43.57,
      "home": 0.0,
-     "attack": 0.15,
-     "opp_defence": 0.73,
+     "attack": 0.17,
+     "opp_defence": 1.22,
      "fatigue": 0.0
     }
    },
@@ -124,59 +128,59 @@
    },
    "lines": [
     {
-     "line": 78.5,
-     "over": 0.736
+     "line": 80.5,
+     "over": 0.745
     },
     {
-     "line": 81.5,
-     "over": 0.619
+     "line": 83.5,
+     "over": 0.625
     },
     {
-     "line": 84.5,
-     "over": 0.489
+     "line": 86.5,
+     "over": 0.492
     },
     {
-     "line": 87.5,
-     "over": 0.36
+     "line": 89.5,
+     "over": 0.359
     },
     {
-     "line": 90.5,
-     "over": 0.246
+     "line": 92.5,
+     "over": 0.242
     }
    ],
    "call": {
     "side": "under",
-    "line": 94.5,
-    "p": 0.87
+    "line": 95.5,
+    "p": 0.851
    },
    "why": [
-    "Chicago Bulls: 43.1 rebounds expected (home court adds +0.1).",
-    "Utah Jazz: 44.3 rebounds expected (the opposing defence allows 0.7 more than average).",
+    "Chicago Bulls: 44.6 rebounds expected (the opposing defence allows 0.8 more than average; home court adds +0.0).",
+    "Utah Jazz: 45.0 rebounds expected (the opposing defence allows 1.2 more than average).",
     "Chicago Bulls absences: -1.2 rebounds.",
     "Utah Jazz absences: -2.0 rebounds.",
-    "In total, 84.2: 2.8 below a typical game in this league (87.1).",
-    "Call: under 94.5 (87% chance)."
+    "In total, 86.3: 0.8 below a typical game in this league (87.1).",
+    "Call: under 95.5 (85% chance)."
    ]
   },
   "ast": {
-   "home": 26.6,
-   "away": 25.2,
-   "total": 51.8,
-   "sd_total": 7.2,
-   "sd_margin": 6.74,
+   "home": 27.9,
+   "away": 26.4,
+   "total": 54.2,
+   "sd_total": 7.39,
+   "sd_margin": 6.91,
    "parts": {
     "home": {
-     "average": 25.7,
-     "home": 1.04,
-     "attack": 0.74,
-     "opp_defence": -0.45,
+     "average": 25.81,
+     "home": 0.92,
+     "attack": 1.25,
+     "opp_defence": 0.27,
      "fatigue": 0.0
     },
     "away": {
-     "average": 25.7,
+     "average": 25.81,
      "home": 0.0,
-     "attack": 0.37,
-     "opp_defence": 0.86,
+     "attack": 0.82,
+     "opp_defence": 1.5,
      "fatigue": 0.0
     }
    },
@@ -191,59 +195,59 @@
    },
    "lines": [
     {
-     "line": 45.5,
-     "over": 0.811
-    },
-    {
      "line": 48.5,
-     "over": 0.679
+     "over": 0.782
     },
     {
      "line": 51.5,
-     "over": 0.519
+     "over": 0.645
     },
     {
      "line": 54.5,
-     "over": 0.356
+     "over": 0.486
     },
     {
      "line": 57.5,
-     "over": 0.216
+     "over": 0.33
+    },
+    {
+     "line": 60.5,
+     "over": 0.199
     }
    ],
    "call": {
-    "side": "under",
-    "line": 59.5,
-    "p": 0.856
+    "side": "over",
+    "line": 46.5,
+    "p": 0.853
    },
    "why": [
-    "Chicago Bulls: 27.0 assists expected (their offence produces 0.7 more than average; home court adds +1.0).",
-    "Utah Jazz: 26.9 assists expected (the opposing defence allows 0.9 more than average).",
+    "Chicago Bulls: 28.2 assists expected (their offence produces 1.2 more than average; home court adds +0.9).",
+    "Utah Jazz: 28.1 assists expected (their offence produces 0.8 more than average; the opposing defence allows 1.5 more than average).",
     "Chicago Bulls absences: -0.4 assists.",
     "Utah Jazz absences: -1.7 assists.",
-    "In total, 51.8: 0.7 below a typical game in this league (52.6).",
-    "Call: under 59.5 (86% chance)."
+    "In total, 54.2: 1.7 above a typical game in this league (52.6).",
+    "Call: over 46.5 (85% chance)."
    ]
   },
   "fg3m": {
-   "home": 13.2,
-   "away": 11.6,
-   "total": 24.9,
-   "sd_total": 5.05,
-   "sd_margin": 5.25,
+   "home": 14.1,
+   "away": 11.8,
+   "total": 25.9,
+   "sd_total": 5.08,
+   "sd_margin": 5.35,
    "parts": {
     "home": {
-     "average": 13.22,
-     "home": 0.13,
-     "attack": 0.6,
-     "opp_defence": -0.27,
+     "average": 13.07,
+     "home": 0.25,
+     "attack": 0.75,
+     "opp_defence": 0.52,
      "fatigue": 0.0
     },
     "away": {
-     "average": 13.22,
+     "average": 13.07,
      "home": 0.0,
-     "attack": -0.19,
-     "opp_defence": -0.6,
+     "attack": -0.39,
+     "opp_defence": -0.1,
      "fatigue": 0.0
     }
    },
@@ -258,38 +262,38 @@
    },
    "lines": [
     {
-     "line": 20.5,
-     "over": 0.806
+     "line": 21.5,
+     "over": 0.808
     },
     {
-     "line": 22.5,
-     "over": 0.68
+     "line": 23.5,
+     "over": 0.683
     },
     {
-     "line": 24.5,
-     "over": 0.528
+     "line": 25.5,
+     "over": 0.533
     },
     {
-     "line": 26.5,
-     "over": 0.372
+     "line": 27.5,
+     "over": 0.378
     },
     {
-     "line": 28.5,
-     "over": 0.235
+     "line": 29.5,
+     "over": 0.24
     }
    ],
    "call": {
     "side": "under",
-    "line": 30.5,
-    "p": 0.868
+    "line": 31.5,
+    "p": 0.864
    },
    "why": [
-    "Chicago Bulls: 13.7 threes expected (their offence produces 0.6 more than average; home court adds +0.1).",
-    "Utah Jazz: 12.4 threes expected (the opposing defence allows 0.6 fewer than average).",
+    "Chicago Bulls: 14.6 threes expected (their offence produces 0.7 more than average; the opposing defence allows 0.5 more than average; home court adds +0.2).",
+    "Utah Jazz: 12.6 threes expected (their offence produces 0.4 fewer than average).",
     "Chicago Bulls absences: -0.5 threes.",
     "Utah Jazz absences: -0.8 threes.",
-    "In total, 24.9: 1.8 below a typical game in this league (26.7).",
-    "Call: under 30.5 (87% chance)."
+    "In total, 25.9: 0.7 below a typical game in this league (26.7).",
+    "Call: under 31.5 (86% chance)."
    ]
   }
  },
@@ -445,8 +449,8 @@
   }
  },
  "fit": {
-  "home_adv": 1.62,
-  "b2b": -0.58,
+  "home_adv": 1.63,
+  "b2b": -2.1,
   "n_games": 1705
  },
  "players": {
@@ -473,9 +477,9 @@
     },
     "proj": {
      "pts": 16.4,
-     "reb": 5.0,
-     "ast": 1.8,
-     "fg3m": 1.9
+     "reb": 5.1,
+     "ast": 1.9,
+     "fg3m": 2.0
     },
     "lines": {
      "pts": {
@@ -484,8 +488,8 @@
       "n": 10
      },
      "reb": {
-      "line": 4.5,
-      "hits": 7,
+      "line": 5.5,
+      "hits": 3,
       "n": 10
      },
      "ast": {
@@ -494,8 +498,8 @@
       "n": 10
      },
      "fg3m": {
-      "line": 1.5,
-      "hits": 7,
+      "line": 2.5,
+      "hits": 4,
       "n": 10
      }
     }
@@ -522,9 +526,9 @@
     },
     "proj": {
      "pts": 8.1,
-     "reb": 3.1,
-     "ast": 1.8,
-     "fg3m": 1.0
+     "reb": 3.2,
+     "ast": 1.9,
+     "fg3m": 1.1
     },
     "lines": {
      "pts": {
@@ -543,8 +547,8 @@
       "n": 10
      },
      "fg3m": {
-      "line": 0.5,
-      "hits": 6,
+      "line": 1.5,
+      "hits": 3,
       "n": 10
      }
     }
@@ -571,9 +575,9 @@
     },
     "proj": {
      "pts": 11.5,
-     "reb": 6.7,
-     "ast": 9.1,
-     "fg3m": 1.1
+     "reb": 6.9,
+     "ast": 9.6,
+     "fg3m": 1.2
     },
     "lines": {
      "pts": {
@@ -619,10 +623,10 @@
      "min": 24.2
     },
     "proj": {
-     "pts": 12.6,
-     "reb": 3.7,
-     "ast": 2.0,
-     "fg3m": 3.0
+     "pts": 12.7,
+     "reb": 3.8,
+     "ast": 2.1,
+     "fg3m": 3.2
     },
     "lines": {
      "pts": {
@@ -636,13 +640,13 @@
       "n": 10
      },
      "ast": {
-      "line": 1.5,
+      "line": 2.5,
       "hits": 3,
       "n": 10
      },
      "fg3m": {
-      "line": 2.5,
-      "hits": 7,
+      "line": 3.5,
+      "hits": 5,
       "n": 10
      }
     }
@@ -669,9 +673,9 @@
     },
     "proj": {
      "pts": 12.3,
-     "reb": 7.2,
-     "ast": 2.5,
-     "fg3m": 2.0
+     "reb": 7.4,
+     "ast": 2.7,
+     "fg3m": 2.2
     },
     "lines": {
      "pts": {
@@ -717,9 +721,9 @@
      "min": 22.1
     },
     "proj": {
-     "pts": 12.6,
-     "reb": 2.7,
-     "ast": 4.7,
+     "pts": 12.7,
+     "reb": 2.8,
+     "ast": 4.9,
      "fg3m": 0.2
     },
     "lines": {
@@ -767,7 +771,7 @@
     },
     "proj": {
      "pts": 7.8,
-     "reb": 4.2,
+     "reb": 4.3,
      "ast": 1.1,
      "fg3m": 0.0
     },
@@ -816,9 +820,9 @@
     },
     "proj": {
      "pts": 5.8,
-     "reb": 2.6,
-     "ast": 1.1,
-     "fg3m": 1.1
+     "reb": 2.7,
+     "ast": 1.2,
+     "fg3m": 1.2
     },
     "lines": {
      "pts": {
@@ -866,8 +870,8 @@
     "proj": {
      "pts": 9.2,
      "reb": 1.7,
-     "ast": 1.3,
-     "fg3m": 1.7
+     "ast": 1.4,
+     "fg3m": 1.8
     },
     "lines": {
      "pts": {
@@ -915,9 +919,9 @@
      "min": 35.8
     },
     "proj": {
-     "pts": 20.6,
+     "pts": 20.7,
      "reb": 3.6,
-     "ast": 6.1,
+     "ast": 6.4,
      "fg3m": 2.3
     },
     "lines": {
@@ -964,9 +968,9 @@
      "min": 31.5
     },
     "proj": {
-     "pts": 15.1,
+     "pts": 15.2,
      "reb": 4.9,
-     "ast": 1.6,
+     "ast": 1.7,
      "fg3m": 1.7
     },
     "lines": {
@@ -1013,9 +1017,9 @@
      "min": 25.2
     },
     "proj": {
-     "pts": 13.2,
-     "reb": 3.6,
-     "ast": 1.9,
+     "pts": 13.3,
+     "reb": 3.7,
+     "ast": 2.0,
      "fg3m": 2.1
     },
     "lines": {
@@ -1063,8 +1067,8 @@
     },
     "proj": {
      "pts": 10.6,
-     "reb": 6.2,
-     "ast": 1.8,
+     "reb": 6.3,
+     "ast": 1.9,
      "fg3m": 0.0
     },
     "lines": {
@@ -1112,8 +1116,8 @@
     },
     "proj": {
      "pts": 7.4,
-     "reb": 8.3,
-     "ast": 7.1,
+     "reb": 8.4,
+     "ast": 7.5,
      "fg3m": 0.5
     },
     "lines": {
@@ -1160,9 +1164,9 @@
      "min": 25.6
     },
     "proj": {
-     "pts": 11.8,
+     "pts": 11.9,
      "reb": 2.2,
-     "ast": 1.5,
+     "ast": 1.6,
      "fg3m": 2.4
     },
     "lines": {
@@ -1210,7 +1214,7 @@
     },
     "proj": {
      "pts": 2.6,
-     "reb": 1.7,
+     "reb": 1.8,
      "ast": 1.0,
      "fg3m": 0.3
     },
@@ -1226,8 +1230,8 @@
       "n": 10
      },
      "ast": {
-      "line": 0.5,
-      "hits": 5,
+      "line": 1.5,
+      "hits": 3,
       "n": 10
      },
      "fg3m": {
@@ -1259,8 +1263,8 @@
     },
     "proj": {
      "pts": 5.8,
-     "reb": 4.4,
-     "ast": 1.3,
+     "reb": 4.5,
+     "ast": 1.4,
      "fg3m": 0.3
     },
     "lines": {
@@ -1308,8 +1312,8 @@
     },
     "proj": {
      "pts": 8.4,
-     "reb": 1.6,
-     "ast": 2.1,
+     "reb": 1.7,
+     "ast": 2.2,
      "fg3m": 1.1
     },
     "lines": {
@@ -1342,25 +1346,25 @@
    "stat": "pts",
    "side": "under",
    "line": 242.5,
-   "p": 0.86
+   "p": 0.852
   },
   {
    "stat": "reb",
    "side": "under",
-   "line": 94.5,
-   "p": 0.87
+   "line": 95.5,
+   "p": 0.851
   },
   {
    "stat": "ast",
-   "side": "under",
-   "line": 59.5,
-   "p": 0.856
+   "side": "over",
+   "line": 46.5,
+   "p": 0.853
   },
   {
    "stat": "fg3m",
    "side": "under",
-   "line": 30.5,
-   "p": 0.868
+   "line": 31.5,
+   "p": 0.864
   }
  ]
 }

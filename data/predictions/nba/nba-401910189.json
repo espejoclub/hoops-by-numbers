@@ -2,17 +2,17 @@
  "id": "nba-401910189",
  "league": "nba",
  "date": "2026-12-26T22:00:00Z",
- "made_at": "2026-12-16T23:25:38Z",
- "model": "1.0",
+ "made_at": "2026-12-16T23:51:29Z",
+ "model": "1.1",
  "home": "nba-26",
  "away": "nba-11",
  "win": {
-  "home": 0.492,
-  "away": 0.508
+  "home": 0.489,
+  "away": 0.511
  },
  "margin": {
   "mean": -0.3,
-  "sd": 14.74
+  "sd": 12.13
  },
  "spread": {
   "fav": "away",
@@ -26,23 +26,23 @@
  "stats": {
   "pts": {
    "home": 113.4,
-   "away": 113.7,
-   "total": 227.0,
-   "sd_total": 19.0,
-   "sd_margin": 14.74,
+   "away": 113.8,
+   "total": 227.2,
+   "sd_total": 18.96,
+   "sd_margin": 12.13,
    "parts": {
     "home": {
-     "average": 111.67,
+     "average": 111.77,
      "home": 1.62,
-     "attack": -0.67,
-     "opp_defence": 0.74,
+     "attack": -0.81,
+     "opp_defence": 0.88,
      "fatigue": 0.0
     },
     "away": {
-     "average": 111.67,
+     "average": 111.77,
      "home": 0.0,
-     "attack": 0.28,
-     "opp_defence": 1.73,
+     "attack": 0.09,
+     "opp_defence": 1.86,
      "fatigue": 0.0
     }
    },
@@ -58,56 +58,60 @@
    "lines": [
     {
      "line": 217.5,
-     "over": 0.692
+     "over": 0.695
     },
     {
      "line": 222.5,
-     "over": 0.594
+     "over": 0.598
     },
     {
      "line": 227.5,
-     "over": 0.49
+     "over": 0.493
     },
     {
      "line": 232.5,
-     "over": 0.387
+     "over": 0.39
     },
     {
      "line": 237.5,
-     "over": 0.291
+     "over": 0.293
     }
    ],
    "call": {
     "side": "over",
-    "line": 206.5,
-    "p": 0.86
+    "line": 207.5,
+    "p": 0.85
    },
    "why": [
-    "Utah Jazz: 113.4 points expected (home court adds +1.6).",
-    "Indiana Pacers: 113.7 points expected (the opposing defence allows 1.7 more than average).",
-    "In total, 227.0: 1.7 above a typical game in this league (225.3).",
-    "Call: over 206.5 (86% chance)."
-   ]
+    "Utah Jazz: 113.5 points expected (home court adds +1.6).",
+    "Indiana Pacers: 113.7 points expected (the opposing defence allows 1.9 more than average).",
+    "In total, 227.2: 1.9 above a typical game in this league (225.3).",
+    "Call: over 207.5 (85% chance)."
+   ],
+   "margin_adj": {
+    "home": -0.07,
+    "away": 0.07
+   }
   },
   "reb": {
-   "home": 44.7,
-   "away": 43.2,
-   "total": 87.9,
-   "sd_total": 9.09,
-   "sd_margin": 9.12,
+   "home": 45.3,
+   "away": 43.5,
+   "total": 88.8,
+   "sd_total": 8.82,
+   "sd_margin": 8.98,
    "parts": {
     "home": {
-     "average": 43.43,
-     "home": 0.13,
-     "attack": 0.15,
-     "opp_defence": 0.95,
+     "average": 43.57,
+     "home": 0.04,
+     "attack": 0.17,
+     "opp_defence": 1.49,
      "fatigue": 0.0
     },
     "away": {
-     "average": 43.43,
+     "average": 43.57,
      "home": 0.0,
-     "attack": -0.35,
-     "opp_defence": 0.14,
+     "attack": -0.85,
+     "opp_defence": 0.81,
      "fatigue": 0.0
     }
    },
@@ -122,57 +126,57 @@
    },
    "lines": [
     {
-     "line": 81.5,
-     "over": 0.759
+     "line": 82.5,
+     "over": 0.763
     },
     {
-     "line": 84.5,
-     "over": 0.645
+     "line": 85.5,
+     "over": 0.646
     },
     {
-     "line": 87.5,
-     "over": 0.517
+     "line": 88.5,
+     "over": 0.514
     },
     {
-     "line": 90.5,
-     "over": 0.386
+     "line": 91.5,
+     "over": 0.38
     },
     {
-     "line": 93.5,
-     "over": 0.268
+     "line": 94.5,
+     "over": 0.259
     }
    ],
    "call": {
     "side": "over",
-    "line": 77.5,
-    "p": 0.873
+    "line": 79.5,
+    "p": 0.854
    },
    "why": [
-    "Utah Jazz: 44.7 rebounds expected (the opposing defence allows 0.9 more than average; home court adds +0.1).",
-    "Indiana Pacers: 43.2 rebounds expected.",
-    "In total, 87.9: 0.8 above a typical game in this league (87.1).",
-    "Call: over 77.5 (87% chance)."
+    "Utah Jazz: 45.3 rebounds expected (the opposing defence allows 1.5 more than average; home court adds +0.0).",
+    "Indiana Pacers: 43.5 rebounds expected (their offence produces 0.8 fewer than average; the opposing defence allows 0.8 more than average).",
+    "In total, 88.8: 1.7 above a typical game in this league (87.1).",
+    "Call: over 79.5 (85% chance)."
    ]
   },
   "ast": {
-   "home": 26.9,
-   "away": 26.0,
-   "total": 52.9,
-   "sd_total": 7.2,
-   "sd_margin": 6.74,
+   "home": 27.4,
+   "away": 27.3,
+   "total": 54.7,
+   "sd_total": 7.39,
+   "sd_margin": 6.91,
    "parts": {
     "home": {
-     "average": 25.7,
-     "home": 1.04,
-     "attack": 0.37,
-     "opp_defence": -0.16,
+     "average": 25.81,
+     "home": 0.92,
+     "attack": 0.82,
+     "opp_defence": -0.13,
      "fatigue": 0.0
     },
     "away": {
-     "average": 25.7,
+     "average": 25.81,
      "home": 0.0,
-     "attack": 0.74,
-     "opp_defence": -0.45,
+     "attack": 1.24,
+     "opp_defence": 0.27,
      "fatigue": 0.0
     }
    },
@@ -187,57 +191,57 @@
    },
    "lines": [
     {
-     "line": 46.5,
-     "over": 0.814
+     "line": 48.5,
+     "over": 0.8
     },
     {
-     "line": 49.5,
-     "over": 0.684
+     "line": 51.5,
+     "over": 0.669
     },
     {
-     "line": 52.5,
-     "over": 0.524
+     "line": 54.5,
+     "over": 0.512
     },
     {
-     "line": 55.5,
-     "over": 0.361
+     "line": 57.5,
+     "over": 0.354
     },
     {
-     "line": 58.5,
-     "over": 0.22
+     "line": 60.5,
+     "over": 0.217
     }
    ],
    "call": {
     "side": "over",
-    "line": 44.5,
-    "p": 0.879
+    "line": 46.5,
+    "p": 0.867
    },
    "why": [
-    "Utah Jazz: 26.9 assists expected (home court adds +1.0).",
-    "Indiana Pacers: 26.0 assists expected (their offence produces 0.7 more than average).",
-    "In total, 52.9: 0.4 above a typical game in this league (52.6).",
-    "Call: over 44.5 (88% chance)."
+    "Utah Jazz: 27.4 assists expected (their offence produces 0.8 more than average; home court adds +0.9).",
+    "Indiana Pacers: 27.3 assists expected (their offence produces 1.2 more than average).",
+    "In total, 54.7: 2.2 above a typical game in this league (52.6).",
+    "Call: over 46.5 (87% chance)."
    ]
   },
   "fg3m": {
-   "home": 13.6,
-   "away": 12.2,
-   "total": 25.9,
-   "sd_total": 5.05,
-   "sd_margin": 5.25,
+   "home": 12.9,
+   "away": 13.2,
+   "total": 26.1,
+   "sd_total": 5.08,
+   "sd_margin": 5.35,
    "parts": {
     "home": {
-     "average": 13.22,
-     "home": 0.13,
-     "attack": -0.19,
-     "opp_defence": 0.47,
+     "average": 13.07,
+     "home": 0.25,
+     "attack": -0.39,
+     "opp_defence": 0.01,
      "fatigue": 0.0
     },
     "away": {
-     "average": 13.22,
+     "average": 13.07,
      "home": 0.0,
-     "attack": -0.7,
-     "opp_defence": -0.27,
+     "attack": -0.41,
+     "opp_defence": 0.52,
      "fatigue": 0.0
     }
    },
@@ -252,36 +256,36 @@
    },
    "lines": [
     {
-     "line": 21.5,
-     "over": 0.807
+     "line": 22.5,
+     "over": 0.763
     },
     {
-     "line": 23.5,
-     "over": 0.682
+     "line": 24.5,
+     "over": 0.626
     },
     {
-     "line": 25.5,
-     "over": 0.53
+     "line": 26.5,
+     "over": 0.471
     },
     {
-     "line": 27.5,
-     "over": 0.375
+     "line": 28.5,
+     "over": 0.32
     },
     {
-     "line": 29.5,
-     "over": 0.237
+     "line": 30.5,
+     "over": 0.195
     }
    ],
    "call": {
     "side": "under",
     "line": 31.5,
-    "p": 0.867
+    "p": 0.855
    },
    "why": [
-    "Utah Jazz: 13.6 threes expected (the opposing defence allows 0.5 more than average; home court adds +0.1).",
-    "Indiana Pacers: 12.2 threes expected (their offence produces 0.7 fewer than average).",
-    "In total, 25.9: 0.8 below a typical game in this league (26.7).",
-    "Call: under 31.5 (87% chance)."
+    "Utah Jazz: 12.9 threes expected (their offence produces 0.4 fewer than average; home court adds +0.2).",
+    "Indiana Pacers: 13.2 threes expected (their offence produces 0.4 fewer than average; the opposing defence allows 0.5 more than average).",
+    "In total, 26.1: 0.5 below a typical game in this league (26.7).",
+    "Call: under 31.5 (86% chance)."
    ]
   }
  },
@@ -378,8 +382,8 @@
   }
  },
  "fit": {
-  "home_adv": 1.62,
-  "b2b": -0.58,
+  "home_adv": 1.63,
+  "b2b": -2.1,
   "n_games": 1705
  },
  "players": {
@@ -407,8 +411,8 @@
     "proj": {
      "pts": 21.4,
      "reb": 3.8,
-     "ast": 6.5,
-     "fg3m": 2.7
+     "ast": 6.6,
+     "fg3m": 2.5
     },
     "lines": {
      "pts": {
@@ -455,9 +459,9 @@
     },
     "proj": {
      "pts": 15.7,
-     "reb": 5.1,
-     "ast": 1.7,
-     "fg3m": 2.0
+     "reb": 5.2,
+     "ast": 1.8,
+     "fg3m": 1.9
     },
     "lines": {
      "pts": {
@@ -520,8 +524,8 @@
       "n": 10
      },
      "ast": {
-      "line": 3.5,
-      "hits": 6,
+      "line": 4.5,
+      "hits": 4,
       "n": 10
      },
      "fg3m": {
@@ -553,9 +557,9 @@
     },
     "proj": {
      "pts": 13.8,
-     "reb": 3.8,
+     "reb": 3.9,
      "ast": 2.0,
-     "fg3m": 2.5
+     "fg3m": 2.3
     },
     "lines": {
      "pts": {
@@ -602,7 +606,7 @@
     },
     "proj": {
      "pts": 11.0,
-     "reb": 6.5,
+     "reb": 6.6,
      "ast": 2.0,
      "fg3m": 0.0
     },
@@ -618,8 +622,8 @@
       "n": 9
      },
      "ast": {
-      "line": 1.5,
-      "hits": 6,
+      "line": 2.5,
+      "hits": 3,
       "n": 9
      },
      "fg3m": {
@@ -651,8 +655,8 @@
     },
     "proj": {
      "pts": 7.7,
-     "reb": 8.8,
-     "ast": 7.6,
+     "reb": 8.9,
+     "ast": 7.7,
      "fg3m": 0.6
     },
     "lines": {
@@ -701,8 +705,8 @@
     "proj": {
      "pts": 12.3,
      "reb": 2.3,
-     "ast": 1.6,
-     "fg3m": 2.8
+     "ast": 1.7,
+     "fg3m": 2.7
     },
     "lines": {
      "pts": {
@@ -749,7 +753,7 @@
     },
     "proj": {
      "pts": 2.7,
-     "reb": 1.8,
+     "reb": 1.9,
      "ast": 1.1,
      "fg3m": 0.4
     },
@@ -798,7 +802,7 @@
     },
     "proj": {
      "pts": 6.0,
-     "reb": 4.6,
+     "reb": 4.7,
      "ast": 1.4,
      "fg3m": 0.4
     },
@@ -850,8 +854,8 @@
     "proj": {
      "pts": 11.5,
      "reb": 2.5,
-     "ast": 6.7,
-     "fg3m": 1.8
+     "ast": 7.1,
+     "fg3m": 1.9
     },
     "lines": {
      "pts": {
@@ -865,7 +869,7 @@
       "n": 10
      },
      "ast": {
-      "line": 6.5,
+      "line": 7.5,
       "hits": 5,
       "n": 10
      },
@@ -899,8 +903,8 @@
     "proj": {
      "pts": 21.9,
      "reb": 5.3,
-     "ast": 3.0,
-     "fg3m": 2.2
+     "ast": 3.1,
+     "fg3m": 2.3
     },
     "lines": {
      "pts": {
@@ -914,8 +918,8 @@
       "n": 10
      },
      "ast": {
-      "line": 2.5,
-      "hits": 6,
+      "line": 3.5,
+      "hits": 4,
       "n": 10
      },
      "fg3m": {
@@ -948,8 +952,8 @@
     "proj": {
      "pts": 12.7,
      "reb": 4.5,
-     "ast": 2.6,
-     "fg3m": 1.7
+     "ast": 2.8,
+     "fg3m": 1.9
     },
     "lines": {
      "pts": {
@@ -997,8 +1001,8 @@
     "proj": {
      "pts": 14.0,
      "reb": 4.2,
-     "ast": 0.9,
-     "fg3m": 1.9
+     "ast": 1.0,
+     "fg3m": 2.0
     },
     "lines": {
      "pts": {
@@ -1017,8 +1021,8 @@
       "n": 10
      },
      "fg3m": {
-      "line": 1.5,
-      "hits": 7,
+      "line": 2.5,
+      "hits": 4,
       "n": 10
      }
     }
@@ -1045,8 +1049,8 @@
     },
     "proj": {
      "pts": 13.1,
-     "reb": 11.8,
-     "ast": 1.9,
+     "reb": 11.9,
+     "ast": 2.0,
      "fg3m": 0.0
     },
     "lines": {
@@ -1061,8 +1065,8 @@
       "n": 10
      },
      "ast": {
-      "line": 1.5,
-      "hits": 6,
+      "line": 2.5,
+      "hits": 3,
       "n": 10
      },
      "fg3m": {
@@ -1095,8 +1099,8 @@
     "proj": {
      "pts": 10.9,
      "reb": 4.0,
-     "ast": 1.4,
-     "fg3m": 1.4
+     "ast": 1.5,
+     "fg3m": 1.5
     },
     "lines": {
      "pts": {
@@ -1145,12 +1149,12 @@
      "pts": 5.0,
      "reb": 3.2,
      "ast": 1.3,
-     "fg3m": 0.5
+     "fg3m": 0.6
     },
     "lines": {
      "pts": {
-      "line": 4.5,
-      "hits": 3,
+      "line": 5.5,
+      "hits": 2,
       "n": 9
      },
      "reb": {
@@ -1193,7 +1197,7 @@
     "proj": {
      "pts": 4.3,
      "reb": 1.9,
-     "ast": 3.5,
+     "ast": 3.6,
      "fg3m": 0.6
     },
     "lines": {
@@ -1240,10 +1244,10 @@
      "min": 18.2
     },
     "proj": {
-     "pts": 8.0,
+     "pts": 8.1,
      "reb": 2.5,
-     "ast": 1.8,
-     "fg3m": 0.8
+     "ast": 1.9,
+     "fg3m": 0.9
     },
     "lines": {
      "pts": {
@@ -1274,26 +1278,26 @@
   {
    "stat": "pts",
    "side": "over",
-   "line": 206.5,
-   "p": 0.86
+   "line": 207.5,
+   "p": 0.85
   },
   {
    "stat": "reb",
    "side": "over",
-   "line": 77.5,
-   "p": 0.873
+   "line": 79.5,
+   "p": 0.854
   },
   {
    "stat": "ast",
    "side": "over",
-   "line": 44.5,
-   "p": 0.879
+   "line": 46.5,
+   "p": 0.867
   },
   {
    "stat": "fg3m",
    "side": "under",
    "line": 31.5,
-   "p": 0.867
+   "p": 0.855
   }
  ]
 }

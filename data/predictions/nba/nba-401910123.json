@@ -2,48 +2,48 @@
  "id": "nba-401910123",
  "league": "nba",
  "date": "2026-12-17T00:30:00Z",
- "made_at": "2026-12-16T23:25:38Z",
- "model": "1.0",
+ "made_at": "2026-12-16T23:51:29Z",
+ "model": "1.1",
  "home": "nba-28",
  "away": "nba-24",
  "win": {
-  "home": 0.255,
-  "away": 0.745
+  "home": 0.204,
+  "away": 0.796
  },
  "margin": {
-  "mean": -9.7,
-  "sd": 14.74
+  "mean": -10.0,
+  "sd": 12.13
  },
  "spread": {
   "fav": "away",
-  "line": 9.5,
-  "p": 0.505
+  "line": 10.5,
+  "p": 0.484
  },
  "score": {
-  "home": 101,
+  "home": 100,
   "away": 110
  },
  "stats": {
   "pts": {
-   "home": 100.6,
-   "away": 110.3,
-   "total": 211.0,
-   "sd_total": 19.0,
-   "sd_margin": 14.74,
+   "home": 100.5,
+   "away": 110.5,
+   "total": 211.1,
+   "sd_total": 18.96,
+   "sd_margin": 12.13,
    "parts": {
     "home": {
-     "average": 111.67,
+     "average": 111.77,
      "home": 1.62,
-     "attack": 0.24,
-     "opp_defence": -4.01,
-     "fatigue": 1.47
+     "attack": 0.25,
+     "opp_defence": -4.17,
+     "fatigue": 1.51
     },
     "away": {
-     "average": 111.67,
+     "average": 111.77,
      "home": 0.0,
-     "attack": 2.06,
-     "opp_defence": -0.01,
-     "fatigue": -0.58
+     "attack": 2.22,
+     "opp_defence": -0.13,
+     "fatigue": -0.6
     }
    },
    "out": {
@@ -57,60 +57,64 @@
    },
    "lines": [
     {
-     "line": 200.5,
-     "over": 0.709
+     "line": 201.5,
+     "over": 0.693
     },
     {
-     "line": 205.5,
-     "over": 0.613
+     "line": 206.5,
+     "over": 0.596
     },
     {
-     "line": 210.5,
-     "over": 0.51
+     "line": 211.5,
+     "over": 0.491
     },
     {
-     "line": 215.5,
-     "over": 0.406
+     "line": 216.5,
+     "over": 0.388
     },
     {
-     "line": 220.5,
-     "over": 0.308
+     "line": 221.5,
+     "over": 0.291
     }
    ],
    "call": {
     "side": "under",
     "line": 231.5,
-    "p": 0.86
+    "p": 0.859
    },
    "why": [
-    "Toronto Raptors: 111.0 points expected (the opposing defence allows 4.0 fewer than average; home court adds +1.6; fatigue (back-to-back games) moves it +1.5).",
-    "San Antonio Spurs: 113.1 points expected (their offence produces 2.1 more than average; fatigue (back-to-back games) moves it -0.6).",
+    "Toronto Raptors: 111.0 points expected (the opposing defence allows 4.2 fewer than average; home court adds +1.6; fatigue (back-to-back games) moves it +1.5).",
+    "San Antonio Spurs: 113.3 points expected (their offence produces 2.2 more than average; fatigue (back-to-back games) moves it -0.6).",
     "Toronto Raptors absences: -10.3 points.",
     "San Antonio Spurs absences: -2.8 points.",
-    "In total, 211.0: 14.4 below a typical game in this league (225.3).",
+    "In total, 211.1: 14.2 below a typical game in this league (225.3).",
     "Call: under 231.5 (86% chance)."
-   ]
+   ],
+   "margin_adj": {
+    "home": -0.11,
+    "away": 0.11
+   }
   },
   "reb": {
-   "home": 37.6,
-   "away": 41.6,
-   "total": 79.2,
-   "sd_total": 9.09,
-   "sd_margin": 9.12,
+   "home": 37.4,
+   "away": 42.2,
+   "total": 79.6,
+   "sd_total": 8.82,
+   "sd_margin": 8.98,
    "parts": {
     "home": {
-     "average": 43.43,
-     "home": 0.13,
-     "attack": -1.39,
-     "opp_defence": 0.56,
-     "fatigue": -0.43
+     "average": 43.57,
+     "home": 0.04,
+     "attack": -1.41,
+     "opp_defence": -0.1,
+     "fatigue": -0.03
     },
     "away": {
-     "average": 43.43,
+     "average": 43.57,
      "home": 0.0,
-     "attack": 1.93,
-     "opp_defence": -1.15,
-     "fatigue": -0.2
+     "attack": 2.43,
+     "opp_defence": -0.94,
+     "fatigue": -0.44
     }
    },
    "out": {
@@ -125,59 +129,59 @@
    "lines": [
     {
      "line": 73.5,
-     "over": 0.734
+     "over": 0.754
     },
     {
      "line": 76.5,
-     "over": 0.615
+     "over": 0.636
     },
     {
      "line": 79.5,
-     "over": 0.485
+     "over": 0.503
     },
     {
      "line": 82.5,
-     "over": 0.357
+     "over": 0.369
     },
     {
      "line": 85.5,
-     "over": 0.243
+     "over": 0.25
     }
    ],
    "call": {
     "side": "under",
     "line": 89.5,
-    "p": 0.872
+    "p": 0.87
    },
    "why": [
-    "Toronto Raptors: 42.3 rebounds expected (their offence produces 1.4 fewer than average; home court adds +0.1; fatigue (back-to-back games) moves it -0.4).",
-    "San Antonio Spurs: 44.0 rebounds expected (their offence produces 1.9 more than average; the opposing defence allows 1.1 fewer than average; fatigue (back-to-back games) moves it -0.2).",
+    "Toronto Raptors: 42.1 rebounds expected (their offence produces 1.4 fewer than average; home court adds +0.0; fatigue (back-to-back games) moves it -0.0).",
+    "San Antonio Spurs: 44.6 rebounds expected (their offence produces 2.4 more than average; the opposing defence allows 0.9 fewer than average; fatigue (back-to-back games) moves it -0.4).",
     "Toronto Raptors absences: -4.7 rebounds.",
     "San Antonio Spurs absences: -2.4 rebounds.",
-    "In total, 79.2: 7.9 below a typical game in this league (87.1).",
+    "In total, 79.6: 7.5 below a typical game in this league (87.1).",
     "Call: under 89.5 (87% chance)."
    ]
   },
   "ast": {
-   "home": 27.0,
-   "away": 24.5,
-   "total": 51.4,
-   "sd_total": 7.2,
-   "sd_margin": 6.74,
+   "home": 27.3,
+   "away": 24.4,
+   "total": 51.7,
+   "sd_total": 7.39,
+   "sd_margin": 6.91,
    "parts": {
     "home": {
-     "average": 25.7,
-     "home": 1.04,
-     "attack": 0.98,
-     "opp_defence": -0.48,
-     "fatigue": 0.85
+     "average": 25.81,
+     "home": 0.92,
+     "attack": 1.66,
+     "opp_defence": -0.75,
+     "fatigue": 0.8
     },
     "away": {
-     "average": 25.7,
+     "average": 25.81,
      "home": 0.0,
-     "attack": 1.02,
-     "opp_defence": -1.08,
-     "fatigue": -0.4
+     "attack": 1.3,
+     "opp_defence": -1.65,
+     "fatigue": -0.31
     }
    },
    "out": {
@@ -192,59 +196,59 @@
    "lines": [
     {
      "line": 45.5,
-     "over": 0.794
+     "over": 0.798
     },
     {
      "line": 48.5,
-     "over": 0.657
+     "over": 0.666
     },
     {
      "line": 51.5,
-     "over": 0.495
+     "over": 0.509
     },
     {
      "line": 54.5,
-     "over": 0.334
+     "over": 0.35
     },
     {
      "line": 57.5,
-     "over": 0.199
+     "over": 0.215
     }
    ],
    "call": {
     "side": "under",
     "line": 59.5,
-    "p": 0.869
+    "p": 0.856
    },
    "why": [
-    "Toronto Raptors: 28.1 assists expected (their offence produces 1.0 more than average; the opposing defence allows 0.5 fewer than average; home court adds +1.0; fatigue (back-to-back games) moves it +0.9).",
-    "San Antonio Spurs: 25.2 assists expected (their offence produces 1.0 more than average; the opposing defence allows 1.1 fewer than average; fatigue (back-to-back games) moves it -0.4).",
+    "Toronto Raptors: 28.4 assists expected (their offence produces 1.7 more than average; the opposing defence allows 0.7 fewer than average; home court adds +0.9; fatigue (back-to-back games) moves it +0.8).",
+    "San Antonio Spurs: 25.1 assists expected (their offence produces 1.3 more than average; the opposing defence allows 1.6 fewer than average; fatigue (back-to-back games) moves it -0.3).",
     "Toronto Raptors absences: -1.1 assists.",
     "San Antonio Spurs absences: -0.8 assists.",
-    "In total, 51.4: 1.2 below a typical game in this league (52.6).",
-    "Call: under 59.5 (87% chance)."
+    "In total, 51.7: 0.9 below a typical game in this league (52.6).",
+    "Call: under 59.5 (86% chance)."
    ]
   },
   "fg3m": {
-   "home": 10.5,
+   "home": 10.1,
    "away": 11.9,
-   "total": 22.5,
-   "sd_total": 5.05,
-   "sd_margin": 5.25,
+   "total": 22.1,
+   "sd_total": 5.08,
+   "sd_margin": 5.35,
    "parts": {
     "home": {
-     "average": 13.22,
-     "home": 0.13,
-     "attack": -1.35,
-     "opp_defence": -0.38,
+     "average": 13.07,
+     "home": 0.25,
+     "attack": -1.71,
+     "opp_defence": -0.42,
      "fatigue": 0.36
     },
     "away": {
-     "average": 13.22,
+     "average": 13.07,
      "home": 0.0,
-     "attack": -0.24,
-     "opp_defence": -0.76,
-     "fatigue": -0.11
+     "attack": -0.12,
+     "opp_defence": -0.89,
+     "fatigue": 0.08
     }
    },
    "out": {
@@ -259,37 +263,37 @@
    "lines": [
     {
      "line": 18.5,
-     "over": 0.783
+     "over": 0.759
     },
     {
      "line": 20.5,
-     "over": 0.651
+     "over": 0.621
     },
     {
      "line": 22.5,
-     "over": 0.496
+     "over": 0.466
     },
     {
      "line": 24.5,
-     "over": 0.343
+     "over": 0.316
     },
     {
      "line": 26.5,
-     "over": 0.212
+     "over": 0.191
     }
    ],
    "call": {
     "side": "under",
-    "line": 28.5,
-    "p": 0.884
+    "line": 27.5,
+    "p": 0.858
    },
    "why": [
-    "Toronto Raptors: 12.0 threes expected (their offence produces 1.4 fewer than average; the opposing defence allows 0.4 fewer than average; home court adds +0.1; fatigue (back-to-back games) moves it +0.4).",
-    "San Antonio Spurs: 12.1 threes expected (the opposing defence allows 0.8 fewer than average; fatigue (back-to-back games) moves it -0.1).",
+    "Toronto Raptors: 11.6 threes expected (their offence produces 1.7 fewer than average; the opposing defence allows 0.4 fewer than average; home court adds +0.2; fatigue (back-to-back games) moves it +0.4).",
+    "San Antonio Spurs: 12.1 threes expected (the opposing defence allows 0.9 fewer than average; fatigue (back-to-back games) moves it +0.1).",
     "Toronto Raptors absences: -1.4 threes.",
     "San Antonio Spurs absences: -0.2 threes.",
-    "In total, 22.5: 4.2 below a typical game in this league (26.7).",
-    "Call: under 28.5 (88% chance)."
+    "In total, 22.1: 4.6 below a typical game in this league (26.7).",
+    "Call: under 27.5 (86% chance)."
    ]
   }
  },
@@ -495,8 +499,8 @@
   }
  },
  "fit": {
-  "home_adv": 1.62,
-  "b2b": -0.58,
+  "home_adv": 1.63,
+  "b2b": -2.1,
   "n_games": 1705
  },
  "players": {
@@ -522,9 +526,9 @@
      "min": 37.2
     },
     "proj": {
-     "pts": 28.6,
-     "reb": 6.1,
-     "ast": 6.1,
+     "pts": 28.5,
+     "reb": 6.0,
+     "ast": 6.2,
      "fg3m": 0.9
     },
     "lines": {
@@ -574,7 +578,7 @@
      "pts": 9.0,
      "reb": 3.4,
      "ast": 1.8,
-     "fg3m": 1.6
+     "fg3m": 1.5
     },
     "lines": {
      "pts": {
@@ -622,7 +626,7 @@
     "proj": {
      "pts": 14.4,
      "reb": 4.0,
-     "ast": 8.4,
+     "ast": 8.5,
      "fg3m": 2.1
     },
     "lines": {
@@ -632,8 +636,8 @@
       "n": 9
      },
      "reb": {
-      "line": 4.5,
-      "hits": 4,
+      "line": 3.5,
+      "hits": 5,
       "n": 9
      },
      "ast": {
@@ -719,7 +723,7 @@
     },
     "proj": {
      "pts": 7.0,
-     "reb": 4.2,
+     "reb": 4.1,
      "ast": 0.7,
      "fg3m": 1.1
     },
@@ -867,8 +871,8 @@
     "proj": {
      "pts": 16.1,
      "reb": 3.5,
-     "ast": 3.9,
-     "fg3m": 1.7
+     "ast": 4.0,
+     "fg3m": 1.6
     },
     "lines": {
      "pts": {
@@ -966,7 +970,7 @@
     },
     "proj": {
      "pts": 12.0,
-     "reb": 3.2,
+     "reb": 3.3,
      "ast": 2.6,
      "fg3m": 2.0
     },
@@ -1014,8 +1018,8 @@
      "min": 35.1
     },
     "proj": {
-     "pts": 33.4,
-     "reb": 11.2,
+     "pts": 33.5,
+     "reb": 11.3,
      "ast": 2.6,
      "fg3m": 2.2
     },
@@ -1064,7 +1068,7 @@
     },
     "proj": {
      "pts": 18.1,
-     "reb": 5.2,
+     "reb": 5.3,
      "ast": 6.3,
      "fg3m": 2.6
     },
@@ -1178,8 +1182,8 @@
       "n": 10
      },
      "ast": {
-      "line": 1.5,
-      "hits": 4,
+      "line": 0.5,
+      "hits": 7,
       "n": 10
      },
      "fg3m": {
@@ -1211,7 +1215,7 @@
     },
     "proj": {
      "pts": 11.6,
-     "reb": 3.8,
+     "reb": 3.9,
      "ast": 5.0,
      "fg3m": 0.9
     },
@@ -1227,8 +1231,8 @@
       "n": 7
      },
      "ast": {
-      "line": 5.5,
-      "hits": 2,
+      "line": 4.5,
+      "hits": 5,
       "n": 7
      },
      "fg3m": {
@@ -1260,7 +1264,7 @@
     },
     "proj": {
      "pts": 17.8,
-     "reb": 3.6,
+     "reb": 3.7,
      "ast": 3.6,
      "fg3m": 0.8
     },
@@ -1309,7 +1313,7 @@
     },
     "proj": {
      "pts": 7.0,
-     "reb": 4.3,
+     "reb": 4.4,
      "ast": 1.5,
      "fg3m": 0.5
     },
@@ -1392,25 +1396,25 @@
    "stat": "pts",
    "side": "under",
    "line": 231.5,
-   "p": 0.86
+   "p": 0.859
   },
   {
    "stat": "reb",
    "side": "under",
    "line": 89.5,
-   "p": 0.872
+   "p": 0.87
   },
   {
    "stat": "ast",
    "side": "under",
    "line": 59.5,
-   "p": 0.869
+   "p": 0.856
   },
   {
    "stat": "fg3m",
    "side": "under",
-   "line": 28.5,
-   "p": 0.884
+   "line": 27.5,
+   "p": 0.858
   }
  ]
 }

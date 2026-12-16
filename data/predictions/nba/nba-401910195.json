@@ -2,22 +2,22 @@
  "id": "nba-401910195",
  "league": "nba",
  "date": "2026-12-27T20:30:00Z",
- "made_at": "2026-12-16T23:25:38Z",
- "model": "1.0",
+ "made_at": "2026-12-16T23:51:29Z",
+ "model": "1.1",
  "home": "nba-10",
  "away": "nba-25",
  "win": {
-  "home": 0.633,
-  "away": 0.367
+  "home": 0.673,
+  "away": 0.327
  },
  "margin": {
-  "mean": 5.0,
-  "sd": 14.74
+  "mean": 5.4,
+  "sd": 12.13
  },
  "spread": {
   "fav": "home",
   "line": 5.5,
-  "p": 0.486
+  "p": 0.498
  },
  "score": {
   "home": 115,
@@ -25,24 +25,24 @@
  },
  "stats": {
   "pts": {
-   "home": 114.9,
-   "away": 109.9,
-   "total": 224.8,
-   "sd_total": 19.0,
-   "sd_margin": 14.74,
+   "home": 115.0,
+   "away": 109.6,
+   "total": 224.5,
+   "sd_total": 18.96,
+   "sd_margin": 12.13,
    "parts": {
     "home": {
-     "average": 111.67,
+     "average": 111.77,
      "home": 1.62,
-     "attack": 2.96,
-     "opp_defence": -1.32,
+     "attack": 3.01,
+     "opp_defence": -1.65,
      "fatigue": 0.0
     },
     "away": {
-     "average": 111.67,
+     "average": 111.77,
      "home": 0.0,
-     "attack": 0.21,
-     "opp_defence": -1.96,
+     "attack": 0.19,
+     "opp_defence": -2.21,
      "fatigue": 0.0
     }
    },
@@ -58,56 +58,60 @@
    "lines": [
     {
      "line": 214.5,
-     "over": 0.707
+     "over": 0.701
     },
     {
      "line": 219.5,
-     "over": 0.611
+     "over": 0.604
     },
     {
      "line": 224.5,
-     "over": 0.507
+     "over": 0.5
     },
     {
      "line": 229.5,
-     "over": 0.403
+     "over": 0.396
     },
     {
      "line": 234.5,
-     "over": 0.306
+     "over": 0.299
     }
    ],
    "call": {
     "side": "under",
-    "line": 245.5,
-    "p": 0.862
+    "line": 244.5,
+    "p": 0.854
    },
    "why": [
-    "Houston Rockets: 114.9 points expected (their offence produces 3.0 more than average; the opposing defence allows 1.3 fewer than average; home court adds +1.6).",
-    "Oklahoma City Thunder: 109.9 points expected (the opposing defence allows 2.0 fewer than average).",
-    "In total, 224.8: 0.5 below a typical game in this league (225.3).",
-    "Call: under 245.5 (86% chance)."
-   ]
+    "Houston Rockets: 114.8 points expected (their offence produces 3.0 more than average; the opposing defence allows 1.7 fewer than average; home court adds +1.6).",
+    "Oklahoma City Thunder: 109.8 points expected (the opposing defence allows 2.2 fewer than average).",
+    "In total, 224.5: 0.8 below a typical game in this league (225.3).",
+    "Call: under 244.5 (85% chance)."
+   ],
+   "margin_adj": {
+    "home": 0.22,
+    "away": -0.22
+   }
   },
   "reb": {
-   "home": 45.4,
-   "away": 42.4,
-   "total": 87.8,
-   "sd_total": 9.09,
-   "sd_margin": 9.12,
+   "home": 46.2,
+   "away": 41.7,
+   "total": 87.9,
+   "sd_total": 8.82,
+   "sd_margin": 8.98,
    "parts": {
     "home": {
-     "average": 43.43,
-     "home": 0.13,
-     "attack": 0.78,
-     "opp_defence": 1.03,
+     "average": 43.57,
+     "home": 0.04,
+     "attack": 1.64,
+     "opp_defence": 0.93,
      "fatigue": 0.0
     },
     "away": {
-     "average": 43.43,
+     "average": 43.57,
      "home": 0.0,
-     "attack": 1.07,
-     "opp_defence": -2.05,
+     "attack": 0.68,
+     "opp_defence": -2.53,
      "fatigue": 0.0
     }
    },
@@ -123,15 +127,15 @@
    "lines": [
     {
      "line": 81.5,
-     "over": 0.756
+     "over": 0.766
     },
     {
      "line": 84.5,
-     "over": 0.642
+     "over": 0.65
     },
     {
      "line": 87.5,
-     "over": 0.514
+     "over": 0.518
     },
     {
      "line": 90.5,
@@ -139,40 +143,40 @@
     },
     {
      "line": 93.5,
-     "over": 0.266
+     "over": 0.263
     }
    ],
    "call": {
     "side": "over",
-    "line": 77.5,
-    "p": 0.872
+    "line": 78.5,
+    "p": 0.857
    },
    "why": [
-    "Houston Rockets: 45.4 rebounds expected (their offence produces 0.8 more than average; the opposing defence allows 1.0 more than average; home court adds +0.1).",
-    "Oklahoma City Thunder: 42.4 rebounds expected (their offence produces 1.1 more than average; the opposing defence allows 2.1 fewer than average).",
-    "In total, 87.8: 0.7 above a typical game in this league (87.1).",
-    "Call: over 77.5 (87% chance)."
+    "Houston Rockets: 46.2 rebounds expected (their offence produces 1.6 more than average; the opposing defence allows 0.9 more than average; home court adds +0.0).",
+    "Oklahoma City Thunder: 41.7 rebounds expected (their offence produces 0.7 more than average; the opposing defence allows 2.5 fewer than average).",
+    "In total, 87.9: 0.8 above a typical game in this league (87.1).",
+    "Call: over 78.5 (86% chance)."
    ]
   },
   "ast": {
-   "home": 27.9,
-   "away": 23.2,
-   "total": 51.2,
-   "sd_total": 7.2,
-   "sd_margin": 6.74,
+   "home": 27.3,
+   "away": 22.5,
+   "total": 49.8,
+   "sd_total": 7.39,
+   "sd_margin": 6.91,
    "parts": {
     "home": {
-     "average": 25.7,
-     "home": 1.04,
-     "attack": 1.32,
-     "opp_defence": -0.11,
+     "average": 25.81,
+     "home": 0.92,
+     "attack": 1.06,
+     "opp_defence": -0.53,
      "fatigue": 0.0
     },
     "away": {
-     "average": 25.7,
+     "average": 25.81,
      "home": 0.0,
-     "attack": -1.77,
-     "opp_defence": -0.69,
+     "attack": -2.06,
+     "opp_defence": -1.25,
      "fatigue": 0.0
     }
    },
@@ -187,57 +191,57 @@
    },
    "lines": [
     {
-     "line": 45.5,
-     "over": 0.785
+     "line": 43.5,
+     "over": 0.802
     },
     {
-     "line": 48.5,
-     "over": 0.646
+     "line": 46.5,
+     "over": 0.671
     },
     {
-     "line": 51.5,
-     "over": 0.483
+     "line": 49.5,
+     "over": 0.514
     },
     {
-     "line": 54.5,
-     "over": 0.323
+     "line": 52.5,
+     "over": 0.355
     },
     {
-     "line": 57.5,
-     "over": 0.19
+     "line": 55.5,
+     "over": 0.219
     }
    ],
    "call": {
     "side": "under",
-    "line": 59.5,
-    "p": 0.876
+    "line": 57.5,
+    "p": 0.853
    },
    "why": [
-    "Houston Rockets: 27.9 assists expected (their offence produces 1.3 more than average; home court adds +1.0).",
-    "Oklahoma City Thunder: 23.2 assists expected (their offence produces 1.8 fewer than average; the opposing defence allows 0.7 fewer than average).",
-    "In total, 51.2: 1.4 below a typical game in this league (52.6).",
-    "Call: under 59.5 (88% chance)."
+    "Houston Rockets: 27.3 assists expected (their offence produces 1.1 more than average; the opposing defence allows 0.5 fewer than average; home court adds +0.9).",
+    "Oklahoma City Thunder: 22.5 assists expected (their offence produces 2.1 fewer than average; the opposing defence allows 1.3 fewer than average).",
+    "In total, 49.8: 2.8 below a typical game in this league (52.6).",
+    "Call: under 57.5 (85% chance)."
    ]
   },
   "fg3m": {
-   "home": 13.8,
-   "away": 11.8,
-   "total": 25.6,
-   "sd_total": 5.05,
-   "sd_margin": 5.25,
+   "home": 13.3,
+   "away": 11.9,
+   "total": 25.2,
+   "sd_total": 5.08,
+   "sd_margin": 5.35,
    "parts": {
     "home": {
-     "average": 13.22,
-     "home": 0.13,
-     "attack": -0.68,
-     "opp_defence": 1.15,
+     "average": 13.07,
+     "home": 0.25,
+     "attack": -1.14,
+     "opp_defence": 1.13,
      "fatigue": 0.0
     },
     "away": {
-     "average": 13.22,
+     "average": 13.07,
      "home": 0.0,
-     "attack": -0.9,
-     "opp_defence": -0.55,
+     "attack": -0.31,
+     "opp_defence": -0.83,
      "fatigue": 0.0
     }
    },
@@ -253,35 +257,35 @@
    "lines": [
     {
      "line": 21.5,
-     "over": 0.791
+     "over": 0.769
     },
     {
      "line": 23.5,
-     "over": 0.661
+     "over": 0.634
     },
     {
      "line": 25.5,
-     "over": 0.507
+     "over": 0.479
     },
     {
      "line": 27.5,
-     "over": 0.353
+     "over": 0.328
     },
     {
      "line": 29.5,
-     "over": 0.22
+     "over": 0.201
     }
    ],
    "call": {
     "side": "under",
-    "line": 31.5,
-    "p": 0.879
+    "line": 30.5,
+    "p": 0.85
    },
    "why": [
-    "Houston Rockets: 13.8 threes expected (their offence produces 0.7 fewer than average; the opposing defence allows 1.1 more than average; home court adds +0.1).",
-    "Oklahoma City Thunder: 11.8 threes expected (their offence produces 0.9 fewer than average; the opposing defence allows 0.6 fewer than average).",
-    "In total, 25.6: 1.1 below a typical game in this league (26.7).",
-    "Call: under 31.5 (88% chance)."
+    "Houston Rockets: 13.3 threes expected (their offence produces 1.1 fewer than average; the opposing defence allows 1.1 more than average; home court adds +0.2).",
+    "Oklahoma City Thunder: 11.9 threes expected (the opposing defence allows 0.8 fewer than average).",
+    "In total, 25.2: 1.4 below a typical game in this league (26.7).",
+    "Call: under 30.5 (85% chance)."
    ]
   }
  },
@@ -378,8 +382,8 @@
   }
  },
  "fit": {
-  "home_adv": 1.62,
-  "b2b": -0.58,
+  "home_adv": 1.63,
+  "b2b": -2.1,
   "n_games": 1705
  },
  "players": {
@@ -406,9 +410,9 @@
     },
     "proj": {
      "pts": 21.5,
-     "reb": 5.2,
+     "reb": 5.3,
      "ast": 4.0,
-     "fg3m": 2.0
+     "fg3m": 1.9
     },
     "lines": {
      "pts": {
@@ -422,13 +426,13 @@
       "n": 10
      },
      "ast": {
-      "line": 4.5,
-      "hits": 3,
+      "line": 3.5,
+      "hits": 6,
       "n": 10
      },
      "fg3m": {
-      "line": 2.5,
-      "hits": 3,
+      "line": 1.5,
+      "hits": 5,
       "n": 10
      }
     }
@@ -455,9 +459,9 @@
     },
     "proj": {
      "pts": 18.5,
-     "reb": 7.3,
+     "reb": 7.4,
      "ast": 2.9,
-     "fg3m": 0.8
+     "fg3m": 0.7
     },
     "lines": {
      "pts": {
@@ -503,10 +507,10 @@
      "min": 31.7
     },
     "proj": {
-     "pts": 15.3,
-     "reb": 6.4,
-     "ast": 1.8,
-     "fg3m": 2.4
+     "pts": 15.4,
+     "reb": 6.5,
+     "ast": 1.7,
+     "fg3m": 2.3
     },
     "lines": {
      "pts": {
@@ -552,9 +556,9 @@
      "min": 34.2
     },
     "proj": {
-     "pts": 22.5,
-     "reb": 9.0,
-     "ast": 8.0,
+     "pts": 22.6,
+     "reb": 9.2,
+     "ast": 7.8,
      "fg3m": 0.9
     },
     "lines": {
@@ -603,7 +607,7 @@
     "proj": {
      "pts": 11.2,
      "reb": 2.3,
-     "ast": 6.1,
+     "ast": 6.0,
      "fg3m": 2.5
     },
     "lines": {
@@ -618,8 +622,8 @@
       "n": 8
      },
      "ast": {
-      "line": 6.5,
-      "hits": 4,
+      "line": 5.5,
+      "hits": 6,
       "n": 8
      },
      "fg3m": {
@@ -651,8 +655,8 @@
     },
     "proj": {
      "pts": 5.8,
-     "reb": 2.8,
-     "ast": 3.2,
+     "reb": 2.9,
+     "ast": 3.1,
      "fg3m": 0.8
     },
     "lines": {
@@ -700,9 +704,9 @@
     },
     "proj": {
      "pts": 9.8,
-     "reb": 5.6,
-     "ast": 1.7,
-     "fg3m": 1.4
+     "reb": 5.7,
+     "ast": 1.6,
+     "fg3m": 1.3
     },
     "lines": {
      "pts": {
@@ -751,7 +755,7 @@
      "pts": 8.0,
      "reb": 1.7,
      "ast": 2.0,
-     "fg3m": 2.1
+     "fg3m": 2.0
     },
     "lines": {
      "pts": {
@@ -765,13 +769,13 @@
       "n": 10
      },
      "ast": {
-      "line": 2.5,
-      "hits": 3,
+      "line": 1.5,
+      "hits": 4,
       "n": 10
      },
      "fg3m": {
-      "line": 2.5,
-      "hits": 3,
+      "line": 1.5,
+      "hits": 5,
       "n": 10
      }
     }
@@ -798,7 +802,7 @@
     },
     "proj": {
      "pts": 4.0,
-     "reb": 5.5,
+     "reb": 5.6,
      "ast": 0.9,
      "fg3m": 0.0
     },
@@ -848,9 +852,9 @@
      "min": 36.2
     },
     "proj": {
-     "pts": 30.6,
-     "reb": 4.0,
-     "ast": 6.2,
+     "pts": 30.5,
+     "reb": 3.9,
+     "ast": 6.0,
      "fg3m": 2.3
     },
     "lines": {
@@ -865,8 +869,8 @@
       "n": 9
      },
      "ast": {
-      "line": 6.5,
-      "hits": 5,
+      "line": 5.5,
+      "hits": 6,
       "n": 9
      },
      "fg3m": {
@@ -899,7 +903,7 @@
     "proj": {
      "pts": 16.7,
      "reb": 3.2,
-     "ast": 4.2,
+     "ast": 4.0,
      "fg3m": 1.3
     },
     "lines": {
@@ -948,7 +952,7 @@
     "proj": {
      "pts": 14.9,
      "reb": 2.5,
-     "ast": 1.5,
+     "ast": 1.4,
      "fg3m": 2.3
     },
     "lines": {
@@ -996,8 +1000,8 @@
     },
     "proj": {
      "pts": 7.0,
-     "reb": 10.5,
-     "ast": 3.2,
+     "reb": 10.3,
+     "ast": 3.1,
      "fg3m": 0.0
     },
     "lines": {
@@ -1045,8 +1049,8 @@
     },
     "proj": {
      "pts": 9.1,
-     "reb": 4.3,
-     "ast": 1.5,
+     "reb": 4.2,
+     "ast": 1.4,
      "fg3m": 2.0
     },
     "lines": {
@@ -1093,7 +1097,7 @@
      "min": 22.1
     },
     "proj": {
-     "pts": 10.1,
+     "pts": 10.0,
      "reb": 2.1,
      "ast": 1.6,
      "fg3m": 2.4
@@ -1143,8 +1147,8 @@
     },
     "proj": {
      "pts": 10.5,
-     "reb": 3.4,
-     "ast": 3.0,
+     "reb": 3.3,
+     "ast": 2.9,
      "fg3m": 1.9
     },
     "lines": {
@@ -1241,8 +1245,8 @@
     },
     "proj": {
      "pts": 12.9,
-     "reb": 9.9,
-     "ast": 2.1,
+     "reb": 9.8,
+     "ast": 2.0,
      "fg3m": 0.0
     },
     "lines": {
@@ -1274,26 +1278,26 @@
   {
    "stat": "pts",
    "side": "under",
-   "line": 245.5,
-   "p": 0.862
+   "line": 244.5,
+   "p": 0.854
   },
   {
    "stat": "reb",
    "side": "over",
-   "line": 77.5,
-   "p": 0.872
+   "line": 78.5,
+   "p": 0.857
   },
   {
    "stat": "ast",
    "side": "under",
-   "line": 59.5,
-   "p": 0.876
+   "line": 57.5,
+   "p": 0.853
   },
   {
    "stat": "fg3m",
    "side": "under",
-   "line": 31.5,
-   "p": 0.879
+   "line": 30.5,
+   "p": 0.85
   }
  ]
 }

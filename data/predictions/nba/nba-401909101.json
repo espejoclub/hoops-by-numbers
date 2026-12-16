@@ -2,22 +2,22 @@
  "id": "nba-401909101",
  "league": "nba",
  "date": "2026-12-26T03:30:00Z",
- "made_at": "2026-12-16T23:25:38Z",
- "model": "1.0",
+ "made_at": "2026-12-16T23:51:29Z",
+ "model": "1.1",
  "home": "nba-9",
  "away": "nba-7",
  "win": {
-  "home": 0.557,
-  "away": 0.443
+  "home": 0.576,
+  "away": 0.424
  },
  "margin": {
-  "mean": 2.1,
-  "sd": 14.74
+  "mean": 2.3,
+  "sd": 12.13
  },
  "spread": {
   "fav": "home",
   "line": 2.5,
-  "p": 0.489
+  "p": 0.494
  },
  "score": {
   "home": 116,
@@ -25,24 +25,24 @@
  },
  "stats": {
   "pts": {
-   "home": 116.0,
-   "away": 113.9,
+   "home": 116.1,
+   "away": 113.8,
    "total": 229.9,
-   "sd_total": 19.0,
-   "sd_margin": 14.74,
+   "sd_total": 18.96,
+   "sd_margin": 12.13,
    "parts": {
     "home": {
-     "average": 111.67,
+     "average": 111.77,
      "home": 1.62,
-     "attack": 0.47,
-     "opp_defence": 2.26,
+     "attack": 0.39,
+     "opp_defence": 2.19,
      "fatigue": 0.0
     },
     "away": {
-     "average": 111.67,
+     "average": 111.77,
      "home": 0.0,
-     "attack": 2.17,
-     "opp_defence": 0.03,
+     "attack": 2.22,
+     "opp_defence": -0.08,
      "fatigue": 0.0
     }
    },
@@ -80,34 +80,38 @@
    "call": {
     "side": "over",
     "line": 209.5,
-    "p": 0.858
+    "p": 0.859
    },
    "why": [
-    "Golden State Warriors: 116.0 points expected (the opposing defence allows 2.3 more than average; home court adds +1.6).",
+    "Golden State Warriors: 116.0 points expected (the opposing defence allows 2.2 more than average; home court adds +1.6).",
     "Denver Nuggets: 113.9 points expected (their offence produces 2.2 more than average).",
     "In total, 229.9: 4.6 above a typical game in this league (225.3).",
     "Call: over 209.5 (86% chance)."
-   ]
+   ],
+   "margin_adj": {
+    "home": 0.12,
+    "away": -0.12
+   }
   },
   "reb": {
-   "home": 44.2,
-   "away": 41.0,
-   "total": 85.1,
-   "sd_total": 9.09,
-   "sd_margin": 9.12,
+   "home": 43.3,
+   "away": 42.1,
+   "total": 85.4,
+   "sd_total": 8.82,
+   "sd_margin": 8.98,
    "parts": {
     "home": {
-     "average": 43.43,
-     "home": 0.13,
-     "attack": 0.32,
-     "opp_defence": 0.27,
+     "average": 43.57,
+     "home": 0.04,
+     "attack": -0.29,
+     "opp_defence": -0.02,
      "fatigue": 0.0
     },
     "away": {
-     "average": 43.43,
+     "average": 43.57,
      "home": 0.0,
-     "attack": -1.58,
-     "opp_defence": -0.9,
+     "attack": -0.98,
+     "opp_defence": -0.45,
      "fatigue": 0.0
     }
    },
@@ -123,56 +127,56 @@
    "lines": [
     {
      "line": 79.5,
-     "over": 0.731
+     "over": 0.75
     },
     {
      "line": 82.5,
-     "over": 0.613
+     "over": 0.63
     },
     {
      "line": 85.5,
-     "over": 0.483
+     "over": 0.497
     },
     {
      "line": 88.5,
-     "over": 0.354
+     "over": 0.364
     },
     {
      "line": 91.5,
-     "over": 0.241
+     "over": 0.246
     }
    ],
    "call": {
     "side": "under",
     "line": 95.5,
-    "p": 0.874
+    "p": 0.873
    },
    "why": [
-    "Golden State Warriors: 44.2 rebounds expected (home court adds +0.1).",
-    "Denver Nuggets: 41.0 rebounds expected (their offence produces 1.6 fewer than average; the opposing defence allows 0.9 fewer than average).",
-    "In total, 85.1: 2.0 below a typical game in this league (87.1).",
+    "Golden State Warriors: 43.3 rebounds expected (home court adds +0.0).",
+    "Denver Nuggets: 42.1 rebounds expected (their offence produces 1.0 fewer than average).",
+    "In total, 85.4: 1.6 below a typical game in this league (87.1).",
     "Call: under 95.5 (87% chance)."
    ]
   },
   "ast": {
-   "home": 29.4,
-   "away": 27.9,
-   "total": 57.3,
-   "sd_total": 7.2,
-   "sd_margin": 6.74,
+   "home": 30.4,
+   "away": 29.0,
+   "total": 59.4,
+   "sd_total": 7.39,
+   "sd_margin": 6.91,
    "parts": {
     "home": {
-     "average": 25.7,
-     "home": 1.04,
-     "attack": 1.16,
-     "opp_defence": 1.55,
+     "average": 25.81,
+     "home": 0.92,
+     "attack": 1.66,
+     "opp_defence": 2.01,
      "fatigue": 0.0
     },
     "away": {
-     "average": 25.7,
+     "average": 25.81,
      "home": 0.0,
-     "attack": 1.0,
-     "opp_defence": 1.16,
+     "attack": 1.63,
+     "opp_defence": 1.57,
      "fatigue": 0.0
     }
    },
@@ -187,57 +191,57 @@
    },
    "lines": [
     {
-     "line": 51.5,
-     "over": 0.79
+     "line": 53.5,
+     "over": 0.788
     },
     {
-     "line": 54.5,
-     "over": 0.652
+     "line": 56.5,
+     "over": 0.653
     },
     {
-     "line": 57.5,
-     "over": 0.489
+     "line": 59.5,
+     "over": 0.494
     },
     {
-     "line": 60.5,
-     "over": 0.329
+     "line": 62.5,
+     "over": 0.337
     },
     {
-     "line": 63.5,
-     "over": 0.195
+     "line": 65.5,
+     "over": 0.204
     }
    ],
    "call": {
     "side": "over",
-    "line": 49.5,
-    "p": 0.861
+    "line": 51.5,
+    "p": 0.858
    },
    "why": [
-    "Golden State Warriors: 29.4 assists expected (their offence produces 1.2 more than average; the opposing defence allows 1.5 more than average; home court adds +1.0).",
-    "Denver Nuggets: 27.9 assists expected (their offence produces 1.0 more than average; the opposing defence allows 1.2 more than average).",
-    "In total, 57.3: 4.7 above a typical game in this league (52.6).",
-    "Call: over 49.5 (86% chance)."
+    "Golden State Warriors: 30.4 assists expected (their offence produces 1.7 more than average; the opposing defence allows 2.0 more than average; home court adds +0.9).",
+    "Denver Nuggets: 29.0 assists expected (their offence produces 1.6 more than average; the opposing defence allows 1.6 more than average).",
+    "In total, 59.4: 6.8 above a typical game in this league (52.6).",
+    "Call: over 51.5 (86% chance)."
    ]
   },
   "fg3m": {
-   "home": 15.4,
-   "away": 12.3,
-   "total": 27.7,
-   "sd_total": 5.05,
-   "sd_margin": 5.25,
+   "home": 15.7,
+   "away": 12.7,
+   "total": 28.4,
+   "sd_total": 5.08,
+   "sd_margin": 5.35,
    "parts": {
     "home": {
-     "average": 13.22,
-     "home": 0.13,
-     "attack": 1.31,
-     "opp_defence": 0.74,
+     "average": 13.07,
+     "home": 0.25,
+     "attack": 1.75,
+     "opp_defence": 0.63,
      "fatigue": 0.0
     },
     "away": {
-     "average": 13.22,
+     "average": 13.07,
      "home": 0.0,
-     "attack": -1.21,
-     "opp_defence": 0.25,
+     "attack": -0.59,
+     "opp_defence": 0.24,
      "fatigue": 0.0
     }
    },
@@ -252,36 +256,36 @@
    },
    "lines": [
     {
-     "line": 23.5,
-     "over": 0.795
+     "line": 24.5,
+     "over": 0.78
     },
     {
-     "line": 25.5,
-     "over": 0.666
+     "line": 26.5,
+     "over": 0.647
     },
     {
-     "line": 27.5,
-     "over": 0.513
+     "line": 28.5,
+     "over": 0.494
     },
     {
-     "line": 29.5,
-     "over": 0.358
+     "line": 30.5,
+     "over": 0.341
     },
     {
-     "line": 31.5,
-     "over": 0.224
+     "line": 32.5,
+     "over": 0.211
     }
    ],
    "call": {
     "side": "over",
-    "line": 21.5,
-    "p": 0.889
+    "line": 22.5,
+    "p": 0.878
    },
    "why": [
-    "Golden State Warriors: 15.4 threes expected (their offence produces 1.3 more than average; the opposing defence allows 0.7 more than average; home court adds +0.1).",
-    "Denver Nuggets: 12.3 threes expected (their offence produces 1.2 fewer than average).",
-    "In total, 27.7: 1.0 above a typical game in this league (26.7).",
-    "Call: over 21.5 (89% chance)."
+    "Golden State Warriors: 15.7 threes expected (their offence produces 1.8 more than average; the opposing defence allows 0.6 more than average; home court adds +0.2).",
+    "Denver Nuggets: 12.7 threes expected (their offence produces 0.6 fewer than average).",
+    "In total, 28.4: 1.8 above a typical game in this league (26.7).",
+    "Call: over 22.5 (88% chance)."
    ]
   }
  },
@@ -378,8 +382,8 @@
   }
  },
  "fit": {
-  "home_adv": 1.62,
-  "b2b": -0.58,
+  "home_adv": 1.63,
+  "b2b": -2.1,
   "n_games": 1705
  },
  "players": {
@@ -406,9 +410,9 @@
     },
     "proj": {
      "pts": 17.1,
-     "reb": 4.9,
-     "ast": 4.1,
-     "fg3m": 2.8
+     "reb": 4.8,
+     "ast": 4.3,
+     "fg3m": 2.9
     },
     "lines": {
      "pts": {
@@ -455,8 +459,8 @@
     },
     "proj": {
      "pts": 18.7,
-     "reb": 7.9,
-     "ast": 4.6,
+     "reb": 7.7,
+     "ast": 4.8,
      "fg3m": 1.6
     },
     "lines": {
@@ -504,9 +508,9 @@
     },
     "proj": {
      "pts": 11.1,
-     "reb": 3.6,
-     "ast": 4.3,
-     "fg3m": 2.4
+     "reb": 3.5,
+     "ast": 4.4,
+     "fg3m": 2.5
     },
     "lines": {
      "pts": {
@@ -553,7 +557,7 @@
     },
     "proj": {
      "pts": 11.3,
-     "reb": 7.6,
+     "reb": 7.4,
      "ast": 1.4,
      "fg3m": 0.0
     },
@@ -602,9 +606,9 @@
     },
     "proj": {
      "pts": 9.5,
-     "reb": 3.3,
-     "ast": 2.3,
-     "fg3m": 1.1
+     "reb": 3.2,
+     "ast": 2.4,
+     "fg3m": 1.2
     },
     "lines": {
      "pts": {
@@ -651,8 +655,8 @@
     },
     "proj": {
      "pts": 5.8,
-     "reb": 4.9,
-     "ast": 5.7,
+     "reb": 4.8,
+     "ast": 5.8,
      "fg3m": 1.1
     },
     "lines": {
@@ -749,7 +753,7 @@
     },
     "proj": {
      "pts": 4.2,
-     "reb": 3.9,
+     "reb": 3.8,
      "ast": 2.1,
      "fg3m": 0.9
     },
@@ -798,7 +802,7 @@
     },
     "proj": {
      "pts": 4.4,
-     "reb": 2.1,
+     "reb": 2.0,
      "ast": 1.1,
      "fg3m": 0.3
     },
@@ -849,8 +853,8 @@
     },
     "proj": {
      "pts": 23.6,
-     "reb": 10.4,
-     "ast": 8.7,
+     "reb": 10.7,
+     "ast": 9.0,
      "fg3m": 1.5
     },
     "lines": {
@@ -865,7 +869,7 @@
       "n": 10
      },
      "ast": {
-      "line": 8.5,
+      "line": 9.5,
       "hits": 5,
       "n": 10
      },
@@ -897,10 +901,10 @@
      "min": 35.4
     },
     "proj": {
-     "pts": 26.0,
-     "reb": 3.7,
-     "ast": 4.6,
-     "fg3m": 3.4
+     "pts": 25.9,
+     "reb": 3.8,
+     "ast": 4.7,
+     "fg3m": 3.5
     },
     "lines": {
      "pts": {
@@ -947,9 +951,9 @@
     },
     "proj": {
      "pts": 13.0,
-     "reb": 4.7,
-     "ast": 2.8,
-     "fg3m": 1.9
+     "reb": 4.8,
+     "ast": 2.9,
+     "fg3m": 2.0
     },
     "lines": {
      "pts": {
@@ -996,9 +1000,9 @@
     },
     "proj": {
      "pts": 12.1,
-     "reb": 3.1,
-     "ast": 2.8,
-     "fg3m": 2.4
+     "reb": 3.2,
+     "ast": 2.9,
+     "fg3m": 2.5
     },
     "lines": {
      "pts": {
@@ -1045,8 +1049,8 @@
     },
     "proj": {
      "pts": 8.3,
-     "reb": 5.0,
-     "ast": 2.9,
+     "reb": 5.2,
+     "ast": 3.0,
      "fg3m": 0.8
     },
     "lines": {
@@ -1094,7 +1098,7 @@
     },
     "proj": {
      "pts": 10.4,
-     "reb": 2.2,
+     "reb": 2.3,
      "ast": 1.9,
      "fg3m": 0.2
     },
@@ -1143,9 +1147,9 @@
     },
     "proj": {
      "pts": 5.5,
-     "reb": 3.7,
-     "ast": 0.2,
-     "fg3m": 0.8
+     "reb": 3.8,
+     "ast": 0.3,
+     "fg3m": 0.9
     },
     "lines": {
      "pts": {
@@ -1192,8 +1196,8 @@
     },
     "proj": {
      "pts": 10.8,
-     "reb": 3.2,
-     "ast": 2.2,
+     "reb": 3.3,
+     "ast": 2.3,
      "fg3m": 1.8
     },
     "lines": {
@@ -1241,9 +1245,9 @@
     },
     "proj": {
      "pts": 6.1,
-     "reb": 3.3,
+     "reb": 3.4,
      "ast": 0.6,
-     "fg3m": 0.5
+     "fg3m": 0.6
     },
     "lines": {
      "pts": {
@@ -1275,25 +1279,25 @@
    "stat": "pts",
    "side": "over",
    "line": 209.5,
-   "p": 0.858
+   "p": 0.859
   },
   {
    "stat": "reb",
    "side": "under",
    "line": 95.5,
-   "p": 0.874
+   "p": 0.873
   },
   {
    "stat": "ast",
    "side": "over",
-   "line": 49.5,
-   "p": 0.861
+   "line": 51.5,
+   "p": 0.858
   },
   {
    "stat": "fg3m",
    "side": "over",
-   "line": 21.5,
-   "p": 0.889
+   "line": 22.5,
+   "p": 0.878
   }
  ]
 }

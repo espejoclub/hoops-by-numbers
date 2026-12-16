@@ -2,47 +2,47 @@
  "id": "nba-401910213",
  "league": "nba",
  "date": "2026-12-30T00:00:00Z",
- "made_at": "2026-12-16T23:25:38Z",
- "model": "1.0",
+ "made_at": "2026-12-16T23:51:29Z",
+ "model": "1.1",
  "home": "nba-11",
  "away": "nba-12",
  "win": {
-  "home": 0.602,
-  "away": 0.398
+  "home": 0.63,
+  "away": 0.37
  },
  "margin": {
-  "mean": 3.8,
-  "sd": 14.74
+  "mean": 4.0,
+  "sd": 12.13
  },
  "spread": {
   "fav": "home",
-  "line": 3.5,
-  "p": 0.508
+  "line": 4.5,
+  "p": 0.485
  },
  "score": {
-  "home": 114,
+  "home": 115,
   "away": 111
  },
  "stats": {
   "pts": {
-   "home": 114.5,
-   "away": 110.7,
-   "total": 225.2,
-   "sd_total": 19.0,
-   "sd_margin": 14.74,
+   "home": 114.7,
+   "away": 110.6,
+   "total": 225.3,
+   "sd_total": 18.96,
+   "sd_margin": 12.13,
    "parts": {
     "home": {
-     "average": 111.67,
+     "average": 111.77,
      "home": 1.62,
-     "attack": 0.28,
-     "opp_defence": 0.94,
+     "attack": 0.09,
+     "opp_defence": 0.95,
      "fatigue": 0.0
     },
     "away": {
-     "average": 111.67,
+     "average": 111.77,
      "home": 0.0,
-     "attack": -1.71,
-     "opp_defence": 0.74,
+     "attack": -1.73,
+     "opp_defence": 0.88,
      "fatigue": 0.0
     }
    },
@@ -58,56 +58,60 @@
    "lines": [
     {
      "line": 215.5,
-     "over": 0.695
+     "over": 0.698
     },
     {
      "line": 220.5,
-     "over": 0.598
+     "over": 0.601
     },
     {
      "line": 225.5,
-     "over": 0.494
+     "over": 0.497
     },
     {
      "line": 230.5,
-     "over": 0.39
+     "over": 0.393
     },
     {
      "line": 235.5,
-     "over": 0.294
+     "over": 0.296
     }
    ],
    "call": {
-    "side": "under",
-    "line": 245.5,
-    "p": 0.857
+    "side": "over",
+    "line": 205.5,
+    "p": 0.852
    },
    "why": [
-    "Indiana Pacers: 114.5 points expected (home court adds +1.6).",
-    "LA Clippers: 110.7 points expected (their offence produces 1.7 fewer than average).",
-    "In total, 225.2: 0.1 below a typical game in this league (225.3).",
-    "Call: under 245.5 (86% chance)."
-   ]
+    "Indiana Pacers: 114.4 points expected (home court adds +1.6).",
+    "LA Clippers: 110.9 points expected (their offence produces 1.7 fewer than average).",
+    "In total, 225.3: 0.0 above a typical game in this league (225.3).",
+    "Call: over 205.5 (85% chance)."
+   ],
+   "margin_adj": {
+    "home": 0.27,
+    "away": -0.27
+   }
   },
   "reb": {
-   "home": 43.8,
-   "away": 43.1,
-   "total": 86.9,
-   "sd_total": 9.09,
-   "sd_margin": 9.12,
+   "home": 42.7,
+   "away": 43.2,
+   "total": 85.9,
+   "sd_total": 8.82,
+   "sd_margin": 8.98,
    "parts": {
     "home": {
-     "average": 43.43,
-     "home": 0.13,
-     "attack": -0.35,
-     "opp_defence": 0.64,
+     "average": 43.57,
+     "home": 0.04,
+     "attack": -0.85,
+     "opp_defence": -0.01,
      "fatigue": 0.0
     },
     "away": {
-     "average": 43.43,
+     "average": 43.57,
      "home": 0.0,
-     "attack": -1.31,
-     "opp_defence": 0.95,
+     "attack": -1.86,
+     "opp_defence": 1.49,
      "fatigue": 0.0
     }
    },
@@ -122,57 +126,57 @@
    },
    "lines": [
     {
-     "line": 80.5,
-     "over": 0.76
+     "line": 79.5,
+     "over": 0.767
     },
     {
-     "line": 83.5,
-     "over": 0.646
+     "line": 82.5,
+     "over": 0.652
     },
     {
-     "line": 86.5,
-     "over": 0.518
+     "line": 85.5,
+     "over": 0.52
     },
     {
-     "line": 89.5,
-     "over": 0.388
+     "line": 88.5,
+     "over": 0.386
     },
     {
-     "line": 92.5,
-     "over": 0.269
+     "line": 91.5,
+     "over": 0.264
     }
    ],
    "call": {
     "side": "under",
-    "line": 96.5,
-    "p": 0.854
+    "line": 95.5,
+    "p": 0.861
    },
    "why": [
-    "Indiana Pacers: 43.8 rebounds expected (the opposing defence allows 0.6 more than average; home court adds +0.1).",
-    "LA Clippers: 43.1 rebounds expected (their offence produces 1.3 fewer than average; the opposing defence allows 0.9 more than average).",
-    "In total, 86.9: 0.2 below a typical game in this league (87.1).",
-    "Call: under 96.5 (85% chance)."
+    "Indiana Pacers: 42.7 rebounds expected (their offence produces 0.8 fewer than average; home court adds +0.0).",
+    "LA Clippers: 43.2 rebounds expected (their offence produces 1.9 fewer than average; the opposing defence allows 1.5 more than average).",
+    "In total, 85.9: 1.1 below a typical game in this league (87.1).",
+    "Call: under 95.5 (86% chance)."
    ]
   },
   "ast": {
-   "home": 28.0,
-   "away": 25.4,
-   "total": 53.5,
-   "sd_total": 7.2,
-   "sd_margin": 6.74,
+   "home": 28.6,
+   "away": 25.1,
+   "total": 53.7,
+   "sd_total": 7.39,
+   "sd_margin": 6.91,
    "parts": {
     "home": {
-     "average": 25.7,
-     "home": 1.04,
-     "attack": 0.74,
-     "opp_defence": 0.53,
+     "average": 25.81,
+     "home": 0.92,
+     "attack": 1.24,
+     "opp_defence": 0.64,
      "fatigue": 0.0
     },
     "away": {
-     "average": 25.7,
+     "average": 25.81,
      "home": 0.0,
-     "attack": -0.09,
-     "opp_defence": -0.16,
+     "attack": -0.61,
+     "opp_defence": -0.13,
      "fatigue": 0.0
     }
    },
@@ -188,56 +192,56 @@
    "lines": [
     {
      "line": 47.5,
-     "over": 0.796
+     "over": 0.798
     },
     {
      "line": 50.5,
-     "over": 0.659
+     "over": 0.666
     },
     {
      "line": 53.5,
-     "over": 0.498
+     "over": 0.509
     },
     {
      "line": 56.5,
-     "over": 0.336
+     "over": 0.351
     },
     {
      "line": 59.5,
-     "over": 0.201
+     "over": 0.215
     }
    ],
    "call": {
     "side": "over",
     "line": 45.5,
-    "p": 0.865
+    "p": 0.866
    },
    "why": [
-    "Indiana Pacers: 28.0 assists expected (their offence produces 0.7 more than average; the opposing defence allows 0.5 more than average; home court adds +1.0).",
-    "LA Clippers: 25.4 assists expected.",
-    "In total, 53.5: 0.9 above a typical game in this league (52.6).",
-    "Call: over 45.5 (86% chance)."
+    "Indiana Pacers: 28.6 assists expected (their offence produces 1.2 more than average; the opposing defence allows 0.6 more than average; home court adds +0.9).",
+    "LA Clippers: 25.1 assists expected (their offence produces 0.6 fewer than average).",
+    "In total, 53.7: 1.1 above a typical game in this league (52.6).",
+    "Call: over 45.5 (87% chance)."
    ]
   },
   "fg3m": {
-   "home": 12.6,
-   "away": 13.7,
-   "total": 26.4,
-   "sd_total": 5.05,
-   "sd_margin": 5.25,
+   "home": 12.9,
+   "away": 12.9,
+   "total": 25.8,
+   "sd_total": 5.08,
+   "sd_margin": 5.35,
    "parts": {
     "home": {
-     "average": 13.22,
-     "home": 0.13,
-     "attack": -0.7,
-     "opp_defence": -0.02,
+     "average": 13.07,
+     "home": 0.25,
+     "attack": -0.41,
+     "opp_defence": 0.03,
      "fatigue": 0.0
     },
     "away": {
-     "average": 13.22,
+     "average": 13.07,
      "home": 0.0,
-     "attack": 0.03,
-     "opp_defence": 0.47,
+     "attack": -0.22,
+     "opp_defence": 0.01,
      "fatigue": 0.0
     }
    },
@@ -252,36 +256,36 @@
    },
    "lines": [
     {
-     "line": 22.5,
-     "over": 0.778
+     "line": 21.5,
+     "over": 0.801
     },
     {
-     "line": 24.5,
-     "over": 0.644
+     "line": 23.5,
+     "over": 0.675
     },
     {
-     "line": 26.5,
-     "over": 0.489
+     "line": 25.5,
+     "over": 0.523
     },
     {
-     "line": 28.5,
-     "over": 0.336
+     "line": 27.5,
+     "over": 0.369
     },
     {
-     "line": 30.5,
-     "over": 0.206
+     "line": 29.5,
+     "over": 0.233
     }
    ],
    "call": {
     "side": "under",
-    "line": 32.5,
-    "p": 0.888
+    "line": 31.5,
+    "p": 0.869
    },
    "why": [
-    "Indiana Pacers: 12.6 threes expected (their offence produces 0.7 fewer than average; home court adds +0.1).",
-    "LA Clippers: 13.7 threes expected (the opposing defence allows 0.5 more than average).",
-    "In total, 26.4: 0.3 below a typical game in this league (26.7).",
-    "Call: under 32.5 (89% chance)."
+    "Indiana Pacers: 12.9 threes expected (their offence produces 0.4 fewer than average; home court adds +0.2).",
+    "LA Clippers: 12.9 threes expected.",
+    "In total, 25.8: 0.9 below a typical game in this league (26.7).",
+    "Call: under 31.5 (87% chance)."
    ]
   }
  },
@@ -378,8 +382,8 @@
   }
  },
  "fit": {
-  "home_adv": 1.62,
-  "b2b": -0.58,
+  "home_adv": 1.63,
+  "b2b": -2.1,
   "n_games": 1705
  },
  "players": {
@@ -406,9 +410,9 @@
     },
     "proj": {
      "pts": 11.6,
-     "reb": 2.5,
-     "ast": 7.3,
-     "fg3m": 1.8
+     "reb": 2.4,
+     "ast": 7.4,
+     "fg3m": 1.9
     },
     "lines": {
      "pts": {
@@ -454,10 +458,10 @@
      "min": 30.2
     },
     "proj": {
-     "pts": 22.0,
-     "reb": 5.3,
-     "ast": 3.2,
-     "fg3m": 2.2
+     "pts": 22.1,
+     "reb": 5.2,
+     "ast": 3.3,
+     "fg3m": 2.3
     },
     "lines": {
      "pts": {
@@ -504,8 +508,8 @@
     },
     "proj": {
      "pts": 12.8,
-     "reb": 4.6,
-     "ast": 2.8,
+     "reb": 4.5,
+     "ast": 2.9,
      "fg3m": 1.8
     },
     "lines": {
@@ -553,9 +557,9 @@
     },
     "proj": {
      "pts": 14.1,
-     "reb": 4.3,
+     "reb": 4.2,
      "ast": 1.0,
-     "fg3m": 1.9
+     "fg3m": 2.0
     },
     "lines": {
      "pts": {
@@ -569,8 +573,8 @@
       "n": 10
      },
      "ast": {
-      "line": 0.5,
-      "hits": 5,
+      "line": 1.5,
+      "hits": 4,
       "n": 10
      },
      "fg3m": {
@@ -602,7 +606,7 @@
     },
     "proj": {
      "pts": 13.2,
-     "reb": 12.0,
+     "reb": 11.7,
      "ast": 2.1,
      "fg3m": 0.0
     },
@@ -650,8 +654,8 @@
      "min": 20.5
     },
     "proj": {
-     "pts": 10.9,
-     "reb": 4.0,
+     "pts": 11.0,
+     "reb": 3.9,
      "ast": 1.5,
      "fg3m": 1.4
     },
@@ -662,8 +666,8 @@
       "n": 10
      },
      "reb": {
-      "line": 4.5,
-      "hits": 4,
+      "line": 3.5,
+      "hits": 5,
       "n": 10
      },
      "ast": {
@@ -702,7 +706,7 @@
      "pts": 5.0,
      "reb": 3.2,
      "ast": 1.4,
-     "fg3m": 0.5
+     "fg3m": 0.6
     },
     "lines": {
      "pts": {
@@ -749,8 +753,8 @@
     },
     "proj": {
      "pts": 4.3,
-     "reb": 1.9,
-     "ast": 3.7,
+     "reb": 1.8,
+     "ast": 3.8,
      "fg3m": 0.6
     },
     "lines": {
@@ -850,8 +854,8 @@
     "proj": {
      "pts": 19.4,
      "reb": 2.2,
-     "ast": 6.6,
-     "fg3m": 2.4
+     "ast": 6.5,
+     "fg3m": 2.2
     },
     "lines": {
      "pts": {
@@ -900,7 +904,7 @@
      "pts": 15.2,
      "reb": 6.9,
      "ast": 1.8,
-     "fg3m": 2.5
+     "fg3m": 2.4
     },
     "lines": {
      "pts": {
@@ -946,10 +950,10 @@
      "min": 27.5
     },
     "proj": {
-     "pts": 11.3,
+     "pts": 11.2,
      "reb": 4.9,
      "ast": 1.1,
-     "fg3m": 1.4
+     "fg3m": 1.3
     },
     "lines": {
      "pts": {
@@ -997,8 +1001,8 @@
     "proj": {
      "pts": 19.0,
      "reb": 5.8,
-     "ast": 5.1,
-     "fg3m": 1.4
+     "ast": 5.0,
+     "fg3m": 1.3
     },
     "lines": {
      "pts": {
@@ -1047,7 +1051,7 @@
      "pts": 6.6,
      "reb": 4.8,
      "ast": 2.7,
-     "fg3m": 1.6
+     "fg3m": 1.5
     },
     "lines": {
      "pts": {
@@ -1094,9 +1098,9 @@
     },
     "proj": {
      "pts": 11.5,
-     "reb": 5.4,
+     "reb": 5.5,
      "ast": 1.5,
-     "fg3m": 1.4
+     "fg3m": 1.3
     },
     "lines": {
      "pts": {
@@ -1213,8 +1217,8 @@
       "n": 10
      },
      "fg3m": {
-      "line": 1.5,
-      "hits": 1,
+      "line": 0.5,
+      "hits": 5,
       "n": 10
      }
     }
@@ -1240,7 +1244,7 @@
      "min": 14.5
     },
     "proj": {
-     "pts": 7.7,
+     "pts": 7.6,
      "reb": 4.5,
      "ast": 1.2,
      "fg3m": 0.1
@@ -1273,27 +1277,27 @@
  "calls": [
   {
    "stat": "pts",
-   "side": "under",
-   "line": 245.5,
-   "p": 0.857
+   "side": "over",
+   "line": 205.5,
+   "p": 0.852
   },
   {
    "stat": "reb",
    "side": "under",
-   "line": 96.5,
-   "p": 0.854
+   "line": 95.5,
+   "p": 0.861
   },
   {
    "stat": "ast",
    "side": "over",
    "line": 45.5,
-   "p": 0.865
+   "p": 0.866
   },
   {
    "stat": "fg3m",
    "side": "under",
-   "line": 32.5,
-   "p": 0.888
+   "line": 31.5,
+   "p": 0.869
   }
  ]
 }

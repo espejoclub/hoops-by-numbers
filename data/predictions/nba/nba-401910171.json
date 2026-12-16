@@ -2,22 +2,22 @@
  "id": "nba-401910171",
  "league": "nba",
  "date": "2026-12-23T03:30:00Z",
- "made_at": "2026-12-16T23:25:38Z",
- "model": "1.0",
+ "made_at": "2026-12-16T23:51:29Z",
+ "model": "1.1",
  "home": "nba-9",
  "away": "nba-6",
  "win": {
-  "home": 0.522,
-  "away": 0.478
+  "home": 0.523,
+  "away": 0.477
  },
  "margin": {
-  "mean": 0.8,
-  "sd": 14.74
+  "mean": 0.7,
+  "sd": 12.13
  },
  "spread": {
   "fav": "home",
   "line": 0.5,
-  "p": 0.508
+  "p": 0.506
  },
  "score": {
   "home": 113,
@@ -25,24 +25,24 @@
  },
  "stats": {
   "pts": {
-   "home": 113.1,
-   "away": 112.3,
+   "home": 113.0,
+   "away": 112.4,
    "total": 225.4,
-   "sd_total": 19.0,
-   "sd_margin": 14.74,
+   "sd_total": 18.96,
+   "sd_margin": 12.13,
    "parts": {
     "home": {
-     "average": 111.67,
+     "average": 111.77,
      "home": 1.62,
-     "attack": 0.47,
-     "opp_defence": -0.67,
+     "attack": 0.39,
+     "opp_defence": -0.59,
      "fatigue": 0.0
     },
     "away": {
-     "average": 111.67,
+     "average": 111.77,
      "home": 0.0,
-     "attack": 0.58,
-     "opp_defence": 0.03,
+     "attack": 0.54,
+     "opp_defence": -0.08,
      "fatigue": 0.0
     }
    },
@@ -58,56 +58,60 @@
    "lines": [
     {
      "line": 215.5,
-     "over": 0.698
+     "over": 0.7
     },
     {
      "line": 220.5,
-     "over": 0.601
+     "over": 0.603
     },
     {
      "line": 225.5,
-     "over": 0.497
+     "over": 0.498
     },
     {
      "line": 230.5,
-     "over": 0.393
+     "over": 0.395
     },
     {
      "line": 235.5,
-     "over": 0.297
+     "over": 0.298
     }
    ],
    "call": {
     "side": "over",
     "line": 205.5,
-    "p": 0.852
+    "p": 0.853
    },
    "why": [
-    "Golden State Warriors: 113.1 points expected (home court adds +1.6).",
-    "Dallas Mavericks: 112.3 points expected.",
-    "In total, 225.4: 0.0 above a typical game in this league (225.3).",
+    "Golden State Warriors: 113.2 points expected (home court adds +1.6).",
+    "Dallas Mavericks: 112.2 points expected.",
+    "In total, 225.4: 0.1 above a typical game in this league (225.3).",
     "Call: over 205.5 (85% chance)."
-   ]
+   ],
+   "margin_adj": {
+    "home": -0.15,
+    "away": 0.15
+   }
   },
   "reb": {
-   "home": 44.0,
-   "away": 42.3,
-   "total": 86.3,
-   "sd_total": 9.09,
-   "sd_margin": 9.12,
+   "home": 44.3,
+   "away": 43.4,
+   "total": 87.7,
+   "sd_total": 8.82,
+   "sd_margin": 8.98,
    "parts": {
     "home": {
-     "average": 43.43,
-     "home": 0.13,
-     "attack": 0.32,
-     "opp_defence": 0.14,
+     "average": 43.57,
+     "home": 0.04,
+     "attack": -0.29,
+     "opp_defence": 0.97,
      "fatigue": 0.0
     },
     "away": {
-     "average": 43.43,
+     "average": 43.57,
      "home": 0.0,
-     "attack": -0.21,
-     "opp_defence": -0.9,
+     "attack": 0.25,
+     "opp_defence": -0.45,
      "fatigue": 0.0
     }
    },
@@ -122,57 +126,57 @@
    },
    "lines": [
     {
-     "line": 80.5,
-     "over": 0.74
+     "line": 81.5,
+     "over": 0.757
     },
     {
-     "line": 83.5,
-     "over": 0.623
+     "line": 84.5,
+     "over": 0.64
     },
     {
-     "line": 86.5,
-     "over": 0.493
+     "line": 87.5,
+     "over": 0.507
     },
     {
-     "line": 89.5,
-     "over": 0.364
+     "line": 90.5,
+     "over": 0.374
     },
     {
-     "line": 92.5,
-     "over": 0.249
+     "line": 93.5,
+     "over": 0.254
     }
    ],
    "call": {
-    "side": "under",
-    "line": 96.5,
-    "p": 0.868
+    "side": "over",
+    "line": 78.5,
+    "p": 0.85
    },
    "why": [
-    "Golden State Warriors: 44.0 rebounds expected (home court adds +0.1).",
-    "Dallas Mavericks: 42.3 rebounds expected (the opposing defence allows 0.9 fewer than average).",
-    "In total, 86.3: 0.7 below a typical game in this league (87.1).",
-    "Call: under 96.5 (87% chance)."
+    "Golden State Warriors: 44.3 rebounds expected (the opposing defence allows 1.0 more than average; home court adds +0.0).",
+    "Dallas Mavericks: 43.4 rebounds expected.",
+    "In total, 87.7: 0.6 above a typical game in this league (87.1).",
+    "Call: over 78.5 (85% chance)."
    ]
   },
   "ast": {
-   "home": 28.3,
-   "away": 27.0,
-   "total": 55.3,
-   "sd_total": 7.2,
-   "sd_margin": 6.74,
+   "home": 29.3,
+   "away": 27.4,
+   "total": 56.7,
+   "sd_total": 7.39,
+   "sd_margin": 6.91,
    "parts": {
     "home": {
-     "average": 25.7,
-     "home": 1.04,
-     "attack": 1.16,
-     "opp_defence": 0.37,
+     "average": 25.81,
+     "home": 0.92,
+     "attack": 1.66,
+     "opp_defence": 0.92,
      "fatigue": 0.0
     },
     "away": {
-     "average": 25.7,
+     "average": 25.81,
      "home": 0.0,
-     "attack": 0.13,
-     "opp_defence": 1.16,
+     "attack": -0.02,
+     "opp_defence": 1.57,
      "fatigue": 0.0
     }
    },
@@ -187,57 +191,57 @@
    },
    "lines": [
     {
-     "line": 49.5,
-     "over": 0.788
+     "line": 50.5,
+     "over": 0.798
     },
     {
-     "line": 52.5,
-     "over": 0.65
+     "line": 53.5,
+     "over": 0.665
     },
     {
-     "line": 55.5,
-     "over": 0.487
+     "line": 56.5,
+     "over": 0.508
     },
     {
-     "line": 58.5,
-     "over": 0.327
+     "line": 59.5,
+     "over": 0.35
     },
     {
-     "line": 61.5,
-     "over": 0.193
+     "line": 62.5,
+     "over": 0.214
     }
    ],
    "call": {
     "side": "over",
-    "line": 47.5,
-    "p": 0.86
+    "line": 48.5,
+    "p": 0.865
    },
    "why": [
-    "Golden State Warriors: 28.3 assists expected (their offence produces 1.2 more than average; home court adds +1.0).",
-    "Dallas Mavericks: 27.0 assists expected (the opposing defence allows 1.2 more than average).",
-    "In total, 55.3: 2.7 above a typical game in this league (52.6).",
-    "Call: over 47.5 (86% chance)."
+    "Golden State Warriors: 29.3 assists expected (their offence produces 1.7 more than average; the opposing defence allows 0.9 more than average; home court adds +0.9).",
+    "Dallas Mavericks: 27.4 assists expected (the opposing defence allows 1.6 more than average).",
+    "In total, 56.7: 4.1 above a typical game in this league (52.6).",
+    "Call: over 48.5 (86% chance)."
    ]
   },
   "fg3m": {
-   "home": 14.7,
-   "away": 12.8,
-   "total": 27.5,
-   "sd_total": 5.05,
-   "sd_margin": 5.25,
+   "home": 15.0,
+   "away": 12.0,
+   "total": 27.1,
+   "sd_total": 5.08,
+   "sd_margin": 5.35,
    "parts": {
     "home": {
-     "average": 13.22,
-     "home": 0.13,
-     "attack": 1.31,
-     "opp_defence": 0.08,
+     "average": 13.07,
+     "home": 0.25,
+     "attack": 1.75,
+     "opp_defence": -0.05,
      "fatigue": 0.0
     },
     "away": {
-     "average": 13.22,
+     "average": 13.07,
      "home": 0.0,
-     "attack": -0.7,
-     "opp_defence": 0.25,
+     "attack": -1.26,
+     "opp_defence": 0.24,
      "fatigue": 0.0
     }
    },
@@ -253,35 +257,35 @@
    "lines": [
     {
      "line": 23.5,
-     "over": 0.787
+     "over": 0.759
     },
     {
      "line": 25.5,
-     "over": 0.656
+     "over": 0.621
     },
     {
      "line": 27.5,
-     "over": 0.502
+     "over": 0.466
     },
     {
      "line": 29.5,
-     "over": 0.348
+     "over": 0.316
     },
     {
      "line": 31.5,
-     "over": 0.215
+     "over": 0.191
     }
    ],
    "call": {
     "side": "over",
     "line": 21.5,
-    "p": 0.884
+    "p": 0.864
    },
    "why": [
-    "Golden State Warriors: 14.7 threes expected (their offence produces 1.3 more than average; home court adds +0.1).",
-    "Dallas Mavericks: 12.8 threes expected (their offence produces 0.7 fewer than average).",
-    "In total, 27.5: 0.9 above a typical game in this league (26.7).",
-    "Call: over 21.5 (88% chance)."
+    "Golden State Warriors: 15.0 threes expected (their offence produces 1.8 more than average; home court adds +0.2).",
+    "Dallas Mavericks: 12.0 threes expected (their offence produces 1.3 fewer than average).",
+    "In total, 27.1: 0.4 above a typical game in this league (26.7).",
+    "Call: over 21.5 (86% chance)."
    ]
   }
  },
@@ -378,8 +382,8 @@
   }
  },
  "fit": {
-  "home_adv": 1.62,
-  "b2b": -0.58,
+  "home_adv": 1.63,
+  "b2b": -2.1,
   "n_games": 1705
  },
  "players": {
@@ -407,7 +411,7 @@
     "proj": {
      "pts": 16.7,
      "reb": 4.9,
-     "ast": 4.0,
+     "ast": 4.1,
      "fg3m": 2.7
     },
     "lines": {
@@ -422,8 +426,8 @@
       "n": 10
      },
      "ast": {
-      "line": 3.5,
-      "hits": 6,
+      "line": 4.5,
+      "hits": 5,
       "n": 10
      },
      "fg3m": {
@@ -455,9 +459,9 @@
     },
     "proj": {
      "pts": 18.2,
-     "reb": 7.8,
-     "ast": 4.5,
-     "fg3m": 1.5
+     "reb": 7.9,
+     "ast": 4.6,
+     "fg3m": 1.6
     },
     "lines": {
      "pts": {
@@ -505,8 +509,8 @@
     "proj": {
      "pts": 10.8,
      "reb": 3.6,
-     "ast": 4.1,
-     "fg3m": 2.3
+     "ast": 4.3,
+     "fg3m": 2.4
     },
     "lines": {
      "pts": {
@@ -553,13 +557,13 @@
     },
     "proj": {
      "pts": 11.0,
-     "reb": 7.5,
-     "ast": 1.3,
+     "reb": 7.6,
+     "ast": 1.4,
      "fg3m": 0.0
     },
     "lines": {
      "pts": {
-      "line": 11.5,
+      "line": 10.5,
       "hits": 7,
       "n": 10
      },
@@ -603,7 +607,7 @@
     "proj": {
      "pts": 9.3,
      "reb": 3.3,
-     "ast": 2.2,
+     "ast": 2.3,
      "fg3m": 1.1
     },
     "lines": {
@@ -652,7 +656,7 @@
     "proj": {
      "pts": 5.7,
      "reb": 4.9,
-     "ast": 5.4,
+     "ast": 5.6,
      "fg3m": 1.0
     },
     "lines": {
@@ -700,9 +704,9 @@
     },
     "proj": {
      "pts": 5.9,
-     "reb": 2.2,
-     "ast": 1.1,
-     "fg3m": 1.1
+     "reb": 2.3,
+     "ast": 1.2,
+     "fg3m": 1.2
     },
     "lines": {
      "pts": {
@@ -765,8 +769,8 @@
       "n": 10
      },
      "ast": {
-      "line": 1.5,
-      "hits": 7,
+      "line": 2.5,
+      "hits": 3,
       "n": 10
      },
      "fg3m": {
@@ -799,7 +803,7 @@
     "proj": {
      "pts": 4.3,
      "reb": 2.1,
-     "ast": 1.0,
+     "ast": 1.1,
      "fg3m": 0.3
     },
     "lines": {
@@ -849,9 +853,9 @@
     },
     "proj": {
      "pts": 27.2,
-     "reb": 6.4,
-     "ast": 8.1,
-     "fg3m": 1.7
+     "reb": 6.5,
+     "ast": 8.2,
+     "fg3m": 1.6
     },
     "lines": {
      "pts": {
@@ -898,7 +902,7 @@
     },
     "proj": {
      "pts": 11.5,
-     "reb": 6.7,
+     "reb": 6.9,
      "ast": 2.2,
      "fg3m": 0.5
     },
@@ -946,10 +950,10 @@
      "min": 32.0
     },
     "proj": {
-     "pts": 17.9,
-     "reb": 3.9,
-     "ast": 5.6,
-     "fg3m": 2.0
+     "pts": 18.0,
+     "reb": 4.0,
+     "ast": 5.7,
+     "fg3m": 1.9
     },
     "lines": {
      "pts": {
@@ -968,8 +972,8 @@
       "n": 8
      },
      "fg3m": {
-      "line": 2.5,
-      "hits": 2,
+      "line": 1.5,
+      "hits": 3,
       "n": 8
      }
     }
@@ -996,7 +1000,7 @@
     },
     "proj": {
      "pts": 8.7,
-     "reb": 4.2,
+     "reb": 4.3,
      "ast": 1.0,
      "fg3m": 0.9
     },
@@ -1012,8 +1016,8 @@
       "n": 10
      },
      "ast": {
-      "line": 0.5,
-      "hits": 7,
+      "line": 1.5,
+      "hits": 2,
       "n": 10
      },
      "fg3m": {
@@ -1045,9 +1049,9 @@
     },
     "proj": {
      "pts": 14.5,
-     "reb": 6.5,
+     "reb": 6.6,
      "ast": 1.1,
-     "fg3m": 2.6
+     "fg3m": 2.4
     },
     "lines": {
      "pts": {
@@ -1095,7 +1099,7 @@
     "proj": {
      "pts": 8.3,
      "reb": 2.3,
-     "ast": 2.4,
+     "ast": 2.5,
      "fg3m": 0.8
     },
     "lines": {
@@ -1143,8 +1147,8 @@
     },
     "proj": {
      "pts": 6.4,
-     "reb": 4.6,
-     "ast": 1.6,
+     "reb": 4.7,
+     "ast": 1.7,
      "fg3m": 0.3
     },
     "lines": {
@@ -1241,9 +1245,9 @@
     },
     "proj": {
      "pts": 6.8,
-     "reb": 3.6,
-     "ast": 3.3,
-     "fg3m": 1.4
+     "reb": 3.7,
+     "ast": 3.4,
+     "fg3m": 1.3
     },
     "lines": {
      "pts": {
@@ -1275,25 +1279,25 @@
    "stat": "pts",
    "side": "over",
    "line": 205.5,
-   "p": 0.852
+   "p": 0.853
   },
   {
    "stat": "reb",
-   "side": "under",
-   "line": 96.5,
-   "p": 0.868
+   "side": "over",
+   "line": 78.5,
+   "p": 0.85
   },
   {
    "stat": "ast",
    "side": "over",
-   "line": 47.5,
-   "p": 0.86
+   "line": 48.5,
+   "p": 0.865
   },
   {
    "stat": "fg3m",
    "side": "over",
    "line": 21.5,
-   "p": 0.884
+   "p": 0.864
   }
  ]
 }

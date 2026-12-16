@@ -2,47 +2,47 @@
  "id": "nba-401910152",
  "league": "nba",
  "date": "2026-12-20T23:00:00Z",
- "made_at": "2026-12-16T23:25:38Z",
- "model": "1.0",
+ "made_at": "2026-12-16T23:51:29Z",
+ "model": "1.1",
  "home": "nba-5",
  "away": "nba-26",
  "win": {
-  "home": 0.538,
-  "away": 0.462
+  "home": 0.535,
+  "away": 0.465
  },
  "margin": {
-  "mean": 1.4,
-  "sd": 14.74
+  "mean": 1.1,
+  "sd": 12.13
  },
  "spread": {
   "fav": "home",
   "line": 1.5,
-  "p": 0.497
+  "p": 0.486
  },
  "score": {
   "home": 116,
-  "away": 114
+  "away": 115
  },
  "stats": {
   "pts": {
    "home": 115.9,
-   "away": 114.5,
-   "total": 230.4,
-   "sd_total": 19.0,
-   "sd_margin": 14.74,
+   "away": 114.9,
+   "total": 230.8,
+   "sd_total": 18.96,
+   "sd_margin": 12.13,
    "parts": {
     "home": {
-     "average": 111.67,
+     "average": 111.77,
      "home": 1.62,
-     "attack": 0.84,
-     "opp_defence": 1.73,
+     "attack": 1.04,
+     "opp_defence": 1.86,
      "fatigue": 0.0
     },
     "away": {
-     "average": 111.67,
+     "average": 111.77,
      "home": 0.0,
-     "attack": -0.67,
-     "opp_defence": 3.53,
+     "attack": -0.81,
+     "opp_defence": 3.5,
      "fatigue": 0.0
     }
    },
@@ -58,56 +58,60 @@
    "lines": [
     {
      "line": 220.5,
-     "over": 0.699
+     "over": 0.706
     },
     {
      "line": 225.5,
-     "over": 0.602
+     "over": 0.609
     },
     {
      "line": 230.5,
-     "over": 0.498
+     "over": 0.505
     },
     {
      "line": 235.5,
-     "over": 0.394
+     "over": 0.401
     },
     {
      "line": 240.5,
-     "over": 0.297
+     "over": 0.304
     }
    ],
    "call": {
     "side": "over",
     "line": 210.5,
-    "p": 0.852
+    "p": 0.857
    },
    "why": [
-    "Cleveland Cavaliers: 115.9 points expected (the opposing defence allows 1.7 more than average; home court adds +1.6).",
+    "Cleveland Cavaliers: 116.3 points expected (the opposing defence allows 1.9 more than average; home court adds +1.6).",
     "Utah Jazz: 114.5 points expected (the opposing defence allows 3.5 more than average).",
-    "In total, 230.4: 5.1 above a typical game in this league (225.3).",
-    "Call: over 210.5 (85% chance)."
-   ]
+    "In total, 230.8: 5.4 above a typical game in this league (225.3).",
+    "Call: over 210.5 (86% chance)."
+   ],
+   "margin_adj": {
+    "home": -0.37,
+    "away": 0.37
+   }
   },
   "reb": {
-   "home": 43.5,
+   "home": 44.3,
    "away": 43.4,
-   "total": 86.9,
-   "sd_total": 9.09,
-   "sd_margin": 9.12,
+   "total": 87.7,
+   "sd_total": 8.82,
+   "sd_margin": 8.98,
    "parts": {
     "home": {
-     "average": 43.43,
-     "home": 0.13,
-     "attack": -0.24,
-     "opp_defence": 0.14,
+     "average": 43.57,
+     "home": 0.04,
+     "attack": -0.09,
+     "opp_defence": 0.81,
      "fatigue": 0.0
     },
     "away": {
-     "average": 43.43,
+     "average": 43.57,
      "home": 0.0,
-     "attack": 0.15,
-     "opp_defence": -0.14,
+     "attack": 0.17,
+     "opp_defence": -0.38,
      "fatigue": 0.0
     }
    },
@@ -122,57 +126,57 @@
    },
    "lines": [
     {
-     "line": 80.5,
+     "line": 81.5,
      "over": 0.759
     },
     {
-     "line": 83.5,
-     "over": 0.646
+     "line": 84.5,
+     "over": 0.641
     },
     {
-     "line": 86.5,
-     "over": 0.517
+     "line": 87.5,
+     "over": 0.509
     },
     {
-     "line": 89.5,
-     "over": 0.387
+     "line": 90.5,
+     "over": 0.375
     },
     {
-     "line": 92.5,
-     "over": 0.269
+     "line": 93.5,
+     "over": 0.255
     }
    ],
    "call": {
-    "side": "under",
-    "line": 96.5,
-    "p": 0.855
+    "side": "over",
+    "line": 78.5,
+    "p": 0.851
    },
    "why": [
-    "Cleveland Cavaliers: 43.5 rebounds expected (home court adds +0.1).",
+    "Cleveland Cavaliers: 44.3 rebounds expected (the opposing defence allows 0.8 more than average; home court adds +0.0).",
     "Utah Jazz: 43.4 rebounds expected.",
-    "In total, 86.9: 0.2 below a typical game in this league (87.1).",
-    "Call: under 96.5 (86% chance)."
+    "In total, 87.7: 0.6 above a typical game in this league (87.1).",
+    "Call: over 78.5 (85% chance)."
    ]
   },
   "ast": {
-   "home": 25.8,
-   "away": 27.2,
-   "total": 53.1,
-   "sd_total": 7.2,
-   "sd_margin": 6.74,
+   "home": 26.6,
+   "away": 27.7,
+   "total": 54.3,
+   "sd_total": 7.39,
+   "sd_margin": 6.91,
    "parts": {
     "home": {
-     "average": 25.7,
-     "home": 1.04,
-     "attack": -0.47,
-     "opp_defence": -0.45,
+     "average": 25.81,
+     "home": 0.92,
+     "attack": -0.36,
+     "opp_defence": 0.27,
      "fatigue": 0.0
     },
     "away": {
-     "average": 25.7,
+     "average": 25.81,
      "home": 0.0,
-     "attack": 0.37,
-     "opp_defence": 1.18,
+     "attack": 0.82,
+     "opp_defence": 1.04,
      "fatigue": 0.0
     }
    },
@@ -187,57 +191,57 @@
    },
    "lines": [
     {
-     "line": 47.5,
-     "over": 0.78
+     "line": 48.5,
+     "over": 0.784
     },
     {
-     "line": 50.5,
-     "over": 0.639
+     "line": 51.5,
+     "over": 0.648
     },
     {
-     "line": 53.5,
-     "over": 0.476
+     "line": 54.5,
+     "over": 0.489
     },
     {
-     "line": 56.5,
-     "over": 0.317
+     "line": 57.5,
+     "over": 0.333
     },
     {
-     "line": 59.5,
-     "over": 0.186
+     "line": 60.5,
+     "over": 0.201
     }
    ],
    "call": {
     "side": "over",
-    "line": 45.5,
-    "p": 0.853
+    "line": 46.5,
+    "p": 0.855
    },
    "why": [
-    "Cleveland Cavaliers: 25.8 assists expected (their offence produces 0.5 fewer than average; home court adds +1.0).",
-    "Utah Jazz: 27.2 assists expected (the opposing defence allows 1.2 more than average).",
-    "In total, 53.1: 0.5 above a typical game in this league (52.6).",
-    "Call: over 45.5 (85% chance)."
+    "Cleveland Cavaliers: 26.6 assists expected (home court adds +0.9).",
+    "Utah Jazz: 27.7 assists expected (their offence produces 0.8 more than average; the opposing defence allows 1.0 more than average).",
+    "In total, 54.3: 1.7 above a typical game in this league (52.6).",
+    "Call: over 46.5 (86% chance)."
    ]
   },
   "fg3m": {
-   "home": 13.2,
-   "away": 13.6,
-   "total": 26.9,
-   "sd_total": 5.05,
-   "sd_margin": 5.25,
+   "home": 14.3,
+   "away": 13.3,
+   "total": 27.6,
+   "sd_total": 5.08,
+   "sd_margin": 5.35,
    "parts": {
     "home": {
-     "average": 13.22,
-     "home": 0.13,
-     "attack": 0.16,
-     "opp_defence": -0.27,
+     "average": 13.07,
+     "home": 0.25,
+     "attack": 0.46,
+     "opp_defence": 0.52,
      "fatigue": 0.0
     },
     "away": {
-     "average": 13.22,
+     "average": 13.07,
      "home": 0.0,
-     "attack": -0.19,
-     "opp_defence": 0.59,
+     "attack": -0.39,
+     "opp_defence": 0.61,
      "fatigue": 0.0
     }
    },
@@ -252,36 +256,36 @@
    },
    "lines": [
     {
-     "line": 22.5,
-     "over": 0.807
+     "line": 23.5,
+     "over": 0.79
     },
     {
-     "line": 24.5,
-     "over": 0.681
+     "line": 25.5,
+     "over": 0.66
     },
     {
-     "line": 26.5,
-     "over": 0.529
+     "line": 27.5,
+     "over": 0.508
     },
     {
-     "line": 28.5,
-     "over": 0.374
+     "line": 29.5,
+     "over": 0.354
     },
     {
-     "line": 30.5,
-     "over": 0.236
+     "line": 31.5,
+     "over": 0.221
     }
    ],
    "call": {
     "side": "over",
     "line": 21.5,
-    "p": 0.856
+    "p": 0.885
    },
    "why": [
-    "Cleveland Cavaliers: 13.2 threes expected (home court adds +0.1).",
-    "Utah Jazz: 13.6 threes expected (the opposing defence allows 0.6 more than average).",
-    "In total, 26.9: 0.2 above a typical game in this league (26.7).",
-    "Call: over 21.5 (86% chance)."
+    "Cleveland Cavaliers: 14.3 threes expected (their offence produces 0.5 more than average; the opposing defence allows 0.5 more than average; home court adds +0.2).",
+    "Utah Jazz: 13.3 threes expected (their offence produces 0.4 fewer than average; the opposing defence allows 0.6 more than average).",
+    "In total, 27.6: 0.9 above a typical game in this league (26.7).",
+    "Call: over 21.5 (88% chance)."
    ]
   }
  },
@@ -378,8 +382,8 @@
   }
  },
  "fit": {
-  "home_adv": 1.62,
-  "b2b": -0.58,
+  "home_adv": 1.63,
+  "b2b": -2.1,
   "n_games": 1705
  },
  "players": {
@@ -406,9 +410,9 @@
     },
     "proj": {
      "pts": 26.4,
-     "reb": 4.2,
-     "ast": 5.0,
-     "fg3m": 2.3
+     "reb": 4.3,
+     "ast": 5.2,
+     "fg3m": 2.5
     },
     "lines": {
      "pts": {
@@ -456,8 +460,8 @@
     "proj": {
      "pts": 21.8,
      "reb": 4.5,
-     "ast": 6.6,
-     "fg3m": 2.9
+     "ast": 6.8,
+     "fg3m": 3.1
     },
     "lines": {
      "pts": {
@@ -476,8 +480,8 @@
       "n": 9
      },
      "fg3m": {
-      "line": 2.5,
-      "hits": 6,
+      "line": 3.5,
+      "hits": 3,
       "n": 9
      }
     }
@@ -504,8 +508,8 @@
     },
     "proj": {
      "pts": 12.7,
-     "reb": 8.1,
-     "ast": 1.7,
+     "reb": 8.3,
+     "ast": 1.8,
      "fg3m": 0.0
     },
     "lines": {
@@ -554,8 +558,8 @@
     "proj": {
      "pts": 11.3,
      "reb": 4.2,
-     "ast": 2.0,
-     "fg3m": 1.2
+     "ast": 2.1,
+     "fg3m": 1.4
     },
     "lines": {
      "pts": {
@@ -602,9 +606,9 @@
     },
     "proj": {
      "pts": 8.6,
-     "reb": 2.3,
+     "reb": 2.4,
      "ast": 2.0,
-     "fg3m": 1.7
+     "fg3m": 1.9
     },
     "lines": {
      "pts": {
@@ -618,8 +622,8 @@
       "n": 10
      },
      "ast": {
-      "line": 1.5,
-      "hits": 7,
+      "line": 2.5,
+      "hits": 2,
       "n": 10
      },
      "fg3m": {
@@ -651,8 +655,8 @@
     },
     "proj": {
      "pts": 5.7,
-     "reb": 3.3,
-     "ast": 1.9,
+     "reb": 3.4,
+     "ast": 2.0,
      "fg3m": 1.0
     },
     "lines": {
@@ -672,8 +676,8 @@
       "n": 8
      },
      "fg3m": {
-      "line": 0.5,
-      "hits": 4,
+      "line": 1.5,
+      "hits": 3,
       "n": 8
      }
     }
@@ -700,9 +704,9 @@
     },
     "proj": {
      "pts": 5.4,
-     "reb": 1.9,
-     "ast": 1.6,
-     "fg3m": 0.6
+     "reb": 2.0,
+     "ast": 1.7,
+     "fg3m": 0.7
     },
     "lines": {
      "pts": {
@@ -750,8 +754,8 @@
     "proj": {
      "pts": 10.8,
      "reb": 2.3,
-     "ast": 1.9,
-     "fg3m": 1.7
+     "ast": 2.0,
+     "fg3m": 1.8
     },
     "lines": {
      "pts": {
@@ -798,9 +802,9 @@
     },
     "proj": {
      "pts": 5.9,
-     "reb": 4.7,
+     "reb": 4.8,
      "ast": 0.3,
-     "fg3m": 0.7
+     "fg3m": 0.8
     },
     "lines": {
      "pts": {
@@ -848,10 +852,10 @@
      "min": 35.8
     },
     "proj": {
-     "pts": 21.6,
+     "pts": 21.7,
      "reb": 3.6,
-     "ast": 6.6,
-     "fg3m": 2.7
+     "ast": 6.7,
+     "fg3m": 2.6
     },
     "lines": {
      "pts": {
@@ -897,10 +901,10 @@
      "min": 31.5
     },
     "proj": {
-     "pts": 15.8,
+     "pts": 15.9,
      "reb": 5.0,
      "ast": 1.8,
-     "fg3m": 2.0
+     "fg3m": 1.9
     },
     "lines": {
      "pts": {
@@ -946,9 +950,9 @@
      "min": 30.6
     },
     "proj": {
-     "pts": 15.0,
+     "pts": 15.1,
      "reb": 3.5,
-     "ast": 4.0,
+     "ast": 4.1,
      "fg3m": 1.2
     },
     "lines": {
@@ -997,8 +1001,8 @@
     "proj": {
      "pts": 13.9,
      "reb": 3.7,
-     "ast": 2.0,
-     "fg3m": 2.5
+     "ast": 2.1,
+     "fg3m": 2.4
     },
     "lines": {
      "pts": {
@@ -1061,8 +1065,8 @@
       "n": 9
      },
      "ast": {
-      "line": 1.5,
-      "hits": 6,
+      "line": 2.5,
+      "hits": 3,
       "n": 9
      },
      "fg3m": {
@@ -1095,7 +1099,7 @@
     "proj": {
      "pts": 7.8,
      "reb": 8.5,
-     "ast": 7.7,
+     "ast": 7.8,
      "fg3m": 0.6
     },
     "lines": {
@@ -1142,10 +1146,10 @@
      "min": 25.6
     },
     "proj": {
-     "pts": 12.4,
+     "pts": 12.5,
      "reb": 2.2,
-     "ast": 1.6,
-     "fg3m": 2.8
+     "ast": 1.7,
+     "fg3m": 2.7
     },
     "lines": {
      "pts": {
@@ -1275,25 +1279,25 @@
    "stat": "pts",
    "side": "over",
    "line": 210.5,
-   "p": 0.852
+   "p": 0.857
   },
   {
    "stat": "reb",
-   "side": "under",
-   "line": 96.5,
-   "p": 0.855
+   "side": "over",
+   "line": 78.5,
+   "p": 0.851
   },
   {
    "stat": "ast",
    "side": "over",
-   "line": 45.5,
-   "p": 0.853
+   "line": 46.5,
+   "p": 0.855
   },
   {
    "stat": "fg3m",
    "side": "over",
    "line": 21.5,
-   "p": 0.856
+   "p": 0.885
   }
  ]
 }

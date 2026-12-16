@@ -2,22 +2,22 @@
  "id": "nba-401910127",
  "league": "nba",
  "date": "2026-12-17T01:00:00Z",
- "made_at": "2026-12-16T23:25:38Z",
- "model": "1.0",
+ "made_at": "2026-12-16T23:51:29Z",
+ "model": "1.1",
  "home": "nba-25",
  "away": "nba-23",
  "win": {
-  "home": 0.62,
-  "away": 0.38
+  "home": 0.656,
+  "away": 0.344
  },
  "margin": {
-  "mean": 4.5,
-  "sd": 14.74
+  "mean": 4.9,
+  "sd": 12.13
  },
  "spread": {
   "fav": "home",
   "line": 4.5,
-  "p": 0.5
+  "p": 0.512
  },
  "score": {
   "home": 111,
@@ -25,24 +25,24 @@
  },
  "stats": {
   "pts": {
-   "home": 111.0,
-   "away": 106.5,
+   "home": 111.2,
+   "away": 106.3,
    "total": 217.5,
-   "sd_total": 19.0,
-   "sd_margin": 14.74,
+   "sd_total": 18.96,
+   "sd_margin": 12.13,
    "parts": {
     "home": {
-     "average": 111.67,
+     "average": 111.77,
      "home": 1.62,
-     "attack": 0.21,
-     "opp_defence": 3.07,
+     "attack": 0.19,
+     "opp_defence": 3.29,
      "fatigue": 0.0
     },
     "away": {
-     "average": 111.67,
+     "average": 111.77,
      "home": 0.0,
-     "attack": -3.84,
-     "opp_defence": -1.32,
+     "attack": -3.93,
+     "opp_defence": -1.65,
      "fatigue": 0.0
     }
    },
@@ -58,7 +58,7 @@
    "lines": [
     {
      "line": 207.5,
-     "over": 0.7
+     "over": 0.701
     },
     {
      "line": 212.5,
@@ -70,45 +70,49 @@
     },
     {
      "line": 222.5,
-     "over": 0.396
+     "over": 0.395
     },
     {
      "line": 227.5,
-     "over": 0.299
+     "over": 0.298
     }
    ],
    "call": {
     "side": "under",
     "line": 237.5,
-    "p": 0.854
+    "p": 0.855
    },
    "why": [
-    "Oklahoma City Thunder: 116.6 points expected (the opposing defence allows 3.1 more than average; home court adds +1.6).",
-    "Sacramento Kings: 106.5 points expected (their offence produces 3.8 fewer than average; the opposing defence allows 1.3 fewer than average).",
+    "Oklahoma City Thunder: 116.9 points expected (the opposing defence allows 3.3 more than average; home court adds +1.6).",
+    "Sacramento Kings: 106.2 points expected (their offence produces 3.9 fewer than average; the opposing defence allows 1.7 fewer than average).",
     "Oklahoma City Thunder absences: -5.6 points.",
     "In total, 217.5: 7.9 below a typical game in this league (225.3).",
-    "Call: under 237.5 (85% chance)."
-   ]
+    "Call: under 237.5 (86% chance)."
+   ],
+   "margin_adj": {
+    "home": -0.12,
+    "away": 0.12
+   }
   },
   "reb": {
-   "home": 41.8,
-   "away": 43.5,
-   "total": 85.3,
-   "sd_total": 9.09,
-   "sd_margin": 9.12,
+   "home": 41.2,
+   "away": 43.6,
+   "total": 84.8,
+   "sd_total": 8.82,
+   "sd_margin": 8.98,
    "parts": {
     "home": {
-     "average": 43.43,
-     "home": 0.13,
-     "attack": 1.07,
-     "opp_defence": 0.54,
+     "average": 43.57,
+     "home": 0.04,
+     "attack": 0.68,
+     "opp_defence": 0.27,
      "fatigue": 0.0
     },
     "away": {
-     "average": 43.43,
+     "average": 43.57,
      "home": 0.0,
-     "attack": -0.93,
-     "opp_defence": 1.03,
+     "attack": -0.95,
+     "opp_defence": 0.93,
      "fatigue": 0.0
     }
    },
@@ -123,58 +127,58 @@
    },
    "lines": [
     {
-     "line": 79.5,
-     "over": 0.74
+     "line": 78.5,
+     "over": 0.761
     },
     {
-     "line": 82.5,
-     "over": 0.623
+     "line": 81.5,
+     "over": 0.645
     },
     {
-     "line": 85.5,
-     "over": 0.493
+     "line": 84.5,
+     "over": 0.512
     },
     {
-     "line": 88.5,
-     "over": 0.364
+     "line": 87.5,
+     "over": 0.379
     },
     {
-     "line": 91.5,
-     "over": 0.249
+     "line": 90.5,
+     "over": 0.258
     }
    ],
    "call": {
     "side": "under",
-    "line": 95.5,
-    "p": 0.868
+    "line": 94.5,
+    "p": 0.865
    },
    "why": [
-    "Oklahoma City Thunder: 45.2 rebounds expected (their offence produces 1.1 more than average; home court adds +0.1).",
-    "Sacramento Kings: 43.5 rebounds expected (their offence produces 0.9 fewer than average; the opposing defence allows 1.0 more than average).",
+    "Oklahoma City Thunder: 44.6 rebounds expected (their offence produces 0.7 more than average; home court adds +0.0).",
+    "Sacramento Kings: 43.6 rebounds expected (their offence produces 1.0 fewer than average; the opposing defence allows 0.9 more than average).",
     "Oklahoma City Thunder absences: -3.3 rebounds.",
-    "In total, 85.3: 1.7 below a typical game in this league (87.1).",
-    "Call: under 95.5 (87% chance)."
+    "In total, 84.8: 2.3 below a typical game in this league (87.1).",
+    "Call: under 94.5 (86% chance)."
    ]
   },
   "ast": {
-   "home": 24.2,
-   "away": 24.4,
-   "total": 48.6,
-   "sd_total": 7.2,
-   "sd_margin": 6.74,
+   "home": 24.3,
+   "away": 23.8,
+   "total": 48.2,
+   "sd_total": 7.39,
+   "sd_margin": 6.91,
    "parts": {
     "home": {
-     "average": 25.7,
-     "home": 1.04,
-     "attack": -1.77,
-     "opp_defence": 0.36,
+     "average": 25.81,
+     "home": 0.92,
+     "attack": -2.06,
+     "opp_defence": 0.85,
      "fatigue": 0.0
     },
     "away": {
-     "average": 25.7,
+     "average": 25.81,
      "home": 0.0,
-     "attack": -1.15,
-     "opp_defence": -0.11,
+     "attack": -1.43,
+     "opp_defence": -0.53,
      "fatigue": 0.0
     }
    },
@@ -190,57 +194,57 @@
    "lines": [
     {
      "line": 42.5,
-     "over": 0.801
+     "over": 0.779
     },
     {
      "line": 45.5,
-     "over": 0.666
+     "over": 0.642
     },
     {
      "line": 48.5,
-     "over": 0.505
+     "over": 0.483
     },
     {
      "line": 51.5,
-     "over": 0.343
+     "over": 0.327
     },
     {
      "line": 54.5,
-     "over": 0.206
+     "over": 0.196
     }
    ],
    "call": {
     "side": "under",
     "line": 56.5,
-    "p": 0.864
+    "p": 0.87
    },
    "why": [
-    "Oklahoma City Thunder: 25.3 assists expected (their offence produces 1.8 fewer than average; home court adds +1.0).",
-    "Sacramento Kings: 24.4 assists expected (their offence produces 1.2 fewer than average).",
+    "Oklahoma City Thunder: 25.5 assists expected (their offence produces 2.1 fewer than average; the opposing defence allows 0.8 more than average; home court adds +0.9).",
+    "Sacramento Kings: 23.8 assists expected (their offence produces 1.4 fewer than average; the opposing defence allows 0.5 fewer than average).",
     "Oklahoma City Thunder absences: -1.2 assists.",
-    "In total, 48.6: 4.0 below a typical game in this league (52.6).",
-    "Call: under 56.5 (86% chance)."
+    "In total, 48.2: 4.4 below a typical game in this league (52.6).",
+    "Call: under 56.5 (87% chance)."
    ]
   },
   "fg3m": {
-   "home": 12.0,
-   "away": 13.5,
-   "total": 25.5,
-   "sd_total": 5.05,
-   "sd_margin": 5.25,
+   "home": 12.9,
+   "away": 12.5,
+   "total": 25.4,
+   "sd_total": 5.08,
+   "sd_margin": 5.35,
    "parts": {
     "home": {
-     "average": 13.22,
-     "home": 0.13,
-     "attack": -0.9,
-     "opp_defence": 0.09,
+     "average": 13.07,
+     "home": 0.25,
+     "attack": -0.31,
+     "opp_defence": 0.4,
      "fatigue": 0.0
     },
     "away": {
-     "average": 13.22,
+     "average": 13.07,
      "home": 0.0,
-     "attack": -0.92,
-     "opp_defence": 1.15,
+     "attack": -1.7,
+     "opp_defence": 1.13,
      "fatigue": 0.0
     }
    },
@@ -256,36 +260,36 @@
    "lines": [
     {
      "line": 21.5,
-     "over": 0.783
+     "over": 0.777
     },
     {
      "line": 23.5,
-     "over": 0.651
+     "over": 0.644
     },
     {
      "line": 25.5,
-     "over": 0.497
+     "over": 0.49
     },
     {
      "line": 27.5,
-     "over": 0.343
+     "over": 0.338
     },
     {
      "line": 29.5,
-     "over": 0.212
+     "over": 0.208
     }
    ],
    "call": {
     "side": "under",
     "line": 31.5,
-    "p": 0.884
+    "p": 0.886
    },
    "why": [
-    "Oklahoma City Thunder: 12.5 threes expected (their offence produces 0.9 fewer than average; home court adds +0.1).",
-    "Sacramento Kings: 13.5 threes expected (their offence produces 0.9 fewer than average; the opposing defence allows 1.1 more than average).",
+    "Oklahoma City Thunder: 13.4 threes expected (the opposing defence allows 0.4 more than average; home court adds +0.2).",
+    "Sacramento Kings: 12.5 threes expected (their offence produces 1.7 fewer than average; the opposing defence allows 1.1 more than average).",
     "Oklahoma City Thunder absences: -0.5 threes.",
-    "In total, 25.5: 1.2 below a typical game in this league (26.7).",
-    "Call: under 31.5 (88% chance)."
+    "In total, 25.4: 1.3 below a typical game in this league (26.7).",
+    "Call: under 31.5 (89% chance)."
    ]
   }
  },
@@ -453,8 +457,8 @@
   }
  },
  "fit": {
-  "home_adv": 1.62,
-  "b2b": -0.58,
+  "home_adv": 1.63,
+  "b2b": -2.1,
   "n_games": 1705
  },
  "players": {
@@ -480,10 +484,10 @@
      "min": 36.2
     },
     "proj": {
-     "pts": 30.9,
+     "pts": 31.0,
      "reb": 3.9,
-     "ast": 6.4,
-     "fg3m": 2.4
+     "ast": 6.5,
+     "fg3m": 2.5
     },
     "lines": {
      "pts": {
@@ -531,8 +535,8 @@
     "proj": {
      "pts": 16.9,
      "reb": 3.2,
-     "ast": 4.3,
-     "fg3m": 1.3
+     "ast": 4.4,
+     "fg3m": 1.4
     },
     "lines": {
      "pts": {
@@ -579,9 +583,9 @@
     },
     "proj": {
      "pts": 15.1,
-     "reb": 2.5,
-     "ast": 1.5,
-     "fg3m": 2.3
+     "reb": 2.4,
+     "ast": 1.6,
+     "fg3m": 2.5
     },
     "lines": {
      "pts": {
@@ -628,8 +632,8 @@
     },
     "proj": {
      "pts": 7.1,
-     "reb": 10.3,
-     "ast": 3.3,
+     "reb": 10.2,
+     "ast": 3.4,
      "fg3m": 0.0
     },
     "lines": {
@@ -676,10 +680,10 @@
      "min": 24.7
     },
     "proj": {
-     "pts": 9.2,
-     "reb": 4.2,
+     "pts": 9.3,
+     "reb": 4.1,
      "ast": 1.5,
-     "fg3m": 2.0
+     "fg3m": 2.2
     },
     "lines": {
      "pts": {
@@ -728,7 +732,7 @@
      "pts": 10.2,
      "reb": 2.1,
      "ast": 1.7,
-     "fg3m": 2.4
+     "fg3m": 2.6
     },
     "lines": {
      "pts": {
@@ -777,7 +781,7 @@
      "pts": 10.6,
      "reb": 3.3,
      "ast": 3.1,
-     "fg3m": 1.9
+     "fg3m": 2.0
     },
     "lines": {
      "pts": {
@@ -796,8 +800,8 @@
       "n": 7
      },
      "fg3m": {
-      "line": 1.5,
-      "hits": 4,
+      "line": 2.5,
+      "hits": 3,
       "n": 7
      }
     }
@@ -824,7 +828,7 @@
     },
     "proj": {
      "pts": 3.0,
-     "reb": 3.5,
+     "reb": 3.4,
      "ast": 0.7,
      "fg3m": 0.5
     },
@@ -873,7 +877,7 @@
     },
     "proj": {
      "pts": 13.0,
-     "reb": 9.8,
+     "reb": 9.6,
      "ast": 2.2,
      "fg3m": 0.0
     },
@@ -925,12 +929,12 @@
     "proj": {
      "pts": 25.0,
      "reb": 4.0,
-     "ast": 6.7,
-     "fg3m": 3.3
+     "ast": 6.5,
+     "fg3m": 3.1
     },
     "lines": {
      "pts": {
-      "line": 25.5,
+      "line": 24.5,
       "hits": 4,
       "n": 10
      },
@@ -974,8 +978,8 @@
     "proj": {
      "pts": 15.9,
      "reb": 4.9,
-     "ast": 2.5,
-     "fg3m": 2.4
+     "ast": 2.4,
+     "fg3m": 2.2
     },
     "lines": {
      "pts": {
@@ -1023,8 +1027,8 @@
     "proj": {
      "pts": 12.2,
      "reb": 5.8,
-     "ast": 1.7,
-     "fg3m": 1.6
+     "ast": 1.6,
+     "fg3m": 1.5
     },
     "lines": {
      "pts": {
@@ -1072,7 +1076,7 @@
     "proj": {
      "pts": 14.0,
      "reb": 13.3,
-     "ast": 4.1,
+     "ast": 4.0,
      "fg3m": 0.2
     },
     "lines": {
@@ -1087,8 +1091,8 @@
       "n": 10
      },
      "ast": {
-      "line": 4.5,
-      "hits": 3,
+      "line": 3.5,
+      "hits": 5,
       "n": 10
      },
      "fg3m": {
@@ -1119,9 +1123,9 @@
      "min": 20.7
     },
     "proj": {
-     "pts": 9.5,
+     "pts": 9.4,
      "reb": 5.5,
-     "ast": 1.2,
+     "ast": 1.1,
      "fg3m": 0.3
     },
     "lines": {
@@ -1171,7 +1175,7 @@
      "pts": 5.6,
      "reb": 1.3,
      "ast": 0.9,
-     "fg3m": 1.4
+     "fg3m": 1.3
     },
     "lines": {
      "pts": {
@@ -1266,10 +1270,10 @@
      "min": 32.8
     },
     "proj": {
-     "pts": 18.7,
+     "pts": 18.6,
      "reb": 5.5,
-     "ast": 2.4,
-     "fg3m": 2.7
+     "ast": 2.3,
+     "fg3m": 2.5
     },
     "lines": {
      "pts": {
@@ -1318,7 +1322,7 @@
      "pts": 6.8,
      "reb": 1.1,
      "ast": 2.4,
-     "fg3m": 1.2
+     "fg3m": 1.1
     },
     "lines": {
      "pts": {
@@ -1350,25 +1354,25 @@
    "stat": "pts",
    "side": "under",
    "line": 237.5,
-   "p": 0.854
+   "p": 0.855
   },
   {
    "stat": "reb",
    "side": "under",
-   "line": 95.5,
-   "p": 0.868
+   "line": 94.5,
+   "p": 0.865
   },
   {
    "stat": "ast",
    "side": "under",
    "line": 56.5,
-   "p": 0.864
+   "p": 0.87
   },
   {
    "stat": "fg3m",
    "side": "under",
    "line": 31.5,
-   "p": 0.884
+   "p": 0.886
   }
  ]
 }

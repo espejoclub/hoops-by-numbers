@@ -2,47 +2,47 @@
  "id": "nba-401910137",
  "league": "nba",
  "date": "2026-12-19T00:30:00Z",
- "made_at": "2026-12-16T23:25:38Z",
- "model": "1.0",
+ "made_at": "2026-12-16T23:51:29Z",
+ "model": "1.1",
  "home": "nba-17",
  "away": "nba-19",
  "win": {
-  "home": 0.433,
-  "away": 0.567
+  "home": 0.412,
+  "away": 0.588
  },
  "margin": {
-  "mean": -2.5,
-  "sd": 14.74
+  "mean": -2.7,
+  "sd": 12.13
  },
  "spread": {
   "fav": "away",
   "line": 2.5,
-  "p": 0.5
+  "p": 0.507
  },
  "score": {
   "home": 110,
-  "away": 112
+  "away": 113
  },
  "stats": {
   "pts": {
-   "home": 109.9,
-   "away": 112.4,
-   "total": 222.2,
-   "sd_total": 19.0,
-   "sd_margin": 14.74,
+   "home": 109.8,
+   "away": 112.6,
+   "total": 222.4,
+   "sd_total": 18.96,
+   "sd_margin": 12.13,
    "parts": {
     "home": {
-     "average": 111.67,
+     "average": 111.77,
      "home": 1.62,
-     "attack": -0.69,
-     "opp_defence": -2.72,
+     "attack": -0.93,
+     "opp_defence": -2.59,
      "fatigue": 0.0
     },
     "away": {
-     "average": 111.67,
+     "average": 111.77,
      "home": 0.0,
-     "attack": -1.67,
-     "opp_defence": 2.38,
+     "attack": -1.82,
+     "opp_defence": 2.55,
      "fatigue": 0.0
     }
    },
@@ -58,56 +58,60 @@
    "lines": [
     {
      "line": 212.5,
-     "over": 0.696
+     "over": 0.699
     },
     {
      "line": 217.5,
-     "over": 0.599
+     "over": 0.601
     },
     {
      "line": 222.5,
-     "over": 0.495
+     "over": 0.497
     },
     {
      "line": 227.5,
-     "over": 0.391
+     "over": 0.393
     },
     {
      "line": 232.5,
-     "over": 0.295
+     "over": 0.297
     }
    ],
    "call": {
     "side": "under",
     "line": 242.5,
-    "p": 0.857
+    "p": 0.856
    },
    "why": [
-    "Brooklyn Nets: 109.9 points expected (the opposing defence allows 2.7 fewer than average; home court adds +1.6).",
-    "Orlando Magic: 112.4 points expected (their offence produces 1.7 fewer than average; the opposing defence allows 2.4 more than average).",
-    "In total, 222.2: 3.1 below a typical game in this league (225.3).",
+    "Brooklyn Nets: 109.9 points expected (the opposing defence allows 2.6 fewer than average; home court adds +1.6).",
+    "Orlando Magic: 112.5 points expected (their offence produces 1.8 fewer than average; the opposing defence allows 2.5 more than average).",
+    "In total, 222.4: 3.0 below a typical game in this league (225.3).",
     "Call: under 242.5 (86% chance)."
-   ]
+   ],
+   "margin_adj": {
+    "home": -0.05,
+    "away": 0.05
+   }
   },
   "reb": {
-   "home": 40.0,
-   "away": 42.2,
-   "total": 82.2,
-   "sd_total": 9.09,
-   "sd_margin": 9.12,
+   "home": 40.1,
+   "away": 42.5,
+   "total": 82.6,
+   "sd_total": 8.82,
+   "sd_margin": 8.98,
    "parts": {
     "home": {
-     "average": 43.43,
-     "home": 0.13,
-     "attack": -1.34,
-     "opp_defence": -2.18,
+     "average": 43.57,
+     "home": 0.04,
+     "attack": -2.22,
+     "opp_defence": -1.32,
      "fatigue": 0.0
     },
     "away": {
-     "average": 43.43,
+     "average": 43.57,
      "home": 0.0,
-     "attack": 0.48,
-     "opp_defence": -1.72,
+     "attack": 0.04,
+     "opp_defence": -1.09,
      "fatigue": 0.0
     }
    },
@@ -123,56 +127,56 @@
    "lines": [
     {
      "line": 76.5,
-     "over": 0.735
+     "over": 0.755
     },
     {
      "line": 79.5,
-     "over": 0.618
+     "over": 0.637
     },
     {
      "line": 82.5,
-     "over": 0.488
+     "over": 0.504
     },
     {
      "line": 85.5,
-     "over": 0.359
+     "over": 0.37
     },
     {
      "line": 88.5,
-     "over": 0.245
+     "over": 0.251
     }
    ],
    "call": {
     "side": "under",
     "line": 92.5,
-    "p": 0.871
+    "p": 0.87
    },
    "why": [
-    "Brooklyn Nets: 40.0 rebounds expected (their offence produces 1.3 fewer than average; the opposing defence allows 2.2 fewer than average; home court adds +0.1).",
-    "Orlando Magic: 42.2 rebounds expected (the opposing defence allows 1.7 fewer than average).",
-    "In total, 82.2: 4.8 below a typical game in this league (87.1).",
+    "Brooklyn Nets: 40.1 rebounds expected (their offence produces 2.2 fewer than average; the opposing defence allows 1.3 fewer than average; home court adds +0.0).",
+    "Orlando Magic: 42.5 rebounds expected (the opposing defence allows 1.1 fewer than average).",
+    "In total, 82.6: 4.5 below a typical game in this league (87.1).",
     "Call: under 92.5 (87% chance)."
    ]
   },
   "ast": {
-   "home": 25.7,
-   "away": 26.4,
-   "total": 52.1,
-   "sd_total": 7.2,
-   "sd_margin": 6.74,
+   "home": 25.0,
+   "away": 26.7,
+   "total": 51.7,
+   "sd_total": 7.39,
+   "sd_margin": 6.91,
    "parts": {
     "home": {
-     "average": 25.7,
-     "home": 1.04,
-     "attack": -0.43,
-     "opp_defence": -0.6,
+     "average": 25.81,
+     "home": 0.92,
+     "attack": -0.77,
+     "opp_defence": -1.01,
      "fatigue": 0.0
     },
     "away": {
-     "average": 25.7,
+     "average": 25.81,
      "home": 0.0,
-     "attack": 0.19,
-     "opp_defence": 0.53,
+     "attack": 0.08,
+     "opp_defence": 0.82,
      "fatigue": 0.0
     }
    },
@@ -187,57 +191,57 @@
    },
    "lines": [
     {
-     "line": 46.5,
-     "over": 0.783
+     "line": 45.5,
+     "over": 0.798
     },
     {
-     "line": 49.5,
-     "over": 0.643
+     "line": 48.5,
+     "over": 0.666
     },
     {
-     "line": 52.5,
-     "over": 0.48
+     "line": 51.5,
+     "over": 0.509
     },
     {
-     "line": 55.5,
-     "over": 0.32
+     "line": 54.5,
+     "over": 0.35
     },
     {
-     "line": 58.5,
-     "over": 0.188
+     "line": 57.5,
+     "over": 0.215
     }
    ],
    "call": {
     "side": "under",
-    "line": 60.5,
-    "p": 0.877
+    "line": 59.5,
+    "p": 0.856
    },
    "why": [
-    "Brooklyn Nets: 25.7 assists expected (the opposing defence allows 0.6 fewer than average; home court adds +1.0).",
-    "Orlando Magic: 26.4 assists expected (the opposing defence allows 0.5 more than average).",
-    "In total, 52.1: 0.4 below a typical game in this league (52.6).",
-    "Call: under 60.5 (88% chance)."
+    "Brooklyn Nets: 25.0 assists expected (their offence produces 0.8 fewer than average; the opposing defence allows 1.0 fewer than average; home court adds +0.9).",
+    "Orlando Magic: 26.7 assists expected (the opposing defence allows 0.8 more than average).",
+    "In total, 51.7: 0.9 below a typical game in this league (52.6).",
+    "Call: under 59.5 (86% chance)."
    ]
   },
   "fg3m": {
-   "home": 14.4,
-   "away": 14.3,
-   "total": 28.7,
-   "sd_total": 5.05,
-   "sd_margin": 5.25,
+   "home": 13.5,
+   "away": 13.0,
+   "total": 26.5,
+   "sd_total": 5.08,
+   "sd_margin": 5.35,
    "parts": {
     "home": {
-     "average": 13.22,
-     "home": 0.13,
-     "attack": 0.98,
-     "opp_defence": 0.06,
+     "average": 13.07,
+     "home": 0.25,
+     "attack": 0.58,
+     "opp_defence": -0.38,
      "fatigue": 0.0
     },
     "away": {
-     "average": 13.22,
+     "average": 13.07,
      "home": 0.0,
-     "attack": 0.71,
-     "opp_defence": 0.4,
+     "attack": -0.11,
+     "opp_defence": 0.01,
      "fatigue": 0.0
     }
    },
@@ -252,36 +256,36 @@
    },
    "lines": [
     {
+     "line": 22.5,
+     "over": 0.784
+    },
+    {
      "line": 24.5,
-     "over": 0.799
+     "over": 0.652
     },
     {
      "line": 26.5,
-     "over": 0.671
+     "over": 0.499
     },
     {
      "line": 28.5,
-     "over": 0.518
+     "over": 0.346
     },
     {
      "line": 30.5,
-     "over": 0.363
-    },
-    {
-     "line": 32.5,
-     "over": 0.228
+     "over": 0.215
     }
    ],
    "call": {
-    "side": "over",
-    "line": 22.5,
-    "p": 0.891
+    "side": "under",
+    "line": 32.5,
+    "p": 0.882
    },
    "why": [
-    "Brooklyn Nets: 14.4 threes expected (their offence produces 1.0 more than average; home court adds +0.1).",
-    "Orlando Magic: 14.3 threes expected (their offence produces 0.7 more than average; the opposing defence allows 0.4 more than average).",
-    "In total, 28.7: 2.1 above a typical game in this league (26.7).",
-    "Call: over 22.5 (89% chance)."
+    "Brooklyn Nets: 13.5 threes expected (their offence produces 0.6 more than average; the opposing defence allows 0.4 fewer than average; home court adds +0.2).",
+    "Orlando Magic: 13.0 threes expected.",
+    "In total, 26.5: 0.2 below a typical game in this league (26.7).",
+    "Call: under 32.5 (88% chance)."
    ]
   }
  },
@@ -378,8 +382,8 @@
   }
  },
  "fit": {
-  "home_adv": 1.62,
-  "b2b": -0.58,
+  "home_adv": 1.63,
+  "b2b": -2.1,
   "n_games": 1705
  },
  "players": {
@@ -406,9 +410,9 @@
     },
     "proj": {
      "pts": 23.9,
-     "reb": 6.3,
-     "ast": 4.2,
-     "fg3m": 1.8
+     "reb": 6.4,
+     "ast": 4.1,
+     "fg3m": 1.7
     },
     "lines": {
      "pts": {
@@ -454,10 +458,10 @@
      "min": 28.7
     },
     "proj": {
-     "pts": 15.6,
+     "pts": 15.5,
      "reb": 2.3,
-     "ast": 4.4,
-     "fg3m": 2.6
+     "ast": 4.3,
+     "fg3m": 2.4
     },
     "lines": {
      "pts": {
@@ -505,8 +509,8 @@
     "proj": {
      "pts": 20.2,
      "reb": 7.0,
-     "ast": 2.3,
-     "fg3m": 3.4
+     "ast": 2.2,
+     "fg3m": 3.2
     },
     "lines": {
      "pts": {
@@ -553,8 +557,8 @@
     },
     "proj": {
      "pts": 8.9,
-     "reb": 7.8,
-     "ast": 4.1,
+     "reb": 7.9,
+     "ast": 4.0,
      "fg3m": 0.3
     },
     "lines": {
@@ -569,8 +573,8 @@
       "n": 10
      },
      "ast": {
-      "line": 4.5,
-      "hits": 5,
+      "line": 3.5,
+      "hits": 6,
       "n": 10
      },
      "fg3m": {
@@ -602,9 +606,9 @@
     },
     "proj": {
      "pts": 10.5,
-     "reb": 3.6,
+     "reb": 3.7,
      "ast": 1.5,
-     "fg3m": 1.8
+     "fg3m": 1.7
     },
     "lines": {
      "pts": {
@@ -653,7 +657,7 @@
      "pts": 9.1,
      "reb": 5.5,
      "ast": 2.4,
-     "fg3m": 2.2
+     "fg3m": 2.1
     },
     "lines": {
      "pts": {
@@ -701,8 +705,8 @@
     "proj": {
      "pts": 10.1,
      "reb": 1.9,
-     "ast": 3.3,
-     "fg3m": 1.4
+     "ast": 3.2,
+     "fg3m": 1.3
     },
     "lines": {
      "pts": {
@@ -750,7 +754,7 @@
     "proj": {
      "pts": 4.0,
      "reb": 1.8,
-     "ast": 1.5,
+     "ast": 1.4,
      "fg3m": 0.8
     },
     "lines": {
@@ -799,7 +803,7 @@
     "proj": {
      "pts": 2.8,
      "reb": 3.2,
-     "ast": 2.1,
+     "ast": 2.0,
      "fg3m": 0.0
     },
     "lines": {
@@ -814,8 +818,8 @@
       "n": 9
      },
      "ast": {
-      "line": 2.5,
-      "hits": 3,
+      "line": 1.5,
+      "hits": 5,
       "n": 9
      },
      "fg3m": {
@@ -851,7 +855,7 @@
      "pts": 19.6,
      "reb": 2.9,
      "ast": 3.3,
-     "fg3m": 4.1
+     "fg3m": 3.8
     },
     "lines": {
      "pts": {
@@ -870,8 +874,8 @@
       "n": 10
      },
      "fg3m": {
-      "line": 4.5,
-      "hits": 3,
+      "line": 3.5,
+      "hits": 7,
       "n": 10
      }
     }
@@ -947,9 +951,9 @@
     },
     "proj": {
      "pts": 25.7,
-     "reb": 6.2,
+     "reb": 6.3,
      "ast": 6.9,
-     "fg3m": 0.9
+     "fg3m": 0.8
     },
     "lines": {
      "pts": {
@@ -998,7 +1002,7 @@
      "pts": 14.9,
      "reb": 3.4,
      "ast": 1.6,
-     "fg3m": 3.7
+     "fg3m": 3.4
     },
     "lines": {
      "pts": {
@@ -1045,9 +1049,9 @@
     },
     "proj": {
      "pts": 11.2,
-     "reb": 5.4,
-     "ast": 4.5,
-     "fg3m": 1.8
+     "reb": 5.5,
+     "ast": 4.6,
+     "fg3m": 1.6
     },
     "lines": {
      "pts": {
@@ -1096,7 +1100,7 @@
      "pts": 12.6,
      "reb": 5.1,
      "ast": 5.2,
-     "fg3m": 1.5
+     "fg3m": 1.4
     },
     "lines": {
      "pts": {
@@ -1143,7 +1147,7 @@
     },
     "proj": {
      "pts": 5.7,
-     "reb": 6.2,
+     "reb": 6.3,
      "ast": 1.2,
      "fg3m": 0.0
     },
@@ -1243,7 +1247,7 @@
      "pts": 4.8,
      "reb": 1.0,
      "ast": 1.3,
-     "fg3m": 1.2
+     "fg3m": 1.1
     },
     "lines": {
      "pts": {
@@ -1275,25 +1279,25 @@
    "stat": "pts",
    "side": "under",
    "line": 242.5,
-   "p": 0.857
+   "p": 0.856
   },
   {
    "stat": "reb",
    "side": "under",
    "line": 92.5,
-   "p": 0.871
+   "p": 0.87
   },
   {
    "stat": "ast",
    "side": "under",
-   "line": 60.5,
-   "p": 0.877
+   "line": 59.5,
+   "p": 0.856
   },
   {
    "stat": "fg3m",
-   "side": "over",
-   "line": 22.5,
-   "p": 0.891
+   "side": "under",
+   "line": 32.5,
+   "p": 0.882
   }
  ]
 }

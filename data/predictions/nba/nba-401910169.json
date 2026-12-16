@@ -2,47 +2,47 @@
  "id": "nba-401910169",
  "league": "nba",
  "date": "2026-12-23T00:00:00Z",
- "made_at": "2026-12-16T23:25:38Z",
- "model": "1.0",
+ "made_at": "2026-12-16T23:51:29Z",
+ "model": "1.1",
  "home": "nba-27",
  "away": "nba-28",
  "win": {
-  "home": 0.409,
-  "away": 0.591
+  "home": 0.383,
+  "away": 0.617
  },
  "margin": {
-  "mean": -3.4,
-  "sd": 14.74
+  "mean": -3.6,
+  "sd": 12.13
  },
  "spread": {
   "fav": "away",
   "line": 3.5,
-  "p": 0.497
+  "p": 0.503
  },
  "score": {
-  "home": 111,
+  "home": 112,
   "away": 115
  },
  "stats": {
   "pts": {
-   "home": 111.4,
-   "away": 114.8,
-   "total": 226.2,
-   "sd_total": 19.0,
-   "sd_margin": 14.74,
+   "home": 111.5,
+   "away": 115.0,
+   "total": 226.5,
+   "sd_total": 18.96,
+   "sd_margin": 12.13,
    "parts": {
     "home": {
-     "average": 111.67,
+     "average": 111.77,
      "home": 1.62,
-     "attack": -1.84,
-     "opp_defence": -0.01,
+     "attack": -1.9,
+     "opp_defence": -0.13,
      "fatigue": 0.0
     },
     "away": {
-     "average": 111.67,
+     "average": 111.77,
      "home": 0.0,
-     "attack": 0.24,
-     "opp_defence": 2.91,
+     "attack": 0.25,
+     "opp_defence": 3.11,
      "fatigue": 0.0
     }
    },
@@ -58,56 +58,60 @@
    "lines": [
     {
      "line": 216.5,
-     "over": 0.696
+     "over": 0.701
     },
     {
      "line": 221.5,
-     "over": 0.599
+     "over": 0.604
     },
     {
      "line": 226.5,
-     "over": 0.495
+     "over": 0.5
     },
     {
      "line": 231.5,
-     "over": 0.391
+     "over": 0.396
     },
     {
      "line": 236.5,
-     "over": 0.295
+     "over": 0.299
     }
    ],
    "call": {
     "side": "over",
     "line": 206.5,
-    "p": 0.851
+    "p": 0.854
    },
    "why": [
-    "Washington Wizards: 111.4 points expected (their offence produces 1.8 fewer than average; home court adds +1.6).",
-    "Toronto Raptors: 114.8 points expected (the opposing defence allows 2.9 more than average).",
-    "In total, 226.2: 0.9 above a typical game in this league (225.3).",
+    "Washington Wizards: 111.4 points expected (their offence produces 1.9 fewer than average; home court adds +1.6).",
+    "Toronto Raptors: 115.1 points expected (the opposing defence allows 3.1 more than average).",
+    "In total, 226.5: 1.2 above a typical game in this league (225.3).",
     "Call: over 206.5 (85% chance)."
-   ]
+   ],
+   "margin_adj": {
+    "home": 0.05,
+    "away": -0.05
+   }
   },
   "reb": {
-   "home": 42.3,
-   "away": 43.9,
-   "total": 86.3,
-   "sd_total": 9.09,
-   "sd_margin": 9.12,
+   "home": 42.0,
+   "away": 44.6,
+   "total": 86.5,
+   "sd_total": 8.82,
+   "sd_margin": 8.98,
    "parts": {
     "home": {
-     "average": 43.43,
-     "home": 0.13,
-     "attack": -0.06,
-     "opp_defence": -1.15,
+     "average": 43.57,
+     "home": 0.04,
+     "attack": -0.68,
+     "opp_defence": -0.94,
      "fatigue": 0.0
     },
     "away": {
-     "average": 43.43,
+     "average": 43.57,
      "home": 0.0,
-     "attack": -1.39,
-     "opp_defence": 1.88,
+     "attack": -1.41,
+     "opp_defence": 2.39,
      "fatigue": 0.0
     }
    },
@@ -123,56 +127,56 @@
    "lines": [
     {
      "line": 80.5,
-     "over": 0.737
+     "over": 0.753
     },
     {
      "line": 83.5,
-     "over": 0.62
+     "over": 0.635
     },
     {
      "line": 86.5,
-     "over": 0.49
+     "over": 0.502
     },
     {
      "line": 89.5,
-     "over": 0.361
+     "over": 0.369
     },
     {
      "line": 92.5,
-     "over": 0.246
+     "over": 0.25
     }
    ],
    "call": {
     "side": "under",
     "line": 96.5,
-    "p": 0.87
+    "p": 0.871
    },
    "why": [
-    "Washington Wizards: 42.3 rebounds expected (the opposing defence allows 1.1 fewer than average; home court adds +0.1).",
-    "Toronto Raptors: 43.9 rebounds expected (their offence produces 1.4 fewer than average; the opposing defence allows 1.9 more than average).",
-    "In total, 86.3: 0.8 below a typical game in this league (87.1).",
+    "Washington Wizards: 42.0 rebounds expected (their offence produces 0.7 fewer than average; the opposing defence allows 0.9 fewer than average; home court adds +0.0).",
+    "Toronto Raptors: 44.6 rebounds expected (their offence produces 1.4 fewer than average; the opposing defence allows 2.4 more than average).",
+    "In total, 86.5: 0.5 below a typical game in this league (87.1).",
     "Call: under 96.5 (87% chance)."
    ]
   },
   "ast": {
-   "home": 24.9,
-   "away": 28.6,
-   "total": 53.5,
-   "sd_total": 7.2,
-   "sd_margin": 6.74,
+   "home": 24.1,
+   "away": 30.0,
+   "total": 54.1,
+   "sd_total": 7.39,
+   "sd_margin": 6.91,
    "parts": {
     "home": {
-     "average": 25.7,
-     "home": 1.04,
-     "attack": -0.77,
-     "opp_defence": -1.08,
+     "average": 25.81,
+     "home": 0.92,
+     "attack": -1.02,
+     "opp_defence": -1.65,
      "fatigue": 0.0
     },
     "away": {
-     "average": 25.7,
+     "average": 25.81,
      "home": 0.0,
-     "attack": 0.98,
-     "opp_defence": 1.89,
+     "attack": 1.66,
+     "opp_defence": 2.58,
      "fatigue": 0.0
     }
    },
@@ -187,57 +191,57 @@
    },
    "lines": [
     {
-     "line": 47.5,
-     "over": 0.796
+     "line": 48.5,
+     "over": 0.776
     },
     {
-     "line": 50.5,
-     "over": 0.66
+     "line": 51.5,
+     "over": 0.638
     },
     {
-     "line": 53.5,
-     "over": 0.498
+     "line": 54.5,
+     "over": 0.479
     },
     {
-     "line": 56.5,
-     "over": 0.337
+     "line": 57.5,
+     "over": 0.323
     },
     {
-     "line": 59.5,
-     "over": 0.201
+     "line": 60.5,
+     "over": 0.193
     }
    ],
    "call": {
     "side": "over",
     "line": 45.5,
-    "p": 0.866
+    "p": 0.878
    },
    "why": [
-    "Washington Wizards: 24.9 assists expected (their offence produces 0.8 fewer than average; the opposing defence allows 1.1 fewer than average; home court adds +1.0).",
-    "Toronto Raptors: 28.6 assists expected (their offence produces 1.0 more than average; the opposing defence allows 1.9 more than average).",
-    "In total, 53.5: 0.9 above a typical game in this league (52.6).",
-    "Call: over 45.5 (87% chance)."
+    "Washington Wizards: 24.1 assists expected (their offence produces 1.0 fewer than average; the opposing defence allows 1.6 fewer than average; home court adds +0.9).",
+    "Toronto Raptors: 30.0 assists expected (their offence produces 1.7 more than average; the opposing defence allows 2.6 more than average).",
+    "In total, 54.1: 1.5 above a typical game in this league (52.6).",
+    "Call: over 45.5 (88% chance)."
    ]
   },
   "fg3m": {
    "home": 11.6,
-   "away": 12.2,
-   "total": 23.8,
-   "sd_total": 5.05,
-   "sd_margin": 5.25,
+   "away": 11.6,
+   "total": 23.2,
+   "sd_total": 5.08,
+   "sd_margin": 5.35,
    "parts": {
     "home": {
-     "average": 13.22,
-     "home": 0.13,
-     "attack": -0.99,
-     "opp_defence": -0.76,
+     "average": 13.07,
+     "home": 0.25,
+     "attack": -0.82,
+     "opp_defence": -0.89,
      "fatigue": 0.0
     },
     "away": {
-     "average": 13.22,
+     "average": 13.07,
      "home": 0.0,
-     "attack": -1.35,
-     "opp_defence": 0.33,
+     "attack": -1.71,
+     "opp_defence": 0.2,
      "fatigue": 0.0
     }
    },
@@ -253,35 +257,35 @@
    "lines": [
     {
      "line": 19.5,
-     "over": 0.803
+     "over": 0.766
     },
     {
      "line": 21.5,
-     "over": 0.676
+     "over": 0.63
     },
     {
      "line": 23.5,
-     "over": 0.524
+     "over": 0.475
     },
     {
      "line": 25.5,
-     "over": 0.369
+     "over": 0.324
     },
     {
      "line": 27.5,
-     "over": 0.232
+     "over": 0.198
     }
    ],
    "call": {
     "side": "under",
-    "line": 29.5,
-    "p": 0.87
+    "line": 28.5,
+    "p": 0.852
    },
    "why": [
-    "Washington Wizards: 11.6 threes expected (their offence produces 1.0 fewer than average; the opposing defence allows 0.8 fewer than average; home court adds +0.1).",
-    "Toronto Raptors: 12.2 threes expected (their offence produces 1.4 fewer than average).",
-    "In total, 23.8: 2.9 below a typical game in this league (26.7).",
-    "Call: under 29.5 (87% chance)."
+    "Washington Wizards: 11.6 threes expected (their offence produces 0.8 fewer than average; the opposing defence allows 0.9 fewer than average; home court adds +0.2).",
+    "Toronto Raptors: 11.6 threes expected (their offence produces 1.7 fewer than average).",
+    "In total, 23.2: 3.5 below a typical game in this league (26.7).",
+    "Call: under 28.5 (85% chance)."
    ]
   }
  },
@@ -378,8 +382,8 @@
   }
  },
  "fit": {
-  "home_adv": 1.62,
-  "b2b": -0.58,
+  "home_adv": 1.63,
+  "b2b": -2.1,
   "n_games": 1705
  },
  "players": {
@@ -405,9 +409,9 @@
      "min": 35.4
     },
     "proj": {
-     "pts": 17.9,
+     "pts": 18.0,
      "reb": 8.1,
-     "ast": 3.5,
+     "ast": 3.4,
      "fg3m": 1.3
     },
     "lines": {
@@ -456,7 +460,7 @@
     "proj": {
      "pts": 17.3,
      "reb": 5.6,
-     "ast": 4.6,
+     "ast": 4.4,
      "fg3m": 2.6
     },
     "lines": {
@@ -504,8 +508,8 @@
     },
     "proj": {
      "pts": 17.9,
-     "reb": 2.5,
-     "ast": 8.8,
+     "reb": 2.4,
+     "ast": 8.5,
      "fg3m": 2.9
     },
     "lines": {
@@ -552,9 +556,9 @@
      "min": 35.2
     },
     "proj": {
-     "pts": 24.9,
-     "reb": 11.5,
-     "ast": 3.0,
+     "pts": 25.0,
+     "reb": 11.4,
+     "ast": 2.9,
      "fg3m": 0.4
     },
     "lines": {
@@ -602,8 +606,8 @@
     },
     "proj": {
      "pts": 9.1,
-     "reb": 5.2,
-     "ast": 1.6,
+     "reb": 5.1,
+     "ast": 1.5,
      "fg3m": 1.2
     },
     "lines": {
@@ -651,7 +655,7 @@
     },
     "proj": {
      "pts": 6.2,
-     "reb": 3.1,
+     "reb": 3.0,
      "ast": 0.8,
      "fg3m": 1.1
     },
@@ -750,7 +754,7 @@
     "proj": {
      "pts": 4.6,
      "reb": 1.4,
-     "ast": 0.8,
+     "ast": 0.7,
      "fg3m": 0.6
     },
     "lines": {
@@ -799,7 +803,7 @@
     "proj": {
      "pts": 3.2,
      "reb": 2.1,
-     "ast": 1.2,
+     "ast": 1.1,
      "fg3m": 0.6
     },
     "lines": {
@@ -848,9 +852,9 @@
      "min": 37.2
     },
     "proj": {
-     "pts": 32.6,
-     "reb": 7.1,
-     "ast": 6.5,
+     "pts": 32.7,
+     "reb": 7.2,
+     "ast": 6.8,
      "fg3m": 1.0
     },
     "lines": {
@@ -870,8 +874,8 @@
       "n": 9
      },
      "fg3m": {
-      "line": 1.5,
-      "hits": 4,
+      "line": 0.5,
+      "hits": 5,
       "n": 9
      }
     }
@@ -898,9 +902,9 @@
     },
     "proj": {
      "pts": 10.3,
-     "reb": 3.9,
-     "ast": 1.9,
-     "fg3m": 1.8
+     "reb": 4.0,
+     "ast": 2.0,
+     "fg3m": 1.7
     },
     "lines": {
      "pts": {
@@ -909,13 +913,13 @@
       "n": 10
      },
      "reb": {
-      "line": 3.5,
-      "hits": 4,
+      "line": 4.5,
+      "hits": 2,
       "n": 10
      },
      "ast": {
-      "line": 1.5,
-      "hits": 6,
+      "line": 2.5,
+      "hits": 3,
       "n": 10
      },
      "fg3m": {
@@ -948,8 +952,8 @@
     "proj": {
      "pts": 16.5,
      "reb": 4.7,
-     "ast": 8.9,
-     "fg3m": 2.5
+     "ast": 9.4,
+     "fg3m": 2.4
     },
     "lines": {
      "pts": {
@@ -963,8 +967,8 @@
       "n": 9
      },
      "ast": {
-      "line": 8.5,
-      "hits": 7,
+      "line": 9.5,
+      "hits": 6,
       "n": 9
      },
      "fg3m": {
@@ -996,8 +1000,8 @@
     },
     "proj": {
      "pts": 11.9,
-     "reb": 8.7,
-     "ast": 2.0,
+     "reb": 8.9,
+     "ast": 2.1,
      "fg3m": 0.0
     },
     "lines": {
@@ -1047,7 +1051,7 @@
      "pts": 8.0,
      "reb": 4.9,
      "ast": 0.8,
-     "fg3m": 1.3
+     "fg3m": 1.2
     },
     "lines": {
      "pts": {
@@ -1094,9 +1098,9 @@
     },
     "proj": {
      "pts": 10.7,
-     "reb": 4.3,
+     "reb": 4.4,
      "ast": 0.6,
-     "fg3m": 2.3
+     "fg3m": 2.2
     },
     "lines": {
      "pts": {
@@ -1143,9 +1147,9 @@
     },
     "proj": {
      "pts": 8.0,
-     "reb": 1.7,
-     "ast": 5.5,
-     "fg3m": 1.1
+     "reb": 1.8,
+     "ast": 5.7,
+     "fg3m": 1.0
     },
     "lines": {
      "pts": {
@@ -1192,7 +1196,7 @@
     },
     "proj": {
      "pts": 11.2,
-     "reb": 6.0,
+     "reb": 6.1,
      "ast": 1.3,
      "fg3m": 0.5
     },
@@ -1242,8 +1246,8 @@
     "proj": {
      "pts": 4.7,
      "reb": 2.0,
-     "ast": 0.8,
-     "fg3m": 0.6
+     "ast": 0.9,
+     "fg3m": 0.5
     },
     "lines": {
      "pts": {
@@ -1252,8 +1256,8 @@
       "n": 9
      },
      "reb": {
-      "line": 1.5,
-      "hits": 5,
+      "line": 2.5,
+      "hits": 3,
       "n": 9
      },
      "ast": {
@@ -1275,25 +1279,25 @@
    "stat": "pts",
    "side": "over",
    "line": 206.5,
-   "p": 0.851
+   "p": 0.854
   },
   {
    "stat": "reb",
    "side": "under",
    "line": 96.5,
-   "p": 0.87
+   "p": 0.871
   },
   {
    "stat": "ast",
    "side": "over",
    "line": 45.5,
-   "p": 0.866
+   "p": 0.878
   },
   {
    "stat": "fg3m",
    "side": "under",
-   "line": 29.5,
-   "p": 0.87
+   "line": 28.5,
+   "p": 0.852
   }
  ]
 }

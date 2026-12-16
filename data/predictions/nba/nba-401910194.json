@@ -2,47 +2,47 @@
  "id": "nba-401910194",
  "league": "nba",
  "date": "2026-12-27T03:30:00Z",
- "made_at": "2026-12-16T23:25:38Z",
- "model": "1.0",
+ "made_at": "2026-12-16T23:51:29Z",
+ "model": "1.1",
  "home": "nba-12",
  "away": "nba-29",
  "win": {
-  "home": 0.37,
-  "away": 0.63
+  "home": 0.325,
+  "away": 0.675
  },
  "margin": {
-  "mean": -4.9,
-  "sd": 14.74
+  "mean": -5.5,
+  "sd": 12.13
  },
  "spread": {
   "fav": "away",
-  "line": 4.5,
-  "p": 0.511
+  "line": 5.5,
+  "p": 0.5
  },
  "score": {
-  "home": 110,
-  "away": 114
+  "home": 109,
+  "away": 115
  },
  "stats": {
   "pts": {
-   "home": 109.5,
-   "away": 114.4,
-   "total": 223.9,
-   "sd_total": 19.0,
-   "sd_margin": 14.74,
+   "home": 109.4,
+   "away": 114.9,
+   "total": 224.3,
+   "sd_total": 18.96,
+   "sd_margin": 12.13,
    "parts": {
     "home": {
-     "average": 111.67,
+     "average": 111.77,
      "home": 1.62,
-     "attack": -1.71,
-     "opp_defence": -2.1,
+     "attack": -1.73,
+     "opp_defence": -2.0,
      "fatigue": 0.0
     },
     "away": {
-     "average": 111.67,
+     "average": 111.77,
      "home": 0.0,
-     "attack": 1.78,
-     "opp_defence": 0.94,
+     "attack": 1.87,
+     "opp_defence": 0.95,
      "fatigue": 0.0
     }
    },
@@ -57,57 +57,61 @@
    },
    "lines": [
     {
-     "line": 213.5,
-     "over": 0.707
+     "line": 214.5,
+     "over": 0.697
     },
     {
-     "line": 218.5,
-     "over": 0.611
+     "line": 219.5,
+     "over": 0.599
     },
     {
-     "line": 223.5,
-     "over": 0.508
+     "line": 224.5,
+     "over": 0.495
     },
     {
-     "line": 228.5,
-     "over": 0.404
+     "line": 229.5,
+     "over": 0.391
     },
     {
-     "line": 233.5,
-     "over": 0.306
+     "line": 234.5,
+     "over": 0.294
     }
    ],
    "call": {
     "side": "under",
     "line": 244.5,
-    "p": 0.861
+    "p": 0.857
    },
    "why": [
-    "LA Clippers: 109.5 points expected (their offence produces 1.7 fewer than average; the opposing defence allows 2.1 fewer than average; home court adds +1.6).",
-    "Memphis Grizzlies: 114.4 points expected (their offence produces 1.8 more than average).",
-    "In total, 223.9: 1.5 below a typical game in this league (225.3).",
+    "LA Clippers: 109.7 points expected (their offence produces 1.7 fewer than average; the opposing defence allows 2.0 fewer than average; home court adds +1.6).",
+    "Memphis Grizzlies: 114.6 points expected (their offence produces 1.9 more than average).",
+    "In total, 224.3: 1.1 below a typical game in this league (225.3).",
     "Call: under 244.5 (86% chance)."
-   ]
+   ],
+   "margin_adj": {
+    "home": -0.3,
+    "away": 0.3
+   }
   },
   "reb": {
-   "home": 40.8,
-   "away": 45.2,
-   "total": 86.0,
-   "sd_total": 9.09,
-   "sd_margin": 9.12,
+   "home": 41.9,
+   "away": 43.7,
+   "total": 85.6,
+   "sd_total": 8.82,
+   "sd_margin": 8.98,
    "parts": {
     "home": {
-     "average": 43.43,
-     "home": 0.13,
-     "attack": -1.31,
-     "opp_defence": -1.44,
+     "average": 43.57,
+     "home": 0.04,
+     "attack": -1.86,
+     "opp_defence": 0.14,
      "fatigue": 0.0
     },
     "away": {
-     "average": 43.43,
+     "average": 43.57,
      "home": 0.0,
-     "attack": 1.1,
-     "opp_defence": 0.64,
+     "attack": 0.12,
+     "opp_defence": -0.01,
      "fatigue": 0.0
     }
    },
@@ -123,56 +127,56 @@
    "lines": [
     {
      "line": 79.5,
-     "over": 0.762
+     "over": 0.754
     },
     {
      "line": 82.5,
-     "over": 0.649
+     "over": 0.636
     },
     {
      "line": 85.5,
-     "over": 0.521
+     "over": 0.503
     },
     {
      "line": 88.5,
-     "over": 0.39
+     "over": 0.37
     },
     {
      "line": 91.5,
-     "over": 0.272
+     "over": 0.251
     }
    ],
    "call": {
     "side": "under",
     "line": 95.5,
-    "p": 0.853
+    "p": 0.87
    },
    "why": [
-    "LA Clippers: 40.8 rebounds expected (their offence produces 1.3 fewer than average; the opposing defence allows 1.4 fewer than average; home court adds +0.1).",
-    "Memphis Grizzlies: 45.2 rebounds expected (their offence produces 1.1 more than average; the opposing defence allows 0.6 more than average).",
-    "In total, 86.0: 1.1 below a typical game in this league (87.1).",
-    "Call: under 95.5 (85% chance)."
+    "LA Clippers: 41.9 rebounds expected (their offence produces 1.9 fewer than average; home court adds +0.0).",
+    "Memphis Grizzlies: 43.7 rebounds expected.",
+    "In total, 85.6: 1.5 below a typical game in this league (87.1).",
+    "Call: under 95.5 (87% chance)."
    ]
   },
   "ast": {
-   "home": 25.8,
-   "away": 26.5,
-   "total": 52.3,
-   "sd_total": 7.2,
-   "sd_margin": 6.74,
+   "home": 25.6,
+   "away": 26.8,
+   "total": 52.4,
+   "sd_total": 7.39,
+   "sd_margin": 6.91,
    "parts": {
     "home": {
-     "average": 25.7,
-     "home": 1.04,
-     "attack": -0.09,
-     "opp_defence": -0.86,
+     "average": 25.81,
+     "home": 0.92,
+     "attack": -0.61,
+     "opp_defence": -0.52,
      "fatigue": 0.0
     },
     "away": {
-     "average": 25.7,
+     "average": 25.81,
      "home": 0.0,
-     "attack": 0.26,
-     "opp_defence": 0.53,
+     "attack": 0.4,
+     "opp_defence": 0.64,
      "fatigue": 0.0
     }
    },
@@ -188,56 +192,56 @@
    "lines": [
     {
      "line": 46.5,
-     "over": 0.789
+     "over": 0.79
     },
     {
      "line": 49.5,
-     "over": 0.65
+     "over": 0.655
     },
     {
      "line": 52.5,
-     "over": 0.488
+     "over": 0.497
     },
     {
      "line": 55.5,
-     "over": 0.327
+     "over": 0.34
     },
     {
      "line": 58.5,
-     "over": 0.194
+     "over": 0.206
     }
    ],
    "call": {
     "side": "under",
     "line": 60.5,
-    "p": 0.873
+    "p": 0.862
    },
    "why": [
-    "LA Clippers: 25.8 assists expected (the opposing defence allows 0.9 fewer than average; home court adds +1.0).",
-    "Memphis Grizzlies: 26.5 assists expected (the opposing defence allows 0.5 more than average).",
-    "In total, 52.3: 0.3 below a typical game in this league (52.6).",
-    "Call: under 60.5 (87% chance)."
+    "LA Clippers: 25.6 assists expected (their offence produces 0.6 fewer than average; the opposing defence allows 0.5 fewer than average; home court adds +0.9).",
+    "Memphis Grizzlies: 26.8 assists expected (the opposing defence allows 0.6 more than average).",
+    "In total, 52.4: 0.1 below a typical game in this league (52.6).",
+    "Call: under 60.5 (86% chance)."
    ]
   },
   "fg3m": {
-   "home": 13.0,
-   "away": 13.8,
-   "total": 26.8,
-   "sd_total": 5.05,
-   "sd_margin": 5.25,
+   "home": 13.1,
+   "away": 13.9,
+   "total": 26.9,
+   "sd_total": 5.08,
+   "sd_margin": 5.35,
    "parts": {
     "home": {
-     "average": 13.22,
-     "home": 0.13,
-     "attack": 0.03,
-     "opp_defence": -0.42,
+     "average": 13.07,
+     "home": 0.25,
+     "attack": -0.22,
+     "opp_defence": -0.04,
      "fatigue": 0.0
     },
     "away": {
-     "average": 13.22,
+     "average": 13.07,
      "home": 0.0,
-     "attack": 0.59,
-     "opp_defence": -0.02,
+     "attack": 0.78,
+     "opp_defence": 0.03,
      "fatigue": 0.0
     }
    },
@@ -253,35 +257,35 @@
    "lines": [
     {
      "line": 22.5,
-     "over": 0.801
+     "over": 0.809
     },
     {
      "line": 24.5,
-     "over": 0.673
+     "over": 0.684
     },
     {
      "line": 26.5,
-     "over": 0.521
+     "over": 0.534
     },
     {
      "line": 28.5,
-     "over": 0.365
+     "over": 0.379
     },
     {
      "line": 30.5,
-     "over": 0.23
+     "over": 0.241
     }
    ],
    "call": {
     "side": "over",
     "line": 21.5,
-    "p": 0.851
+    "p": 0.858
    },
    "why": [
-    "LA Clippers: 13.0 threes expected (the opposing defence allows 0.4 fewer than average; home court adds +0.1).",
-    "Memphis Grizzlies: 13.8 threes expected (their offence produces 0.6 more than average).",
-    "In total, 26.8: 0.1 above a typical game in this league (26.7).",
-    "Call: over 21.5 (85% chance)."
+    "LA Clippers: 13.1 threes expected (home court adds +0.2).",
+    "Memphis Grizzlies: 13.9 threes expected (their offence produces 0.8 more than average).",
+    "In total, 26.9: 0.3 above a typical game in this league (26.7).",
+    "Call: over 21.5 (86% chance)."
    ]
   }
  },
@@ -378,8 +382,8 @@
   }
  },
  "fit": {
-  "home_adv": 1.62,
-  "b2b": -0.58,
+  "home_adv": 1.63,
+  "b2b": -2.1,
   "n_games": 1705
  },
  "players": {
@@ -406,8 +410,8 @@
     },
     "proj": {
      "pts": 19.2,
-     "reb": 2.0,
-     "ast": 6.7,
+     "reb": 2.1,
+     "ast": 6.6,
      "fg3m": 2.3
     },
     "lines": {
@@ -455,7 +459,7 @@
     },
     "proj": {
      "pts": 15.0,
-     "reb": 6.6,
+     "reb": 6.7,
      "ast": 1.8,
      "fg3m": 2.4
     },
@@ -504,7 +508,7 @@
     },
     "proj": {
      "pts": 11.1,
-     "reb": 4.6,
+     "reb": 4.8,
      "ast": 1.1,
      "fg3m": 1.3
     },
@@ -553,8 +557,8 @@
     },
     "proj": {
      "pts": 18.8,
-     "reb": 5.5,
-     "ast": 5.2,
+     "reb": 5.7,
+     "ast": 5.1,
      "fg3m": 1.4
     },
     "lines": {
@@ -602,7 +606,7 @@
     },
     "proj": {
      "pts": 6.5,
-     "reb": 4.6,
+     "reb": 4.7,
      "ast": 2.7,
      "fg3m": 1.5
     },
@@ -650,8 +654,8 @@
      "min": 24.0
     },
     "proj": {
-     "pts": 11.4,
-     "reb": 5.2,
+     "pts": 11.3,
+     "reb": 5.3,
      "ast": 1.5,
      "fg3m": 1.3
     },
@@ -700,8 +704,8 @@
     },
     "proj": {
      "pts": 5.6,
-     "reb": 4.1,
-     "ast": 3.4,
+     "reb": 4.2,
+     "ast": 3.3,
      "fg3m": 0.4
     },
     "lines": {
@@ -748,8 +752,8 @@
      "min": 18.4
     },
     "proj": {
-     "pts": 10.1,
-     "reb": 3.2,
+     "pts": 10.0,
+     "reb": 3.3,
      "ast": 2.1,
      "fg3m": 1.0
     },
@@ -798,7 +802,7 @@
     },
     "proj": {
      "pts": 7.6,
-     "reb": 4.3,
+     "reb": 4.4,
      "ast": 1.2,
      "fg3m": 0.1
     },
@@ -848,8 +852,8 @@
      "min": 30.4
     },
     "proj": {
-     "pts": 18.5,
-     "reb": 8.0,
+     "pts": 18.6,
+     "reb": 7.7,
      "ast": 3.6,
      "fg3m": 2.3
     },
@@ -898,7 +902,7 @@
     },
     "proj": {
      "pts": 6.1,
-     "reb": 4.1,
+     "reb": 4.0,
      "ast": 2.0,
      "fg3m": 0.5
     },
@@ -909,8 +913,8 @@
       "n": 10
      },
      "reb": {
-      "line": 4.5,
-      "hits": 6,
+      "line": 3.5,
+      "hits": 7,
       "n": 10
      },
      "ast": {
@@ -946,10 +950,10 @@
      "min": 28.7
     },
     "proj": {
-     "pts": 15.2,
-     "reb": 3.2,
-     "ast": 5.7,
-     "fg3m": 2.2
+     "pts": 15.3,
+     "reb": 3.1,
+     "ast": 5.8,
+     "fg3m": 2.3
     },
     "lines": {
      "pts": {
@@ -996,7 +1000,7 @@
     },
     "proj": {
      "pts": 9.8,
-     "reb": 3.4,
+     "reb": 3.3,
      "ast": 1.3,
      "fg3m": 1.8
     },
@@ -1045,7 +1049,7 @@
     },
     "proj": {
      "pts": 8.3,
-     "reb": 3.6,
+     "reb": 3.4,
      "ast": 0.7,
      "fg3m": 1.1
     },
@@ -1094,7 +1098,7 @@
     },
     "proj": {
      "pts": 18.7,
-     "reb": 3.4,
+     "reb": 3.2,
      "ast": 4.3,
      "fg3m": 2.0
     },
@@ -1143,7 +1147,7 @@
     },
     "proj": {
      "pts": 10.5,
-     "reb": 5.1,
+     "reb": 4.9,
      "ast": 0.5,
      "fg3m": 0.9
     },
@@ -1154,8 +1158,8 @@
       "n": 9
      },
      "reb": {
-      "line": 5.5,
-      "hits": 5,
+      "line": 4.5,
+      "hits": 6,
       "n": 9
      },
      "ast": {
@@ -1192,8 +1196,8 @@
     },
     "proj": {
      "pts": 8.8,
-     "reb": 7.1,
-     "ast": 1.0,
+     "reb": 6.8,
+     "ast": 1.1,
      "fg3m": 0.0
     },
     "lines": {
@@ -1203,8 +1207,8 @@
       "n": 8
      },
      "reb": {
-      "line": 7.5,
-      "hits": 3,
+      "line": 6.5,
+      "hits": 4,
       "n": 8
      },
      "ast": {
@@ -1240,7 +1244,7 @@
      "min": 15.1
     },
     "proj": {
-     "pts": 8.2,
+     "pts": 8.3,
      "reb": 2.7,
      "ast": 3.9,
      "fg3m": 1.1
@@ -1275,25 +1279,25 @@
    "stat": "pts",
    "side": "under",
    "line": 244.5,
-   "p": 0.861
+   "p": 0.857
   },
   {
    "stat": "reb",
    "side": "under",
    "line": 95.5,
-   "p": 0.853
+   "p": 0.87
   },
   {
    "stat": "ast",
    "side": "under",
    "line": 60.5,
-   "p": 0.873
+   "p": 0.862
   },
   {
    "stat": "fg3m",
    "side": "over",
    "line": 21.5,
-   "p": 0.851
+   "p": 0.858
   }
  ]
 }

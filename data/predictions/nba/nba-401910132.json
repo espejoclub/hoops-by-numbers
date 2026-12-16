@@ -2,47 +2,47 @@
  "id": "nba-401910132",
  "league": "nba",
  "date": "2026-12-18T02:00:00Z",
- "made_at": "2026-12-16T23:25:38Z",
- "model": "1.0",
+ "made_at": "2026-12-16T23:51:29Z",
+ "model": "1.1",
  "home": "nba-7",
  "away": "nba-1",
  "win": {
-  "home": 0.734,
-  "away": 0.266
+  "home": 0.773,
+  "away": 0.227
  },
  "margin": {
-  "mean": 9.2,
-  "sd": 14.74
+  "mean": 9.1,
+  "sd": 12.13
  },
  "spread": {
   "fav": "home",
   "line": 9.5,
-  "p": 0.492
+  "p": 0.487
  },
  "score": {
-  "home": 114,
-  "away": 105
+  "home": 115,
+  "away": 106
  },
  "stats": {
   "pts": {
-   "home": 114.5,
-   "away": 105.3,
-   "total": 219.8,
-   "sd_total": 19.0,
-   "sd_margin": 14.74,
+   "home": 114.6,
+   "away": 105.6,
+   "total": 220.2,
+   "sd_total": 18.96,
+   "sd_margin": 12.13,
    "parts": {
     "home": {
-     "average": 111.67,
+     "average": 111.77,
      "home": 1.62,
-     "attack": 2.17,
-     "opp_defence": -0.33,
+     "attack": 2.22,
+     "opp_defence": -0.26,
      "fatigue": 0.0
     },
     "away": {
-     "average": 111.67,
+     "average": 111.77,
      "home": 0.0,
-     "attack": 0.8,
-     "opp_defence": 2.26,
+     "attack": 0.95,
+     "opp_defence": 2.19,
      "fatigue": 0.0
     }
    },
@@ -57,59 +57,63 @@
    },
    "lines": [
     {
-     "line": 209.5,
-     "over": 0.706
+     "line": 210.5,
+     "over": 0.696
     },
     {
-     "line": 214.5,
-     "over": 0.61
+     "line": 215.5,
+     "over": 0.598
     },
     {
-     "line": 219.5,
-     "over": 0.506
+     "line": 220.5,
+     "over": 0.494
     },
     {
-     "line": 224.5,
-     "over": 0.402
+     "line": 225.5,
+     "over": 0.39
     },
     {
-     "line": 229.5,
-     "over": 0.305
+     "line": 230.5,
+     "over": 0.294
     }
    ],
    "call": {
     "side": "under",
-    "line": 239.5,
-    "p": 0.85
+    "line": 240.5,
+    "p": 0.858
    },
    "why": [
-    "Denver Nuggets: 115.1 points expected (their offence produces 2.2 more than average; home court adds +1.6).",
-    "Atlanta Hawks: 114.7 points expected (the opposing defence allows 2.3 more than average).",
+    "Denver Nuggets: 115.4 points expected (their offence produces 2.2 more than average; home court adds +1.6).",
+    "Atlanta Hawks: 114.9 points expected (the opposing defence allows 2.2 more than average).",
     "Denver Nuggets absences: -0.6 points.",
     "Atlanta Hawks absences: -9.4 points.",
-    "In total, 219.8: 5.5 below a typical game in this league (225.3).",
-    "Call: under 239.5 (85% chance)."
-   ]
+    "In total, 220.2: 5.1 below a typical game in this league (225.3).",
+    "Call: under 240.5 (86% chance)."
+   ],
+   "margin_adj": {
+    "home": -0.05,
+    "away": 0.05
+   }
   },
   "reb": {
-   "home": 41.8,
-   "away": 40.6,
-   "total": 82.4,
-   "sd_total": 9.09,
-   "sd_margin": 9.12,
+   "home": 42.8,
+   "away": 40.0,
+   "total": 82.8,
+   "sd_total": 8.82,
+   "sd_margin": 8.98,
    "parts": {
     "home": {
-     "average": 43.43,
-     "home": 0.13,
-     "attack": -1.58,
-     "opp_defence": 0.32,
+     "average": 43.57,
+     "home": 0.04,
+     "attack": -0.98,
+     "opp_defence": 0.64,
      "fatigue": 0.0
     },
     "away": {
-     "average": 43.43,
+     "average": 43.57,
      "home": 0.0,
-     "attack": 1.03,
-     "opp_defence": 0.27,
+     "attack": 0.62,
+     "opp_defence": -0.02,
      "fatigue": 0.0
     }
    },
@@ -125,58 +129,58 @@
    "lines": [
     {
      "line": 76.5,
-     "over": 0.742
+     "over": 0.763
     },
     {
      "line": 79.5,
-     "over": 0.625
+     "over": 0.646
     },
     {
      "line": 82.5,
-     "over": 0.495
+     "over": 0.514
     },
     {
      "line": 85.5,
-     "over": 0.366
+     "over": 0.38
     },
     {
      "line": 88.5,
-     "over": 0.251
+     "over": 0.259
     }
    ],
    "call": {
     "side": "under",
     "line": 92.5,
-    "p": 0.867
+    "p": 0.864
    },
    "why": [
-    "Denver Nuggets: 42.3 rebounds expected (their offence produces 1.6 fewer than average; home court adds +0.1).",
-    "Atlanta Hawks: 44.7 rebounds expected (their offence produces 1.0 more than average).",
+    "Denver Nuggets: 43.3 rebounds expected (their offence produces 1.0 fewer than average; the opposing defence allows 0.6 more than average; home court adds +0.0).",
+    "Atlanta Hawks: 44.2 rebounds expected (their offence produces 0.6 more than average).",
     "Denver Nuggets absences: -0.5 rebounds.",
     "Atlanta Hawks absences: -4.2 rebounds.",
-    "In total, 82.4: 4.7 below a typical game in this league (87.1).",
-    "Call: under 92.5 (87% chance)."
+    "In total, 82.8: 4.3 below a typical game in this league (87.1).",
+    "Call: under 92.5 (86% chance)."
    ]
   },
   "ast": {
-   "home": 28.0,
-   "away": 25.5,
-   "total": 53.5,
-   "sd_total": 7.2,
-   "sd_margin": 6.74,
+   "home": 28.7,
+   "away": 26.9,
+   "total": 55.6,
+   "sd_total": 7.39,
+   "sd_margin": 6.91,
    "parts": {
     "home": {
-     "average": 25.7,
-     "home": 1.04,
-     "attack": 1.0,
-     "opp_defence": 0.38,
+     "average": 25.81,
+     "home": 0.92,
+     "attack": 1.63,
+     "opp_defence": 0.43,
      "fatigue": 0.0
     },
     "away": {
-     "average": 25.7,
+     "average": 25.81,
      "home": 0.0,
-     "attack": 1.53,
-     "opp_defence": 1.55,
+     "attack": 2.39,
+     "opp_defence": 2.01,
      "fatigue": 0.0
     }
    },
@@ -191,59 +195,59 @@
    },
    "lines": [
     {
-     "line": 47.5,
-     "over": 0.798
+     "line": 49.5,
+     "over": 0.796
     },
     {
-     "line": 50.5,
-     "over": 0.662
+     "line": 52.5,
+     "over": 0.663
     },
     {
-     "line": 53.5,
-     "over": 0.501
+     "line": 55.5,
+     "over": 0.506
     },
     {
-     "line": 56.5,
-     "over": 0.339
+     "line": 58.5,
+     "over": 0.348
     },
     {
-     "line": 59.5,
-     "over": 0.203
+     "line": 61.5,
+     "over": 0.213
     }
    ],
    "call": {
     "side": "over",
-    "line": 45.5,
-    "p": 0.867
+    "line": 47.5,
+    "p": 0.864
    },
    "why": [
-    "Denver Nuggets: 28.1 assists expected (their offence produces 1.0 more than average; home court adds +1.0).",
-    "Atlanta Hawks: 28.8 assists expected (their offence produces 1.5 more than average; the opposing defence allows 1.5 more than average).",
+    "Denver Nuggets: 28.8 assists expected (their offence produces 1.6 more than average; home court adds +0.9).",
+    "Atlanta Hawks: 30.2 assists expected (their offence produces 2.4 more than average; the opposing defence allows 2.0 more than average).",
     "Denver Nuggets absences: -0.1 assists.",
     "Atlanta Hawks absences: -3.3 assists.",
-    "In total, 53.5: 0.9 above a typical game in this league (52.6).",
-    "Call: over 45.5 (87% chance)."
+    "In total, 55.6: 3.0 above a typical game in this league (52.6).",
+    "Call: over 47.5 (86% chance)."
    ]
   },
   "fg3m": {
-   "home": 11.7,
-   "away": 13.6,
-   "total": 25.3,
-   "sd_total": 5.05,
-   "sd_margin": 5.25,
+   "home": 12.0,
+   "away": 13.7,
+   "total": 25.8,
+   "sd_total": 5.08,
+   "sd_margin": 5.35,
    "parts": {
     "home": {
-     "average": 13.22,
-     "home": 0.13,
-     "attack": -1.21,
-     "opp_defence": -0.34,
+     "average": 13.07,
+     "home": 0.25,
+     "attack": -0.59,
+     "opp_defence": -0.58,
      "fatigue": 0.0
     },
     "away": {
-     "average": 13.22,
+     "average": 13.07,
      "home": 0.0,
-     "attack": 0.33,
-     "opp_defence": 0.74,
+     "attack": 0.74,
+     "opp_defence": 0.63,
      "fatigue": 0.0
     }
    },
@@ -259,37 +263,37 @@
    "lines": [
     {
      "line": 21.5,
-     "over": 0.771
+     "over": 0.799
     },
     {
      "line": 23.5,
-     "over": 0.636
+     "over": 0.672
     },
     {
      "line": 25.5,
-     "over": 0.48
+     "over": 0.52
     },
     {
      "line": 27.5,
-     "over": 0.328
+     "over": 0.366
     },
     {
      "line": 29.5,
-     "over": 0.2
+     "over": 0.23
     }
    ],
    "call": {
     "side": "under",
-    "line": 30.5,
-    "p": 0.851
+    "line": 31.5,
+    "p": 0.871
    },
    "why": [
-    "Denver Nuggets: 11.8 threes expected (their offence produces 1.2 fewer than average; the opposing defence allows 0.3 fewer than average; home court adds +0.1).",
-    "Atlanta Hawks: 14.3 threes expected (the opposing defence allows 0.7 more than average).",
+    "Denver Nuggets: 12.2 threes expected (their offence produces 0.6 fewer than average; the opposing defence allows 0.6 fewer than average; home court adds +0.2).",
+    "Atlanta Hawks: 14.4 threes expected (their offence produces 0.7 more than average; the opposing defence allows 0.6 more than average).",
     "Denver Nuggets absences: -0.1 threes.",
     "Atlanta Hawks absences: -0.7 threes.",
-    "In total, 25.3: 1.4 below a typical game in this league (26.7).",
-    "Call: under 30.5 (85% chance)."
+    "In total, 25.8: 0.9 below a typical game in this league (26.7).",
+    "Call: under 31.5 (87% chance)."
    ]
   }
  },
@@ -463,8 +467,8 @@
   }
  },
  "fit": {
-  "home_adv": 1.62,
-  "b2b": -0.58,
+  "home_adv": 1.63,
+  "b2b": -2.1,
   "n_games": 1705
  },
  "players": {
@@ -491,8 +495,8 @@
     },
     "proj": {
      "pts": 23.8,
-     "reb": 10.6,
-     "ast": 8.7,
+     "reb": 10.9,
+     "ast": 8.9,
      "fg3m": 1.4
     },
     "lines": {
@@ -540,9 +544,9 @@
     },
     "proj": {
      "pts": 26.1,
-     "reb": 3.8,
-     "ast": 4.6,
-     "fg3m": 3.2
+     "reb": 3.9,
+     "ast": 4.7,
+     "fg3m": 3.3
     },
     "lines": {
      "pts": {
@@ -589,9 +593,9 @@
     },
     "proj": {
      "pts": 13.1,
-     "reb": 4.8,
+     "reb": 4.9,
      "ast": 2.8,
-     "fg3m": 1.8
+     "fg3m": 1.9
     },
     "lines": {
      "pts": {
@@ -638,9 +642,9 @@
     },
     "proj": {
      "pts": 12.2,
-     "reb": 3.2,
-     "ast": 2.8,
-     "fg3m": 2.3
+     "reb": 3.3,
+     "ast": 2.9,
+     "fg3m": 2.4
     },
     "lines": {
      "pts": {
@@ -687,7 +691,7 @@
     },
     "proj": {
      "pts": 8.4,
-     "reb": 5.1,
+     "reb": 5.3,
      "ast": 2.9,
      "fg3m": 0.8
     },
@@ -738,7 +742,7 @@
      "pts": 10.4,
      "reb": 2.3,
      "ast": 1.9,
-     "fg3m": 0.1
+     "fg3m": 0.2
     },
     "lines": {
      "pts": {
@@ -785,8 +789,8 @@
     },
     "proj": {
      "pts": 5.5,
-     "reb": 3.8,
-     "ast": 0.2,
+     "reb": 3.9,
+     "ast": 0.3,
      "fg3m": 0.8
     },
     "lines": {
@@ -834,8 +838,8 @@
     },
     "proj": {
      "pts": 10.9,
-     "reb": 3.3,
-     "ast": 2.2,
+     "reb": 3.4,
+     "ast": 2.3,
      "fg3m": 1.7
     },
     "lines": {
@@ -883,7 +887,7 @@
     },
     "proj": {
      "pts": 6.2,
-     "reb": 3.4,
+     "reb": 3.5,
      "ast": 0.6,
      "fg3m": 0.5
     },
@@ -934,8 +938,8 @@
     },
     "proj": {
      "pts": 8.5,
-     "reb": 7.9,
-     "ast": 5.2,
+     "reb": 7.8,
+     "ast": 5.5,
      "fg3m": 0.6
     },
     "lines": {
@@ -984,12 +988,12 @@
     "proj": {
      "pts": 18.0,
      "reb": 2.7,
-     "ast": 2.3,
-     "fg3m": 2.6
+     "ast": 2.5,
+     "fg3m": 2.7
     },
     "lines": {
      "pts": {
-      "line": 17.5,
+      "line": 18.5,
       "hits": 6,
       "n": 10
      },
@@ -1032,8 +1036,8 @@
     },
     "proj": {
      "pts": 12.6,
-     "reb": 6.8,
-     "ast": 2.4,
+     "reb": 6.7,
+     "ast": 2.5,
      "fg3m": 1.7
     },
     "lines": {
@@ -1081,8 +1085,8 @@
     },
     "proj": {
      "pts": 13.3,
-     "reb": 2.9,
-     "ast": 1.8,
+     "reb": 2.8,
+     "ast": 1.9,
      "fg3m": 2.7
     },
     "lines": {
@@ -1129,9 +1133,9 @@
      "min": 28.6
     },
     "proj": {
-     "pts": 7.3,
-     "reb": 2.9,
-     "ast": 5.0,
+     "pts": 7.4,
+     "reb": 2.8,
+     "ast": 5.3,
      "fg3m": 0.3
     },
     "lines": {
@@ -1229,7 +1233,7 @@
     "proj": {
      "pts": 8.6,
      "reb": 3.3,
-     "ast": 0.9,
+     "ast": 1.0,
      "fg3m": 1.7
     },
     "lines": {
@@ -1277,7 +1281,7 @@
     },
     "proj": {
      "pts": 5.1,
-     "reb": 3.4,
+     "reb": 3.3,
      "ast": 1.2,
      "fg3m": 0.4
     },
@@ -1359,26 +1363,26 @@
   {
    "stat": "pts",
    "side": "under",
-   "line": 239.5,
-   "p": 0.85
+   "line": 240.5,
+   "p": 0.858
   },
   {
    "stat": "reb",
    "side": "under",
    "line": 92.5,
-   "p": 0.867
+   "p": 0.864
   },
   {
    "stat": "ast",
    "side": "over",
-   "line": 45.5,
-   "p": 0.867
+   "line": 47.5,
+   "p": 0.864
   },
   {
    "stat": "fg3m",
    "side": "under",
-   "line": 30.5,
-   "p": 0.851
+   "line": 31.5,
+   "p": 0.871
   }
  ]
 }

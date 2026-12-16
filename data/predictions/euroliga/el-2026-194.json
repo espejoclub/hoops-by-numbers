@@ -2,34 +2,34 @@
  "id": "el-2026-194",
  "league": "euroliga",
  "date": "2026-12-29T19:45:00Z",
- "made_at": "2026-12-16T23:27:24Z",
- "model": "1.0",
+ "made_at": "2026-12-16T23:51:39Z",
+ "model": "1.1",
  "home": "el-PAR",
  "away": "el-ZAL",
  "win": {
-  "home": 0.635,
-  "away": 0.365
+  "home": 0.526,
+  "away": 0.474
  },
  "margin": {
-  "mean": 4.0,
-  "sd": 11.6
+  "mean": 0.8,
+  "sd": 12.0
  },
  "spread": {
   "fav": "home",
-  "line": 4.5,
-  "p": 0.483
+  "line": 0.5,
+  "p": 0.509
  },
  "score": {
-  "home": 85,
-  "away": 81
+  "home": 84,
+  "away": 83
  },
  "stats": {
   "pts": {
-   "home": 85.4,
-   "away": 81.4,
+   "home": 83.8,
+   "away": 83.0,
    "total": 166.8,
    "sd_total": 18.88,
-   "sd_margin": 11.6,
+   "sd_margin": 12.0,
    "parts": {
     "home": {
      "average": 85.21,
@@ -87,27 +87,31 @@
     "Zalgiris Kaunas: 81.4 points expected (their offence produces 1.5 more than average; the opposing defence allows 5.3 fewer than average).",
     "In total, 166.8: 6.7 below a typical game in this league (173.5).",
     "Call: under 186.5 (85% chance)."
-   ]
+   ],
+   "margin_adj": {
+    "home": -1.61,
+    "away": 1.61
+   }
   },
   "reb": {
-   "home": 34.9,
+   "home": 35.0,
    "away": 38.1,
-   "total": 73.1,
-   "sd_total": 8.11,
-   "sd_margin": 7.36,
+   "total": 73.2,
+   "sd_total": 8.13,
+   "sd_margin": 7.38,
    "parts": {
     "home": {
-     "average": 35.6,
-     "home": 0.75,
-     "attack": -0.84,
-     "opp_defence": -0.6,
+     "average": 35.65,
+     "home": 0.77,
+     "attack": -0.81,
+     "opp_defence": -0.58,
      "fatigue": 0.0
     },
     "away": {
-     "average": 35.6,
+     "average": 35.65,
      "home": 0.0,
-     "attack": 1.98,
-     "opp_defence": 0.56,
+     "attack": 1.95,
+     "opp_defence": 0.54,
      "fatigue": 0.0
     }
    },
@@ -123,35 +127,35 @@
    "lines": [
     {
      "line": 67.5,
-     "over": 0.754
+     "over": 0.757
     },
     {
      "line": 70.5,
-     "over": 0.624
+     "over": 0.628
     },
     {
      "line": 73.5,
-     "over": 0.478
+     "over": 0.484
     },
     {
      "line": 76.5,
-     "over": 0.335
+     "over": 0.341
     },
     {
      "line": 79.5,
-     "over": 0.213
+     "over": 0.218
     }
    ],
    "call": {
     "side": "over",
     "line": 64.5,
-    "p": 0.854
+    "p": 0.857
    },
    "why": [
-    "Partizan Mozzart Bet Belgrade: 34.9 rebounds expected (their offence produces 0.8 fewer than average; the opposing defence allows 0.6 fewer than average; home court adds +0.8).",
-    "Zalgiris Kaunas: 38.1 rebounds expected (their offence produces 2.0 more than average; the opposing defence allows 0.6 more than average).",
-    "In total, 73.1: 1.0 above a typical game in this league (72.1).",
-    "Call: over 64.5 (85% chance)."
+    "Partizan Mozzart Bet Belgrade: 35.0 rebounds expected (their offence produces 0.8 fewer than average; the opposing defence allows 0.6 fewer than average; home court adds +0.8).",
+    "Zalgiris Kaunas: 38.1 rebounds expected (their offence produces 1.9 more than average; the opposing defence allows 0.5 more than average).",
+    "In total, 73.2: 1.1 above a typical game in this league (72.1).",
+    "Call: over 64.5 (86% chance)."
    ]
   },
   "ast": {
@@ -220,24 +224,24 @@
    ]
   },
   "fg3m": {
-   "home": 8.4,
-   "away": 8.2,
-   "total": 16.6,
-   "sd_total": 4.55,
-   "sd_margin": 4.39,
+   "home": 8.3,
+   "away": 8.0,
+   "total": 16.2,
+   "sd_total": 4.67,
+   "sd_margin": 4.54,
    "parts": {
     "home": {
-     "average": 9.52,
-     "home": 0.5,
-     "attack": -1.35,
-     "opp_defence": -0.3,
+     "average": 9.55,
+     "home": 0.45,
+     "attack": -1.49,
+     "opp_defence": -0.26,
      "fatigue": 0.0
     },
     "away": {
-     "average": 9.52,
+     "average": 9.55,
      "home": 0.0,
-     "attack": -0.14,
-     "opp_defence": -1.2,
+     "attack": -0.2,
+     "opp_defence": -1.4,
      "fatigue": 0.0
     }
    },
@@ -253,35 +257,35 @@
    "lines": [
     {
      "line": 12.5,
-     "over": 0.814
+     "over": 0.787
     },
     {
      "line": 14.5,
-     "over": 0.675
+     "over": 0.643
     },
     {
      "line": 16.5,
-     "over": 0.506
+     "over": 0.476
     },
     {
      "line": 18.5,
-     "over": 0.335
+     "over": 0.312
     },
     {
      "line": 20.5,
-     "over": 0.194
+     "over": 0.18
     }
    ],
    "call": {
     "side": "under",
     "line": 21.5,
-    "p": 0.861
+    "p": 0.871
    },
    "why": [
-    "Partizan Mozzart Bet Belgrade: 8.4 threes expected (their offence produces 1.4 fewer than average; the opposing defence allows 0.3 fewer than average; home court adds +0.5).",
-    "Zalgiris Kaunas: 8.2 threes expected (the opposing defence allows 1.2 fewer than average).",
-    "In total, 16.6: 3.0 below a typical game in this league (19.6).",
-    "Call: under 21.5 (86% chance)."
+    "Partizan Mozzart Bet Belgrade: 8.3 threes expected (their offence produces 1.5 fewer than average; home court adds +0.5).",
+    "Zalgiris Kaunas: 8.0 threes expected (the opposing defence allows 1.4 fewer than average).",
+    "In total, 16.2: 3.4 below a typical game in this league (19.6).",
+    "Call: under 21.5 (87% chance)."
    ]
   }
  },
@@ -375,7 +379,7 @@
   }
  },
  "fit": {
-  "home_adv": 2.91,
+  "home_adv": 3.2,
   "b2b": 0.0,
   "n_games": 572
  },
@@ -402,7 +406,7 @@
      "min": 28.9
     },
     "proj": {
-     "pts": 16.4,
+     "pts": 16.1,
      "reb": 4.0,
      "ast": 6.1,
      "fg3m": 1.2
@@ -451,7 +455,7 @@
      "min": 21.4
     },
     "proj": {
-     "pts": 6.4,
+     "pts": 6.2,
      "reb": 2.1,
      "ast": 3.9,
      "fg3m": 1.4
@@ -500,7 +504,7 @@
      "min": 19.9
     },
     "proj": {
-     "pts": 7.4,
+     "pts": 7.2,
      "reb": 3.5,
      "ast": 1.2,
      "fg3m": 0.0
@@ -549,15 +553,15 @@
      "min": 21.3
     },
     "proj": {
-     "pts": 7.0,
-     "reb": 3.9,
+     "pts": 6.9,
+     "reb": 4.0,
      "ast": 1.2,
      "fg3m": 0.9
     },
     "lines": {
      "pts": {
-      "line": 7.5,
-      "hits": 4,
+      "line": 6.5,
+      "hits": 6,
       "n": 9
      },
      "reb": {
@@ -598,10 +602,10 @@
      "min": 20.7
     },
     "proj": {
-     "pts": 7.1,
+     "pts": 7.0,
      "reb": 1.7,
      "ast": 0.7,
-     "fg3m": 1.5
+     "fg3m": 1.4
     },
     "lines": {
      "pts": {
@@ -647,10 +651,10 @@
      "min": 20.0
     },
     "proj": {
-     "pts": 10.0,
+     "pts": 9.8,
      "reb": 2.7,
      "ast": 1.8,
-     "fg3m": 1.8
+     "fg3m": 1.7
     },
     "lines": {
      "pts": {
@@ -696,15 +700,15 @@
      "min": 19.2
     },
     "proj": {
-     "pts": 11.2,
+     "pts": 11.0,
      "reb": 4.8,
      "ast": 0.6,
      "fg3m": 0.0
     },
     "lines": {
      "pts": {
-      "line": 11.5,
-      "hits": 2,
+      "line": 10.5,
+      "hits": 4,
       "n": 7
      },
      "reb": {
@@ -745,7 +749,7 @@
      "min": 21.1
     },
     "proj": {
-     "pts": 10.5,
+     "pts": 10.3,
      "reb": 1.9,
      "ast": 2.7,
      "fg3m": 1.3
@@ -794,15 +798,15 @@
      "min": 17.9
     },
     "proj": {
-     "pts": 9.1,
+     "pts": 8.9,
      "reb": 4.1,
      "ast": 0.8,
      "fg3m": 0.0
     },
     "lines": {
      "pts": {
-      "line": 9.5,
-      "hits": 3,
+      "line": 8.5,
+      "hits": 4,
       "n": 7
      },
      "reb": {
@@ -845,7 +849,7 @@
      "min": 24.0
     },
     "proj": {
-     "pts": 12.7,
+     "pts": 13.0,
      "reb": 6.1,
      "ast": 1.0,
      "fg3m": 0.5
@@ -894,15 +898,15 @@
      "min": 22.3
     },
     "proj": {
-     "pts": 13.7,
+     "pts": 14.0,
      "reb": 1.3,
      "ast": 2.4,
-     "fg3m": 1.8
+     "fg3m": 1.7
     },
     "lines": {
      "pts": {
-      "line": 13.5,
-      "hits": 5,
+      "line": 14.5,
+      "hits": 4,
       "n": 10
      },
      "reb": {
@@ -943,15 +947,15 @@
      "min": 21.2
     },
     "proj": {
-     "pts": 11.8,
+     "pts": 12.0,
      "reb": 8.4,
      "ast": 1.0,
      "fg3m": 0.2
     },
     "lines": {
      "pts": {
-      "line": 11.5,
-      "hits": 8,
+      "line": 12.5,
+      "hits": 7,
       "n": 10
      },
      "reb": {
@@ -992,14 +996,14 @@
      "min": 19.8
     },
     "proj": {
-     "pts": 9.9,
+     "pts": 10.0,
      "reb": 1.6,
      "ast": 1.9,
      "fg3m": 1.7
     },
     "lines": {
      "pts": {
-      "line": 9.5,
+      "line": 10.5,
       "hits": 6,
       "n": 10
      },
@@ -1041,7 +1045,7 @@
      "min": 21.8
     },
     "proj": {
-     "pts": 3.5,
+     "pts": 3.6,
      "reb": 3.6,
      "ast": 1.0,
      "fg3m": 0.3
@@ -1090,7 +1094,7 @@
      "min": 18.3
     },
     "proj": {
-     "pts": 6.6,
+     "pts": 6.7,
      "reb": 4.1,
      "ast": 0.8,
      "fg3m": 1.1
@@ -1139,7 +1143,7 @@
      "min": 19.0
     },
     "proj": {
-     "pts": 6.1,
+     "pts": 6.2,
      "reb": 1.3,
      "ast": 3.3,
      "fg3m": 0.1
@@ -1188,15 +1192,15 @@
      "min": 17.0
     },
     "proj": {
-     "pts": 7.9,
+     "pts": 8.0,
      "reb": 2.7,
      "ast": 1.4,
      "fg3m": 1.1
     },
     "lines": {
      "pts": {
-      "line": 7.5,
-      "hits": 5,
+      "line": 8.5,
+      "hits": 4,
       "n": 10
      },
      "reb": {
@@ -1237,7 +1241,7 @@
      "min": 16.9
     },
     "proj": {
-     "pts": 5.4,
+     "pts": 5.5,
      "reb": 1.3,
      "ast": 3.3,
      "fg3m": 0.5
@@ -1278,7 +1282,7 @@
    "stat": "reb",
    "side": "over",
    "line": 64.5,
-   "p": 0.854
+   "p": 0.857
   },
   {
    "stat": "ast",
@@ -1290,7 +1294,7 @@
    "stat": "fg3m",
    "side": "under",
    "line": 21.5,
-   "p": 0.861
+   "p": 0.871
   }
  ]
 }

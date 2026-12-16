@@ -2,22 +2,22 @@
  "id": "acb-105501",
  "league": "acb",
  "date": "2026-12-30T18:00:00Z",
- "made_at": "2026-12-16T23:29:09Z",
- "model": "1.0",
+ "made_at": "2026-12-16T23:51:43Z",
+ "model": "1.1",
  "home": "acb-surne-bilbao",
  "away": "acb-ilerna-lleida",
  "win": {
-  "home": 0.784,
-  "away": 0.216
+  "home": 0.769,
+  "away": 0.231
  },
  "margin": {
-  "mean": 10.1,
-  "sd": 12.83
+  "mean": 9.7,
+  "sd": 13.17
  },
  "spread": {
   "fav": "home",
-  "line": 10.5,
-  "p": 0.488
+  "line": 9.5,
+  "p": 0.506
  },
  "score": {
   "home": 99,
@@ -25,11 +25,11 @@
  },
  "stats": {
   "pts": {
-   "home": 99.1,
-   "away": 89.0,
+   "home": 98.9,
+   "away": 89.2,
    "total": 188.1,
    "sd_total": 17.2,
-   "sd_margin": 12.83,
+   "sd_margin": 13.17,
    "parts": {
     "home": {
      "average": 91.27,
@@ -87,27 +87,31 @@
     "iLERNA Lleida: 89.0 points expected (their offence produces 1.0 fewer than average; the opposing defence allows 1.2 fewer than average).",
     "In total, 188.1: 2.9 above a typical game in this league (185.2).",
     "Call: over 169.5 (86% chance)."
-   ]
+   ],
+   "margin_adj": {
+    "home": -0.21,
+    "away": 0.21
+   }
   },
   "reb": {
    "home": 37.7,
    "away": 36.6,
    "total": 74.3,
-   "sd_total": 8.29,
-   "sd_margin": 7.88,
+   "sd_total": 8.34,
+   "sd_margin": 7.92,
    "parts": {
     "home": {
-     "average": 36.83,
+     "average": 36.84,
      "home": 0.22,
-     "attack": -0.01,
-     "opp_defence": 0.64,
+     "attack": -0.0,
+     "opp_defence": 0.61,
      "fatigue": 0.0
     },
     "away": {
-     "average": 36.83,
+     "average": 36.84,
      "home": 0.0,
-     "attack": -0.51,
-     "opp_defence": 0.28,
+     "attack": -0.48,
+     "opp_defence": 0.27,
      "fatigue": 0.0
     }
    },
@@ -123,15 +127,15 @@
    "lines": [
     {
      "line": 68.5,
-     "over": 0.758
+     "over": 0.756
     },
     {
      "line": 71.5,
-     "over": 0.632
+     "over": 0.631
     },
     {
      "line": 74.5,
-     "over": 0.491
+     "over": 0.49
     },
     {
      "line": 77.5,
@@ -145,13 +149,13 @@
    "call": {
     "side": "over",
     "line": 65.5,
-    "p": 0.856
+    "p": 0.854
    },
    "why": [
     "Surne Bilbao: 37.7 rebounds expected (the opposing defence allows 0.6 more than average; home court adds +0.2).",
     "iLERNA Lleida: 36.6 rebounds expected.",
     "In total, 74.3: 0.6 above a typical game in this league (73.7).",
-    "Call: over 65.5 (86% chance)."
+    "Call: over 65.5 (85% chance)."
    ]
   },
   "ast": {
@@ -220,24 +224,24 @@
    ]
   },
   "fg3m": {
-   "home": 12.7,
-   "away": 11.5,
-   "total": 24.2,
-   "sd_total": 4.79,
-   "sd_margin": 4.62,
+   "home": 13.0,
+   "away": 11.7,
+   "total": 24.7,
+   "sd_total": 4.91,
+   "sd_margin": 4.71,
    "parts": {
     "home": {
-     "average": 10.89,
-     "home": -0.15,
-     "attack": 0.38,
-     "opp_defence": 1.57,
+     "average": 10.92,
+     "home": -0.18,
+     "attack": 0.4,
+     "opp_defence": 1.86,
      "fatigue": 0.0
     },
     "away": {
-     "average": 10.89,
+     "average": 10.92,
      "home": 0.0,
-     "attack": 0.51,
-     "opp_defence": 0.07,
+     "attack": 0.7,
+     "opp_defence": 0.1,
      "fatigue": 0.0
     }
    },
@@ -253,35 +257,35 @@
    "lines": [
     {
      "line": 20.5,
-     "over": 0.778
+     "over": 0.805
     },
     {
      "line": 22.5,
-     "over": 0.636
+     "over": 0.674
     },
     {
      "line": 24.5,
-     "over": 0.472
+     "over": 0.518
     },
     {
      "line": 26.5,
-     "over": 0.313
+     "over": 0.358
     },
     {
      "line": 28.5,
-     "over": 0.183
+     "over": 0.221
     }
    ],
    "call": {
     "side": "over",
-    "line": 18.5,
-    "p": 0.881
+    "line": 19.5,
+    "p": 0.856
    },
    "why": [
-    "Surne Bilbao: 12.7 threes expected (their offence produces 0.4 more than average; the opposing defence allows 1.6 more than average; home court adds -0.2).",
-    "iLERNA Lleida: 11.5 threes expected (their offence produces 0.5 more than average).",
-    "In total, 24.2: 2.6 above a typical game in this league (21.6).",
-    "Call: over 18.5 (88% chance)."
+    "Surne Bilbao: 13.0 threes expected (their offence produces 0.4 more than average; the opposing defence allows 1.9 more than average; home court adds -0.2).",
+    "iLERNA Lleida: 11.7 threes expected (their offence produces 0.7 more than average).",
+    "In total, 24.7: 3.1 above a typical game in this league (21.6).",
+    "Call: over 19.5 (86% chance)."
    ]
   }
  },
@@ -375,7 +379,7 @@
   }
  },
  "fit": {
-  "home_adv": 2.62,
+  "home_adv": 2.88,
   "b2b": 0.0,
   "n_games": 108
  },
@@ -571,8 +575,8 @@
       "n": 10
      },
      "fg3m": {
-      "line": 1.5,
-      "hits": 6,
+      "line": 2.5,
+      "hits": 2,
       "n": 10
      }
     }
@@ -601,7 +605,7 @@
      "pts": 10.7,
      "reb": 2.7,
      "ast": 2.5,
-     "fg3m": 2.0
+     "fg3m": 2.1
     },
     "lines": {
      "pts": {
@@ -699,7 +703,7 @@
      "pts": 9.1,
      "reb": 2.1,
      "ast": 3.2,
-     "fg3m": 1.4
+     "fg3m": 1.5
     },
     "lines": {
      "pts": {
@@ -745,7 +749,7 @@
      "min": 17.5
     },
     "proj": {
-     "pts": 8.8,
+     "pts": 8.7,
      "reb": 3.1,
      "ast": 0.7,
      "fg3m": 1.1
@@ -995,7 +999,7 @@
      "pts": 13.2,
      "reb": 2.0,
      "ast": 2.9,
-     "fg3m": 2.8
+     "fg3m": 2.9
     },
     "lines": {
      "pts": {
@@ -1044,7 +1048,7 @@
      "pts": 5.7,
      "reb": 1.4,
      "ast": 4.9,
-     "fg3m": 1.4
+     "fg3m": 1.5
     },
     "lines": {
      "pts": {
@@ -1139,7 +1143,7 @@
      "min": 22.1
     },
     "proj": {
-     "pts": 9.7,
+     "pts": 9.8,
      "reb": 3.4,
      "ast": 1.5,
      "fg3m": 0.8
@@ -1278,7 +1282,7 @@
    "stat": "reb",
    "side": "over",
    "line": 65.5,
-   "p": 0.856
+   "p": 0.854
   },
   {
    "stat": "ast",
@@ -1289,8 +1293,8 @@
   {
    "stat": "fg3m",
    "side": "over",
-   "line": 18.5,
-   "p": 0.881
+   "line": 19.5,
+   "p": 0.856
   }
  ]
 }

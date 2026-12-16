@@ -2,22 +2,22 @@
  "id": "nba-401910181",
  "league": "nba",
  "date": "2026-12-24T01:00:00Z",
- "made_at": "2026-12-16T23:25:38Z",
- "model": "1.0",
+ "made_at": "2026-12-16T23:51:29Z",
+ "model": "1.1",
  "home": "nba-15",
  "away": "nba-16",
  "win": {
-  "home": 0.264,
-  "away": 0.736
+  "home": 0.202,
+  "away": 0.798
  },
  "margin": {
-  "mean": -9.3,
-  "sd": 14.74
+  "mean": -10.1,
+  "sd": 12.13
  },
  "spread": {
   "fav": "away",
-  "line": 9.5,
-  "p": 0.495
+  "line": 10.5,
+  "p": 0.487
  },
  "score": {
   "home": 109,
@@ -25,24 +25,24 @@
  },
  "stats": {
   "pts": {
-   "home": 109.3,
-   "away": 118.6,
+   "home": 108.9,
+   "away": 119.0,
    "total": 227.9,
-   "sd_total": 19.0,
-   "sd_margin": 14.74,
+   "sd_total": 18.96,
+   "sd_margin": 12.13,
    "parts": {
     "home": {
-     "average": 111.67,
+     "average": 111.77,
      "home": 1.62,
-     "attack": -0.96,
-     "opp_defence": -3.03,
+     "attack": -1.12,
+     "opp_defence": -3.23,
      "fatigue": 0.0
     },
     "away": {
-     "average": 111.67,
+     "average": 111.77,
      "home": 0.0,
-     "attack": 1.78,
-     "opp_defence": 5.2,
+     "attack": 1.84,
+     "opp_defence": 5.26,
      "fatigue": 0.0
     }
    },
@@ -58,11 +58,11 @@
    "lines": [
     {
      "line": 217.5,
-     "over": 0.709
+     "over": 0.708
     },
     {
      "line": 222.5,
-     "over": 0.613
+     "over": 0.612
     },
     {
      "line": 227.5,
@@ -70,11 +70,11 @@
     },
     {
      "line": 232.5,
-     "over": 0.405
+     "over": 0.404
     },
     {
      "line": 237.5,
-     "over": 0.308
+     "over": 0.306
     }
    ],
    "call": {
@@ -83,31 +83,35 @@
     "p": 0.859
    },
    "why": [
-    "Milwaukee Bucks: 109.3 points expected (the opposing defence allows 3.0 fewer than average; home court adds +1.6).",
-    "Minnesota Timberwolves: 118.6 points expected (their offence produces 1.8 more than average; the opposing defence allows 5.2 more than average).",
+    "Milwaukee Bucks: 109.0 points expected (their offence produces 1.1 fewer than average; the opposing defence allows 3.2 fewer than average; home court adds +1.6).",
+    "Minnesota Timberwolves: 118.9 points expected (their offence produces 1.8 more than average; the opposing defence allows 5.3 more than average).",
     "In total, 227.9: 2.6 above a typical game in this league (225.3).",
     "Call: over 207.5 (86% chance)."
-   ]
+   ],
+   "margin_adj": {
+    "home": -0.1,
+    "away": 0.1
+   }
   },
   "reb": {
-   "home": 43.3,
-   "away": 46.7,
-   "total": 90.1,
-   "sd_total": 9.09,
-   "sd_margin": 9.12,
+   "home": 42.9,
+   "away": 46.2,
+   "total": 89.1,
+   "sd_total": 8.82,
+   "sd_margin": 8.98,
    "parts": {
     "home": {
-     "average": 43.43,
-     "home": 0.13,
-     "attack": 0.4,
-     "opp_defence": -0.65,
+     "average": 43.57,
+     "home": 0.04,
+     "attack": -0.44,
+     "opp_defence": -0.27,
      "fatigue": 0.0
     },
     "away": {
-     "average": 43.43,
+     "average": 43.57,
      "home": 0.0,
-     "attack": 1.62,
-     "opp_defence": 1.69,
+     "attack": 1.26,
+     "opp_defence": 1.36,
      "fatigue": 0.0
     }
    },
@@ -122,57 +126,57 @@
    },
    "lines": [
     {
-     "line": 84.5,
-     "over": 0.729
+     "line": 83.5,
+     "over": 0.737
     },
     {
-     "line": 87.5,
-     "over": 0.611
+     "line": 86.5,
+     "over": 0.615
     },
     {
-     "line": 90.5,
-     "over": 0.48
+     "line": 89.5,
+     "over": 0.481
     },
     {
-     "line": 93.5,
-     "over": 0.352
+     "line": 92.5,
+     "over": 0.349
     },
     {
-     "line": 96.5,
-     "over": 0.239
+     "line": 95.5,
+     "over": 0.233
     }
    ],
    "call": {
     "side": "over",
-    "line": 80.5,
-    "p": 0.853
+    "line": 79.5,
+    "p": 0.861
    },
    "why": [
-    "Milwaukee Bucks: 43.3 rebounds expected (the opposing defence allows 0.6 fewer than average; home court adds +0.1).",
-    "Minnesota Timberwolves: 46.7 rebounds expected (their offence produces 1.6 more than average; the opposing defence allows 1.7 more than average).",
-    "In total, 90.1: 3.0 above a typical game in this league (87.1).",
-    "Call: over 80.5 (85% chance)."
+    "Milwaukee Bucks: 42.9 rebounds expected (home court adds +0.0).",
+    "Minnesota Timberwolves: 46.2 rebounds expected (their offence produces 1.3 more than average; the opposing defence allows 1.4 more than average).",
+    "In total, 89.1: 2.0 above a typical game in this league (87.1).",
+    "Call: over 79.5 (86% chance)."
    ]
   },
   "ast": {
-   "home": 25.2,
-   "away": 26.4,
-   "total": 51.5,
-   "sd_total": 7.2,
-   "sd_margin": 6.74,
+   "home": 24.8,
+   "away": 26.5,
+   "total": 51.3,
+   "sd_total": 7.39,
+   "sd_margin": 6.91,
    "parts": {
     "home": {
-     "average": 25.7,
-     "home": 1.04,
-     "attack": -0.18,
-     "opp_defence": -1.4,
+     "average": 25.81,
+     "home": 0.92,
+     "attack": -0.29,
+     "opp_defence": -1.65,
      "fatigue": 0.0
     },
     "away": {
-     "average": 25.7,
+     "average": 25.81,
      "home": 0.0,
-     "attack": -0.61,
-     "opp_defence": 1.28,
+     "attack": -0.98,
+     "opp_defence": 1.64,
      "fatigue": 0.0
     }
    },
@@ -188,56 +192,56 @@
    "lines": [
     {
      "line": 45.5,
-     "over": 0.799
+     "over": 0.782
     },
     {
      "line": 48.5,
-     "over": 0.663
+     "over": 0.646
     },
     {
      "line": 51.5,
-     "over": 0.502
+     "over": 0.487
     },
     {
      "line": 54.5,
-     "over": 0.34
+     "over": 0.33
     },
     {
      "line": 57.5,
-     "over": 0.203
+     "over": 0.199
     }
    ],
    "call": {
     "side": "under",
     "line": 59.5,
-    "p": 0.866
+    "p": 0.868
    },
    "why": [
-    "Milwaukee Bucks: 25.2 assists expected (the opposing defence allows 1.4 fewer than average; home court adds +1.0).",
-    "Minnesota Timberwolves: 26.4 assists expected (their offence produces 0.6 fewer than average; the opposing defence allows 1.3 more than average).",
-    "In total, 51.5: 1.0 below a typical game in this league (52.6).",
+    "Milwaukee Bucks: 24.8 assists expected (the opposing defence allows 1.7 fewer than average; home court adds +0.9).",
+    "Minnesota Timberwolves: 26.5 assists expected (their offence produces 1.0 fewer than average; the opposing defence allows 1.6 more than average).",
+    "In total, 51.3: 1.3 below a typical game in this league (52.6).",
     "Call: under 59.5 (87% chance)."
    ]
   },
   "fg3m": {
-   "home": 13.6,
-   "away": 15.1,
-   "total": 28.7,
-   "sd_total": 5.05,
-   "sd_margin": 5.25,
+   "home": 13.8,
+   "away": 15.0,
+   "total": 28.8,
+   "sd_total": 5.08,
+   "sd_margin": 5.35,
    "parts": {
     "home": {
-     "average": 13.22,
-     "home": 0.13,
-     "attack": 1.37,
-     "opp_defence": -1.1,
+     "average": 13.07,
+     "home": 0.25,
+     "attack": 1.71,
+     "opp_defence": -1.21,
      "fatigue": 0.0
     },
     "away": {
-     "average": 13.22,
+     "average": 13.07,
      "home": 0.0,
-     "attack": 0.49,
-     "opp_defence": 1.35,
+     "attack": 0.25,
+     "opp_defence": 1.64,
      "fatigue": 0.0
     }
    },
@@ -253,35 +257,35 @@
    "lines": [
     {
      "line": 24.5,
-     "over": 0.797
+     "over": 0.801
     },
     {
      "line": 26.5,
-     "over": 0.668
+     "over": 0.674
     },
     {
      "line": 28.5,
-     "over": 0.515
+     "over": 0.522
     },
     {
      "line": 30.5,
-     "over": 0.36
+     "over": 0.368
     },
     {
      "line": 32.5,
-     "over": 0.225
+     "over": 0.232
     }
    ],
    "call": {
     "side": "over",
-    "line": 22.5,
-    "p": 0.89
+    "line": 23.5,
+    "p": 0.851
    },
    "why": [
-    "Milwaukee Bucks: 13.6 threes expected (their offence produces 1.4 more than average; the opposing defence allows 1.1 fewer than average; home court adds +0.1).",
-    "Minnesota Timberwolves: 15.1 threes expected (their offence produces 0.5 more than average; the opposing defence allows 1.4 more than average).",
-    "In total, 28.7: 2.0 above a typical game in this league (26.7).",
-    "Call: over 22.5 (89% chance)."
+    "Milwaukee Bucks: 13.8 threes expected (their offence produces 1.7 more than average; the opposing defence allows 1.2 fewer than average; home court adds +0.2).",
+    "Minnesota Timberwolves: 15.0 threes expected (the opposing defence allows 1.6 more than average).",
+    "In total, 28.8: 2.1 above a typical game in this league (26.7).",
+    "Call: over 23.5 (85% chance)."
    ]
   }
  },
@@ -378,8 +382,8 @@
   }
  },
  "fit": {
-  "home_adv": 1.62,
-  "b2b": -0.58,
+  "home_adv": 1.63,
+  "b2b": -2.1,
   "n_games": 1705
  },
  "players": {
@@ -405,10 +409,10 @@
      "min": 33.7
     },
     "proj": {
-     "pts": 20.9,
+     "pts": 20.8,
      "reb": 3.7,
-     "ast": 5.1,
-     "fg3m": 2.7
+     "ast": 5.0,
+     "fg3m": 2.8
     },
     "lines": {
      "pts": {
@@ -422,8 +426,8 @@
       "n": 9
      },
      "ast": {
-      "line": 5.5,
-      "hits": 4,
+      "line": 4.5,
+      "hits": 6,
       "n": 9
      },
      "fg3m": {
@@ -456,8 +460,8 @@
     "proj": {
      "pts": 12.1,
      "reb": 3.4,
-     "ast": 4.3,
-     "fg3m": 1.7
+     "ast": 4.2,
+     "fg3m": 1.8
     },
     "lines": {
      "pts": {
@@ -504,7 +508,7 @@
     },
     "proj": {
      "pts": 12.5,
-     "reb": 8.7,
+     "reb": 8.6,
      "ast": 1.5,
      "fg3m": 1.0
     },
@@ -553,8 +557,8 @@
     },
     "proj": {
      "pts": 12.6,
-     "reb": 5.6,
-     "ast": 3.0,
+     "reb": 5.5,
+     "ast": 2.9,
      "fg3m": 1.1
     },
     "lines": {
@@ -652,7 +656,7 @@
     "proj": {
      "pts": 6.4,
      "reb": 3.2,
-     "ast": 0.7,
+     "ast": 0.6,
      "fg3m": 0.6
     },
     "lines": {
@@ -700,8 +704,8 @@
     },
     "proj": {
      "pts": 13.3,
-     "reb": 4.5,
-     "ast": 2.3,
+     "reb": 4.4,
+     "ast": 2.2,
      "fg3m": 1.7
     },
     "lines": {
@@ -750,7 +754,7 @@
     "proj": {
      "pts": 6.6,
      "reb": 2.7,
-     "ast": 1.8,
+     "ast": 1.7,
      "fg3m": 1.3
     },
     "lines": {
@@ -799,7 +803,7 @@
     "proj": {
      "pts": 7.0,
      "reb": 3.3,
-     "ast": 4.1,
+     "ast": 4.0,
      "fg3m": 1.0
     },
     "lines": {
@@ -855,7 +859,7 @@
     },
     "lines": {
      "pts": {
-      "line": 18.5,
+      "line": 19.5,
       "hits": 5,
       "n": 10
      },
@@ -897,7 +901,7 @@
      "min": 32.9
     },
     "proj": {
-     "pts": 15.1,
+     "pts": 15.2,
      "reb": 5.5,
      "ast": 2.7,
      "fg3m": 1.7
@@ -946,8 +950,8 @@
      "min": 33.8
     },
     "proj": {
-     "pts": 17.4,
-     "reb": 7.5,
+     "pts": 17.5,
+     "reb": 7.4,
      "ast": 4.6,
      "fg3m": 1.8
     },
@@ -996,7 +1000,7 @@
     },
     "proj": {
      "pts": 10.3,
-     "reb": 9.6,
+     "reb": 9.5,
      "ast": 2.6,
      "fg3m": 0.0
     },
@@ -1044,8 +1048,8 @@
      "min": 24.4
     },
     "proj": {
-     "pts": 16.8,
-     "reb": 3.3,
+     "pts": 16.9,
+     "reb": 3.2,
      "ast": 4.1,
      "fg3m": 3.9
     },
@@ -1094,8 +1098,8 @@
     },
     "proj": {
      "pts": 8.3,
-     "reb": 5.6,
-     "ast": 1.1,
+     "reb": 5.5,
+     "ast": 1.2,
      "fg3m": 1.6
     },
     "lines": {
@@ -1192,7 +1196,7 @@
     },
     "proj": {
      "pts": 5.8,
-     "reb": 6.2,
+     "reb": 6.1,
      "ast": 0.9,
      "fg3m": 0.0
     },
@@ -1280,20 +1284,20 @@
   {
    "stat": "reb",
    "side": "over",
-   "line": 80.5,
-   "p": 0.853
+   "line": 79.5,
+   "p": 0.861
   },
   {
    "stat": "ast",
    "side": "under",
    "line": 59.5,
-   "p": 0.866
+   "p": 0.868
   },
   {
    "stat": "fg3m",
    "side": "over",
-   "line": 22.5,
-   "p": 0.89
+   "line": 23.5,
+   "p": 0.851
   }
  ]
 }

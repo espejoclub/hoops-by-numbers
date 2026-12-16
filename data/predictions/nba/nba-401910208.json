@@ -2,22 +2,22 @@
  "id": "nba-401910208",
  "league": "nba",
  "date": "2026-12-29T01:00:00Z",
- "made_at": "2026-12-16T23:25:38Z",
- "model": "1.0",
+ "made_at": "2026-12-16T23:51:29Z",
+ "model": "1.1",
  "home": "nba-2",
  "away": "nba-5",
  "win": {
-  "home": 0.807,
-  "away": 0.193
+  "home": 0.87,
+  "away": 0.13
  },
  "margin": {
-  "mean": 12.8,
-  "sd": 14.74
+  "mean": 13.6,
+  "sd": 12.13
  },
  "spread": {
   "fav": "home",
-  "line": 12.5,
-  "p": 0.508
+  "line": 13.5,
+  "p": 0.505
  },
  "score": {
   "home": 118,
@@ -25,25 +25,25 @@
  },
  "stats": {
   "pts": {
-   "home": 117.7,
-   "away": 104.9,
-   "total": 222.6,
-   "sd_total": 19.0,
-   "sd_margin": 14.74,
+   "home": 118.2,
+   "away": 104.6,
+   "total": 222.8,
+   "sd_total": 18.96,
+   "sd_margin": 12.13,
    "parts": {
     "home": {
-     "average": 111.67,
+     "average": 111.77,
      "home": 1.62,
-     "attack": -0.57,
-     "opp_defence": 3.53,
-     "fatigue": 1.47
+     "attack": -0.62,
+     "opp_defence": 3.5,
+     "fatigue": 1.51
     },
     "away": {
-     "average": 111.67,
+     "average": 111.77,
      "home": 0.0,
-     "attack": 0.84,
-     "opp_defence": -7.06,
-     "fatigue": -0.58
+     "attack": 1.04,
+     "opp_defence": -7.24,
+     "fatigue": -0.6
     }
    },
    "out": {
@@ -58,57 +58,61 @@
    "lines": [
     {
      "line": 212.5,
-     "over": 0.702
+     "over": 0.706
     },
     {
      "line": 217.5,
-     "over": 0.605
+     "over": 0.609
     },
     {
      "line": 222.5,
-     "over": 0.502
+     "over": 0.505
     },
     {
      "line": 227.5,
-     "over": 0.398
+     "over": 0.401
     },
     {
      "line": 232.5,
-     "over": 0.301
+     "over": 0.304
     }
    ],
    "call": {
     "side": "under",
     "line": 242.5,
-    "p": 0.853
+    "p": 0.851
    },
    "why": [
-    "Boston Celtics: 117.7 points expected (the opposing defence allows 3.5 more than average; home court adds +1.6; fatigue (back-to-back games) moves it +1.5).",
-    "Cleveland Cavaliers: 104.9 points expected (the opposing defence allows 7.1 fewer than average; fatigue (back-to-back games) moves it -0.6).",
-    "In total, 222.6: 2.7 below a typical game in this league (225.3).",
+    "Boston Celtics: 117.8 points expected (the opposing defence allows 3.5 more than average; home court adds +1.6; fatigue (back-to-back games) moves it +1.5).",
+    "Cleveland Cavaliers: 105.0 points expected (the opposing defence allows 7.2 fewer than average; fatigue (back-to-back games) moves it -0.6).",
+    "In total, 222.8: 2.6 below a typical game in this league (225.3).",
     "Call: under 242.5 (85% chance)."
-   ]
+   ],
+   "margin_adj": {
+    "home": 0.42,
+    "away": -0.42
+   }
   },
   "reb": {
-   "home": 43.8,
-   "away": 42.5,
-   "total": 86.4,
-   "sd_total": 9.09,
-   "sd_margin": 9.12,
+   "home": 44.6,
+   "away": 42.0,
+   "total": 86.6,
+   "sd_total": 8.82,
+   "sd_margin": 8.98,
    "parts": {
     "home": {
-     "average": 43.43,
-     "home": 0.13,
-     "attack": 0.83,
-     "opp_defence": -0.14,
-     "fatigue": -0.43
+     "average": 43.57,
+     "home": 0.04,
+     "attack": 1.44,
+     "opp_defence": -0.38,
+     "fatigue": -0.03
     },
     "away": {
-     "average": 43.43,
+     "average": 43.57,
      "home": 0.0,
-     "attack": -0.24,
-     "opp_defence": -0.45,
-     "fatigue": -0.2
+     "attack": -0.09,
+     "opp_defence": -1.07,
+     "fatigue": -0.44
     }
    },
    "out": {
@@ -123,57 +127,57 @@
    "lines": [
     {
      "line": 80.5,
-     "over": 0.74
+     "over": 0.756
     },
     {
      "line": 83.5,
-     "over": 0.623
+     "over": 0.638
     },
     {
      "line": 86.5,
-     "over": 0.493
+     "over": 0.505
     },
     {
      "line": 89.5,
-     "over": 0.364
+     "over": 0.372
     },
     {
      "line": 92.5,
-     "over": 0.249
+     "over": 0.252
     }
    ],
    "call": {
     "side": "under",
     "line": 96.5,
-    "p": 0.868
+    "p": 0.869
    },
    "why": [
-    "Boston Celtics: 43.8 rebounds expected (their offence produces 0.8 more than average; home court adds +0.1; fatigue (back-to-back games) moves it -0.4).",
-    "Cleveland Cavaliers: 42.5 rebounds expected (fatigue (back-to-back games) moves it -0.2).",
-    "In total, 86.4: 0.7 below a typical game in this league (87.1).",
+    "Boston Celtics: 44.6 rebounds expected (their offence produces 1.4 more than average; home court adds +0.0; fatigue (back-to-back games) moves it -0.0).",
+    "Cleveland Cavaliers: 42.0 rebounds expected (the opposing defence allows 1.1 fewer than average; fatigue (back-to-back games) moves it -0.4).",
+    "In total, 86.6: 0.5 below a typical game in this league (87.1).",
     "Call: under 96.5 (87% chance)."
    ]
   },
   "ast": {
-   "home": 29.2,
-   "away": 23.5,
-   "total": 52.7,
-   "sd_total": 7.2,
-   "sd_margin": 6.74,
+   "home": 28.6,
+   "away": 23.2,
+   "total": 51.8,
+   "sd_total": 7.39,
+   "sd_margin": 6.91,
    "parts": {
     "home": {
-     "average": 25.7,
-     "home": 1.04,
-     "attack": 0.41,
-     "opp_defence": 1.18,
-     "fatigue": 0.85
+     "average": 25.81,
+     "home": 0.92,
+     "attack": 0.02,
+     "opp_defence": 1.04,
+     "fatigue": 0.8
     },
     "away": {
-     "average": 25.7,
+     "average": 25.81,
      "home": 0.0,
-     "attack": -0.47,
-     "opp_defence": -1.3,
-     "fatigue": -0.4
+     "attack": -0.36,
+     "opp_defence": -1.89,
+     "fatigue": -0.31
     }
    },
    "out": {
@@ -187,58 +191,58 @@
    },
    "lines": [
     {
-     "line": 46.5,
-     "over": 0.806
+     "line": 45.5,
+     "over": 0.804
     },
     {
-     "line": 49.5,
-     "over": 0.672
+     "line": 48.5,
+     "over": 0.674
     },
     {
-     "line": 52.5,
-     "over": 0.511
+     "line": 51.5,
+     "over": 0.518
     },
     {
-     "line": 55.5,
-     "over": 0.349
+     "line": 54.5,
+     "over": 0.359
     },
     {
-     "line": 58.5,
-     "over": 0.211
+     "line": 57.5,
+     "over": 0.221
     }
    ],
    "call": {
-    "side": "over",
-    "line": 44.5,
-    "p": 0.873
+    "side": "under",
+    "line": 59.5,
+    "p": 0.851
    },
    "why": [
-    "Boston Celtics: 29.2 assists expected (the opposing defence allows 1.2 more than average; home court adds +1.0; fatigue (back-to-back games) moves it +0.9).",
-    "Cleveland Cavaliers: 23.5 assists expected (their offence produces 0.5 fewer than average; the opposing defence allows 1.3 fewer than average; fatigue (back-to-back games) moves it -0.4).",
-    "In total, 52.7: 0.1 above a typical game in this league (52.6).",
-    "Call: over 44.5 (87% chance)."
+    "Boston Celtics: 28.6 assists expected (the opposing defence allows 1.0 more than average; home court adds +0.9; fatigue (back-to-back games) moves it +0.8).",
+    "Cleveland Cavaliers: 23.2 assists expected (the opposing defence allows 1.9 fewer than average; fatigue (back-to-back games) moves it -0.3).",
+    "In total, 51.8: 0.7 below a typical game in this league (52.6).",
+    "Call: under 59.5 (85% chance)."
    ]
   },
   "fg3m": {
-   "home": 16.2,
-   "away": 13.2,
-   "total": 29.4,
-   "sd_total": 5.05,
-   "sd_margin": 5.25,
+   "home": 16.5,
+   "away": 13.8,
+   "total": 30.4,
+   "sd_total": 5.08,
+   "sd_margin": 5.35,
    "parts": {
     "home": {
-     "average": 13.22,
-     "home": 0.13,
-     "attack": 1.92,
-     "opp_defence": 0.59,
+     "average": 13.07,
+     "home": 0.25,
+     "attack": 2.22,
+     "opp_defence": 0.61,
      "fatigue": 0.36
     },
     "away": {
-     "average": 13.22,
+     "average": 13.07,
      "home": 0.0,
-     "attack": 0.16,
-     "opp_defence": -0.08,
-     "fatigue": -0.11
+     "attack": 0.46,
+     "opp_defence": 0.23,
+     "fatigue": 0.08
     }
    },
    "out": {
@@ -252,36 +256,36 @@
    },
    "lines": [
     {
-     "line": 25.5,
-     "over": 0.781
+     "line": 26.5,
+     "over": 0.776
     },
     {
-     "line": 27.5,
-     "over": 0.648
+     "line": 28.5,
+     "over": 0.642
     },
     {
-     "line": 29.5,
-     "over": 0.494
+     "line": 30.5,
+     "over": 0.488
     },
     {
-     "line": 31.5,
-     "over": 0.34
+     "line": 32.5,
+     "over": 0.336
     },
     {
-     "line": 33.5,
-     "over": 0.21
+     "line": 34.5,
+     "over": 0.207
     }
    ],
    "call": {
     "side": "over",
-    "line": 23.5,
-    "p": 0.88
+    "line": 24.5,
+    "p": 0.876
    },
    "why": [
-    "Boston Celtics: 16.2 threes expected (their offence produces 1.9 more than average; the opposing defence allows 0.6 more than average; home court adds +0.1; fatigue (back-to-back games) moves it +0.4).",
-    "Cleveland Cavaliers: 13.2 threes expected (fatigue (back-to-back games) moves it -0.1).",
-    "In total, 29.4: 2.8 above a typical game in this league (26.7).",
-    "Call: over 23.5 (88% chance)."
+    "Boston Celtics: 16.5 threes expected (their offence produces 2.2 more than average; the opposing defence allows 0.6 more than average; home court adds +0.2; fatigue (back-to-back games) moves it +0.4).",
+    "Cleveland Cavaliers: 13.8 threes expected (their offence produces 0.5 more than average; fatigue (back-to-back games) moves it +0.1).",
+    "In total, 30.4: 3.7 above a typical game in this league (26.7).",
+    "Call: over 24.5 (88% chance)."
    ]
   }
  },
@@ -378,8 +382,8 @@
   }
  },
  "fit": {
-  "home_adv": 1.62,
-  "b2b": -0.58,
+  "home_adv": 1.63,
+  "b2b": -2.1,
   "n_games": 1705
  },
  "players": {
@@ -405,9 +409,9 @@
      "min": 36.7
     },
     "proj": {
-     "pts": 27.4,
-     "reb": 8.2,
-     "ast": 7.6,
+     "pts": 27.6,
+     "reb": 8.4,
+     "ast": 7.4,
      "fg3m": 2.9
     },
     "lines": {
@@ -454,9 +458,9 @@
      "min": 31.3
     },
     "proj": {
-     "pts": 15.6,
+     "pts": 15.7,
      "reb": 3.2,
-     "ast": 5.4,
+     "ast": 5.3,
      "fg3m": 2.4
     },
     "lines": {
@@ -504,9 +508,9 @@
     },
     "proj": {
      "pts": 17.8,
-     "reb": 4.6,
-     "ast": 4.7,
-     "fg3m": 2.6
+     "reb": 4.7,
+     "ast": 4.6,
+     "fg3m": 2.7
     },
     "lines": {
      "pts": {
@@ -552,10 +556,10 @@
      "min": 29.5
     },
     "proj": {
-     "pts": 14.8,
-     "reb": 2.3,
-     "ast": 4.5,
-     "fg3m": 2.3
+     "pts": 14.9,
+     "reb": 2.4,
+     "ast": 4.4,
+     "fg3m": 2.4
     },
     "lines": {
      "pts": {
@@ -602,7 +606,7 @@
     },
     "proj": {
      "pts": 12.2,
-     "reb": 7.1,
+     "reb": 7.2,
      "ast": 2.2,
      "fg3m": 0.4
     },
@@ -699,10 +703,10 @@
      "min": 20.0
     },
     "proj": {
-     "pts": 7.9,
-     "reb": 2.6,
+     "pts": 8.0,
+     "reb": 2.7,
      "ast": 1.4,
-     "fg3m": 2.0
+     "fg3m": 2.1
     },
     "lines": {
      "pts": {
@@ -749,8 +753,8 @@
     },
     "proj": {
      "pts": 4.4,
-     "reb": 3.1,
-     "ast": 1.1,
+     "reb": 3.2,
+     "ast": 1.0,
      "fg3m": 0.6
     },
     "lines": {
@@ -798,7 +802,7 @@
     },
     "proj": {
      "pts": 5.5,
-     "reb": 6.9,
+     "reb": 7.0,
      "ast": 0.4,
      "fg3m": 0.0
     },
@@ -809,8 +813,8 @@
       "n": 6
      },
      "reb": {
-      "line": 6.5,
-      "hits": 3,
+      "line": 7.5,
+      "hits": 2,
       "n": 6
      },
      "ast": {
@@ -848,10 +852,10 @@
      "min": 34.6
     },
     "proj": {
-     "pts": 23.9,
+     "pts": 23.8,
      "reb": 4.1,
-     "ast": 4.6,
-     "fg3m": 2.3
+     "ast": 4.5,
+     "fg3m": 2.4
     },
     "lines": {
      "pts": {
@@ -898,9 +902,9 @@
     },
     "proj": {
      "pts": 19.7,
-     "reb": 4.4,
+     "reb": 4.3,
      "ast": 6.0,
-     "fg3m": 2.9
+     "fg3m": 3.0
     },
     "lines": {
      "pts": {
@@ -914,13 +918,13 @@
       "n": 9
      },
      "ast": {
-      "line": 6.5,
-      "hits": 4,
+      "line": 5.5,
+      "hits": 5,
       "n": 9
      },
      "fg3m": {
-      "line": 2.5,
-      "hits": 6,
+      "line": 3.5,
+      "hits": 3,
       "n": 9
      }
     }
@@ -946,8 +950,8 @@
      "min": 30.1
     },
     "proj": {
-     "pts": 11.5,
-     "reb": 7.9,
+     "pts": 11.4,
+     "reb": 7.8,
      "ast": 1.6,
      "fg3m": 0.0
     },
@@ -995,10 +999,10 @@
      "min": 27.3
     },
     "proj": {
-     "pts": 10.3,
-     "reb": 4.1,
+     "pts": 10.2,
+     "reb": 4.0,
      "ast": 1.8,
-     "fg3m": 1.2
+     "fg3m": 1.3
     },
     "lines": {
      "pts": {
@@ -1044,10 +1048,10 @@
      "min": 24.8
     },
     "proj": {
-     "pts": 7.8,
-     "reb": 2.3,
+     "pts": 7.7,
+     "reb": 2.2,
      "ast": 1.8,
-     "fg3m": 1.7
+     "fg3m": 1.8
     },
     "lines": {
      "pts": {
@@ -1115,8 +1119,8 @@
       "n": 8
      },
      "fg3m": {
-      "line": 0.5,
-      "hits": 4,
+      "line": 1.5,
+      "hits": 3,
       "n": 8
      }
     }
@@ -1144,8 +1148,8 @@
     "proj": {
      "pts": 4.8,
      "reb": 1.9,
-     "ast": 1.5,
-     "fg3m": 0.6
+     "ast": 1.4,
+     "fg3m": 0.7
     },
     "lines": {
      "pts": {
@@ -1191,10 +1195,10 @@
      "min": 20.1
     },
     "proj": {
-     "pts": 9.8,
+     "pts": 9.7,
      "reb": 2.2,
      "ast": 1.7,
-     "fg3m": 1.7
+     "fg3m": 1.8
     },
     "lines": {
      "pts": {
@@ -1241,9 +1245,9 @@
     },
     "proj": {
      "pts": 5.3,
-     "reb": 4.6,
+     "reb": 4.5,
      "ast": 0.3,
-     "fg3m": 0.7
+     "fg3m": 0.8
     },
     "lines": {
      "pts": {
@@ -1272,28 +1276,33 @@
  },
  "calls": [
   {
+   "stat": "win",
+   "pick": "home",
+   "p": 0.87
+  },
+  {
    "stat": "pts",
    "side": "under",
    "line": 242.5,
-   "p": 0.853
+   "p": 0.851
   },
   {
    "stat": "reb",
    "side": "under",
    "line": 96.5,
-   "p": 0.868
+   "p": 0.869
   },
   {
    "stat": "ast",
-   "side": "over",
-   "line": 44.5,
-   "p": 0.873
+   "side": "under",
+   "line": 59.5,
+   "p": 0.851
   },
   {
    "stat": "fg3m",
    "side": "over",
-   "line": 23.5,
-   "p": 0.88
+   "line": 24.5,
+   "p": 0.876
   }
  ]
 }

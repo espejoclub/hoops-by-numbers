@@ -2,22 +2,22 @@
  "id": "nba-401910216",
  "league": "nba",
  "date": "2026-12-30T01:00:00Z",
- "made_at": "2026-12-16T23:25:38Z",
- "model": "1.0",
+ "made_at": "2026-12-16T23:51:29Z",
+ "model": "1.1",
  "home": "nba-25",
  "away": "nba-15",
  "win": {
-  "home": 0.736,
-  "away": 0.264
+  "home": 0.787,
+  "away": 0.213
  },
  "margin": {
-  "mean": 9.3,
-  "sd": 14.74
+  "mean": 9.6,
+  "sd": 12.13
  },
  "spread": {
   "fav": "home",
   "line": 9.5,
-  "p": 0.495
+  "p": 0.505
  },
  "score": {
   "home": 119,
@@ -26,23 +26,23 @@
  "stats": {
   "pts": {
    "home": 118.7,
-   "away": 109.4,
-   "total": 228.1,
-   "sd_total": 19.0,
-   "sd_margin": 14.74,
+   "away": 109.1,
+   "total": 227.8,
+   "sd_total": 18.96,
+   "sd_margin": 12.13,
    "parts": {
     "home": {
-     "average": 111.67,
+     "average": 111.77,
      "home": 1.62,
-     "attack": 0.21,
-     "opp_defence": 5.2,
+     "attack": 0.19,
+     "opp_defence": 5.26,
      "fatigue": 0.0
     },
     "away": {
-     "average": 111.67,
+     "average": 111.77,
      "home": 0.0,
-     "attack": -0.96,
-     "opp_defence": -1.32,
+     "attack": -1.12,
+     "opp_defence": -1.65,
      "fatigue": 0.0
     }
    },
@@ -57,57 +57,61 @@
    },
    "lines": [
     {
-     "line": 218.5,
-     "over": 0.693
+     "line": 217.5,
+     "over": 0.707
     },
     {
-     "line": 223.5,
-     "over": 0.595
+     "line": 222.5,
+     "over": 0.611
     },
     {
-     "line": 228.5,
-     "over": 0.491
+     "line": 227.5,
+     "over": 0.507
     },
     {
-     "line": 233.5,
-     "over": 0.388
+     "line": 232.5,
+     "over": 0.403
     },
     {
-     "line": 238.5,
-     "over": 0.292
+     "line": 237.5,
+     "over": 0.305
     }
    ],
    "call": {
     "side": "over",
     "line": 207.5,
-    "p": 0.861
+    "p": 0.858
    },
    "why": [
-    "Oklahoma City Thunder: 118.7 points expected (the opposing defence allows 5.2 more than average; home court adds +1.6).",
-    "Milwaukee Bucks: 109.4 points expected (the opposing defence allows 1.3 fewer than average).",
-    "In total, 228.1: 2.8 above a typical game in this league (225.3).",
+    "Oklahoma City Thunder: 118.8 points expected (the opposing defence allows 5.3 more than average; home court adds +1.6).",
+    "Milwaukee Bucks: 109.0 points expected (their offence produces 1.1 fewer than average; the opposing defence allows 1.7 fewer than average).",
+    "In total, 227.8: 2.5 above a typical game in this league (225.3).",
     "Call: over 207.5 (86% chance)."
-   ]
+   ],
+   "margin_adj": {
+    "home": -0.08,
+    "away": 0.08
+   }
   },
   "reb": {
-   "home": 46.3,
-   "away": 44.9,
-   "total": 91.2,
-   "sd_total": 9.09,
-   "sd_margin": 9.12,
+   "home": 45.6,
+   "away": 44.1,
+   "total": 89.7,
+   "sd_total": 8.82,
+   "sd_margin": 8.98,
    "parts": {
     "home": {
-     "average": 43.43,
-     "home": 0.13,
-     "attack": 1.07,
-     "opp_defence": 1.69,
+     "average": 43.57,
+     "home": 0.04,
+     "attack": 0.68,
+     "opp_defence": 1.36,
      "fatigue": 0.0
     },
     "away": {
-     "average": 43.43,
+     "average": 43.57,
      "home": 0.0,
-     "attack": 0.4,
-     "opp_defence": 1.03,
+     "attack": -0.44,
+     "opp_defence": 0.93,
      "fatigue": 0.0
     }
    },
@@ -122,57 +126,57 @@
    },
    "lines": [
     {
-     "line": 85.5,
-     "over": 0.734
+     "line": 83.5,
+     "over": 0.759
     },
     {
-     "line": 88.5,
-     "over": 0.616
+     "line": 86.5,
+     "over": 0.642
     },
     {
-     "line": 91.5,
-     "over": 0.486
+     "line": 89.5,
+     "over": 0.509
     },
     {
-     "line": 94.5,
-     "over": 0.357
+     "line": 92.5,
+     "over": 0.376
     },
     {
-     "line": 97.5,
-     "over": 0.243
+     "line": 95.5,
+     "over": 0.256
     }
    ],
    "call": {
     "side": "over",
-    "line": 81.5,
-    "p": 0.856
+    "line": 80.5,
+    "p": 0.852
    },
    "why": [
-    "Oklahoma City Thunder: 46.3 rebounds expected (their offence produces 1.1 more than average; the opposing defence allows 1.7 more than average; home court adds +0.1).",
-    "Milwaukee Bucks: 44.9 rebounds expected (the opposing defence allows 1.0 more than average).",
-    "In total, 91.2: 4.1 above a typical game in this league (87.1).",
-    "Call: over 81.5 (86% chance)."
+    "Oklahoma City Thunder: 45.6 rebounds expected (their offence produces 0.7 more than average; the opposing defence allows 1.4 more than average; home court adds +0.0).",
+    "Milwaukee Bucks: 44.1 rebounds expected (the opposing defence allows 0.9 more than average).",
+    "In total, 89.7: 2.6 above a typical game in this league (87.1).",
+    "Call: over 80.5 (85% chance)."
    ]
   },
   "ast": {
    "home": 26.3,
-   "away": 25.4,
-   "total": 51.7,
-   "sd_total": 7.2,
-   "sd_margin": 6.74,
+   "away": 25.0,
+   "total": 51.3,
+   "sd_total": 7.39,
+   "sd_margin": 6.91,
    "parts": {
     "home": {
-     "average": 25.7,
-     "home": 1.04,
-     "attack": -1.77,
-     "opp_defence": 1.28,
+     "average": 25.81,
+     "home": 0.92,
+     "attack": -2.06,
+     "opp_defence": 1.64,
      "fatigue": 0.0
     },
     "away": {
-     "average": 25.7,
+     "average": 25.81,
      "home": 0.0,
-     "attack": -0.18,
-     "opp_defence": -0.11,
+     "attack": -0.29,
+     "opp_defence": -0.53,
      "fatigue": 0.0
     }
    },
@@ -188,56 +192,56 @@
    "lines": [
     {
      "line": 45.5,
-     "over": 0.804
+     "over": 0.784
     },
     {
      "line": 48.5,
-     "over": 0.67
+     "over": 0.648
     },
     {
      "line": 51.5,
-     "over": 0.509
+     "over": 0.489
     },
     {
      "line": 54.5,
-     "over": 0.347
+     "over": 0.332
     },
     {
      "line": 57.5,
-     "over": 0.209
+     "over": 0.201
     }
    ],
    "call": {
     "side": "under",
     "line": 59.5,
-    "p": 0.862
+    "p": 0.867
    },
    "why": [
-    "Oklahoma City Thunder: 26.3 assists expected (their offence produces 1.8 fewer than average; the opposing defence allows 1.3 more than average; home court adds +1.0).",
-    "Milwaukee Bucks: 25.4 assists expected.",
-    "In total, 51.7: 0.9 below a typical game in this league (52.6).",
-    "Call: under 59.5 (86% chance)."
+    "Oklahoma City Thunder: 26.3 assists expected (their offence produces 2.1 fewer than average; the opposing defence allows 1.6 more than average; home court adds +0.9).",
+    "Milwaukee Bucks: 25.0 assists expected (the opposing defence allows 0.5 fewer than average).",
+    "In total, 51.3: 1.3 below a typical game in this league (52.6).",
+    "Call: under 59.5 (87% chance)."
    ]
   },
   "fg3m": {
-   "home": 13.8,
-   "away": 15.7,
-   "total": 29.5,
-   "sd_total": 5.05,
-   "sd_margin": 5.25,
+   "home": 14.6,
+   "away": 15.9,
+   "total": 30.6,
+   "sd_total": 5.08,
+   "sd_margin": 5.35,
    "parts": {
     "home": {
-     "average": 13.22,
-     "home": 0.13,
-     "attack": -0.9,
-     "opp_defence": 1.35,
+     "average": 13.07,
+     "home": 0.25,
+     "attack": -0.31,
+     "opp_defence": 1.64,
      "fatigue": 0.0
     },
     "away": {
-     "average": 13.22,
+     "average": 13.07,
      "home": 0.0,
-     "attack": 1.37,
-     "opp_defence": 1.15,
+     "attack": 1.71,
+     "opp_defence": 1.13,
      "fatigue": 0.0
     }
    },
@@ -252,36 +256,36 @@
    },
    "lines": [
     {
-     "line": 25.5,
-     "over": 0.789
+     "line": 26.5,
+     "over": 0.788
     },
     {
-     "line": 27.5,
-     "over": 0.658
+     "line": 28.5,
+     "over": 0.657
     },
     {
-     "line": 29.5,
-     "over": 0.504
+     "line": 30.5,
+     "over": 0.505
     },
     {
-     "line": 31.5,
-     "over": 0.35
+     "line": 32.5,
+     "over": 0.351
     },
     {
-     "line": 33.5,
-     "over": 0.217
+     "line": 34.5,
+     "over": 0.219
     }
    ],
    "call": {
     "side": "over",
-    "line": 23.5,
-    "p": 0.885
+    "line": 24.5,
+    "p": 0.884
    },
    "why": [
-    "Oklahoma City Thunder: 13.8 threes expected (their offence produces 0.9 fewer than average; the opposing defence allows 1.4 more than average; home court adds +0.1).",
-    "Milwaukee Bucks: 15.7 threes expected (their offence produces 1.4 more than average; the opposing defence allows 1.1 more than average).",
-    "In total, 29.5: 2.9 above a typical game in this league (26.7).",
-    "Call: over 23.5 (88% chance)."
+    "Oklahoma City Thunder: 14.6 threes expected (the opposing defence allows 1.6 more than average; home court adds +0.2).",
+    "Milwaukee Bucks: 15.9 threes expected (their offence produces 1.7 more than average; the opposing defence allows 1.1 more than average).",
+    "In total, 30.6: 3.9 above a typical game in this league (26.7).",
+    "Call: over 24.5 (88% chance)."
    ]
   }
  },
@@ -378,8 +382,8 @@
   }
  },
  "fit": {
-  "home_adv": 1.62,
-  "b2b": -0.58,
+  "home_adv": 1.63,
+  "b2b": -2.1,
   "n_games": 1705
  },
  "players": {
@@ -408,7 +412,7 @@
      "pts": 33.1,
      "reb": 4.3,
      "ast": 7.0,
-     "fg3m": 2.7
+     "fg3m": 2.8
     },
     "lines": {
      "pts": {
@@ -504,9 +508,9 @@
     },
     "proj": {
      "pts": 16.1,
-     "reb": 2.8,
+     "reb": 2.7,
      "ast": 1.7,
-     "fg3m": 2.6
+     "fg3m": 2.7
     },
     "lines": {
      "pts": {
@@ -553,7 +557,7 @@
     },
     "proj": {
      "pts": 7.5,
-     "reb": 11.4,
+     "reb": 11.3,
      "ast": 3.6,
      "fg3m": 0.0
     },
@@ -604,7 +608,7 @@
      "pts": 9.9,
      "reb": 4.6,
      "ast": 1.7,
-     "fg3m": 2.3
+     "fg3m": 2.4
     },
     "lines": {
      "pts": {
@@ -700,7 +704,7 @@
     },
     "proj": {
      "pts": 11.4,
-     "reb": 3.7,
+     "reb": 3.6,
      "ast": 3.4,
      "fg3m": 2.2
     },
@@ -749,7 +753,7 @@
     },
     "proj": {
      "pts": 3.2,
-     "reb": 3.9,
+     "reb": 3.8,
      "ast": 0.8,
      "fg3m": 0.5
     },
@@ -798,7 +802,7 @@
     },
     "proj": {
      "pts": 13.9,
-     "reb": 10.8,
+     "reb": 10.7,
      "ast": 2.4,
      "fg3m": 0.0
     },
@@ -848,9 +852,9 @@
      "min": 33.7
     },
     "proj": {
-     "pts": 20.9,
+     "pts": 20.8,
      "reb": 3.8,
-     "ast": 5.1,
+     "ast": 5.0,
      "fg3m": 3.2
     },
     "lines": {
@@ -897,7 +901,7 @@
      "min": 27.4
     },
     "proj": {
-     "pts": 12.2,
+     "pts": 12.1,
      "reb": 3.5,
      "ast": 4.3,
      "fg3m": 2.0
@@ -947,7 +951,7 @@
     },
     "proj": {
      "pts": 12.5,
-     "reb": 9.0,
+     "reb": 8.8,
      "ast": 1.5,
      "fg3m": 1.2
     },
@@ -995,10 +999,10 @@
      "min": 24.8
     },
     "proj": {
-     "pts": 12.7,
-     "reb": 5.8,
-     "ast": 3.0,
-     "fg3m": 1.2
+     "pts": 12.6,
+     "reb": 5.7,
+     "ast": 2.9,
+     "fg3m": 1.3
     },
     "lines": {
      "pts": {
@@ -1045,8 +1049,8 @@
     },
     "proj": {
      "pts": 14.8,
-     "reb": 5.3,
-     "ast": 3.2,
+     "reb": 5.2,
+     "ast": 3.1,
      "fg3m": 1.5
     },
     "lines": {
@@ -1094,8 +1098,8 @@
     },
     "proj": {
      "pts": 6.4,
-     "reb": 3.4,
-     "ast": 0.7,
+     "reb": 3.3,
+     "ast": 0.6,
      "fg3m": 0.7
     },
     "lines": {
@@ -1143,7 +1147,7 @@
     },
     "proj": {
      "pts": 13.3,
-     "reb": 4.6,
+     "reb": 4.5,
      "ast": 2.3,
      "fg3m": 2.0
     },
@@ -1164,8 +1168,8 @@
       "n": 7
      },
      "fg3m": {
-      "line": 1.5,
-      "hits": 5,
+      "line": 2.5,
+      "hits": 3,
       "n": 7
      }
     }
@@ -1241,14 +1245,14 @@
     },
     "proj": {
      "pts": 7.0,
-     "reb": 3.5,
+     "reb": 3.4,
      "ast": 4.1,
      "fg3m": 1.2
     },
     "lines": {
      "pts": {
-      "line": 7.5,
-      "hits": 3,
+      "line": 6.5,
+      "hits": 4,
       "n": 7
      },
      "reb": {
@@ -1275,25 +1279,25 @@
    "stat": "pts",
    "side": "over",
    "line": 207.5,
-   "p": 0.861
+   "p": 0.858
   },
   {
    "stat": "reb",
    "side": "over",
-   "line": 81.5,
-   "p": 0.856
+   "line": 80.5,
+   "p": 0.852
   },
   {
    "stat": "ast",
    "side": "under",
    "line": 59.5,
-   "p": 0.862
+   "p": 0.867
   },
   {
    "stat": "fg3m",
    "side": "over",
-   "line": 23.5,
-   "p": 0.885
+   "line": 24.5,
+   "p": 0.884
   }
  ]
 }

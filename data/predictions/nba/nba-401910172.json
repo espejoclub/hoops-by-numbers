@@ -2,17 +2,17 @@
  "id": "nba-401910172",
  "league": "nba",
  "date": "2026-12-24T00:00:00Z",
- "made_at": "2026-12-16T23:25:38Z",
- "model": "1.0",
+ "made_at": "2026-12-16T23:51:29Z",
+ "model": "1.1",
  "home": "nba-1",
  "away": "nba-8",
  "win": {
-  "home": 0.565,
-  "away": 0.435
+  "home": 0.578,
+  "away": 0.422
  },
  "margin": {
   "mean": 2.4,
-  "sd": 14.74
+  "sd": 12.13
  },
  "spread": {
   "fav": "home",
@@ -25,25 +25,25 @@
  },
  "stats": {
   "pts": {
-   "home": 111.6,
-   "away": 109.2,
-   "total": 220.9,
-   "sd_total": 19.0,
-   "sd_margin": 14.74,
+   "home": 111.8,
+   "away": 109.4,
+   "total": 221.2,
+   "sd_total": 18.96,
+   "sd_margin": 12.13,
    "parts": {
     "home": {
-     "average": 111.67,
+     "average": 111.77,
      "home": 1.62,
-     "attack": 0.8,
-     "opp_defence": -3.94,
-     "fatigue": 1.47
+     "attack": 0.95,
+     "opp_defence": -4.12,
+     "fatigue": 1.51
     },
     "away": {
-     "average": 111.67,
+     "average": 111.77,
      "home": 0.0,
-     "attack": -1.51,
-     "opp_defence": -0.33,
-     "fatigue": -0.58
+     "attack": -1.42,
+     "opp_defence": -0.26,
+     "fatigue": -0.6
     }
    },
    "out": {
@@ -57,58 +57,62 @@
    },
    "lines": [
     {
-     "line": 210.5,
-     "over": 0.707
+     "line": 211.5,
+     "over": 0.696
     },
     {
-     "line": 215.5,
-     "over": 0.611
+     "line": 216.5,
+     "over": 0.598
     },
     {
-     "line": 220.5,
-     "over": 0.507
+     "line": 221.5,
+     "over": 0.494
     },
     {
-     "line": 225.5,
-     "over": 0.403
+     "line": 226.5,
+     "over": 0.39
     },
     {
-     "line": 230.5,
-     "over": 0.306
+     "line": 231.5,
+     "over": 0.294
     }
    ],
    "call": {
     "side": "under",
     "line": 241.5,
-    "p": 0.861
+    "p": 0.858
    },
    "why": [
-    "Atlanta Hawks: 111.6 points expected (the opposing defence allows 3.9 fewer than average; home court adds +1.6; fatigue (back-to-back games) moves it +1.5).",
-    "Detroit Pistons: 109.2 points expected (their offence produces 1.5 fewer than average; fatigue (back-to-back games) moves it -0.6).",
-    "In total, 220.9: 4.5 below a typical game in this league (225.3).",
+    "Atlanta Hawks: 111.7 points expected (the opposing defence allows 4.1 fewer than average; home court adds +1.6; fatigue (back-to-back games) moves it +1.5).",
+    "Detroit Pistons: 109.5 points expected (their offence produces 1.4 fewer than average; fatigue (back-to-back games) moves it -0.6).",
+    "In total, 221.2: 4.1 below a typical game in this league (225.3).",
     "Call: under 241.5 (86% chance)."
-   ]
+   ],
+   "margin_adj": {
+    "home": 0.1,
+    "away": -0.1
+   }
   },
   "reb": {
-   "home": 45.5,
-   "away": 42.2,
-   "total": 87.6,
-   "sd_total": 9.09,
-   "sd_margin": 9.12,
+   "home": 43.9,
+   "away": 43.5,
+   "total": 87.4,
+   "sd_total": 8.82,
+   "sd_margin": 8.98,
    "parts": {
     "home": {
-     "average": 43.43,
-     "home": 0.13,
-     "attack": 1.03,
-     "opp_defence": 1.32,
-     "fatigue": -0.43
+     "average": 43.57,
+     "home": 0.04,
+     "attack": 0.62,
+     "opp_defence": -0.26,
+     "fatigue": -0.03
     },
     "away": {
-     "average": 43.43,
+     "average": 43.57,
      "home": 0.0,
-     "attack": -1.4,
-     "opp_defence": 0.32,
-     "fatigue": -0.2
+     "attack": -0.28,
+     "opp_defence": 0.64,
+     "fatigue": -0.44
     }
    },
    "out": {
@@ -123,57 +127,57 @@
    "lines": [
     {
      "line": 81.5,
-     "over": 0.75
+     "over": 0.749
     },
     {
      "line": 84.5,
-     "over": 0.635
+     "over": 0.63
     },
     {
      "line": 87.5,
-     "over": 0.506
+     "over": 0.497
     },
     {
      "line": 90.5,
-     "over": 0.376
+     "over": 0.364
     },
     {
      "line": 93.5,
-     "over": 0.259
+     "over": 0.246
     }
    ],
    "call": {
     "side": "over",
     "line": 77.5,
-    "p": 0.867
+    "p": 0.87
    },
    "why": [
-    "Atlanta Hawks: 45.5 rebounds expected (their offence produces 1.0 more than average; the opposing defence allows 1.3 more than average; home court adds +0.1; fatigue (back-to-back games) moves it -0.4).",
-    "Detroit Pistons: 42.2 rebounds expected (their offence produces 1.4 fewer than average; fatigue (back-to-back games) moves it -0.2).",
-    "In total, 87.6: 0.6 above a typical game in this league (87.1).",
+    "Atlanta Hawks: 43.9 rebounds expected (their offence produces 0.6 more than average; home court adds +0.0; fatigue (back-to-back games) moves it -0.0).",
+    "Detroit Pistons: 43.5 rebounds expected (the opposing defence allows 0.6 more than average; fatigue (back-to-back games) moves it -0.4).",
+    "In total, 87.4: 0.4 above a typical game in this league (87.1).",
     "Call: over 77.5 (87% chance)."
    ]
   },
   "ast": {
-   "home": 27.6,
-   "away": 26.2,
-   "total": 53.7,
-   "sd_total": 7.2,
-   "sd_margin": 6.74,
+   "home": 27.5,
+   "away": 26.6,
+   "total": 54.0,
+   "sd_total": 7.39,
+   "sd_margin": 6.91,
    "parts": {
     "home": {
-     "average": 25.7,
-     "home": 1.04,
-     "attack": 1.53,
-     "opp_defence": -1.54,
-     "fatigue": 0.85
+     "average": 25.81,
+     "home": 0.92,
+     "attack": 2.39,
+     "opp_defence": -2.44,
+     "fatigue": 0.8
     },
     "away": {
-     "average": 25.7,
+     "average": 25.81,
      "home": 0.0,
-     "attack": 0.5,
-     "opp_defence": 0.38,
-     "fatigue": -0.4
+     "attack": 0.63,
+     "opp_defence": 0.43,
+     "fatigue": -0.31
     }
    },
    "out": {
@@ -187,58 +191,58 @@
    },
    "lines": [
     {
-     "line": 47.5,
-     "over": 0.807
+     "line": 48.5,
+     "over": 0.773
     },
     {
-     "line": 50.5,
-     "over": 0.674
+     "line": 51.5,
+     "over": 0.634
     },
     {
-     "line": 53.5,
-     "over": 0.514
+     "line": 54.5,
+     "over": 0.474
     },
     {
-     "line": 56.5,
-     "over": 0.351
+     "line": 57.5,
+     "over": 0.319
     },
     {
-     "line": 59.5,
-     "over": 0.212
+     "line": 60.5,
+     "over": 0.19
     }
    ],
    "call": {
     "side": "over",
     "line": 45.5,
-    "p": 0.874
+    "p": 0.876
    },
    "why": [
-    "Atlanta Hawks: 27.6 assists expected (their offence produces 1.5 more than average; the opposing defence allows 1.5 fewer than average; home court adds +1.0; fatigue (back-to-back games) moves it +0.9).",
-    "Detroit Pistons: 26.2 assists expected (their offence produces 0.5 more than average; fatigue (back-to-back games) moves it -0.4).",
-    "In total, 53.7: 1.2 above a typical game in this league (52.6).",
-    "Call: over 45.5 (87% chance)."
+    "Atlanta Hawks: 27.5 assists expected (their offence produces 2.4 more than average; the opposing defence allows 2.4 fewer than average; home court adds +0.9; fatigue (back-to-back games) moves it +0.8).",
+    "Detroit Pistons: 26.6 assists expected (their offence produces 0.6 more than average; fatigue (back-to-back games) moves it -0.3).",
+    "In total, 54.0: 1.4 above a typical game in this league (52.6).",
+    "Call: over 45.5 (88% chance)."
    ]
   },
   "fg3m": {
-   "home": 12.9,
-   "away": 12.4,
-   "total": 25.2,
-   "sd_total": 5.05,
-   "sd_margin": 5.25,
+   "home": 13.3,
+   "away": 11.4,
+   "total": 24.7,
+   "sd_total": 5.08,
+   "sd_margin": 5.35,
    "parts": {
     "home": {
-     "average": 13.22,
-     "home": 0.13,
-     "attack": 0.33,
-     "opp_defence": -1.18,
+     "average": 13.07,
+     "home": 0.25,
+     "attack": 0.74,
+     "opp_defence": -1.16,
      "fatigue": 0.36
     },
     "away": {
-     "average": 13.22,
+     "average": 13.07,
      "home": 0.0,
-     "attack": -0.41,
-     "opp_defence": -0.34,
-     "fatigue": -0.11
+     "attack": -1.15,
+     "opp_defence": -0.58,
+     "fatigue": 0.08
     }
    },
    "out": {
@@ -252,36 +256,36 @@
    },
    "lines": [
     {
-     "line": 21.5,
-     "over": 0.77
+     "line": 20.5,
+     "over": 0.795
     },
     {
-     "line": 23.5,
-     "over": 0.634
+     "line": 22.5,
+     "over": 0.666
     },
     {
-     "line": 25.5,
-     "over": 0.479
+     "line": 24.5,
+     "over": 0.514
     },
     {
-     "line": 27.5,
-     "over": 0.327
+     "line": 26.5,
+     "over": 0.36
     },
     {
-     "line": 29.5,
-     "over": 0.199
+     "line": 28.5,
+     "over": 0.226
     }
    ],
    "call": {
     "side": "under",
     "line": 30.5,
-    "p": 0.852
+    "p": 0.874
    },
    "why": [
-    "Atlanta Hawks: 12.9 threes expected (the opposing defence allows 1.2 fewer than average; home court adds +0.1; fatigue (back-to-back games) moves it +0.4).",
-    "Detroit Pistons: 12.4 threes expected (their offence produces 0.4 fewer than average; the opposing defence allows 0.3 fewer than average; fatigue (back-to-back games) moves it -0.1).",
-    "In total, 25.2: 1.4 below a typical game in this league (26.7).",
-    "Call: under 30.5 (85% chance)."
+    "Atlanta Hawks: 13.3 threes expected (their offence produces 0.7 more than average; the opposing defence allows 1.2 fewer than average; home court adds +0.2; fatigue (back-to-back games) moves it +0.4).",
+    "Detroit Pistons: 11.4 threes expected (their offence produces 1.2 fewer than average; the opposing defence allows 0.6 fewer than average; fatigue (back-to-back games) moves it +0.1).",
+    "In total, 24.7: 2.0 below a typical game in this league (26.7).",
+    "Call: under 30.5 (87% chance)."
    ]
   }
  },
@@ -378,8 +382,8 @@
   }
  },
  "fit": {
-  "home_adv": 1.62,
-  "b2b": -0.58,
+  "home_adv": 1.63,
+  "b2b": -2.1,
   "n_games": 1705
  },
  "players": {
@@ -406,7 +410,7 @@
     },
     "proj": {
      "pts": 9.0,
-     "reb": 8.8,
+     "reb": 8.5,
      "ast": 5.6,
      "fg3m": 0.5
     },
@@ -454,10 +458,10 @@
      "min": 31.4
     },
     "proj": {
-     "pts": 19.0,
-     "reb": 3.1,
+     "pts": 19.1,
+     "reb": 3.0,
      "ast": 2.5,
-     "fg3m": 2.5
+     "fg3m": 2.6
     },
     "lines": {
      "pts": {
@@ -466,8 +470,8 @@
       "n": 10
      },
      "reb": {
-      "line": 3.5,
-      "hits": 3,
+      "line": 2.5,
+      "hits": 5,
       "n": 10
      },
      "ast": {
@@ -503,10 +507,10 @@
      "min": 30.6
     },
     "proj": {
-     "pts": 13.3,
-     "reb": 7.6,
+     "pts": 13.4,
+     "reb": 7.4,
      "ast": 2.6,
-     "fg3m": 1.6
+     "fg3m": 1.7
     },
     "lines": {
      "pts": {
@@ -552,10 +556,10 @@
      "min": 31.3
     },
     "proj": {
-     "pts": 19.6,
-     "reb": 8.6,
+     "pts": 19.7,
+     "reb": 8.3,
      "ast": 4.8,
-     "fg3m": 0.9
+     "fg3m": 1.0
     },
     "lines": {
      "pts": {
@@ -602,7 +606,7 @@
     },
     "proj": {
      "pts": 14.1,
-     "reb": 3.2,
+     "reb": 3.1,
      "ast": 2.0,
      "fg3m": 2.6
     },
@@ -651,8 +655,8 @@
     },
     "proj": {
      "pts": 7.8,
-     "reb": 3.2,
-     "ast": 5.5,
+     "reb": 3.1,
+     "ast": 5.4,
      "fg3m": 0.3
     },
     "lines": {
@@ -700,9 +704,9 @@
     },
     "proj": {
      "pts": 9.6,
-     "reb": 3.0,
+     "reb": 2.9,
      "ast": 0.9,
-     "fg3m": 1.4
+     "fg3m": 1.5
     },
     "lines": {
      "pts": {
@@ -748,8 +752,8 @@
      "min": 17.7
     },
     "proj": {
-     "pts": 9.1,
-     "reb": 3.7,
+     "pts": 9.2,
+     "reb": 3.6,
      "ast": 1.0,
      "fg3m": 1.6
     },
@@ -765,8 +769,8 @@
       "n": 10
      },
      "ast": {
-      "line": 1.5,
-      "hits": 2,
+      "line": 0.5,
+      "hits": 7,
       "n": 10
      },
      "fg3m": {
@@ -798,7 +802,7 @@
     },
     "proj": {
      "pts": 5.4,
-     "reb": 3.8,
+     "reb": 3.6,
      "ast": 1.2,
      "fg3m": 0.4
     },
@@ -849,9 +853,9 @@
     },
     "proj": {
      "pts": 15.5,
-     "reb": 3.1,
+     "reb": 3.2,
      "ast": 4.1,
-     "fg3m": 2.4
+     "fg3m": 2.2
     },
     "lines": {
      "pts": {
@@ -898,8 +902,8 @@
     },
     "proj": {
      "pts": 11.4,
-     "reb": 8.5,
-     "ast": 5.6,
+     "reb": 8.8,
+     "ast": 5.7,
      "fg3m": 0.0
     },
     "lines": {
@@ -947,9 +951,9 @@
     },
     "proj": {
      "pts": 15.7,
-     "reb": 2.9,
-     "ast": 3.4,
-     "fg3m": 3.2
+     "reb": 3.0,
+     "ast": 3.5,
+     "fg3m": 2.9
     },
     "lines": {
      "pts": {
@@ -968,8 +972,8 @@
       "n": 10
      },
      "fg3m": {
-      "line": 3.5,
-      "hits": 6,
+      "line": 2.5,
+      "hits": 8,
       "n": 10
      }
     }
@@ -996,9 +1000,9 @@
     },
     "proj": {
      "pts": 13.5,
-     "reb": 4.9,
+     "reb": 5.1,
      "ast": 0.8,
-     "fg3m": 1.8
+     "fg3m": 1.7
     },
     "lines": {
      "pts": {
@@ -1007,7 +1011,7 @@
       "n": 10
      },
      "reb": {
-      "line": 4.5,
+      "line": 5.5,
       "hits": 3,
       "n": 10
      },
@@ -1045,9 +1049,9 @@
     },
     "proj": {
      "pts": 8.8,
-     "reb": 3.6,
-     "ast": 3.0,
-     "fg3m": 1.0
+     "reb": 3.7,
+     "ast": 3.1,
+     "fg3m": 0.9
     },
     "lines": {
      "pts": {
@@ -1093,10 +1097,10 @@
      "min": 28.7
     },
     "proj": {
-     "pts": 13.1,
-     "reb": 2.0,
-     "ast": 1.9,
-     "fg3m": 2.2
+     "pts": 13.2,
+     "reb": 2.1,
+     "ast": 2.0,
+     "fg3m": 2.1
     },
     "lines": {
      "pts": {
@@ -1142,8 +1146,8 @@
      "min": 17.0
     },
     "proj": {
-     "pts": 6.8,
-     "reb": 3.6,
+     "pts": 6.9,
+     "reb": 3.7,
      "ast": 1.5,
      "fg3m": 0.5
     },
@@ -1192,7 +1196,7 @@
     },
     "proj": {
      "pts": 11.0,
-     "reb": 5.9,
+     "reb": 6.1,
      "ast": 1.8,
      "fg3m": 0.4
     },
@@ -1203,8 +1207,8 @@
       "n": 6
      },
      "reb": {
-      "line": 5.5,
-      "hits": 3,
+      "line": 6.5,
+      "hits": 2,
       "n": 6
      },
      "ast": {
@@ -1240,10 +1244,10 @@
      "min": 17.4
     },
     "proj": {
-     "pts": 6.5,
-     "reb": 3.3,
+     "pts": 6.6,
+     "reb": 3.4,
      "ast": 0.4,
-     "fg3m": 1.1
+     "fg3m": 1.0
     },
     "lines": {
      "pts": {
@@ -1262,8 +1266,8 @@
       "n": 7
      },
      "fg3m": {
-      "line": 1.5,
-      "hits": 3,
+      "line": 0.5,
+      "hits": 5,
       "n": 7
      }
     }
@@ -1275,25 +1279,25 @@
    "stat": "pts",
    "side": "under",
    "line": 241.5,
-   "p": 0.861
+   "p": 0.858
   },
   {
    "stat": "reb",
    "side": "over",
    "line": 77.5,
-   "p": 0.867
+   "p": 0.87
   },
   {
    "stat": "ast",
    "side": "over",
    "line": 45.5,
-   "p": 0.874
+   "p": 0.876
   },
   {
    "stat": "fg3m",
    "side": "under",
    "line": 30.5,
-   "p": 0.852
+   "p": 0.874
   }
  ]
 }

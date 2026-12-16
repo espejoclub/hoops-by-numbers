@@ -2,34 +2,34 @@
  "id": "el-2026-197",
  "league": "euroliga",
  "date": "2026-12-30T17:30:00Z",
- "made_at": "2026-12-16T23:27:24Z",
- "model": "1.0",
+ "made_at": "2026-12-16T23:51:39Z",
+ "model": "1.1",
  "home": "el-IST",
  "away": "el-BAR",
  "win": {
-  "home": 0.619,
-  "away": 0.381
+  "home": 0.553,
+  "away": 0.447
  },
  "margin": {
-  "mean": 3.5,
-  "sd": 11.6
+  "mean": 1.6,
+  "sd": 12.0
  },
  "spread": {
   "fav": "home",
-  "line": 3.5,
-  "p": 0.5
+  "line": 1.5,
+  "p": 0.503
  },
  "score": {
-  "home": 87,
-  "away": 84
+  "home": 86,
+  "away": 85
  },
  "stats": {
   "pts": {
-   "home": 87.2,
-   "away": 83.7,
+   "home": 86.3,
+   "away": 84.6,
    "total": 170.8,
    "sd_total": 18.88,
-   "sd_margin": 11.6,
+   "sd_margin": 12.0,
    "parts": {
     "home": {
      "average": 85.21,
@@ -87,27 +87,31 @@
     "FC Barcelona: 83.7 points expected (the opposing defence allows 1.2 fewer than average).",
     "In total, 170.8: 2.6 below a typical game in this league (173.5).",
     "Call: under 190.5 (85% chance)."
-   ]
+   ],
+   "margin_adj": {
+    "home": -0.95,
+    "away": 0.95
+   }
   },
   "reb": {
-   "home": 36.1,
-   "away": 35.8,
-   "total": 71.9,
-   "sd_total": 8.11,
-   "sd_margin": 7.36,
+   "home": 36.3,
+   "away": 35.9,
+   "total": 72.1,
+   "sd_total": 8.13,
+   "sd_margin": 7.38,
    "parts": {
     "home": {
-     "average": 35.6,
-     "home": 0.75,
-     "attack": -0.18,
-     "opp_defence": -0.06,
+     "average": 35.65,
+     "home": 0.77,
+     "attack": -0.12,
+     "opp_defence": -0.02,
      "fatigue": 0.0
     },
     "away": {
-     "average": 35.6,
+     "average": 35.65,
      "home": 0.0,
-     "attack": 0.35,
-     "opp_defence": -0.17,
+     "attack": 0.38,
+     "opp_defence": -0.16,
      "fatigue": 0.0
     }
    },
@@ -122,36 +126,36 @@
    },
    "lines": [
     {
-     "line": 65.5,
-     "over": 0.785
+     "line": 66.5,
+     "over": 0.756
     },
     {
-     "line": 68.5,
-     "over": 0.662
+     "line": 69.5,
+     "over": 0.627
     },
     {
-     "line": 71.5,
-     "over": 0.519
+     "line": 72.5,
+     "over": 0.482
     },
     {
-     "line": 74.5,
-     "over": 0.374
+     "line": 75.5,
+     "over": 0.339
     },
     {
-     "line": 77.5,
-     "over": 0.245
+     "line": 78.5,
+     "over": 0.217
     }
    ],
    "call": {
-    "side": "under",
-    "line": 80.5,
+    "side": "over",
+    "line": 63.5,
     "p": 0.856
    },
    "why": [
-    "Anadolu Efes Istanbul: 36.1 rebounds expected (home court adds +0.8).",
-    "FC Barcelona: 35.8 rebounds expected.",
-    "In total, 71.9: 0.2 below a typical game in this league (72.1).",
-    "Call: under 80.5 (86% chance)."
+    "Anadolu Efes Istanbul: 36.3 rebounds expected (home court adds +0.8).",
+    "FC Barcelona: 35.9 rebounds expected.",
+    "In total, 72.1: 0.1 above a typical game in this league (72.1).",
+    "Call: over 63.5 (86% chance)."
    ]
   },
   "ast": {
@@ -220,24 +224,24 @@
    ]
   },
   "fg3m": {
-   "home": 10.4,
-   "away": 10.4,
-   "total": 20.8,
-   "sd_total": 4.55,
-   "sd_margin": 4.39,
+   "home": 10.5,
+   "away": 10.5,
+   "total": 21.0,
+   "sd_total": 4.67,
+   "sd_margin": 4.54,
    "parts": {
     "home": {
-     "average": 9.52,
-     "home": 0.5,
-     "attack": -0.22,
-     "opp_defence": 0.59,
+     "average": 9.55,
+     "home": 0.45,
+     "attack": -0.16,
+     "opp_defence": 0.66,
      "fatigue": 0.0
     },
     "away": {
-     "average": 9.52,
+     "average": 9.55,
      "home": 0.0,
-     "attack": 0.48,
-     "opp_defence": 0.37,
+     "attack": 0.52,
+     "opp_defence": 0.43,
      "fatigue": 0.0
     }
    },
@@ -252,35 +256,35 @@
    },
    "lines": [
     {
-     "line": 16.5,
-     "over": 0.825
+     "line": 17.5,
+     "over": 0.774
     },
     {
-     "line": 18.5,
-     "over": 0.691
+     "line": 19.5,
+     "over": 0.627
     },
     {
-     "line": 20.5,
-     "over": 0.523
+     "line": 21.5,
+     "over": 0.458
     },
     {
-     "line": 22.5,
-     "over": 0.352
+     "line": 23.5,
+     "over": 0.297
     },
     {
-     "line": 24.5,
-     "over": 0.206
+     "line": 25.5,
+     "over": 0.168
     }
    ],
    "call": {
     "side": "over",
     "line": 15.5,
-    "p": 0.876
+    "p": 0.881
    },
    "why": [
-    "Anadolu Efes Istanbul: 10.4 threes expected (the opposing defence allows 0.6 more than average; home court adds +0.5).",
-    "FC Barcelona: 10.4 threes expected (their offence produces 0.5 more than average; the opposing defence allows 0.4 more than average).",
-    "In total, 20.8: 1.2 above a typical game in this league (19.6).",
+    "Anadolu Efes Istanbul: 10.5 threes expected (the opposing defence allows 0.7 more than average; home court adds +0.5).",
+    "FC Barcelona: 10.5 threes expected (their offence produces 0.5 more than average; the opposing defence allows 0.4 more than average).",
+    "In total, 21.0: 1.4 above a typical game in this league (19.6).",
     "Call: over 15.5 (88% chance)."
    ]
   }
@@ -375,7 +379,7 @@
   }
  },
  "fit": {
-  "home_adv": 2.91,
+  "home_adv": 3.2,
   "b2b": 0.0,
   "n_games": 572
  },
@@ -402,7 +406,7 @@
      "min": 26.1
     },
     "proj": {
-     "pts": 12.0,
+     "pts": 11.8,
      "reb": 6.7,
      "ast": 2.4,
      "fg3m": 1.5
@@ -451,7 +455,7 @@
      "min": 25.4
     },
     "proj": {
-     "pts": 12.5,
+     "pts": 12.4,
      "reb": 3.5,
      "ast": 1.6,
      "fg3m": 2.3
@@ -500,7 +504,7 @@
      "min": 23.9
     },
     "proj": {
-     "pts": 11.6,
+     "pts": 11.5,
      "reb": 1.7,
      "ast": 5.1,
      "fg3m": 1.6
@@ -549,7 +553,7 @@
      "min": 25.9
     },
     "proj": {
-     "pts": 12.6,
+     "pts": 12.5,
      "reb": 4.6,
      "ast": 1.8,
      "fg3m": 1.0
@@ -598,7 +602,7 @@
      "min": 22.0
     },
     "proj": {
-     "pts": 13.2,
+     "pts": 13.0,
      "reb": 1.5,
      "ast": 5.2,
      "fg3m": 2.7
@@ -696,7 +700,7 @@
      "min": 13.6
     },
     "proj": {
-     "pts": 3.8,
+     "pts": 3.7,
      "reb": 2.7,
      "ast": 0.4,
      "fg3m": 0.0
@@ -745,7 +749,7 @@
      "min": 17.8
     },
     "proj": {
-     "pts": 10.4,
+     "pts": 10.3,
      "reb": 6.7,
      "ast": 1.0,
      "fg3m": 0.0
@@ -794,7 +798,7 @@
      "min": 13.0
     },
     "proj": {
-     "pts": 3.3,
+     "pts": 3.2,
      "reb": 2.0,
      "ast": 0.9,
      "fg3m": 0.2
@@ -845,7 +849,7 @@
      "min": 24.4
     },
     "proj": {
-     "pts": 14.8,
+     "pts": 15.0,
      "reb": 2.0,
      "ast": 4.3,
      "fg3m": 2.4
@@ -894,7 +898,7 @@
      "min": 22.9
     },
     "proj": {
-     "pts": 8.7,
+     "pts": 8.8,
      "reb": 4.7,
      "ast": 1.4,
      "fg3m": 1.4
@@ -943,8 +947,8 @@
      "min": 23.4
     },
     "proj": {
-     "pts": 10.1,
-     "reb": 3.5,
+     "pts": 10.2,
+     "reb": 3.6,
      "ast": 1.4,
      "fg3m": 1.9
     },
@@ -992,7 +996,7 @@
      "min": 20.7
     },
     "proj": {
-     "pts": 9.8,
+     "pts": 10.0,
      "reb": 2.3,
      "ast": 3.0,
      "fg3m": 1.2
@@ -1041,7 +1045,7 @@
      "min": 17.5
     },
     "proj": {
-     "pts": 5.4,
+     "pts": 5.5,
      "reb": 4.2,
      "ast": 0.6,
      "fg3m": 0.4
@@ -1090,10 +1094,10 @@
      "min": 17.1
     },
     "proj": {
-     "pts": 4.0,
+     "pts": 4.1,
      "reb": 3.5,
      "ast": 0.7,
-     "fg3m": 0.7
+     "fg3m": 0.8
     },
     "lines": {
      "pts": {
@@ -1139,7 +1143,7 @@
      "min": 15.0
     },
     "proj": {
-     "pts": 4.4,
+     "pts": 4.5,
      "reb": 2.0,
      "ast": 0.4,
      "fg3m": 1.0
@@ -1237,8 +1241,8 @@
      "min": 24.4
     },
     "proj": {
-     "pts": 7.4,
-     "reb": 8.2,
+     "pts": 7.5,
+     "reb": 8.3,
      "ast": 0.8,
      "fg3m": 0.0
     },
@@ -1276,8 +1280,8 @@
   },
   {
    "stat": "reb",
-   "side": "under",
-   "line": 80.5,
+   "side": "over",
+   "line": 63.5,
    "p": 0.856
   },
   {
@@ -1290,7 +1294,7 @@
    "stat": "fg3m",
    "side": "over",
    "line": 15.5,
-   "p": 0.876
+   "p": 0.881
   }
  ]
 }

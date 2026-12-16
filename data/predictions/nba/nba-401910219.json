@@ -2,22 +2,22 @@
  "id": "nba-401910219",
  "league": "nba",
  "date": "2026-12-30T03:30:00Z",
- "made_at": "2026-12-16T23:25:38Z",
- "model": "1.0",
+ "made_at": "2026-12-16T23:51:29Z",
+ "model": "1.1",
  "home": "nba-13",
  "away": "nba-10",
  "win": {
-  "home": 0.486,
-  "away": 0.514
+  "home": 0.477,
+  "away": 0.523
  },
  "margin": {
-  "mean": -0.5,
-  "sd": 14.74
+  "mean": -0.7,
+  "sd": 12.13
  },
  "spread": {
   "fav": "away",
   "line": 0.5,
-  "p": 0.5
+  "p": 0.507
  },
  "score": {
   "home": 113,
@@ -26,23 +26,23 @@
  "stats": {
   "pts": {
    "home": 113.3,
-   "away": 113.8,
-   "total": 227.1,
-   "sd_total": 19.0,
-   "sd_margin": 14.74,
+   "away": 114.0,
+   "total": 227.3,
+   "sd_total": 18.96,
+   "sd_margin": 12.13,
    "parts": {
     "home": {
-     "average": 111.67,
+     "average": 111.77,
      "home": 1.62,
-     "attack": 1.97,
-     "opp_defence": -1.96,
+     "attack": 2.14,
+     "opp_defence": -2.21,
      "fatigue": 0.0
     },
     "away": {
-     "average": 111.67,
+     "average": 111.77,
      "home": 0.0,
-     "attack": 2.96,
-     "opp_defence": -0.79,
+     "attack": 3.01,
+     "opp_defence": -0.77,
      "fatigue": 0.0
     }
    },
@@ -58,56 +58,60 @@
    "lines": [
     {
      "line": 217.5,
-     "over": 0.694
+     "over": 0.698
     },
     {
      "line": 222.5,
-     "over": 0.596
+     "over": 0.601
     },
     {
      "line": 227.5,
-     "over": 0.492
+     "over": 0.497
     },
     {
      "line": 232.5,
-     "over": 0.389
+     "over": 0.393
     },
     {
      "line": 237.5,
-     "over": 0.293
+     "over": 0.296
     }
    ],
    "call": {
     "side": "over",
-    "line": 206.5,
-    "p": 0.861
+    "line": 207.5,
+    "p": 0.852
    },
    "why": [
-    "Los Angeles Lakers: 113.3 points expected (their offence produces 2.0 more than average; the opposing defence allows 2.0 fewer than average; home court adds +1.6).",
-    "Houston Rockets: 113.8 points expected (their offence produces 3.0 more than average).",
-    "In total, 227.1: 1.8 above a typical game in this league (225.3).",
-    "Call: over 206.5 (86% chance)."
-   ]
+    "Los Angeles Lakers: 113.3 points expected (their offence produces 2.1 more than average; the opposing defence allows 2.2 fewer than average; home court adds +1.6).",
+    "Houston Rockets: 114.0 points expected (their offence produces 3.0 more than average).",
+    "In total, 227.3: 2.0 above a typical game in this league (225.3).",
+    "Call: over 207.5 (85% chance)."
+   ],
+   "margin_adj": {
+    "home": 0.0,
+    "away": -0.0
+   }
   },
   "reb": {
-   "home": 40.6,
-   "away": 43.6,
-   "total": 84.1,
-   "sd_total": 9.09,
-   "sd_margin": 9.12,
+   "home": 39.5,
+   "away": 43.8,
+   "total": 83.4,
+   "sd_total": 8.82,
+   "sd_margin": 8.98,
    "parts": {
     "home": {
-     "average": 43.43,
-     "home": 0.13,
-     "attack": -0.94,
-     "opp_defence": -2.05,
+     "average": 43.57,
+     "home": 0.04,
+     "attack": -1.55,
+     "opp_defence": -2.53,
      "fatigue": 0.0
     },
     "away": {
-     "average": 43.43,
+     "average": 43.57,
      "home": 0.0,
-     "attack": 0.78,
-     "opp_defence": -0.66,
+     "attack": 1.64,
+     "opp_defence": -1.38,
      "fatigue": 0.0
     }
    },
@@ -122,57 +126,57 @@
    },
    "lines": [
     {
-     "line": 78.5,
-     "over": 0.732
+     "line": 77.5,
+     "over": 0.747
     },
     {
-     "line": 81.5,
-     "over": 0.613
+     "line": 80.5,
+     "over": 0.627
     },
     {
-     "line": 84.5,
-     "over": 0.483
+     "line": 83.5,
+     "over": 0.494
     },
     {
-     "line": 87.5,
-     "over": 0.355
+     "line": 86.5,
+     "over": 0.361
     },
     {
-     "line": 90.5,
-     "over": 0.241
+     "line": 89.5,
+     "over": 0.243
     }
    ],
    "call": {
     "side": "under",
-    "line": 94.5,
-    "p": 0.873
+    "line": 92.5,
+    "p": 0.85
    },
    "why": [
-    "Los Angeles Lakers: 40.6 rebounds expected (their offence produces 0.9 fewer than average; the opposing defence allows 2.1 fewer than average; home court adds +0.1).",
-    "Houston Rockets: 43.6 rebounds expected (their offence produces 0.8 more than average; the opposing defence allows 0.7 fewer than average).",
-    "In total, 84.1: 2.9 below a typical game in this league (87.1).",
-    "Call: under 94.5 (87% chance)."
+    "Los Angeles Lakers: 39.5 rebounds expected (their offence produces 1.6 fewer than average; the opposing defence allows 2.5 fewer than average; home court adds +0.0).",
+    "Houston Rockets: 43.8 rebounds expected (their offence produces 1.6 more than average; the opposing defence allows 1.4 fewer than average).",
+    "In total, 83.4: 3.7 below a typical game in this league (87.1).",
+    "Call: under 92.5 (85% chance)."
    ]
   },
   "ast": {
-   "home": 25.1,
-   "away": 27.4,
-   "total": 52.6,
-   "sd_total": 7.2,
-   "sd_margin": 6.74,
+   "home": 24.2,
+   "away": 27.3,
+   "total": 51.6,
+   "sd_total": 7.39,
+   "sd_margin": 6.91,
    "parts": {
     "home": {
-     "average": 25.7,
-     "home": 1.04,
-     "attack": -0.94,
-     "opp_defence": -0.69,
+     "average": 25.81,
+     "home": 0.92,
+     "attack": -1.24,
+     "opp_defence": -1.25,
      "fatigue": 0.0
     },
     "away": {
-     "average": 25.7,
+     "average": 25.81,
      "home": 0.0,
-     "attack": 1.32,
-     "opp_defence": 0.43,
+     "attack": 1.06,
+     "opp_defence": 0.48,
      "fatigue": 0.0
     }
    },
@@ -187,57 +191,57 @@
    },
    "lines": [
     {
-     "line": 46.5,
-     "over": 0.8
+     "line": 45.5,
+     "over": 0.795
     },
     {
-     "line": 49.5,
-     "over": 0.664
+     "line": 48.5,
+     "over": 0.662
     },
     {
-     "line": 52.5,
-     "over": 0.503
+     "line": 51.5,
+     "over": 0.504
     },
     {
-     "line": 55.5,
-     "over": 0.341
+     "line": 54.5,
+     "over": 0.346
     },
     {
-     "line": 58.5,
-     "over": 0.205
+     "line": 57.5,
+     "over": 0.212
     }
    ],
    "call": {
     "side": "under",
-    "line": 60.5,
-    "p": 0.865
+    "line": 59.5,
+    "p": 0.858
    },
    "why": [
-    "Los Angeles Lakers: 25.1 assists expected (their offence produces 0.9 fewer than average; the opposing defence allows 0.7 fewer than average; home court adds +1.0).",
-    "Houston Rockets: 27.4 assists expected (their offence produces 1.3 more than average).",
-    "In total, 52.6: 0.0 below a typical game in this league (52.6).",
-    "Call: under 60.5 (86% chance)."
+    "Los Angeles Lakers: 24.2 assists expected (their offence produces 1.2 fewer than average; the opposing defence allows 1.3 fewer than average; home court adds +0.9).",
+    "Houston Rockets: 27.3 assists expected (their offence produces 1.1 more than average; the opposing defence allows 0.5 more than average).",
+    "In total, 51.6: 1.0 below a typical game in this league (52.6).",
+    "Call: under 59.5 (86% chance)."
    ]
   },
   "fg3m": {
-   "home": 12.9,
-   "away": 12.6,
-   "total": 25.5,
-   "sd_total": 5.05,
-   "sd_margin": 5.25,
+   "home": 11.9,
+   "away": 11.8,
+   "total": 23.7,
+   "sd_total": 5.08,
+   "sd_margin": 5.35,
    "parts": {
     "home": {
-     "average": 13.22,
-     "home": 0.13,
-     "attack": 0.1,
-     "opp_defence": -0.55,
+     "average": 13.07,
+     "home": 0.25,
+     "attack": -0.58,
+     "opp_defence": -0.83,
      "fatigue": 0.0
     },
     "away": {
-     "average": 13.22,
+     "average": 13.07,
      "home": 0.0,
-     "attack": -0.68,
-     "opp_defence": 0.02,
+     "attack": -1.14,
+     "opp_defence": -0.15,
      "fatigue": 0.0
     }
    },
@@ -252,36 +256,36 @@
    },
    "lines": [
     {
+     "line": 19.5,
+     "over": 0.796
+    },
+    {
      "line": 21.5,
-     "over": 0.784
+     "over": 0.667
     },
     {
      "line": 23.5,
-     "over": 0.651
+     "over": 0.515
     },
     {
      "line": 25.5,
-     "over": 0.497
+     "over": 0.361
     },
     {
      "line": 27.5,
-     "over": 0.343
-    },
-    {
-     "line": 29.5,
-     "over": 0.212
+     "over": 0.227
     }
    ],
    "call": {
     "side": "under",
-    "line": 31.5,
-    "p": 0.884
+    "line": 29.5,
+    "p": 0.874
    },
    "why": [
-    "Los Angeles Lakers: 12.9 threes expected (the opposing defence allows 0.6 fewer than average; home court adds +0.1).",
-    "Houston Rockets: 12.6 threes expected (their offence produces 0.7 fewer than average).",
-    "In total, 25.5: 1.2 below a typical game in this league (26.7).",
-    "Call: under 31.5 (88% chance)."
+    "Los Angeles Lakers: 11.9 threes expected (their offence produces 0.6 fewer than average; the opposing defence allows 0.8 fewer than average; home court adds +0.2).",
+    "Houston Rockets: 11.8 threes expected (their offence produces 1.1 fewer than average).",
+    "In total, 23.7: 3.0 below a typical game in this league (26.7).",
+    "Call: under 29.5 (87% chance)."
    ]
   }
  },
@@ -378,8 +382,8 @@
   }
  },
  "fit": {
-  "home_adv": 1.62,
-  "b2b": -0.58,
+  "home_adv": 1.63,
+  "b2b": -2.1,
   "n_games": 1705
  },
  "players": {
@@ -406,8 +410,8 @@
     },
     "proj": {
      "pts": 11.0,
-     "reb": 11.0,
-     "ast": 2.2,
+     "reb": 10.7,
+     "ast": 2.1,
      "fg3m": 0.1
     },
     "lines": {
@@ -455,9 +459,9 @@
     },
     "proj": {
      "pts": 12.7,
-     "reb": 2.9,
-     "ast": 3.6,
-     "fg3m": 1.9
+     "reb": 2.8,
+     "ast": 3.5,
+     "fg3m": 1.8
     },
     "lines": {
      "pts": {
@@ -504,9 +508,9 @@
     },
     "proj": {
      "pts": 31.9,
-     "reb": 6.2,
-     "ast": 8.3,
-     "fg3m": 3.5
+     "reb": 6.0,
+     "ast": 8.0,
+     "fg3m": 3.3
     },
     "lines": {
      "pts": {
@@ -520,8 +524,8 @@
       "n": 8
      },
      "ast": {
-      "line": 8.5,
-      "hits": 2,
+      "line": 7.5,
+      "hits": 6,
       "n": 8
      },
      "fg3m": {
@@ -553,8 +557,8 @@
     },
     "proj": {
      "pts": 6.9,
-     "reb": 4.8,
-     "ast": 1.8,
+     "reb": 4.7,
+     "ast": 1.7,
      "fg3m": 0.9
     },
     "lines": {
@@ -602,9 +606,9 @@
     },
     "proj": {
      "pts": 24.2,
-     "reb": 4.0,
-     "ast": 5.4,
-     "fg3m": 2.2
+     "reb": 3.9,
+     "ast": 5.2,
+     "fg3m": 2.0
     },
     "lines": {
      "pts": {
@@ -613,8 +617,8 @@
       "n": 7
      },
      "reb": {
-      "line": 4.5,
-      "hits": 3,
+      "line": 3.5,
+      "hits": 4,
       "n": 7
      },
      "ast": {
@@ -653,7 +657,7 @@
      "pts": 6.9,
      "reb": 2.4,
      "ast": 1.1,
-     "fg3m": 1.2
+     "fg3m": 1.1
     },
     "lines": {
      "pts": {
@@ -700,9 +704,9 @@
     },
     "proj": {
      "pts": 8.0,
-     "reb": 2.7,
+     "reb": 2.6,
      "ast": 1.2,
-     "fg3m": 1.6
+     "fg3m": 1.5
     },
     "lines": {
      "pts": {
@@ -749,9 +753,9 @@
     },
     "proj": {
      "pts": 7.4,
-     "reb": 3.9,
+     "reb": 3.8,
      "ast": 1.2,
-     "fg3m": 1.0
+     "fg3m": 0.9
     },
     "lines": {
      "pts": {
@@ -770,8 +774,8 @@
       "n": 10
      },
      "fg3m": {
-      "line": 1.5,
-      "hits": 2,
+      "line": 0.5,
+      "hits": 5,
       "n": 10
      }
     }
@@ -799,8 +803,8 @@
     "proj": {
      "pts": 9.5,
      "reb": 1.8,
-     "ast": 2.1,
-     "fg3m": 0.9
+     "ast": 2.0,
+     "fg3m": 0.8
     },
     "lines": {
      "pts": {
@@ -814,8 +818,8 @@
       "n": 10
      },
      "ast": {
-      "line": 2.5,
-      "hits": 3,
+      "line": 1.5,
+      "hits": 5,
       "n": 10
      },
      "fg3m": {
@@ -851,7 +855,7 @@
      "pts": 21.3,
      "reb": 5.0,
      "ast": 4.0,
-     "fg3m": 1.8
+     "fg3m": 1.7
     },
     "lines": {
      "pts": {
@@ -860,7 +864,7 @@
       "n": 10
      },
      "reb": {
-      "line": 4.5,
+      "line": 5.5,
       "hits": 4,
       "n": 10
      },
@@ -900,7 +904,7 @@
      "pts": 18.3,
      "reb": 7.0,
      "ast": 2.9,
-     "fg3m": 0.7
+     "fg3m": 0.6
     },
     "lines": {
      "pts": {
@@ -909,8 +913,8 @@
       "n": 10
      },
      "reb": {
-      "line": 6.5,
-      "hits": 5,
+      "line": 7.5,
+      "hits": 3,
       "n": 10
      },
      "ast": {
@@ -949,7 +953,7 @@
      "pts": 15.2,
      "reb": 6.1,
      "ast": 1.7,
-     "fg3m": 2.2
+     "fg3m": 2.1
     },
     "lines": {
      "pts": {
@@ -995,7 +999,7 @@
      "min": 34.2
     },
     "proj": {
-     "pts": 22.3,
+     "pts": 22.4,
      "reb": 8.7,
      "ast": 7.8,
      "fg3m": 0.8
@@ -1047,7 +1051,7 @@
      "pts": 11.1,
      "reb": 2.2,
      "ast": 6.0,
-     "fg3m": 2.3
+     "fg3m": 2.2
     },
     "lines": {
      "pts": {
@@ -1061,8 +1065,8 @@
       "n": 8
      },
      "ast": {
-      "line": 6.5,
-      "hits": 4,
+      "line": 5.5,
+      "hits": 6,
       "n": 8
      },
      "fg3m": {
@@ -1194,7 +1198,7 @@
      "pts": 8.0,
      "reb": 1.6,
      "ast": 2.0,
-     "fg3m": 1.9
+     "fg3m": 1.8
     },
     "lines": {
      "pts": {
@@ -1274,26 +1278,26 @@
   {
    "stat": "pts",
    "side": "over",
-   "line": 206.5,
-   "p": 0.861
+   "line": 207.5,
+   "p": 0.852
   },
   {
    "stat": "reb",
    "side": "under",
-   "line": 94.5,
-   "p": 0.873
+   "line": 92.5,
+   "p": 0.85
   },
   {
    "stat": "ast",
    "side": "under",
-   "line": 60.5,
-   "p": 0.865
+   "line": 59.5,
+   "p": 0.858
   },
   {
    "stat": "fg3m",
    "side": "under",
-   "line": 31.5,
-   "p": 0.884
+   "line": 29.5,
+   "p": 0.874
   }
  ]
 }

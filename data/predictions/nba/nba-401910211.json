@@ -2,47 +2,47 @@
  "id": "nba-401910211",
  "league": "nba",
  "date": "2026-12-30T00:00:00Z",
- "made_at": "2026-12-16T23:25:38Z",
- "model": "1.0",
+ "made_at": "2026-12-16T23:51:29Z",
+ "model": "1.1",
  "home": "nba-1",
  "away": "nba-4",
  "win": {
-  "home": 0.651,
-  "away": 0.349
+  "home": 0.691,
+  "away": 0.309
  },
  "margin": {
-  "mean": 5.7,
-  "sd": 14.74
+  "mean": 6.0,
+  "sd": 12.13
  },
  "spread": {
   "fav": "home",
-  "line": 5.5,
-  "p": 0.505
+  "line": 6.5,
+  "p": 0.485
  },
  "score": {
-  "home": 118,
+  "home": 119,
   "away": 113
  },
  "stats": {
   "pts": {
-   "home": 118.3,
-   "away": 112.6,
-   "total": 230.9,
-   "sd_total": 19.0,
-   "sd_margin": 14.74,
+   "home": 119.0,
+   "away": 112.9,
+   "total": 231.9,
+   "sd_total": 18.96,
+   "sd_margin": 12.13,
    "parts": {
     "home": {
-     "average": 111.67,
+     "average": 111.77,
      "home": 1.62,
-     "attack": 0.8,
-     "opp_defence": 4.23,
+     "attack": 0.95,
+     "opp_defence": 4.66,
      "fatigue": 0.0
     },
     "away": {
-     "average": 111.67,
+     "average": 111.77,
      "home": 0.0,
-     "attack": 1.24,
-     "opp_defence": -0.33,
+     "attack": 1.35,
+     "opp_defence": -0.26,
      "fatigue": 0.0
     }
    },
@@ -57,57 +57,61 @@
    },
    "lines": [
     {
-     "line": 220.5,
+     "line": 221.5,
      "over": 0.708
     },
     {
-     "line": 225.5,
-     "over": 0.612
+     "line": 226.5,
+     "over": 0.611
     },
     {
-     "line": 230.5,
+     "line": 231.5,
      "over": 0.508
     },
     {
-     "line": 235.5,
-     "over": 0.404
+     "line": 236.5,
+     "over": 0.403
     },
     {
-     "line": 240.5,
-     "over": 0.307
+     "line": 241.5,
+     "over": 0.306
     }
    ],
    "call": {
     "side": "over",
-    "line": 210.5,
-    "p": 0.858
+    "line": 211.5,
+    "p": 0.859
    },
    "why": [
-    "Atlanta Hawks: 118.3 points expected (the opposing defence allows 4.2 more than average; home court adds +1.6).",
-    "Chicago Bulls: 112.6 points expected (their offence produces 1.2 more than average).",
-    "In total, 230.9: 5.6 above a typical game in this league (225.3).",
-    "Call: over 210.5 (86% chance)."
-   ]
+    "Atlanta Hawks: 119.0 points expected (the opposing defence allows 4.7 more than average; home court adds +1.6).",
+    "Chicago Bulls: 112.9 points expected (their offence produces 1.3 more than average).",
+    "In total, 231.9: 6.5 above a typical game in this league (225.3).",
+    "Call: over 211.5 (86% chance)."
+   ],
+   "margin_adj": {
+    "home": -0.03,
+    "away": 0.03
+   }
   },
   "reb": {
-   "home": 45.3,
-   "away": 43.2,
-   "total": 88.5,
-   "sd_total": 9.09,
-   "sd_margin": 9.12,
+   "home": 45.4,
+   "away": 44.3,
+   "total": 89.8,
+   "sd_total": 8.82,
+   "sd_margin": 8.98,
    "parts": {
     "home": {
-     "average": 43.43,
-     "home": 0.13,
-     "attack": 1.03,
-     "opp_defence": 0.73,
+     "average": 43.57,
+     "home": 0.04,
+     "attack": 0.62,
+     "opp_defence": 1.22,
      "fatigue": 0.0
     },
     "away": {
-     "average": 43.43,
+     "average": 43.57,
      "home": 0.0,
-     "attack": -0.56,
-     "opp_defence": 0.32,
+     "attack": 0.13,
+     "opp_defence": 0.64,
      "fatigue": 0.0
     }
    },
@@ -122,57 +126,57 @@
    },
    "lines": [
     {
-     "line": 82.5,
-     "over": 0.746
+     "line": 83.5,
+     "over": 0.762
     },
     {
-     "line": 85.5,
-     "over": 0.63
+     "line": 86.5,
+     "over": 0.645
     },
     {
-     "line": 88.5,
-     "over": 0.5
+     "line": 89.5,
+     "over": 0.513
     },
     {
-     "line": 91.5,
-     "over": 0.371
+     "line": 92.5,
+     "over": 0.379
     },
     {
-     "line": 94.5,
-     "over": 0.255
+     "line": 95.5,
+     "over": 0.259
     }
    ],
    "call": {
     "side": "over",
-    "line": 78.5,
-    "p": 0.865
+    "line": 80.5,
+    "p": 0.854
    },
    "why": [
-    "Atlanta Hawks: 45.3 rebounds expected (their offence produces 1.0 more than average; the opposing defence allows 0.7 more than average; home court adds +0.1).",
-    "Chicago Bulls: 43.2 rebounds expected.",
-    "In total, 88.5: 1.4 above a typical game in this league (87.1).",
-    "Call: over 78.5 (86% chance)."
+    "Atlanta Hawks: 45.4 rebounds expected (their offence produces 0.6 more than average; the opposing defence allows 1.2 more than average; home court adds +0.0).",
+    "Chicago Bulls: 44.3 rebounds expected (the opposing defence allows 0.6 more than average).",
+    "In total, 89.8: 2.7 above a typical game in this league (87.1).",
+    "Call: over 80.5 (85% chance)."
    ]
   },
   "ast": {
-   "home": 29.1,
-   "away": 26.8,
-   "total": 55.9,
-   "sd_total": 7.2,
-   "sd_margin": 6.74,
+   "home": 30.6,
+   "away": 27.5,
+   "total": 58.1,
+   "sd_total": 7.39,
+   "sd_margin": 6.91,
    "parts": {
     "home": {
-     "average": 25.7,
-     "home": 1.04,
-     "attack": 1.53,
-     "opp_defence": 0.86,
+     "average": 25.81,
+     "home": 0.92,
+     "attack": 2.39,
+     "opp_defence": 1.5,
      "fatigue": 0.0
     },
     "away": {
-     "average": 25.7,
+     "average": 25.81,
      "home": 0.0,
-     "attack": 0.74,
-     "opp_defence": 0.38,
+     "attack": 1.25,
+     "opp_defence": 0.43,
      "fatigue": 0.0
     }
    },
@@ -187,57 +191,57 @@
    },
    "lines": [
     {
-     "line": 49.5,
-     "over": 0.815
-    },
-    {
      "line": 52.5,
-     "over": 0.684
+     "over": 0.776
     },
     {
      "line": 55.5,
-     "over": 0.525
+     "over": 0.637
     },
     {
      "line": 58.5,
-     "over": 0.361
+     "over": 0.478
     },
     {
      "line": 61.5,
-     "over": 0.22
+     "over": 0.323
+    },
+    {
+     "line": 64.5,
+     "over": 0.193
     }
    ],
    "call": {
     "side": "over",
-    "line": 47.5,
-    "p": 0.88
+    "line": 49.5,
+    "p": 0.878
    },
    "why": [
-    "Atlanta Hawks: 29.1 assists expected (their offence produces 1.5 more than average; the opposing defence allows 0.9 more than average; home court adds +1.0).",
-    "Chicago Bulls: 26.8 assists expected (their offence produces 0.7 more than average).",
-    "In total, 55.9: 3.4 above a typical game in this league (52.6).",
-    "Call: over 47.5 (88% chance)."
+    "Atlanta Hawks: 30.6 assists expected (their offence produces 2.4 more than average; the opposing defence allows 1.5 more than average; home court adds +0.9).",
+    "Chicago Bulls: 27.5 assists expected (their offence produces 1.2 more than average).",
+    "In total, 58.1: 5.5 above a typical game in this league (52.6).",
+    "Call: over 49.5 (88% chance)."
    ]
   },
   "fg3m": {
-   "home": 13.1,
-   "away": 13.5,
-   "total": 26.6,
-   "sd_total": 5.05,
-   "sd_margin": 5.25,
+   "home": 14.0,
+   "away": 13.2,
+   "total": 27.2,
+   "sd_total": 5.08,
+   "sd_margin": 5.35,
    "parts": {
     "home": {
-     "average": 13.22,
-     "home": 0.13,
-     "attack": 0.33,
-     "opp_defence": -0.6,
+     "average": 13.07,
+     "home": 0.25,
+     "attack": 0.74,
+     "opp_defence": -0.1,
      "fatigue": 0.0
     },
     "away": {
-     "average": 13.22,
+     "average": 13.07,
      "home": 0.0,
-     "attack": 0.6,
-     "opp_defence": -0.34,
+     "attack": 0.75,
+     "opp_defence": -0.58,
      "fatigue": 0.0
     }
    },
@@ -252,36 +256,36 @@
    },
    "lines": [
     {
-     "line": 22.5,
-     "over": 0.79
+     "line": 23.5,
+     "over": 0.767
     },
     {
-     "line": 24.5,
-     "over": 0.659
+     "line": 25.5,
+     "over": 0.631
     },
     {
-     "line": 26.5,
-     "over": 0.506
+     "line": 27.5,
+     "over": 0.477
     },
     {
-     "line": 28.5,
-     "over": 0.351
+     "line": 29.5,
+     "over": 0.326
     },
     {
-     "line": 30.5,
-     "over": 0.218
+     "line": 31.5,
+     "over": 0.199
     }
    ],
    "call": {
-    "side": "under",
-    "line": 32.5,
-    "p": 0.88
+    "side": "over",
+    "line": 21.5,
+    "p": 0.869
    },
    "why": [
-    "Atlanta Hawks: 13.1 threes expected (the opposing defence allows 0.6 fewer than average; home court adds +0.1).",
-    "Chicago Bulls: 13.5 threes expected (their offence produces 0.6 more than average; the opposing defence allows 0.3 fewer than average).",
-    "In total, 26.6: 0.1 below a typical game in this league (26.7).",
-    "Call: under 32.5 (88% chance)."
+    "Atlanta Hawks: 14.0 threes expected (their offence produces 0.7 more than average; home court adds +0.2).",
+    "Chicago Bulls: 13.2 threes expected (their offence produces 0.7 more than average; the opposing defence allows 0.6 fewer than average).",
+    "In total, 27.2: 0.5 above a typical game in this league (26.7).",
+    "Call: over 21.5 (87% chance)."
    ]
   }
  },
@@ -378,8 +382,8 @@
   }
  },
  "fit": {
-  "home_adv": 1.62,
-  "b2b": -0.58,
+  "home_adv": 1.63,
+  "b2b": -2.1,
   "n_games": 1705
  },
  "players": {
@@ -407,8 +411,8 @@
     "proj": {
      "pts": 9.6,
      "reb": 8.8,
-     "ast": 5.9,
-     "fg3m": 0.5
+     "ast": 6.2,
+     "fg3m": 0.6
     },
     "lines": {
      "pts": {
@@ -422,8 +426,8 @@
       "n": 10
      },
      "ast": {
-      "line": 5.5,
-      "hits": 5,
+      "line": 6.5,
+      "hits": 3,
       "n": 10
      },
      "fg3m": {
@@ -454,10 +458,10 @@
      "min": 31.4
     },
     "proj": {
-     "pts": 20.2,
+     "pts": 20.3,
      "reb": 3.1,
-     "ast": 2.7,
-     "fg3m": 2.5
+     "ast": 2.8,
+     "fg3m": 2.7
     },
     "lines": {
      "pts": {
@@ -503,10 +507,10 @@
      "min": 30.6
     },
     "proj": {
-     "pts": 14.1,
+     "pts": 14.2,
      "reb": 7.6,
-     "ast": 2.7,
-     "fg3m": 1.7
+     "ast": 2.8,
+     "fg3m": 1.8
     },
     "lines": {
      "pts": {
@@ -552,10 +556,10 @@
      "min": 31.3
     },
     "proj": {
-     "pts": 20.8,
-     "reb": 8.5,
-     "ast": 5.0,
-     "fg3m": 0.9
+     "pts": 20.9,
+     "reb": 8.6,
+     "ast": 5.3,
+     "fg3m": 1.0
     },
     "lines": {
      "pts": {
@@ -574,8 +578,8 @@
       "n": 9
      },
      "fg3m": {
-      "line": 0.5,
-      "hits": 6,
+      "line": 1.5,
+      "hits": 3,
       "n": 9
      }
     }
@@ -601,10 +605,10 @@
      "min": 27.1
     },
     "proj": {
-     "pts": 14.9,
+     "pts": 15.0,
      "reb": 3.2,
-     "ast": 2.1,
-     "fg3m": 2.6
+     "ast": 2.2,
+     "fg3m": 2.8
     },
     "lines": {
      "pts": {
@@ -652,7 +656,7 @@
     "proj": {
      "pts": 8.3,
      "reb": 3.2,
-     "ast": 5.8,
+     "ast": 6.0,
      "fg3m": 0.3
     },
     "lines": {
@@ -667,8 +671,8 @@
       "n": 9
      },
      "ast": {
-      "line": 5.5,
-      "hits": 5,
+      "line": 6.5,
+      "hits": 3,
       "n": 9
      },
      "fg3m": {
@@ -699,10 +703,10 @@
      "min": 25.0
     },
     "proj": {
-     "pts": 10.2,
+     "pts": 10.3,
      "reb": 2.9,
      "ast": 1.0,
-     "fg3m": 1.4
+     "fg3m": 1.5
     },
     "lines": {
      "pts": {
@@ -716,8 +720,8 @@
       "n": 8
      },
      "ast": {
-      "line": 0.5,
-      "hits": 6,
+      "line": 1.5,
+      "hits": 0,
       "n": 8
      },
      "fg3m": {
@@ -751,7 +755,7 @@
      "pts": 9.7,
      "reb": 3.7,
      "ast": 1.1,
-     "fg3m": 1.6
+     "fg3m": 1.7
     },
     "lines": {
      "pts": {
@@ -799,7 +803,7 @@
     "proj": {
      "pts": 5.8,
      "reb": 3.7,
-     "ast": 1.3,
+     "ast": 1.4,
      "fg3m": 0.4
     },
     "lines": {
@@ -848,10 +852,10 @@
      "min": 30.2
     },
     "proj": {
-     "pts": 16.3,
-     "reb": 5.1,
-     "ast": 1.8,
-     "fg3m": 2.0
+     "pts": 16.4,
+     "reb": 5.2,
+     "ast": 1.9,
+     "fg3m": 1.9
     },
     "lines": {
      "pts": {
@@ -898,7 +902,7 @@
     },
     "proj": {
      "pts": 8.0,
-     "reb": 3.2,
+     "reb": 3.3,
      "ast": 1.8,
      "fg3m": 1.0
     },
@@ -919,8 +923,8 @@
       "n": 10
      },
      "fg3m": {
-      "line": 1.5,
-      "hits": 3,
+      "line": 0.5,
+      "hits": 6,
       "n": 10
      }
     }
@@ -947,8 +951,8 @@
     },
     "proj": {
      "pts": 11.4,
-     "reb": 6.9,
-     "ast": 9.2,
+     "reb": 7.1,
+     "ast": 9.4,
      "fg3m": 1.1
     },
     "lines": {
@@ -958,8 +962,8 @@
       "n": 8
      },
      "reb": {
-      "line": 6.5,
-      "hits": 5,
+      "line": 7.5,
+      "hits": 4,
       "n": 8
      },
      "ast": {
@@ -996,8 +1000,8 @@
     },
     "proj": {
      "pts": 12.6,
-     "reb": 3.8,
-     "ast": 2.0,
+     "reb": 3.9,
+     "ast": 2.1,
      "fg3m": 3.0
     },
     "lines": {
@@ -1017,8 +1021,8 @@
       "n": 10
      },
      "fg3m": {
-      "line": 3.5,
-      "hits": 5,
+      "line": 2.5,
+      "hits": 7,
       "n": 10
      }
     }
@@ -1045,9 +1049,9 @@
     },
     "proj": {
      "pts": 12.2,
-     "reb": 7.4,
+     "reb": 7.6,
      "ast": 2.6,
-     "fg3m": 2.1
+     "fg3m": 2.0
     },
     "lines": {
      "pts": {
@@ -1094,8 +1098,8 @@
     },
     "proj": {
      "pts": 12.6,
-     "reb": 2.8,
-     "ast": 4.7,
+     "reb": 2.9,
+     "ast": 4.9,
      "fg3m": 0.2
     },
     "lines": {
@@ -1143,7 +1147,7 @@
     },
     "proj": {
      "pts": 7.8,
-     "reb": 4.3,
+     "reb": 4.4,
      "ast": 1.1,
      "fg3m": 0.0
     },
@@ -1192,9 +1196,9 @@
     },
     "proj": {
      "pts": 5.8,
-     "reb": 2.7,
-     "ast": 1.1,
-     "fg3m": 1.2
+     "reb": 2.8,
+     "ast": 1.2,
+     "fg3m": 1.1
     },
     "lines": {
      "pts": {
@@ -1240,8 +1244,8 @@
      "min": 20.1
     },
     "proj": {
-     "pts": 9.1,
-     "reb": 1.7,
+     "pts": 9.2,
+     "reb": 1.8,
      "ast": 1.4,
      "fg3m": 1.7
     },
@@ -1274,26 +1278,26 @@
   {
    "stat": "pts",
    "side": "over",
-   "line": 210.5,
-   "p": 0.858
+   "line": 211.5,
+   "p": 0.859
   },
   {
    "stat": "reb",
    "side": "over",
-   "line": 78.5,
-   "p": 0.865
+   "line": 80.5,
+   "p": 0.854
   },
   {
    "stat": "ast",
    "side": "over",
-   "line": 47.5,
-   "p": 0.88
+   "line": 49.5,
+   "p": 0.878
   },
   {
    "stat": "fg3m",
-   "side": "under",
-   "line": 32.5,
-   "p": 0.88
+   "side": "over",
+   "line": 21.5,
+   "p": 0.869
   }
  ]
 }
