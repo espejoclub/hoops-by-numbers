@@ -70,7 +70,7 @@ def test_euroleague():
 
 
 ACB_CAL = """<html><body><h2>Calendario temporada 2026-27</h2><h3>Jornada 11</h3><p>6 de diciembre de 2026</p>
-<div><span>18:00</span><span>Leyma Coruña</span><span>COR</span><span>83 - 104</span><span>Real Madrid</span><span>RMB</span>
+<div><span>18:00</span><span>Leyma Coruña</span><span>COR</span><span>83</span><span>-</span><span>104</span><span>Real Madrid</span><span>RMB</span>
 <a href="https://live.acb.com/partidos/leyma-coruna-vs-real-madrid-105467/resumen">Resumen</a>
 <a href="https://live.acb.com/partidos/leyma-coruna-vs-real-madrid-105467/estadisticas">Estadísticas</a></div>
 <h3>Jornada 12</h3><p>13 de diciembre de 2026</p>
@@ -86,11 +86,18 @@ ACB_BOX = """<table><tr><th>Jugador</th><th>Min</th><th>Pts</th><th>T2</th><th>T
 <tr><td>Totales</td><td>104</td><td>30/55</td><td>55%</td><td>12/30</td><td>40%</td><td>8/10</td><td>80%</td><td>9</td><td>30</td><td>39</td><td>25</td><td>11</td></tr></table>"""
 
 
+def test_acb_single_token_score():
+    html = ACB_CAL.replace("<span>83</span><span>-</span><span>104</span>", "<span>83 - 104</span>")
+    a = acb.parse_calendar(html, 2026)[0]
+    assert a["score"] == {"home": 83, "away": 104} and a["home"]["name"] == "Leyma Coruña" and a["away"]["abbr"] == "RMB"
+
+
 def test_acb():
     gs = acb.parse_calendar(ACB_CAL, 2026)
     assert len(gs) == 2
     a, b = gs
     assert a["id"] == "acb-105467" and a["score"] == {"home": 83, "away": 104} and a["home"]["abbr"] == "COR"
+    assert a["home"]["name"] == "Leyma Coruña" and a["away"]["name"] == "Real Madrid" and a["away"]["abbr"] == "RMB"
     assert a["round"] == "Round 11" and a["date"] == "2026-12-06T17:00:00Z" and a["time_known"]
     assert b["status"] == "scheduled" and b["away"]["name"] == "Kids&Us Manresa" and not b["time_known"]
     acb.parse_box(ACB_BOX, a)

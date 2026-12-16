@@ -97,18 +97,30 @@ def parse_calendar(html: str, start_year: int) -> list[dict]:
             slug, mid = m.group(1), m.group(2)
             if mid in games:
                 continue
-            # recent_text holds: [time] home ABBR score away ABBR ...
+            # recent_text, played:    [time] Home HOM 107 - 92 Away AWY
+            #              scheduled: [time] Home HOM - Away AWY      (or a single '83 - 104' token)
             home_name = away_name = home_abbr = away_abbr = None
             score = None
             txt = [t for t in recent_text if t not in ("Resumen", "Estadísticas", "Previa", "Compra entradas")]
+            isnum = lambda t: t.isdigit() and 1 <= len(t) <= 3  # noqa: E731
+            at = lambda j: txt[j] if 0 <= j < len(txt) else None  # noqa: E731
             for i, t in enumerate(txt):
                 sm = SCORE_RE.match(t)
-                if (sm or t == "-") and i >= 2 and i + 2 < len(txt) + 1:
-                    home_name, home_abbr = txt[i - 2], txt[i - 1]
-                    if i + 2 < len(txt):
-                        away_name, away_abbr = txt[i + 1], txt[i + 2]
-                    if sm:
-                        score = {"home": int(sm.group(1)), "away": int(sm.group(2))}
+                if t == "-" and isnum(at(i - 1) or "") and isnum(at(i + 1) or ""):
+                    home_name, home_abbr, away_name, away_abbr = at(i - 3), at(i - 2), at(i + 2), at(i + 3)
+                    score = {"home": int(txt[i - 1]), "away": int(txt[i + 1])}
+                elif sm:
+                    home_name, home_abbr, away_name, away_abbr = at(i - 2), at(i - 1), at(i + 1), at(i + 2)
+                    score = {"home": int(sm.group(1)), "away": int(sm.group(2))}
+                elif t == "-":
+                    home_name, home_abbr, away_name, away_abbr = at(i - 2), at(i - 1), at(i + 1), at(i + 2)
+                else:
+                    continue
+                break
+            if home_name and (isnum(home_name) or TIME_RE.match(home_name)):
+                home_name = None
+            if away_name and isnum(away_name):
+                away_name = None
             if not home_name or not away_name:
                 continue  # team names must come from the page as written, never rebuilt from the URL
             date = None

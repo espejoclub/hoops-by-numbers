@@ -3,7 +3,7 @@ from __future__ import annotations
 
 from datetime import timedelta
 
-from pipeline.common import DATA, current_season_start, log, now_utc, parse_iso, read_json, write_json
+from pipeline.common import DATA, current_season_start, log, now_utc, parse_iso, read_json, season_label, write_json
 from pipeline.sources import acb, espn_nba, euroleague
 
 AHEAD_DAYS = 14
@@ -57,8 +57,9 @@ def collect(league: str, *, bootstrap_seasons: int = 2) -> dict:
         for y in years:
             fresh += euroleague.fetch_season(y)
     elif league == "acb":
-        if first_run:
-            for y in range(cur - (bootstrap_seasons - 1), cur):
+        have = {g.get("season") for g in store.values() if g.get("status") == "final"}
+        for y in range(cur - (bootstrap_seasons - 1), cur):
+            if season_label(y) not in have:  # earlier seasons until they are in (one page each)
                 fresh += acb.fetch_season(y, current=False)
         fresh += acb.fetch_season(cur, current=True)
     added = merge(store, fresh)
