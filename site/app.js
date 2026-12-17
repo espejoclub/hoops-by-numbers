@@ -122,7 +122,7 @@ async function renderHome() {
   app.innerHTML = `<div class="wrap">
     <section class="hero"><h1>Basketball, by the numbers</h1>
       <p>Game stats for the NBA, the EuroLeague and Liga ACB, and estimates for upcoming games: who is more likely to win, how many points, rebounds, assists and threes to expect, and why. Every estimate is frozen at tip-off and scored afterwards.</p>
-      <div class="chips">${Object.entries(LEAGUES).map(([k, v]) => `<a href="#/liga/${k}">${v}</a>`).join("")}<a href="#/props" style="background:var(--ball);color:#fff;border-color:var(--ball)">Player calls</a></div></section>
+      <div class="chips">${Object.entries(LEAGUES).map(([k, v]) => `<a href="#/liga/${k}">${v}</a>`).join("")}</div></section>
     ${record ? `<section class="section">${record}</section>` : ""}
     <section class="section"><h2>Upcoming games</h2>${byDay(H.upcoming)}</section>
     <section class="section"><h2>Recent results</h2>${byDay(H.results)}</section></div>`;
