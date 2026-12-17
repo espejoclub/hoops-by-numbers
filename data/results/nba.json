@@ -1,5 +1,83 @@
 [
  {
+  "id": "nba-401910117",
+  "date": "2026-12-17T00:00:00Z",
+  "league": "nba",
+  "home": "Boston Celtics",
+  "away": "Washington Wizards",
+  "score": [
+   119,
+   114
+  ],
+  "win_ok": true,
+  "p_pick": 0.616,
+  "exp_margin": 3.6,
+  "sd_margin": 12.13,
+  "exp_total": 206.0,
+  "brier": 0.1475,
+  "base_brier": 0.2409,
+  "stats": {
+   "pts": {
+    "actual": 233,
+    "exp": 206.0,
+    "err": 27.0,
+    "base_err": 7.7
+   },
+   "reb": {
+    "actual": 91,
+    "exp": 84.4,
+    "err": 6.6,
+    "base_err": 3.9
+   },
+   "ast": {
+    "actual": 50,
+    "exp": 48.4,
+    "err": 1.6,
+    "base_err": -2.6
+   },
+   "fg3m": {
+    "actual": 19,
+    "exp": 26.1,
+    "err": -7.1,
+    "base_err": -7.7
+   }
+  },
+  "spread_ok": true,
+  "calls": [
+   {
+    "stat": "pts",
+    "side": "under",
+    "line": 226.5,
+    "p": 0.86,
+    "ok": false
+   },
+   {
+    "stat": "reb",
+    "side": "under",
+    "line": 94.5,
+    "p": 0.873,
+    "ok": true
+   },
+   {
+    "stat": "ast",
+    "side": "under",
+    "line": 56.5,
+    "p": 0.864,
+    "ok": true
+   },
+   {
+    "stat": "fg3m",
+    "side": "under",
+    "line": 31.5,
+    "p": 0.856,
+    "ok": true
+   }
+  ],
+  "calls_hit": 3,
+  "player_calls": [],
+  "parlays": []
+ },
+ {
   "id": "nba-401910118",
   "date": "2026-12-17T00:00:00Z",
   "league": "nba",
