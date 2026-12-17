@@ -2,7 +2,7 @@
  "id": "nba-401910211",
  "league": "nba",
  "date": "2026-12-30T00:00:00Z",
- "made_at": "2026-12-17T00:03:18Z",
+ "made_at": "2026-12-17T00:05:05Z",
  "model": "1.2",
  "home": "nba-1",
  "away": "nba-4",
@@ -1025,213 +1025,6 @@
     }
    },
    {
-    "id": "nba-p5149077",
-    "name": "Kingston Flemings",
-    "min": 29.5,
-    "gp": 21,
-    "season": {
-     "pts": 7.9,
-     "reb": 2.9,
-     "ast": 5.0,
-     "fg3m": 0.5,
-     "min": 24.5
-    },
-    "last10": [
-     {
-      "date": "2026-11-14T01:00:00Z",
-      "min": 17.0,
-      "pts": 0,
-      "reb": 1,
-      "ast": 1,
-      "fg3m": 0
-     },
-     {
-      "date": "2026-11-22T20:30:00Z",
-      "min": 27.0,
-      "pts": 10,
-      "reb": 5,
-      "ast": 6,
-      "fg3m": 1
-     },
-     {
-      "date": "2026-11-28T01:00:00Z",
-      "min": 25.0,
-      "pts": 2,
-      "reb": 3,
-      "ast": 2,
-      "fg3m": 0
-     },
-     {
-      "date": "2026-11-29T23:00:00Z",
-      "min": 30.0,
-      "pts": 4,
-      "reb": 2,
-      "ast": 7,
-      "fg3m": 0
-     },
-     {
-      "date": "2026-12-02T00:30:00Z",
-      "min": 21.0,
-      "pts": 2,
-      "reb": 4,
-      "ast": 3,
-      "fg3m": 0
-     },
-     {
-      "date": "2026-12-03T01:00:00Z",
-      "min": 25.0,
-      "pts": 11,
-      "reb": 5,
-      "ast": 4,
-      "fg3m": 0
-     },
-     {
-      "date": "2026-12-05T00:00:00Z",
-      "min": 31.0,
-      "pts": 4,
-      "reb": 6,
-      "ast": 9,
-      "fg3m": 0
-     },
-     {
-      "date": "2026-12-09T00:00:00Z",
-      "min": 25.0,
-      "pts": 5,
-      "reb": 0,
-      "ast": 3,
-      "fg3m": 1
-     },
-     {
-      "date": "2026-12-13T03:00:00Z",
-      "min": 39.0,
-      "pts": 16,
-      "reb": 4,
-      "ast": 17,
-      "fg3m": 0
-     },
-     {
-      "date": "2026-12-15T02:00:00Z",
-      "min": 34.0,
-      "pts": 18,
-      "reb": 2,
-      "ast": 6,
-      "fg3m": 0
-     }
-    ],
-    "stats": {
-     "pts": {
-      "mu": 10.03,
-      "alpha": 0.19,
-      "lines": [
-       {
-        "line": 6.5,
-        "over": 0.718
-       },
-       {
-        "line": 8.5,
-        "over": 0.557
-       },
-       {
-        "line": 10.5,
-        "over": 0.407
-       },
-       {
-        "line": 12.5,
-        "over": 0.282
-       },
-       {
-        "line": 14.5,
-        "over": 0.187
-       }
-      ],
-      "call": {
-       "line": 4.5,
-       "p": 0.861
-      },
-      "call_hits": 5
-     },
-     "reb": {
-      "mu": 3.58,
-      "alpha": 0.1,
-      "lines": [
-       {
-        "line": 1.5,
-        "over": 0.829
-       },
-       {
-        "line": 2.5,
-        "over": 0.65
-       },
-       {
-        "line": 3.5,
-        "over": 0.461
-       },
-       {
-        "line": 4.5,
-        "over": 0.299
-       },
-       {
-        "line": 5.5,
-        "over": 0.179
-       }
-      ],
-      "call": null,
-      "call_hits": null
-     },
-     "ast": {
-      "mu": 6.38,
-      "alpha": 0.07,
-      "lines": [
-       {
-        "line": 4.5,
-        "over": 0.71
-       },
-       {
-        "line": 5.5,
-        "over": 0.576
-       },
-       {
-        "line": 6.5,
-        "over": 0.442
-       },
-       {
-        "line": 7.5,
-        "over": 0.323
-       },
-       {
-        "line": 8.5,
-        "over": 0.225
-       }
-      ],
-      "call": {
-       "line": 2.5,
-       "p": 0.919
-      },
-      "call_hits": 8
-     },
-     "fg3m": {
-      "mu": 0.58,
-      "alpha": 0.12,
-      "lines": [
-       {
-        "line": 0.5,
-        "over": 0.429
-       },
-       {
-        "line": 1.5,
-        "over": 0.119
-       },
-       {
-        "line": 2.5,
-        "over": 0.026
-       }
-      ],
-      "call": null,
-      "call_hits": null
-     }
-    }
-   },
-   {
     "id": "nba-p4701230",
     "name": "Jalen Johnson",
     "min": 29.5,
@@ -1434,6 +1227,213 @@
        {
         "line": 2.5,
         "over": 0.085
+       }
+      ],
+      "call": null,
+      "call_hits": null
+     }
+    }
+   },
+   {
+    "id": "nba-p5149077",
+    "name": "Kingston Flemings",
+    "min": 29.5,
+    "gp": 21,
+    "season": {
+     "pts": 7.9,
+     "reb": 2.9,
+     "ast": 5.0,
+     "fg3m": 0.5,
+     "min": 24.5
+    },
+    "last10": [
+     {
+      "date": "2026-11-14T01:00:00Z",
+      "min": 17.0,
+      "pts": 0,
+      "reb": 1,
+      "ast": 1,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-22T20:30:00Z",
+      "min": 27.0,
+      "pts": 10,
+      "reb": 5,
+      "ast": 6,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-11-28T01:00:00Z",
+      "min": 25.0,
+      "pts": 2,
+      "reb": 3,
+      "ast": 2,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-29T23:00:00Z",
+      "min": 30.0,
+      "pts": 4,
+      "reb": 2,
+      "ast": 7,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-02T00:30:00Z",
+      "min": 21.0,
+      "pts": 2,
+      "reb": 4,
+      "ast": 3,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-03T01:00:00Z",
+      "min": 25.0,
+      "pts": 11,
+      "reb": 5,
+      "ast": 4,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-05T00:00:00Z",
+      "min": 31.0,
+      "pts": 4,
+      "reb": 6,
+      "ast": 9,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-09T00:00:00Z",
+      "min": 25.0,
+      "pts": 5,
+      "reb": 0,
+      "ast": 3,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-12-13T03:00:00Z",
+      "min": 39.0,
+      "pts": 16,
+      "reb": 4,
+      "ast": 17,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-15T02:00:00Z",
+      "min": 34.0,
+      "pts": 18,
+      "reb": 2,
+      "ast": 6,
+      "fg3m": 0
+     }
+    ],
+    "stats": {
+     "pts": {
+      "mu": 10.03,
+      "alpha": 0.19,
+      "lines": [
+       {
+        "line": 6.5,
+        "over": 0.718
+       },
+       {
+        "line": 8.5,
+        "over": 0.557
+       },
+       {
+        "line": 10.5,
+        "over": 0.407
+       },
+       {
+        "line": 12.5,
+        "over": 0.282
+       },
+       {
+        "line": 14.5,
+        "over": 0.187
+       }
+      ],
+      "call": {
+       "line": 4.5,
+       "p": 0.861
+      },
+      "call_hits": 5
+     },
+     "reb": {
+      "mu": 3.58,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 1.5,
+        "over": 0.829
+       },
+       {
+        "line": 2.5,
+        "over": 0.65
+       },
+       {
+        "line": 3.5,
+        "over": 0.461
+       },
+       {
+        "line": 4.5,
+        "over": 0.299
+       },
+       {
+        "line": 5.5,
+        "over": 0.179
+       }
+      ],
+      "call": null,
+      "call_hits": null
+     },
+     "ast": {
+      "mu": 6.38,
+      "alpha": 0.07,
+      "lines": [
+       {
+        "line": 4.5,
+        "over": 0.71
+       },
+       {
+        "line": 5.5,
+        "over": 0.576
+       },
+       {
+        "line": 6.5,
+        "over": 0.442
+       },
+       {
+        "line": 7.5,
+        "over": 0.323
+       },
+       {
+        "line": 8.5,
+        "over": 0.225
+       }
+      ],
+      "call": {
+       "line": 2.5,
+       "p": 0.919
+      },
+      "call_hits": 8
+     },
+     "fg3m": {
+      "mu": 0.58,
+      "alpha": 0.12,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.429
+       },
+       {
+        "line": 1.5,
+        "over": 0.119
+       },
+       {
+        "line": 2.5,
+        "over": 0.026
        }
       ],
       "call": null,
@@ -4603,24 +4603,6 @@
    "mu": 7.59
   },
   {
-   "pid": "nba-p5149077",
-   "name": "Kingston Flemings",
-   "side": "home",
-   "stat": "pts",
-   "line": 4.5,
-   "p": 0.861,
-   "mu": 10.03
-  },
-  {
-   "pid": "nba-p5149077",
-   "name": "Kingston Flemings",
-   "side": "home",
-   "stat": "ast",
-   "line": 2.5,
-   "p": 0.919,
-   "mu": 6.38
-  },
-  {
    "pid": "nba-p4701230",
    "name": "Jalen Johnson",
    "side": "home",
@@ -4646,6 +4628,24 @@
    "line": 2.5,
    "p": 0.879,
    "mu": 5.61
+  },
+  {
+   "pid": "nba-p5149077",
+   "name": "Kingston Flemings",
+   "side": "home",
+   "stat": "pts",
+   "line": 4.5,
+   "p": 0.861,
+   "mu": 10.03
+  },
+  {
+   "pid": "nba-p5149077",
+   "name": "Kingston Flemings",
+   "side": "home",
+   "stat": "ast",
+   "line": 2.5,
+   "p": 0.919,
+   "mu": 6.38
   },
   {
    "pid": "nba-p4397183",

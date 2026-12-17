@@ -2,7 +2,7 @@
  "id": "acb-105489",
  "league": "acb",
  "date": "2026-12-20T18:00:00Z",
- "made_at": "2026-12-17T00:03:35Z",
+ "made_at": "2026-12-17T00:05:09Z",
  "model": "1.2",
  "home": "acb-surne-bilbao",
  "away": "acb-barca",
@@ -3037,187 +3037,6 @@
     }
    },
    {
-    "id": "acb-pjminaya-acb-barca",
-    "name": "J. Minaya",
-    "min": 17.2,
-    "gp": 9,
-    "season": {
-     "pts": 3.2,
-     "reb": 1.6,
-     "ast": 1.0,
-     "fg3m": 0.8,
-     "min": 17.0
-    },
-    "last10": [
-     {
-      "date": "2026-09-26T17:00:00Z",
-      "min": 14.3,
-      "pts": 2,
-      "reb": 3,
-      "ast": 1,
-      "fg3m": 0
-     },
-     {
-      "date": "2026-10-04T17:00:00Z",
-      "min": 14.5,
-      "pts": 0,
-      "reb": 1,
-      "ast": 0,
-      "fg3m": 0
-     },
-     {
-      "date": "2026-10-24T17:00:00Z",
-      "min": 22.7,
-      "pts": 9,
-      "reb": 2,
-      "ast": 2,
-      "fg3m": 3
-     },
-     {
-      "date": "2026-11-01T18:00:00Z",
-      "min": 9.1,
-      "pts": 3,
-      "reb": 1,
-      "ast": 0,
-      "fg3m": 1
-     },
-     {
-      "date": "2026-11-08T18:00:00Z",
-      "min": 18.2,
-      "pts": 4,
-      "reb": 1,
-      "ast": 2,
-      "fg3m": 0
-     },
-     {
-      "date": "2026-11-15T18:00:00Z",
-      "min": 20.5,
-      "pts": 6,
-      "reb": 4,
-      "ast": 0,
-      "fg3m": 2
-     },
-     {
-      "date": "2026-11-22T18:00:00Z",
-      "min": 27.0,
-      "pts": 5,
-      "reb": 0,
-      "ast": 1,
-      "fg3m": 1
-     },
-     {
-      "date": "2026-12-06T18:00:00Z",
-      "min": 8.2,
-      "pts": 0,
-      "reb": 1,
-      "ast": 1,
-      "fg3m": 0
-     },
-     {
-      "date": "2026-12-08T18:00:00Z",
-      "min": 18.2,
-      "pts": 0,
-      "reb": 1,
-      "ast": 2,
-      "fg3m": 0
-     }
-    ],
-    "stats": {
-     "pts": {
-      "mu": 3.75,
-      "alpha": 0.22,
-      "lines": [
-       {
-        "line": 1.5,
-        "over": 0.802
-       },
-       {
-        "line": 3.5,
-        "over": 0.47
-       },
-       {
-        "line": 5.5,
-        "over": 0.221
-       },
-       {
-        "line": 7.5,
-        "over": 0.089
-       }
-      ],
-      "call": null,
-      "call_hits": null
-     },
-     "reb": {
-      "mu": 1.71,
-      "alpha": 0.1,
-      "lines": [
-       {
-        "line": 0.5,
-        "over": 0.794
-       },
-       {
-        "line": 1.5,
-        "over": 0.493
-       },
-       {
-        "line": 2.5,
-        "over": 0.251
-       },
-       {
-        "line": 3.5,
-        "over": 0.11
-       }
-      ],
-      "call": null,
-      "call_hits": null
-     },
-     "ast": {
-      "mu": 1.1,
-      "alpha": 0.1,
-      "lines": [
-       {
-        "line": 0.5,
-        "over": 0.648
-       },
-       {
-        "line": 1.5,
-        "over": 0.299
-       },
-       {
-        "line": 2.5,
-        "over": 0.108
-       },
-       {
-        "line": 3.5,
-        "over": 0.033
-       }
-      ],
-      "call": null,
-      "call_hits": null
-     },
-     "fg3m": {
-      "mu": 0.79,
-      "alpha": 0.25,
-      "lines": [
-       {
-        "line": 0.5,
-        "over": 0.515
-       },
-       {
-        "line": 1.5,
-        "over": 0.194
-       },
-       {
-        "line": 2.5,
-        "over": 0.061
-       }
-      ],
-      "call": null,
-      "call_hits": null
-     }
-    }
-   },
-   {
     "id": "acb-ponkamhoua-acb-barca",
     "name": "O. Nkamhoua",
     "min": 17.2,
@@ -3403,6 +3222,187 @@
        {
         "line": 2.5,
         "over": 0.05
+       }
+      ],
+      "call": null,
+      "call_hits": null
+     }
+    }
+   },
+   {
+    "id": "acb-pjminaya-acb-barca",
+    "name": "J. Minaya",
+    "min": 17.2,
+    "gp": 9,
+    "season": {
+     "pts": 3.2,
+     "reb": 1.6,
+     "ast": 1.0,
+     "fg3m": 0.8,
+     "min": 17.0
+    },
+    "last10": [
+     {
+      "date": "2026-09-26T17:00:00Z",
+      "min": 14.3,
+      "pts": 2,
+      "reb": 3,
+      "ast": 1,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-10-04T17:00:00Z",
+      "min": 14.5,
+      "pts": 0,
+      "reb": 1,
+      "ast": 0,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-10-24T17:00:00Z",
+      "min": 22.7,
+      "pts": 9,
+      "reb": 2,
+      "ast": 2,
+      "fg3m": 3
+     },
+     {
+      "date": "2026-11-01T18:00:00Z",
+      "min": 9.1,
+      "pts": 3,
+      "reb": 1,
+      "ast": 0,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-11-08T18:00:00Z",
+      "min": 18.2,
+      "pts": 4,
+      "reb": 1,
+      "ast": 2,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-15T18:00:00Z",
+      "min": 20.5,
+      "pts": 6,
+      "reb": 4,
+      "ast": 0,
+      "fg3m": 2
+     },
+     {
+      "date": "2026-11-22T18:00:00Z",
+      "min": 27.0,
+      "pts": 5,
+      "reb": 0,
+      "ast": 1,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-12-06T18:00:00Z",
+      "min": 8.2,
+      "pts": 0,
+      "reb": 1,
+      "ast": 1,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-08T18:00:00Z",
+      "min": 18.2,
+      "pts": 0,
+      "reb": 1,
+      "ast": 2,
+      "fg3m": 0
+     }
+    ],
+    "stats": {
+     "pts": {
+      "mu": 3.75,
+      "alpha": 0.22,
+      "lines": [
+       {
+        "line": 1.5,
+        "over": 0.802
+       },
+       {
+        "line": 3.5,
+        "over": 0.47
+       },
+       {
+        "line": 5.5,
+        "over": 0.221
+       },
+       {
+        "line": 7.5,
+        "over": 0.089
+       }
+      ],
+      "call": null,
+      "call_hits": null
+     },
+     "reb": {
+      "mu": 1.71,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.794
+       },
+       {
+        "line": 1.5,
+        "over": 0.493
+       },
+       {
+        "line": 2.5,
+        "over": 0.251
+       },
+       {
+        "line": 3.5,
+        "over": 0.11
+       }
+      ],
+      "call": null,
+      "call_hits": null
+     },
+     "ast": {
+      "mu": 1.1,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.648
+       },
+       {
+        "line": 1.5,
+        "over": 0.299
+       },
+       {
+        "line": 2.5,
+        "over": 0.108
+       },
+       {
+        "line": 3.5,
+        "over": 0.033
+       }
+      ],
+      "call": null,
+      "call_hits": null
+     },
+     "fg3m": {
+      "mu": 0.79,
+      "alpha": 0.25,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.515
+       },
+       {
+        "line": 1.5,
+        "over": 0.194
+       },
+       {
+        "line": 2.5,
+        "over": 0.061
        }
       ],
       "call": null,

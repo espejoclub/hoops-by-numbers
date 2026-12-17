@@ -2,7 +2,7 @@
  "id": "acb-105498",
  "league": "acb",
  "date": "2026-12-27T18:00:00Z",
- "made_at": "2026-12-17T00:03:35Z",
+ "made_at": "2026-12-17T00:05:09Z",
  "model": "1.2",
  "home": "acb-fiatc-girona",
  "away": "acb-valencia-basket",
@@ -3700,195 +3700,6 @@
     }
    },
    {
-    "id": "acb-pnmirotic-acb-valencia-basket",
-    "name": "N. Mirotic",
-    "min": 15.7,
-    "gp": 9,
-    "season": {
-     "pts": 10.9,
-     "reb": 3.4,
-     "ast": 0.3,
-     "fg3m": 1.8,
-     "min": 16.0
-    },
-    "last10": [
-     {
-      "date": "2026-09-27T17:00:00Z",
-      "min": 13.6,
-      "pts": 14,
-      "reb": 5,
-      "ast": 0,
-      "fg3m": 1
-     },
-     {
-      "date": "2026-10-04T17:00:00Z",
-      "min": 21.1,
-      "pts": 17,
-      "reb": 5,
-      "ast": 1,
-      "fg3m": 2
-     },
-     {
-      "date": "2026-10-11T17:00:00Z",
-      "min": 19.7,
-      "pts": 10,
-      "reb": 2,
-      "ast": 1,
-      "fg3m": 1
-     },
-     {
-      "date": "2026-10-18T17:00:00Z",
-      "min": 13.4,
-      "pts": 15,
-      "reb": 2,
-      "ast": 0,
-      "fg3m": 4
-     },
-     {
-      "date": "2026-10-25T18:00:00Z",
-      "min": 15.4,
-      "pts": 5,
-      "reb": 2,
-      "ast": 0,
-      "fg3m": 1
-     },
-     {
-      "date": "2026-11-22T18:00:00Z",
-      "min": 12.4,
-      "pts": 15,
-      "reb": 3,
-      "ast": 0,
-      "fg3m": 3
-     },
-     {
-      "date": "2026-12-06T18:00:00Z",
-      "min": 16.4,
-      "pts": 7,
-      "reb": 4,
-      "ast": 1,
-      "fg3m": 1
-     },
-     {
-      "date": "2026-12-08T18:00:00Z",
-      "min": 18.8,
-      "pts": 5,
-      "reb": 5,
-      "ast": 0,
-      "fg3m": 1
-     },
-     {
-      "date": "2026-12-13T18:00:00Z",
-      "min": 13.2,
-      "pts": 10,
-      "reb": 3,
-      "ast": 0,
-      "fg3m": 2
-     }
-    ],
-    "stats": {
-     "pts": {
-      "mu": 9.99,
-      "alpha": 0.22,
-      "lines": [
-       {
-        "line": 5.5,
-        "over": 0.776
-       },
-       {
-        "line": 7.5,
-        "over": 0.622
-       },
-       {
-        "line": 9.5,
-        "over": 0.471
-       },
-       {
-        "line": 11.5,
-        "over": 0.339
-       },
-       {
-        "line": 13.5,
-        "over": 0.234
-       }
-      ],
-      "call": null,
-      "call_hits": null
-     },
-     "reb": {
-      "mu": 3.22,
-      "alpha": 0.1,
-      "lines": [
-       {
-        "line": 1.5,
-        "over": 0.79
-       },
-       {
-        "line": 2.5,
-        "over": 0.59
-       },
-       {
-        "line": 3.5,
-        "over": 0.395
-       },
-       {
-        "line": 4.5,
-        "over": 0.24
-       },
-       {
-        "line": 5.5,
-        "over": 0.135
-       }
-      ],
-      "call": null,
-      "call_hits": null
-     },
-     "ast": {
-      "mu": 0.49,
-      "alpha": 0.1,
-      "lines": [
-       {
-        "line": 0.5,
-        "over": 0.383
-       },
-       {
-        "line": 1.5,
-        "over": 0.092
-       },
-       {
-        "line": 2.5,
-        "over": 0.017
-       }
-      ],
-      "call": null,
-      "call_hits": null
-     },
-     "fg3m": {
-      "mu": 1.78,
-      "alpha": 0.25,
-      "lines": [
-       {
-        "line": 0.5,
-        "over": 0.77
-       },
-       {
-        "line": 1.5,
-        "over": 0.487
-       },
-       {
-        "line": 2.5,
-        "over": 0.27
-       },
-       {
-        "line": 3.5,
-        "over": 0.136
-       }
-      ],
-      "call": null,
-      "call_hits": null
-     }
-    }
-   },
-   {
     "id": "acb-pgcorbaln-acb-valencia-basket",
     "name": "G. Corbalán",
     "min": 15.7,
@@ -4070,6 +3881,195 @@
        {
         "line": 2.5,
         "over": 0.045
+       }
+      ],
+      "call": null,
+      "call_hits": null
+     }
+    }
+   },
+   {
+    "id": "acb-pnmirotic-acb-valencia-basket",
+    "name": "N. Mirotic",
+    "min": 15.7,
+    "gp": 9,
+    "season": {
+     "pts": 10.9,
+     "reb": 3.4,
+     "ast": 0.3,
+     "fg3m": 1.8,
+     "min": 16.0
+    },
+    "last10": [
+     {
+      "date": "2026-09-27T17:00:00Z",
+      "min": 13.6,
+      "pts": 14,
+      "reb": 5,
+      "ast": 0,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-10-04T17:00:00Z",
+      "min": 21.1,
+      "pts": 17,
+      "reb": 5,
+      "ast": 1,
+      "fg3m": 2
+     },
+     {
+      "date": "2026-10-11T17:00:00Z",
+      "min": 19.7,
+      "pts": 10,
+      "reb": 2,
+      "ast": 1,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-10-18T17:00:00Z",
+      "min": 13.4,
+      "pts": 15,
+      "reb": 2,
+      "ast": 0,
+      "fg3m": 4
+     },
+     {
+      "date": "2026-10-25T18:00:00Z",
+      "min": 15.4,
+      "pts": 5,
+      "reb": 2,
+      "ast": 0,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-11-22T18:00:00Z",
+      "min": 12.4,
+      "pts": 15,
+      "reb": 3,
+      "ast": 0,
+      "fg3m": 3
+     },
+     {
+      "date": "2026-12-06T18:00:00Z",
+      "min": 16.4,
+      "pts": 7,
+      "reb": 4,
+      "ast": 1,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-12-08T18:00:00Z",
+      "min": 18.8,
+      "pts": 5,
+      "reb": 5,
+      "ast": 0,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-12-13T18:00:00Z",
+      "min": 13.2,
+      "pts": 10,
+      "reb": 3,
+      "ast": 0,
+      "fg3m": 2
+     }
+    ],
+    "stats": {
+     "pts": {
+      "mu": 9.99,
+      "alpha": 0.22,
+      "lines": [
+       {
+        "line": 5.5,
+        "over": 0.776
+       },
+       {
+        "line": 7.5,
+        "over": 0.622
+       },
+       {
+        "line": 9.5,
+        "over": 0.471
+       },
+       {
+        "line": 11.5,
+        "over": 0.339
+       },
+       {
+        "line": 13.5,
+        "over": 0.234
+       }
+      ],
+      "call": null,
+      "call_hits": null
+     },
+     "reb": {
+      "mu": 3.22,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 1.5,
+        "over": 0.79
+       },
+       {
+        "line": 2.5,
+        "over": 0.59
+       },
+       {
+        "line": 3.5,
+        "over": 0.395
+       },
+       {
+        "line": 4.5,
+        "over": 0.24
+       },
+       {
+        "line": 5.5,
+        "over": 0.135
+       }
+      ],
+      "call": null,
+      "call_hits": null
+     },
+     "ast": {
+      "mu": 0.49,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.383
+       },
+       {
+        "line": 1.5,
+        "over": 0.092
+       },
+       {
+        "line": 2.5,
+        "over": 0.017
+       }
+      ],
+      "call": null,
+      "call_hits": null
+     },
+     "fg3m": {
+      "mu": 1.78,
+      "alpha": 0.25,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.77
+       },
+       {
+        "line": 1.5,
+        "over": 0.487
+       },
+       {
+        "line": 2.5,
+        "over": 0.27
+       },
+       {
+        "line": 3.5,
+        "over": 0.136
        }
       ],
       "call": null,
