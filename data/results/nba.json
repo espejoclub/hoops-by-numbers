@@ -76,5 +76,161 @@
   "calls_hit": 3,
   "player_calls": [],
   "parlays": []
+ },
+ {
+  "id": "nba-401910119",
+  "date": "2026-12-17T00:00:00Z",
+  "league": "nba",
+  "home": "Detroit Pistons",
+  "away": "Phoenix Suns",
+  "score": [
+   108,
+   120
+  ],
+  "win_ok": true,
+  "p_pick": 0.633,
+  "exp_margin": -4.1,
+  "sd_margin": 12.13,
+  "exp_total": 198.8,
+  "brier": 0.1347,
+  "base_brier": 0.2592,
+  "stats": {
+   "pts": {
+    "actual": 228,
+    "exp": 198.8,
+    "err": 29.2,
+    "base_err": 2.7
+   },
+   "reb": {
+    "actual": 88,
+    "exp": 77.8,
+    "err": 10.2,
+    "base_err": 0.9
+   },
+   "ast": {
+    "actual": 57,
+    "exp": 43.7,
+    "err": 13.3,
+    "base_err": 4.4
+   },
+   "fg3m": {
+    "actual": 26,
+    "exp": 20.5,
+    "err": 5.5,
+    "base_err": -0.7
+   }
+  },
+  "spread_ok": true,
+  "calls": [
+   {
+    "stat": "pts",
+    "side": "under",
+    "line": 218.5,
+    "p": 0.85,
+    "ok": false
+   },
+   {
+    "stat": "reb",
+    "side": "under",
+    "line": 87.5,
+    "p": 0.865,
+    "ok": false
+   },
+   {
+    "stat": "ast",
+    "side": "under",
+    "line": 51.5,
+    "p": 0.854,
+    "ok": false
+   },
+   {
+    "stat": "fg3m",
+    "side": "under",
+    "line": 26.5,
+    "p": 0.882,
+    "ok": true
+   }
+  ],
+  "calls_hit": 1,
+  "player_calls": [],
+  "parlays": []
+ },
+ {
+  "id": "nba-401910120",
+  "date": "2026-12-17T00:00:00Z",
+  "league": "nba",
+  "home": "Indiana Pacers",
+  "away": "Golden State Warriors",
+  "score": [
+   129,
+   106
+  ],
+  "win_ok": true,
+  "p_pick": 0.677,
+  "exp_margin": 5.6,
+  "sd_margin": 12.13,
+  "exp_total": 214.1,
+  "brier": 0.1043,
+  "base_brier": 0.2409,
+  "stats": {
+   "pts": {
+    "actual": 235,
+    "exp": 214.1,
+    "err": 20.9,
+    "base_err": 9.7
+   },
+   "reb": {
+    "actual": 73,
+    "exp": 83.4,
+    "err": -10.4,
+    "base_err": -14.1
+   },
+   "ast": {
+    "actual": 59,
+    "exp": 53.8,
+    "err": 5.2,
+    "base_err": 6.4
+   },
+   "fg3m": {
+    "actual": 28,
+    "exp": 25.5,
+    "err": 2.5,
+    "base_err": 1.3
+   }
+  },
+  "spread_ok": true,
+  "calls": [
+   {
+    "stat": "pts",
+    "side": "under",
+    "line": 234.5,
+    "p": 0.859,
+    "ok": false
+   },
+   {
+    "stat": "reb",
+    "side": "under",
+    "line": 93.5,
+    "p": 0.874,
+    "ok": true
+   },
+   {
+    "stat": "ast",
+    "side": "over",
+    "line": 45.5,
+    "p": 0.869,
+    "ok": true
+   },
+   {
+    "stat": "fg3m",
+    "side": "under",
+    "line": 31.5,
+    "p": 0.88,
+    "ok": true
+   }
+  ],
+  "calls_hit": 3,
+  "player_calls": [],
+  "parlays": []
  }
 ]
