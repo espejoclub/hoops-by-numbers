@@ -41,6 +41,53 @@ def _status(ev: dict) -> str:
     return "scheduled"
 
 
+def parse_odds(o: dict | list | None, home_abbr: str, away_abbr: str) -> dict | None:
+    """ESPN odds object (scoreboard 'odds' or summary 'pickcenter') -> {'margin': expected home margin, 'total'}."""
+    if isinstance(o, list):
+        for x in o:
+            r = parse_odds(x, home_abbr, away_abbr)
+            if r:
+                return r
+        return None
+    if not isinstance(o, dict):
+        return None
+    total = o.get("overUnder")
+    try:
+        total = float(total) if total is not None else None
+    except (TypeError, ValueError):
+        total = None
+    margin = None
+    details = str(o.get("details") or "").strip()
+    parts = details.split()
+    if len(parts) == 2:
+        try:
+            x = abs(float(parts[1]))
+            if parts[0].upper() == str(home_abbr).upper():
+                margin = x
+            elif parts[0].upper() == str(away_abbr).upper():
+                margin = -x
+        except ValueError:
+            pass
+    elif details.upper() in ("EVEN", "PK", "PICK"):
+        margin = 0.0
+    if margin is None and o.get("spread") is not None:
+        try:
+            x = abs(float(o["spread"]))
+            hf = (o.get("homeTeamOdds") or {}).get("favorite")
+            af = (o.get("awayTeamOdds") or {}).get("favorite")
+            if hf is True or af is False:
+                margin = x
+            elif af is True or hf is False:
+                margin = -x
+            else:
+                margin = -float(o["spread"])  # ESPN quotes the home team's spread
+        except (TypeError, ValueError):
+            pass
+    if margin is None and total is None:
+        return None
+    return {"margin": margin, "total": total, "provider": (o.get("provider") or {}).get("name")}
+
+
 def parse_scoreboard(js: dict) -> list[dict]:
     out = []
     for ev in js.get("events", []):
@@ -74,6 +121,9 @@ def parse_scoreboard(js: dict) -> list[dict]:
             g["date"] = g["date"][:-1] + ":00Z"
         if status in ("final", "live"):
             g["score"] = {"home": to_int(home.get("score"), 0), "away": to_int(away.get("score"), 0)}
+        odds = parse_odds(comp.get("odds"), g["home"]["abbr"], g["away"]["abbr"])
+        if odds:
+            g["odds"] = odds
         out.append(g)
     return out
 
@@ -160,6 +210,10 @@ def parse_summary(js: dict, g: dict) -> dict:
         for k in ("reb", "ast", "fg3m", "fg3a"):
             if t.get(k) is None and ps:
                 t[k] = sum(p.get(k, 0) for p in ps)
+    odds = parse_odds(js.get("pickcenter") or js.get("odds"), g["home"]["abbr"], g["away"]["abbr"])
+    if odds:
+        g["odds"] = odds
+    g["odds_checked"] = True
     g["box"] = teams if all(teams[s].get("reb") is not None for s in teams) else None
     g["players"] = players if players["home"] and players["away"] else None
     return g
@@ -214,3 +268,12 @@ def fetch_out(g: dict) -> dict:
 
 def season_window(start_year: int) -> tuple[datetime, datetime]:
     return (datetime(start_year, 10, 1, tzinfo=timezone.utc), datetime(start_year + 1, 6, 30, tzinfo=timezone.utc))
+
+
+def fetch_out_and_odds(g: dict) -> tuple[dict, dict | None]:
+    try:
+        js = http_get(SUMMARY.format(id=g["src_id"]))
+        return parse_injuries(js, g), parse_odds(js.get("pickcenter") or js.get("odds"), g["home"]["abbr"], g["away"]["abbr"])
+    except Exception as e:
+        log("nba injuries", g["id"], "failed:", e)
+        return {"home": [], "away": []}, None

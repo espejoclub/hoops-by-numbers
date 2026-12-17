@@ -223,3 +223,6 @@ table.t tr.hi td { background: var(--ball-soft); }
 .pc-row { padding: 10px 0; border-top: 1px solid var(--line); }
 .pc-row:first-of-type { border-top: 0; }
 .pc-row > b { display: block; margin-bottom: 4px; }
+.mini { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-top: 10px; font-size: .9rem; }
+.mini label { font-weight: 600; }
+.mini input { width: 84px; font: inherit; font-size: 16px; padding: 5px 8px; border: 1px solid var(--line); border-radius: 8px; background: var(--paper); color: var(--ink); }

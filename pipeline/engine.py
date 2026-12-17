@@ -30,6 +30,7 @@ def predict_upcoming(league: str, store: dict, ref: datetime | None = None) -> d
     games = list(store.values())
     season = season_label(current_season_start(ref))
     fits, spreads, rest = fit_league(games, league, ref, season)
+    fits["blend"] = read_json(DATA / "blend" / f"{league}.json")
     index = Index(games)
     made = frozen = 0
     for g in games:
@@ -70,6 +71,8 @@ def score(pred: dict, g: dict, baseline: dict) -> dict | None:
     out = {"id": g["id"], "date": g["date"], "league": g["league"],
            "home": g["home"]["short"], "away": g["away"]["short"], "score": [sh, sa],
            "win_ok": (ph >= 0.5) == (y == 1.0), "p_pick": max(ph, 1 - ph),
+           "exp_margin": pred["margin"]["mean"], "sd_margin": pred["margin"]["sd"],
+           "exp_total": pred["stats"]["pts"]["total"] if "pts" in pred["stats"] else None,
            "brier": round((ph - y) ** 2, 4), "base_brier": round((baseline["home_win"] - y) ** 2, 4),
            "stats": {}}
     for k in STATS:
@@ -215,4 +218,39 @@ def backtest(league: str, store: dict, step_days: int = 7) -> list[dict] | None:
                         out.append(r)
         t += timedelta(days=step_days)
     log(league, f"backtest on {season}: {len(out)} games")
+    return out
+
+
+def measure_blend(league: str, store: dict, bt_results: list[dict]) -> dict | None:
+    """How much to trust the model vs the betting line, measured on last season's walk-forward estimates
+    against the lines ESPN shows for the same games. Needs at least 200 games with a line."""
+    rows = []
+    for r in bt_results:
+        g = store.get(r["id"]) or {}
+        o = g.get("odds") or {}
+        if o.get("margin") is None or o.get("total") is None or r.get("exp_total") is None:
+            continue
+        y = 1.0 if r["score"][0] > r["score"][1] else 0.0
+        rows.append((r["exp_margin"], r.get("sd_margin") or 12.0, r["exp_total"], o["margin"], o["total"], y, r["score"][0] + r["score"][1]))
+    if len(rows) < 200:
+        return None
+    import math
+    phi = lambda x: 0.5 * (1 + math.erf(x / math.sqrt(2)))  # noqa: E731
+    best_m = None
+    for w in [i / 10 for i in range(11)]:
+        for k in (0.7, 0.75, 0.8, 0.85, 0.9, 0.95, 1.0, 1.05):
+            b = sum((phi((w * m + (1 - w) * mk) / (sd * k)) - y) ** 2 for m, sd, _, mk, _, y, _ in rows) / len(rows)
+            if best_m is None or b < best_m[0]:
+                best_m = (b, w, k)
+    best_t = min(((sum(abs(w * t + (1 - w) * tk - a) for _, _, t, _, tk, _, a in rows) / len(rows), w)
+                  for w in [i / 10 for i in range(11)]))
+    model_only = sum((phi(m / sd) - y) ** 2 for m, sd, _, _, _, y, _ in rows) / len(rows)
+    market_only = min(sum((phi(mk / (sd * k)) - y) ** 2 for _, sd, _, mk, _, y, _ in rows) / len(rows)
+                      for k in (0.7, 0.75, 0.8, 0.85, 0.9, 0.95, 1.0, 1.05))
+    out = {"n": len(rows), "w_margin": best_m[1], "sd_k": best_m[2], "w_total": best_t[1],
+           "brier_model": round(model_only, 4), "brier_market": round(market_only, 4), "brier_blend": round(best_m[0], 4),
+           "mae_total_model": round(sum(abs(t - a) for _, _, t, _, _, _, a in rows) / len(rows), 2),
+           "mae_total_market": round(sum(abs(tk - a) for _, _, _, _, tk, _, a in rows) / len(rows), 2),
+           "mae_total_blend": round(best_t[0], 2)}
+    log(league, "blend with betting lines:", out)
     return out

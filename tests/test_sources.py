@@ -103,3 +103,12 @@ def test_acb():
     acb.parse_box(ACB_BOX, a)
     assert a["box"]["home"]["reb"] == 37 and a["box"]["home"]["fg3m"] == 8 and a["box"]["away"]["ast"] == 25
     assert a["box"]["home"]["fga"] == 77 and len(a["players"]["home"]) == 1 and a["players"]["home"][0]["name"] == "A. Verge"
+
+
+def test_espn_odds():
+    o = {"provider": {"name": "ESPN BET"}, "details": "NY -5.5", "overUnder": 224.5, "spread": 5.5}
+    assert espn_nba.parse_odds(o, "CHA", "NY") == {"margin": -5.5, "total": 224.5, "provider": "ESPN BET"}
+    o2 = {"overUnder": "219", "spread": -3.0, "homeTeamOdds": {"favorite": True}}
+    assert espn_nba.parse_odds([o2], "BOS", "MIA")["margin"] == 3.0
+    sb = {"events": [{**ESPN_SB["events"][0], "competitions": [{**ESPN_SB["events"][0]["competitions"][0], "odds": [o]}]}]}
+    assert espn_nba.parse_scoreboard(sb)[0]["odds"]["margin"] == -5.5

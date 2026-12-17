@@ -198,9 +198,30 @@ def opp_factors(fits: dict, opp: str) -> dict[str, float]:
     return out
 
 
+# Measured on real games (walk-forward 2025-27):
+# - team-mates of a missing player gain BOOST[k] × (his minutes share) × freed minutes × his rate
+BOOST = {"nba": {"min": 0.27, "pts": 0.37, "reb": 0.28, "ast": 0.30, "fg3m": 0.30},
+         "euroliga": {"min": 0.32, "pts": 0.33, "reb": 0.12, "ast": 0.51, "fg3m": 0.30},
+         "acb": {"min": 0.32, "pts": 0.33, "reb": 0.12, "ast": 0.51, "fg3m": 0.30}}
+# - NBA bench players get more in expected blowouts (starters' points barely change);
+#   (expected margin threshold, multiplier for players projected 10-20 min)
+BLOWOUT = {"nba": [(12, 1.14), (8, 1.05)]}
+
+
+def blowout_factor(league: str, proj_min: float, exp_margin: float | None) -> float:
+    if exp_margin is None or league not in BLOWOUT or proj_min >= 28:
+        return 1.0
+    for thr, mult in BLOWOUT[league]:
+        if abs(exp_margin) >= thr:
+            return mult if proj_min < 20 else 1 + (mult - 1) / 2
+    return 1.0
+
+
 def team_props(index: Index, league: str, fits: dict, tid: str, opp: str, date: str, season: str,
-               out_ids: set[str] | None = None, max_players: int = 10) -> list[dict]:
+               out_ids: set[str] | None = None, max_players: int = 10, freed_min: float = 0.0,
+               exp_margin: float | None = None, pts_scale: float = 1.0) -> list[dict]:
     of = opp_factors(fits, opp)
+    bst = BOOST.get(league, BOOST["nba"])
     rows = []
     for pid in roster_candidates(index, tid, date, season):
         if out_ids and pid in out_ids:
@@ -208,10 +229,15 @@ def team_props(index: Index, league: str, fits: dict, tid: str, opp: str, date: 
         p = project(index, pid, date, season, of)
         if not p or p["min"] < 10:
             continue
+        share = p["min"] / (240.0 if league == "nba" else 200.0)
+        bf = blowout_factor(league, p["min"], exp_margin)
+        p["min"] = round(p["min"] + bst["min"] * share * freed_min, 1)
         stats = {}
         for k in STATS:
             a = ALPHA[league][k]
-            mu = p["mu"][k]
+            mu = (p["mu"][k] + bst[k] * share * freed_min * p["rate"][k]) * bf
+            if k == "pts":
+                mu *= max(0.9, min(1.1, pts_scale))  # follow the team total when the betting line moves it
             hits = None
             c = call_line(mu, a, k)
             if c:

@@ -219,7 +219,7 @@ function partsTable(s, g) {
   return `<table class="parts"><thead><tr><th></th><th>${esc(g.home.short)}</th><th>${esc(g.away.short)}</th></tr></thead><tbody>
     ${keys.map(k => `<tr><td>${lab[k]}</td><td>${k === "average" ? fx(s.parts.home[k]) : sgn(s.parts.home[k])}</td><td>${k === "average" ? fx(s.parts.away[k]) : sgn(s.parts.away[k])}</td></tr>`).join("")}
     ${(s.out.home || s.out.away) ? `<tr><td>Absences</td><td>${sgn(s.out.home)}</td><td>${sgn(s.out.away)}</td></tr>` : ""}
-    ${s.margin_adj && (Math.abs(s.margin_adj.home) >= 0.05) ? `<tr><td title="The winner model sets the gap between the teams; the points split follows it">Win-model adjustment</td><td>${sgn(s.margin_adj.home)}</td><td>${sgn(s.margin_adj.away)}</td></tr>` : ""}
+    ${s.margin_adj && (Math.abs(s.margin_adj.home) >= 0.05) ? `<tr><td title="The winner model (and, in the NBA, the betting line) sets the gap between the teams and the total; the points split follows it">Winner model / betting line</td><td>${sgn(s.margin_adj.home)}</td><td>${sgn(s.margin_adj.away)}</td></tr>` : ""}
     <tr class="tot"><td>Expected</td><td>${fx(s.home)}</td><td>${fx(s.away)}</td></tr>
     <tr><td class="sub">Their season average</td><td class="sub">${fx(s.season_avg.home)}</td><td class="sub">${fx(s.season_avg.away)}</td></tr></tbody></table>`;
 }
@@ -239,7 +239,7 @@ function statPanel(k, P, g, R) {
         <div><div class="v" style="color:${ca}">${fx(s.away)}</div><div class="sub small">${esc(g.away.short)}</div></div></div>
       ${actual != null ? `<p class="sub" style="text-align:center">Actual: <b>${R.stats[k].actual}</b> (error ${sgn(R.stats[k].err)})</p>` : ""}
       <p class="sub small" style="text-align:center">League average: ${fx(s.league_total)} per game · typical error on the total: ±${fx(s.sd_total)}</p>
-    ${k === "pts" ? `<form class="calc" data-tcalc onsubmit="return false" style="margin-top:10px"><label class="sub small" for="tl">Your bookmaker's total points line</label><input id="tl" type="text" inputmode="decimal" placeholder="e.g. 224.5"></form><p data-tco class="calc-out sub"></p>` : ""}
+    <form class="mini" data-tcalc="${k}" onsubmit="return false"><label for="tl-${k}">Your line</label><input id="tl-${k}" type="text" inputmode="decimal" placeholder="${fx(Math.floor(s.total) + 0.5)}"><span data-tco class="sub"></span></form>
     </div><div>${callBox}${linesTable(k, s, actual)}</div></div>
     <details class="box"><summary>Why</summary><ul class="why">${s.why.map(w => `<li>${esc(w)}</li>`).join("")}</ul>${partsTable(s, g)}</details>`;
 }
@@ -322,11 +322,14 @@ function bindCalc(P) {
   f.addEventListener("input", upd); f.addEventListener("change", upd); upd();
 }
 function bindTotalCalc(P) {
-  const f = app.querySelector("[data-tcalc]"); if (!f) return;
-  const out = app.querySelector("[data-tco]"), s = P.stats.pts;
-  const upd = () => { const line = cleanLine(f.querySelector("input").value);
-    out.innerHTML = line == null ? `Expected total: <b>${fx(s.total)}</b> points.` : lineAnswer(normOver(line, s.total, s.sd_total), line); };
-  f.addEventListener("input", upd); upd();
+  app.querySelectorAll("[data-tcalc]").forEach(f => {
+    const s = P.stats[f.dataset.tcalc], out = f.querySelector("[data-tco]"), inp = f.querySelector("input");
+    const upd = () => { const line = cleanLine(inp.value);
+      if (line == null) { out.textContent = ""; return; }
+      const po = normOver(line, s.total, s.sd_total), best = Math.max(po, 1 - po);
+      out.innerHTML = `Over ${pct(po)} · Under ${pct(1 - po)}${best >= 0.85 ? ' <b class="pos">85%+</b>' : ""}`; };
+    inp.addEventListener("input", upd);
+  });
 }
 function compareSection(M) {
   const g = M.game, A = M.avgs;
@@ -346,9 +349,9 @@ function boxSection(g) {
 }
 function outSection(P, g) {
   if (!P.out || (!P.out.home.length && !P.out.away.length)) return "";
-  const li = o => `<li>${esc(o.name)} <span class="pill">${esc(o.status)}</span>${o.effect ? ` <span class="sub small">· ${sgn(o.effect.pts)} pts to the team${o.half ? " (counts half: already missed most of the last 10)" : ""}</span>` : ' <span class="sub small">· no effect on the estimate</span>'}</li>`;
+  const li = o => `<li>${esc(o.name)} <span class="pill">${esc(o.status)}</span>${o.effect ? ` <span class="sub small">· ${sgn(o.margin)} to the expected margin</span>` : ` <span class="sub small">· ${o.long ? "already out for a while: the rating has adjusted" : "no effect on the estimate"}</span>`}</li>`;
   return `<section class="section"><h2>Absences</h2><div class="grid2">${["home", "away"].map(s => `<div class="card"><h3>${esc(g[s].short)}</h3>${P.out[s].length ? `<ul>${P.out[s].map(li).join("")}</ul>` : '<p class="sub">None on the report.</p>'}</div>`).join("")}</div>
-    <p class="sub small">ESPN injury report (NBA only). A player who is out takes off 35% of his points per game (40% of rebounds, assists and threes): team-mates cover the rest. It is a rule of thumb, not measured; doubtful players are not taken off.</p></section>`;
+    <p class="sub small">ESPN injury report (NBA only). Effects measured on real NBA games: per point a missing rotation player averages, his team's expected margin drops about 0.13 (team-mates absorb most of his scoring, and they get more minutes and shots in the player estimates). Doubtful players are not taken off.</p></section>`;
 }
 async function renderMatch(id) {
   setNav("liga");
@@ -376,11 +379,12 @@ async function renderMatch(id) {
   const form = P && P.form ? `<section class="section"><h2>Form</h2><div class="grid2">${["home", "away"].map(s => `<div class="card"><h3>${esc(g[s].short)}</h3><span class="form">${[...P.form[s].str].map(x => `<i class="${x}">${x}</i>`).join("")}</span>
     <p class="sub small" style="margin-top:6px">${P.form[s].games.map(x => `${x.r === "W" ? "Won" : "Lost"} ${sgn(x.diff, 0)} ${x.home ? "vs" : "at"} ${esc(x.opp)}`).join(" · ") || "No games"}</p></div>`).join("")}</div>
     <p class="sub small">For information only: the rating already weights recent games more, so form is not added on top.</p></section>` : "";
+  const mk = P && P.market ? `<p style="text-align:center;margin:6px 0 0;font-size:.85rem;color:rgba(233,237,246,.8)">Betting line${P.market.provider ? ` (${esc(P.market.provider)})` : ""}: ${P.market.margin != null ? `${esc(g[P.market.margin >= 0 ? "home" : "away"].short)} by ${fx(Math.abs(P.market.margin))}` : ""}${P.market.total != null ? ` · total ${fx(P.market.total)}` : ""} · our model alone: ${esc(g[P.market.model_margin >= 0 ? "home" : "away"].short)} by ${fx(Math.abs(P.market.model_margin))}, total ${fx(P.market.model_total)} · blended ${fx(P.market.w_margin * 100, 0)}% / ${fx(P.market.w_total * 100, 0)}% model</p>` : "";
   const spread = P ? `<p style="text-align:center;margin:10px 0 0;color:rgba(233,237,246,.9)">Expected margin: ${esc(g[P.spread.fav].short)} by ${fx(Math.abs(P.margin.mean))} · ${pct(P.spread.p)} chance to win by more than ${fx(P.spread.line)}${R ? ` · <b>${R.spread_ok ? "it did" : "it did not"}</b>` : ""}</p>` : "";
   app.innerHTML = `<div class="mhero" style="background:${heroBg}"><div class="wrap">
       <div class="crumbs">${lgPill(g.league)} <a href="#/liga/${g.league}">${esc(M.league_name)}</a>${g.round ? ` · ${esc(g.round)}` : ""} · ${dFmt.format(when)}${g.league === "acb" && !g.time_known && !fin ? " · time TBC" : ` · ${tFmt.format(when)}`}${g.venue ? ` · ${esc(g.venue)}` : ""}</div>
       <div class="vs">${side("home")}<div class="mid">${mid}</div>${side("away")}</div>
-      ${P ? `<div style="max-width:560px;margin:0 auto">${strip(g.home, g.away, P.win, true)}<p style="text-align:center;margin:4px 0 0;font-size:.85rem;color:rgba(233,237,246,.8)">Win probability</p></div>${spread}` : ""}
+      ${P ? `<div style="max-width:560px;margin:0 auto">${strip(g.home, g.away, P.win, true)}<p style="text-align:center;margin:4px 0 0;font-size:.85rem;color:rgba(233,237,246,.8)">Win probability</p></div>${spread}${mk}` : ""}
     </div></div>
     <div class="wrap">
     ${P ? `<p class="sub small" style="margin-top:14px">${P.frozen ? `Estimate frozen at tip-off (made ${ago(P.made_at)})` : `Estimate updated ${ago(P.made_at)}; it is redone on every update until tip-off`}.</p>` : `<p class="note" style="margin-top:20px">${fin ? "There was no estimate before this game." : "Estimates are made for games in the next 14 days."}</p>`}
@@ -484,9 +488,11 @@ function renderAbout() {
   <section class="section"><h2>From ratings to probabilities</h2>
     <p>Each team's expected points give the expected margin. Its typical error is measured on this season's games (and widened by 8% to stay cautious), and a normal distribution turns it into a <b>win probability</b>. The same goes for each stat's total: for each line (say, over or under 225.5 points) the model works out the chance of finishing above or below it.</p>
     <p>A <b>call</b> for a stat is the tightest line with at least an <b>85% chance</b>, on the side where this game differs from a typical game in the league. If no line gets there, there is no call. The winner is a call too when the favourite has at least 85%. So each game has up to 5 calls, and afterwards the site counts how many came true.</p></section>
+  <section class="section"><h2>Betting lines (NBA)</h2>
+    <p>ESPN publishes a betting line for each NBA game (who is favourite and by how much, and the total points). Markets see things a model can't, such as late injury news. So the site blends its own estimate with that line, with weights measured on last season's games: it tries every mix and keeps the one that would have predicted best. The game page shows the line, the model's own number and the mix used. Player estimates follow the blended team total. There is no free line for the EuroLeague or ACB, so those use the model alone.</p></section>
   <section class="section"><h2>Absences and players</h2>
-    <p>For NBA games in the next two days the injury report is read. A player who is out takes 35% of his points per game off his team (40% of rebounds, assists and threes), because team-mates cover the rest; if he already missed most of the last 10 games he counts half, because the rating has already seen the team without him. This is a rule of thumb, not measured. </p>
-    <p>For <b>players</b>, the expected number is his per-minute rate (recent games weigh more, last season counts half) × his expected minutes (mostly his last few games) × how much the rival allows of that stat. The chance of going over each line comes from a count distribution whose spread was measured on real games for each league and stat, and checked so that calls said to be about 88% landed about 88% of the time (NBA 2025-26: 31,906 calls, 88.5% said, 89.2% hit). A player call is the highest line he goes over with at least 85%. Player calls are frozen and scored like the rest; if the player doesn't play, the call is void, as at bookmakers. Things the model can't see: late scratches in Europe (there is no injury report), minutes limits, blowouts and coaching decisions.</p></section>
+    <p>For NBA games in the next two days the injury report is read. What a missing player costs was measured on real NBA games: per point he averages, his team's expected margin drops about 0.13, because team-mates absorb most of his scoring. Those team-mates get more minutes and shots in their own estimates, also by measured amounts. A player who already missed most of the last 10 games counts for nothing, because the rating has already seen the team without him. In expected blowouts (12+ points) NBA bench players get about 14% more, as measured; starters' points barely change.</p>
+    <p>For <b>players</b>, the expected number is his per-minute rate (recent games weigh more, last season counts half) × his expected minutes (mostly his last few games) × how much the rival allows of that stat. The chance of going over each line comes from a count distribution whose spread was measured on real games for each league and stat, and checked so that calls said to be about 88% landed about 88% of the time (NBA 2025-26: 31,906 calls, 88.5% said, 89.2% hit). A player call is the highest line he goes over with at least 85%. Player calls are frozen and scored like the rest; if the player doesn't play, the call is void, as at bookmakers. Things the model can't see: late scratches in Europe (there is no injury report), minutes limits and coaching decisions.</p></section>
   <section class="section"><h2>Honesty</h2>
     <p>Estimates are redone on every update until tip-off; then they are <b>frozen</b> and never touched again. Afterwards they are compared with the result and summarised in the <a href="#/historial">track record</a>, next to a simple baseline (the league average and home court) to show whether the model adds anything. The GitHub repository's history keeps every version, so anyone can check they existed before the game.</p>
     <p>These are statistical estimates to understand games, not betting advice.</p></section></div>`;

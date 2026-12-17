@@ -9,11 +9,14 @@ from model.props import team_props
 from model.ratings import LEAGUES, Fit
 from pipeline.common import STAT_NAMES, STATS, iso, now_utc
 
-MODEL_VERSION = "1.3"
+MODEL_VERSION = "1.5"
 LINE_STEP = {"pts": 5, "reb": 3, "ast": 3, "fg3m": 2}
 CALL_MIN = 0.85  # a call is only shown when its chance is at least 85%
 # rule of thumb for a missing player (part of his production is replaced by team-mates)
-OUT_KEEP = {"pts": 0.35, "reb": 0.40, "ast": 0.40, "fg3m": 0.40}
+# Measured on NBA games 2025-27: per unit a missing rotation player averaged, his team changes by
+# (team-mates absorb the rest), and the rival scores OPP_PTS more per point he averaged.
+OUT_KEEP = {"pts": 0.05, "reb": 0.08, "ast": 0.06, "fg3m": 0.08}
+OPP_PTS = 0.075
 
 
 def phi(x: float) -> float:
@@ -87,24 +90,28 @@ def form(games: list[dict], team: str, before: str, n: int = 5) -> dict:
             "games": last}
 
 
-def out_adjust(out_list: list[dict], table: list[dict]) -> tuple[dict, list[dict]]:
-    """Effect on the team's numbers of players listed out. Players who already missed most of the last
-    10 games count for half, because the ratings have partly seen the team without them."""
+def out_adjust(out_list: list[dict], table: list[dict]) -> tuple[dict, list[dict], float]:
+    """Effect of players listed out, measured on real games. Players who already missed most of the last
+    10 games count for nothing: the ratings have already seen the team without them.
+    Returns (change to own team, players with their effect, minutes freed for team-mates)."""
     by = {p["id"]: p for p in table}
     delta = {k: 0.0 for k in STATS}
-    used = []
+    delta["opp_pts"] = 0.0
+    used, freed = [], 0.0
     for o in out_list:
         p = by.get(o["id"])
-        if not p or p["season"]["min"] < 12 or o.get("status") != "Out":
-            used.append({**o, "effect": None})
+        if not p or p["season"]["min"] < 12 or o.get("status") != "Out" or p["missed_recent"] >= 5:
+            used.append({**o, "effect": None, "long": bool(p and p["missed_recent"] >= 5)})
             continue
-        w = 0.5 if p["missed_recent"] >= 5 else 1.0
-        eff = {k: -OUT_KEEP[k] * p["season"][k] * w for k in STATS}
+        base = p["recent"] or p["season"]
+        eff = {k: -OUT_KEEP[k] * base[k] for k in STATS}
         for k in STATS:
             delta[k] += eff[k]
+        delta["opp_pts"] += OPP_PTS * base["pts"]
+        freed += base["min"]
         used.append({**o, "effect": {k: round(v, 1) for k, v in eff.items()},
-                     "season": p["season"], "half": w < 1})
-    return delta, used
+                     "margin": round(eff["pts"] - OPP_PTS * base["pts"], 1), "season": p["season"]})
+    return delta, used, freed
 
 
 def why(stat: str, side_name: dict, exp: dict, avg_total: float | None, adj: dict, fit: Fit, call: dict | None) -> list[str]:
@@ -157,9 +164,12 @@ def predict_game(g: dict, games: list[dict], fits: dict, spreads: dict, rest: di
     tables = {s: player_table(logs[s]) for s in ("home", "away")}
     team_avg = {s: team_season_avg(logs[s], games_by_id, g[s]["id"]) for s in ("home", "away")}
     out = out or {"home": [], "away": []}
-    out_delta, out_used = {}, {}
+    out_delta, out_used, freed = {}, {}, {}
     for s in ("home", "away"):
-        out_delta[s], out_used[s] = out_adjust(out.get(s, []), tables[s])
+        out_delta[s], out_used[s], freed[s] = out_adjust(out.get(s, []), tables[s])
+    # the rival of a team with absences scores a bit more
+    out_delta["home"]["pts"] += out_delta["away"]["opp_pts"]
+    out_delta["away"]["pts"] += out_delta["home"]["opp_pts"]
 
     stats = {}
     for k in STATS:
@@ -201,6 +211,35 @@ def predict_game(g: dict, games: list[dict], fits: dict, spreads: dict, rest: di
     else:
         margin = P["home"] - P["away"]
         sd_m = P["sd_margin"]
+    # blend with the betting line (NBA, from ESPN) using weights measured on last season
+    blend = fits.get("blend")
+    odds = g.get("odds") or {}
+    market = None
+    if blend and (odds.get("margin") is not None or odds.get("total") is not None):
+        pre = {"home": P["home"], "away": P["away"]}
+        total = P["home"] + P["away"]
+        market = {"margin": odds.get("margin"), "total": odds.get("total"), "provider": odds.get("provider"),
+                  "w_margin": blend["w_margin"], "w_total": blend["w_total"],
+                  "model_margin": round(margin, 1), "model_total": round(total, 1)}
+        if odds.get("margin") is not None:
+            margin = blend["w_margin"] * margin + (1 - blend["w_margin"]) * odds["margin"]
+            sd_m *= blend.get("sd_k", 1.0)
+        if odds.get("total") is not None:
+            total = blend["w_total"] * total + (1 - blend["w_total"]) * odds["total"]
+        P["home"], P["away"] = round((total + margin) / 2, 1), round((total - margin) / 2, 1)
+        P["total"] = round(total, 1)
+        P["lines"] = show_lines(total, P["sd_total"], LINE_STEP["pts"])
+        P["call"] = pick_call(total, P["sd_total"], P["league_total"], LINE_STEP["pts"])
+        P["why"] = [w for w in P["why"] if not w.startswith(("Call:", "No line", "In total"))] + [
+            f"Blended with the betting line ({odds.get('provider') or 'ESPN'}): "
+            + (f"margin {odds['margin']:+.1f} for the home side, " if odds.get("margin") is not None else "")
+            + (f"total {odds['total']:.1f}; " if odds.get("total") is not None else "")
+            + f"weights measured on last season: {blend['w_margin'] * 100:.0f}% model for the margin, {blend['w_total'] * 100:.0f}% model for the total.",
+            f"Final: {P['home']:.1f} - {P['away']:.1f}, total {total:.1f}.",
+            (f"Call: {'over' if P['call']['side'] == 'over' else 'under'} {P['call']['line']} ({P['call']['p'] * 100:.0f}% chance)."
+             if P["call"] else "No line reaches 85%, so there is no call for this stat.")]
+        P["margin_adj"] = {"home": round(P["home"] - pre["home"] + (P.get("margin_adj") or {}).get("home", 0), 2),
+                           "away": round(P["away"] - pre["away"] + (P.get("margin_adj") or {}).get("away", 0), 2)}
     p_home = phi(margin / sd_m) if sd_m else 0.5
     spread_line = math.floor(abs(margin)) + 0.5
     fav = "home" if margin >= 0 else "away"
@@ -210,7 +249,10 @@ def predict_game(g: dict, games: list[dict], fits: dict, spreads: dict, rest: di
     players, player_calls = {"home": [], "away": []}, []
     if index is not None:
         for sd, op in (("home", "away"), ("away", "home")):
-            players[sd] = team_props(index, lg, fits, g[sd]["id"], g[op]["id"], g["date"], current_season, out_ids[sd])
+            em = margin if sd == "home" else -margin
+            players[sd] = team_props(index, lg, fits, g[sd]["id"], g[op]["id"], g["date"], current_season, out_ids[sd],
+                                     freed_min=freed[sd], exp_margin=em,
+                                     pts_scale=(P[sd] / pre[sd]) if market and pre[sd] else 1.0)
             for p in players[sd]:
                 for k, st in p["stats"].items():
                     for d, c in (("over", st["call"]), ("under", st.get("under"))):
@@ -240,5 +282,6 @@ def predict_game(g: dict, games: list[dict], fits: dict, spreads: dict, rest: di
                 "n_games": fits["pts"].n_games},
         "players": players,
         "player_calls": player_calls,
+        "market": market,
         "calls": calls,
     }

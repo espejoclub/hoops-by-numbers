@@ -88,10 +88,24 @@ def collect(league: str, *, bootstrap_seasons: int = 2) -> dict:
     if todo:
         log(league, f"box scores: {done} new, {fail} failed, {max(0, len(todo) - MAX_BOX_PER_RUN)} pending")
 
+    if league == "nba":  # betting lines (closing line) for finished games that have none yet, for measuring the blend
+        back = [g for g in store.values() if g["status"] == "final" and g.get("box") and not g.get("odds_checked")]
+        back.sort(key=lambda g: g.get("date") or "", reverse=True)
+        n_odds = 0
+        for g in back[:MAX_BOX_PER_RUN]:
+            try:
+                espn_nba.fetch_box(g)
+                n_odds += bool(g.get("odds"))
+            except Exception:
+                g["odds_checked"] = True
+        if back:
+            log(league, f"betting lines: {n_odds} found in {min(len(back), MAX_BOX_PER_RUN)} games checked")
     if league == "nba":  # injury report for games in the next 2 days
         soon = [g for g in store.values() if g["status"] == "scheduled" and g.get("date")
                 and today <= parse_iso(g["date"]) <= today + timedelta(days=2)]
         for g in soon:
-            g["out"] = espn_nba.fetch_out(g)
+            g["out"], odds = espn_nba.fetch_out_and_odds(g)
+            if odds:
+                g["odds"] = odds
     write_json(store_path(league), store, compact=True)
     return store

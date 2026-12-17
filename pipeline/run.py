@@ -32,13 +32,6 @@ def main(argv=None) -> int:
             log(lg, "no data; skipped")
             continue
         stores[lg] = store
-        try:
-            state[lg] = E.predict_upcoming(lg, store)
-            results[lg] = E.score_all(lg, store)
-        except Exception as e:
-            log(lg, "model failed:", repr(e))
-            failed.append(lg)
-            state[lg] = {"season": season_label(current_season_start(now_utc()))}
         # walk-forward test on last season, recomputed when the model version changes
         bt_path = DATA / "backtest" / f"{lg}.json"
         bt = read_json(bt_path)
@@ -52,6 +45,19 @@ def main(argv=None) -> int:
                 log(lg, "backtest failed:", repr(e))
         if bt:
             backtests[lg] = bt
+            try:
+                blend = E.measure_blend(lg, store, bt["results"])
+                if blend:
+                    write_json(DATA / "blend" / f"{lg}.json", blend)
+            except Exception as e:
+                log(lg, "blend failed:", repr(e))
+        try:
+            state[lg] = E.predict_upcoming(lg, store)
+            results[lg] = E.score_all(lg, store)
+        except Exception as e:
+            log(lg, "model failed:", repr(e))
+            failed.append(lg)
+            state[lg] = {"season": season_label(current_season_start(now_utc()))}
     site_data.build(stores, state, results, backtests)
     log("site updated", ", ".join(stores), ("· failures: " + ", ".join(failed)) if failed else "")
     return 0 if stores else 1
