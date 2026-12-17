@@ -232,5 +232,83 @@
   "calls_hit": 3,
   "player_calls": [],
   "parlays": []
+ },
+ {
+  "id": "nba-401910121",
+  "date": "2026-12-17T00:00:00Z",
+  "league": "nba",
+  "home": "Orlando Magic",
+  "away": "Cleveland Cavaliers",
+  "score": [
+   112,
+   130
+  ],
+  "win_ok": true,
+  "p_pick": 0.663,
+  "exp_margin": -5.1,
+  "sd_margin": 12.13,
+  "exp_total": 213.3,
+  "brier": 0.1136,
+  "base_brier": 0.2592,
+  "stats": {
+   "pts": {
+    "actual": 242,
+    "exp": 213.3,
+    "err": 28.7,
+    "base_err": 16.7
+   },
+   "reb": {
+    "actual": 82,
+    "exp": 81.0,
+    "err": 1.0,
+    "base_err": -5.1
+   },
+   "ast": {
+    "actual": 53,
+    "exp": 48.2,
+    "err": 4.8,
+    "base_err": 0.4
+   },
+   "fg3m": {
+    "actual": 36,
+    "exp": 26.7,
+    "err": 9.3,
+    "base_err": 9.3
+   }
+  },
+  "spread_ok": true,
+  "calls": [
+   {
+    "stat": "pts",
+    "side": "under",
+    "line": 233.5,
+    "p": 0.857,
+    "ok": false
+   },
+   {
+    "stat": "reb",
+    "side": "under",
+    "line": 90.5,
+    "p": 0.86,
+    "ok": true
+   },
+   {
+    "stat": "ast",
+    "side": "under",
+    "line": 56.5,
+    "p": 0.87,
+    "ok": true
+   },
+   {
+    "stat": "fg3m",
+    "side": "over",
+    "line": 20.5,
+    "p": 0.888,
+    "ok": true
+   }
+  ],
+  "calls_hit": 3,
+  "player_calls": [],
+  "parlays": []
  }
 ]
