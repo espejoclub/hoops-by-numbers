@@ -2,8 +2,8 @@
  "id": "acb-105499",
  "league": "acb",
  "date": "2026-12-27T18:00:00Z",
- "made_at": "2026-12-16T23:51:43Z",
- "model": "1.1",
+ "made_at": "2026-12-17T00:03:35Z",
+ "model": "1.2",
  "home": "acb-monbus-obradoiro",
  "away": "acb-ucam-murcia",
  "win": {
@@ -234,7 +234,7 @@
      "average": 10.92,
      "home": -0.18,
      "attack": -1.03,
-     "opp_defence": -2.02,
+     "opp_defence": -2.01,
      "fatigue": 0.0
     },
     "away": {
@@ -388,9 +388,8 @@
    {
     "id": "acb-pabarcello-acb-monbus-obradoiro",
     "name": "A. Barcello",
+    "min": 26.9,
     "gp": 12,
-    "fg3_pct": 0.408,
-    "min": 26.7,
     "season": {
      "pts": 11.3,
      "reb": 3.5,
@@ -398,146 +397,203 @@
      "fg3m": 1.7,
      "min": 25.3
     },
-    "recent": {
-     "pts": 11.7,
-     "reb": 4.1,
-     "ast": 1.7,
-     "fg3m": 1.9,
-     "min": 26.7
-    },
-    "proj": {
-     "pts": 11.6,
-     "reb": 3.7,
-     "ast": 1.6,
-     "fg3m": 1.5
-    },
-    "lines": {
-     "pts": {
-      "line": 11.5,
-      "hits": 6,
-      "n": 10
+    "last10": [
+     {
+      "date": "2026-10-11T17:00:00Z",
+      "min": 23.7,
+      "pts": 7,
+      "reb": 7,
+      "ast": 1,
+      "fg3m": 0
      },
-     "reb": {
-      "line": 3.5,
-      "hits": 5,
-      "n": 10
+     {
+      "date": "2026-10-17T17:00:00Z",
+      "min": 24.5,
+      "pts": 13,
+      "reb": 6,
+      "ast": 1,
+      "fg3m": 3
      },
-     "ast": {
-      "line": 1.5,
-      "hits": 4,
-      "n": 10
+     {
+      "date": "2026-10-25T18:00:00Z",
+      "min": 21.1,
+      "pts": 12,
+      "reb": 2,
+      "ast": 1,
+      "fg3m": 0
      },
-     "fg3m": {
-      "line": 1.5,
-      "hits": 5,
-      "n": 10
+     {
+      "date": "2026-11-01T18:00:00Z",
+      "min": 29.4,
+      "pts": 18,
+      "reb": 5,
+      "ast": 1,
+      "fg3m": 4
+     },
+     {
+      "date": "2026-11-07T18:00:00Z",
+      "min": 33.0,
+      "pts": 12,
+      "reb": 5,
+      "ast": 0,
+      "fg3m": 2
+     },
+     {
+      "date": "2026-11-15T18:00:00Z",
+      "min": 31.0,
+      "pts": 7,
+      "reb": 3,
+      "ast": 2,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-11-22T18:00:00Z",
+      "min": 27.6,
+      "pts": 11,
+      "reb": 4,
+      "ast": 3,
+      "fg3m": 3
+     },
+     {
+      "date": "2026-12-05T18:00:00Z",
+      "min": 27.2,
+      "pts": 16,
+      "reb": 3,
+      "ast": 4,
+      "fg3m": 4
+     },
+     {
+      "date": "2026-12-08T18:00:00Z",
+      "min": 18.9,
+      "pts": 8,
+      "reb": 3,
+      "ast": 1,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-12-13T18:00:00Z",
+      "min": 30.5,
+      "pts": 13,
+      "reb": 3,
+      "ast": 3,
+      "fg3m": 1
      }
-    }
-   },
-   {
-    "id": "acb-pjsoriano-acb-monbus-obradoiro",
-    "name": "J. Soriano",
-    "gp": 12,
-    "fg3_pct": 0.0,
-    "min": 23.8,
-    "season": {
-     "pts": 14.2,
-     "reb": 7.1,
-     "ast": 0.7,
-     "fg3m": 0.0,
-     "min": 24.0
-    },
-    "recent": {
-     "pts": 14.3,
-     "reb": 7.3,
-     "ast": 0.6,
-     "fg3m": 0.0,
-     "min": 23.8
-    },
-    "proj": {
-     "pts": 14.4,
-     "reb": 6.9,
-     "ast": 0.6,
-     "fg3m": 0.0
-    },
-    "lines": {
+    ],
+    "stats": {
      "pts": {
-      "line": 14.5,
-      "hits": 4,
-      "n": 10
+      "mu": 11.68,
+      "alpha": 0.22,
+      "lines": [
+       {
+        "line": 7.5,
+        "over": 0.714
+       },
+       {
+        "line": 9.5,
+        "over": 0.578
+       },
+       {
+        "line": 11.5,
+        "over": 0.448
+       },
+       {
+        "line": 13.5,
+        "over": 0.335
+       },
+       {
+        "line": 15.5,
+        "over": 0.242
+       }
+      ],
+      "call": {
+       "line": 4.5,
+       "p": 0.892
+      },
+      "call_hits": 10
      },
      "reb": {
-      "line": 6.5,
-      "hits": 7,
-      "n": 10
+      "mu": 3.75,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 1.5,
+        "over": 0.846
+       },
+       {
+        "line": 2.5,
+        "over": 0.676
+       },
+       {
+        "line": 3.5,
+        "over": 0.491
+       },
+       {
+        "line": 4.5,
+        "over": 0.327
+       },
+       {
+        "line": 5.5,
+        "over": 0.203
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "ast": {
-      "line": 0.5,
-      "hits": 5,
-      "n": 10
+      "mu": 1.73,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.797
+       },
+       {
+        "line": 1.5,
+        "over": 0.498
+       },
+       {
+        "line": 2.5,
+        "over": 0.256
+       },
+       {
+        "line": 3.5,
+        "over": 0.113
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "fg3m": {
-      "line": 0.5,
-      "hits": 0,
-      "n": 10
-     }
-    }
-   },
-   {
-    "id": "acb-plmeindl-acb-monbus-obradoiro",
-    "name": "L. Meindl",
-    "gp": 12,
-    "fg3_pct": 0.327,
-    "min": 22.7,
-    "season": {
-     "pts": 10.5,
-     "reb": 6.1,
-     "ast": 2.8,
-     "fg3m": 1.4,
-     "min": 23.1
-    },
-    "recent": {
-     "pts": 10.5,
-     "reb": 6.2,
-     "ast": 3.2,
-     "fg3m": 1.3,
-     "min": 22.7
-    },
-    "proj": {
-     "pts": 10.6,
-     "reb": 5.9,
-     "ast": 2.8,
-     "fg3m": 1.1
-    },
-    "lines": {
-     "pts": {
-      "line": 10.5,
-      "hits": 6,
-      "n": 10
-     },
-     "reb": {
-      "line": 5.5,
-      "hits": 6,
-      "n": 10
-     },
-     "ast": {
-      "line": 2.5,
-      "hits": 5,
-      "n": 10
-     },
-     "fg3m": {
-      "line": 1.5,
-      "hits": 3,
-      "n": 10
+      "mu": 1.52,
+      "alpha": 0.25,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.725
+       },
+       {
+        "line": 1.5,
+        "over": 0.421
+       },
+       {
+        "line": 2.5,
+        "over": 0.212
+       },
+       {
+        "line": 3.5,
+        "over": 0.097
+       }
+      ],
+      "call": null,
+      "call_hits": null
      }
     }
    },
    {
     "id": "acb-pbchildress-acb-monbus-obradoiro",
     "name": "B. Childress",
+    "min": 25.1,
     "gp": 11,
-    "fg3_pct": 0.323,
-    "min": 24.5,
     "season": {
      "pts": 13.2,
      "reb": 1.9,
@@ -545,48 +601,761 @@
      "fg3m": 1.9,
      "min": 24.6
     },
-    "recent": {
-     "pts": 11.6,
-     "reb": 2.0,
-     "ast": 4.7,
-     "fg3m": 1.8,
-     "min": 24.5
-    },
-    "proj": {
-     "pts": 12.3,
-     "reb": 1.9,
-     "ast": 4.3,
-     "fg3m": 1.6
-    },
-    "lines": {
+    "last10": [
+     {
+      "date": "2026-10-04T17:00:00Z",
+      "min": 27.2,
+      "pts": 23,
+      "reb": 2,
+      "ast": 3,
+      "fg3m": 3
+     },
+     {
+      "date": "2026-10-11T17:00:00Z",
+      "min": 19.5,
+      "pts": 7,
+      "reb": 3,
+      "ast": 8,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-10-17T17:00:00Z",
+      "min": 23.6,
+      "pts": 10,
+      "reb": 2,
+      "ast": 4,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-10-25T18:00:00Z",
+      "min": 22.4,
+      "pts": 3,
+      "reb": 0,
+      "ast": 2,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-01T18:00:00Z",
+      "min": 22.1,
+      "pts": 7,
+      "reb": 2,
+      "ast": 8,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-11-07T18:00:00Z",
+      "min": 36.2,
+      "pts": 23,
+      "reb": 3,
+      "ast": 3,
+      "fg3m": 3
+     },
+     {
+      "date": "2026-11-15T18:00:00Z",
+      "min": 20.2,
+      "pts": 15,
+      "reb": 4,
+      "ast": 3,
+      "fg3m": 3
+     },
+     {
+      "date": "2026-11-22T18:00:00Z",
+      "min": 24.7,
+      "pts": 10,
+      "reb": 2,
+      "ast": 4,
+      "fg3m": 3
+     },
+     {
+      "date": "2026-12-05T18:00:00Z",
+      "min": 29.1,
+      "pts": 24,
+      "reb": 1,
+      "ast": 6,
+      "fg3m": 4
+     },
+     {
+      "date": "2026-12-08T18:00:00Z",
+      "min": 23.1,
+      "pts": 5,
+      "reb": 1,
+      "ast": 4,
+      "fg3m": 1
+     }
+    ],
+    "stats": {
      "pts": {
-      "line": 12.5,
-      "hits": 3,
-      "n": 9
+      "mu": 12.8,
+      "alpha": 0.22,
+      "lines": [
+       {
+        "line": 8.5,
+        "over": 0.7
+       },
+       {
+        "line": 10.5,
+        "over": 0.574
+       },
+       {
+        "line": 12.5,
+        "over": 0.454
+       },
+       {
+        "line": 14.5,
+        "over": 0.348
+       },
+       {
+        "line": 16.5,
+        "over": 0.259
+       }
+      ],
+      "call": {
+       "line": 5.5,
+       "p": 0.87
+      },
+      "call_hits": 8
      },
      "reb": {
-      "line": 1.5,
-      "hits": 6,
-      "n": 9
+      "mu": 2.13,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.854
+       },
+       {
+        "line": 1.5,
+        "over": 0.599
+       },
+       {
+        "line": 2.5,
+        "over": 0.353
+       },
+       {
+        "line": 3.5,
+        "over": 0.181
+       },
+       {
+        "line": 4.5,
+        "over": 0.083
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "ast": {
-      "line": 4.5,
-      "hits": 3,
-      "n": 9
+      "mu": 3.86,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 1.5,
+        "over": 0.855
+       },
+       {
+        "line": 2.5,
+        "over": 0.692
+       },
+       {
+        "line": 3.5,
+        "over": 0.51
+       },
+       {
+        "line": 4.5,
+        "over": 0.346
+       },
+       {
+        "line": 5.5,
+        "over": 0.217
+       }
+      ],
+      "call": {
+       "line": 1.5,
+       "p": 0.855
+      },
+      "call_hits": 10
      },
      "fg3m": {
-      "line": 1.5,
-      "hits": 4,
-      "n": 9
+      "mu": 1.65,
+      "alpha": 0.25,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.75
+       },
+       {
+        "line": 1.5,
+        "over": 0.457
+       },
+       {
+        "line": 2.5,
+        "over": 0.242
+       },
+       {
+        "line": 3.5,
+        "over": 0.117
+       }
+      ],
+      "call": null,
+      "call_hits": null
+     }
+    }
+   },
+   {
+    "id": "acb-pmsalash-acb-monbus-obradoiro",
+    "name": "M. Salash",
+    "min": 25.0,
+    "gp": 3,
+    "season": {
+     "pts": 7.3,
+     "reb": 6.0,
+     "ast": 1.7,
+     "fg3m": 1.0,
+     "min": 24.7
+    },
+    "last10": [
+     {
+      "date": "2026-12-05T18:00:00Z",
+      "min": 20.6,
+      "pts": 8,
+      "reb": 6,
+      "ast": 2,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-12-08T18:00:00Z",
+      "min": 26.5,
+      "pts": 8,
+      "reb": 6,
+      "ast": 3,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-12-13T18:00:00Z",
+      "min": 26.9,
+      "pts": 6,
+      "reb": 6,
+      "ast": 0,
+      "fg3m": 1
+     }
+    ],
+    "stats": {
+     "pts": {
+      "mu": 8.06,
+      "alpha": 0.22,
+      "lines": [
+       {
+        "line": 4.5,
+        "over": 0.758
+       },
+       {
+        "line": 6.5,
+        "over": 0.573
+       },
+       {
+        "line": 8.5,
+        "over": 0.4
+       },
+       {
+        "line": 10.5,
+        "over": 0.262
+       },
+       {
+        "line": 12.5,
+        "over": 0.163
+       }
+      ],
+      "call": null,
+      "call_hits": null
+     },
+     "reb": {
+      "mu": 5.65,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 3.5,
+        "over": 0.749
+       },
+       {
+        "line": 4.5,
+        "over": 0.611
+       },
+       {
+        "line": 5.5,
+        "over": 0.471
+       },
+       {
+        "line": 6.5,
+        "over": 0.346
+       },
+       {
+        "line": 7.5,
+        "over": 0.242
+       }
+      ],
+      "call": {
+       "line": 2.5,
+       "p": 0.866
+      },
+      "call_hits": 3
+     },
+     "ast": {
+      "mu": 1.6,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.773
+       },
+       {
+        "line": 1.5,
+        "over": 0.46
+       },
+       {
+        "line": 2.5,
+        "over": 0.223
+       },
+       {
+        "line": 3.5,
+        "over": 0.092
+       }
+      ],
+      "call": null,
+      "call_hits": null
+     },
+     "fg3m": {
+      "mu": 0.92,
+      "alpha": 0.25,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.563
+       },
+       {
+        "line": 1.5,
+        "over": 0.236
+       },
+       {
+        "line": 2.5,
+        "over": 0.084
+       }
+      ],
+      "call": null,
+      "call_hits": null
+     }
+    }
+   },
+   {
+    "id": "acb-pjsoriano-acb-monbus-obradoiro",
+    "name": "J. Soriano",
+    "min": 23.2,
+    "gp": 12,
+    "season": {
+     "pts": 14.2,
+     "reb": 7.1,
+     "ast": 0.7,
+     "fg3m": 0.0,
+     "min": 24.0
+    },
+    "last10": [
+     {
+      "date": "2026-10-11T17:00:00Z",
+      "min": 22.2,
+      "pts": 22,
+      "reb": 9,
+      "ast": 1,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-10-17T17:00:00Z",
+      "min": 25.3,
+      "pts": 7,
+      "reb": 9,
+      "ast": 0,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-10-25T18:00:00Z",
+      "min": 19.6,
+      "pts": 16,
+      "reb": 9,
+      "ast": 1,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-01T18:00:00Z",
+      "min": 27.8,
+      "pts": 22,
+      "reb": 4,
+      "ast": 0,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-07T18:00:00Z",
+      "min": 38.2,
+      "pts": 30,
+      "reb": 7,
+      "ast": 1,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-15T18:00:00Z",
+      "min": 18.8,
+      "pts": 8,
+      "reb": 3,
+      "ast": 1,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-22T18:00:00Z",
+      "min": 21.6,
+      "pts": 5,
+      "reb": 3,
+      "ast": 2,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-05T18:00:00Z",
+      "min": 20.1,
+      "pts": 12,
+      "reb": 7,
+      "ast": 0,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-08T18:00:00Z",
+      "min": 19.9,
+      "pts": 10,
+      "reb": 10,
+      "ast": 0,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-13T18:00:00Z",
+      "min": 24.3,
+      "pts": 11,
+      "reb": 12,
+      "ast": 0,
+      "fg3m": 0
+     }
+    ],
+    "stats": {
+     "pts": {
+      "mu": 12.95,
+      "alpha": 0.22,
+      "lines": [
+       {
+        "line": 8.5,
+        "over": 0.707
+       },
+       {
+        "line": 10.5,
+        "over": 0.582
+       },
+       {
+        "line": 12.5,
+        "over": 0.462
+       },
+       {
+        "line": 14.5,
+        "over": 0.356
+       },
+       {
+        "line": 16.5,
+        "over": 0.267
+       }
+      ],
+      "call": {
+       "line": 5.5,
+       "p": 0.874
+      },
+      "call_hits": 9
+     },
+     "reb": {
+      "mu": 6.74,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 4.5,
+        "over": 0.728
+       },
+       {
+        "line": 5.5,
+        "over": 0.605
+       },
+       {
+        "line": 6.5,
+        "over": 0.482
+       },
+       {
+        "line": 7.5,
+        "over": 0.368
+       },
+       {
+        "line": 8.5,
+        "over": 0.271
+       }
+      ],
+      "call": {
+       "line": 2.5,
+       "p": 0.919
+      },
+      "call_hits": 10
+     },
+     "ast": {
+      "mu": 0.66,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.473
+       },
+       {
+        "line": 1.5,
+        "over": 0.146
+       },
+       {
+        "line": 2.5,
+        "over": 0.034
+       }
+      ],
+      "call": null,
+      "call_hits": null
+     },
+     "fg3m": {
+      "mu": 0.09,
+      "alpha": 0.25,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.082
+       },
+       {
+        "line": 1.5,
+        "over": 0.004
+       },
+       {
+        "line": 2.5,
+        "over": 0.0
+       }
+      ],
+      "call": null,
+      "call_hits": null
+     }
+    }
+   },
+   {
+    "id": "acb-plmeindl-acb-monbus-obradoiro",
+    "name": "L. Meindl",
+    "min": 22.2,
+    "gp": 12,
+    "season": {
+     "pts": 10.5,
+     "reb": 6.1,
+     "ast": 2.8,
+     "fg3m": 1.4,
+     "min": 23.1
+    },
+    "last10": [
+     {
+      "date": "2026-10-11T17:00:00Z",
+      "min": 20.9,
+      "pts": 11,
+      "reb": 8,
+      "ast": 4,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-10-17T17:00:00Z",
+      "min": 17.2,
+      "pts": 7,
+      "reb": 7,
+      "ast": 2,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-10-25T18:00:00Z",
+      "min": 22.0,
+      "pts": 19,
+      "reb": 1,
+      "ast": 2,
+      "fg3m": 5
+     },
+     {
+      "date": "2026-11-01T18:00:00Z",
+      "min": 30.1,
+      "pts": 11,
+      "reb": 11,
+      "ast": 5,
+      "fg3m": 2
+     },
+     {
+      "date": "2026-11-07T18:00:00Z",
+      "min": 29.1,
+      "pts": 15,
+      "reb": 9,
+      "ast": 4,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-11-15T18:00:00Z",
+      "min": 27.4,
+      "pts": 15,
+      "reb": 9,
+      "ast": 2,
+      "fg3m": 2
+     },
+     {
+      "date": "2026-11-22T18:00:00Z",
+      "min": 21.9,
+      "pts": 7,
+      "reb": 2,
+      "ast": 2,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-05T18:00:00Z",
+      "min": 16.6,
+      "pts": 6,
+      "reb": 4,
+      "ast": 2,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-12-08T18:00:00Z",
+      "min": 24.4,
+      "pts": 12,
+      "reb": 8,
+      "ast": 4,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-13T18:00:00Z",
+      "min": 17.8,
+      "pts": 2,
+      "reb": 3,
+      "ast": 5,
+      "fg3m": 0
+     }
+    ],
+    "stats": {
+     "pts": {
+      "mu": 9.66,
+      "alpha": 0.22,
+      "lines": [
+       {
+        "line": 5.5,
+        "over": 0.761
+       },
+       {
+        "line": 7.5,
+        "over": 0.602
+       },
+       {
+        "line": 9.5,
+        "over": 0.448
+       },
+       {
+        "line": 11.5,
+        "over": 0.317
+       },
+       {
+        "line": 13.5,
+        "over": 0.215
+       }
+      ],
+      "call": null,
+      "call_hits": null
+     },
+     "reb": {
+      "mu": 5.64,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 3.5,
+        "over": 0.748
+       },
+       {
+        "line": 4.5,
+        "over": 0.61
+       },
+       {
+        "line": 5.5,
+        "over": 0.471
+       },
+       {
+        "line": 6.5,
+        "over": 0.345
+       },
+       {
+        "line": 7.5,
+        "over": 0.241
+       }
+      ],
+      "call": {
+       "line": 2.5,
+       "p": 0.866
+      },
+      "call_hits": 8
+     },
+     "ast": {
+      "mu": 2.47,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.89
+       },
+       {
+        "line": 1.5,
+        "over": 0.673
+       },
+       {
+        "line": 2.5,
+        "over": 0.436
+       },
+       {
+        "line": 3.5,
+        "over": 0.248
+       },
+       {
+        "line": 4.5,
+        "over": 0.126
+       }
+      ],
+      "call": null,
+      "call_hits": null
+     },
+     "fg3m": {
+      "mu": 1.07,
+      "alpha": 0.25,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.613
+       },
+       {
+        "line": 1.5,
+        "over": 0.286
+       },
+       {
+        "line": 2.5,
+        "over": 0.113
+       },
+       {
+        "line": 3.5,
+        "over": 0.04
+       }
+      ],
+      "call": null,
+      "call_hits": null
      }
     }
    },
    {
     "id": "acb-pybarrueta-acb-monbus-obradoiro",
     "name": "Y. Barrueta",
+    "min": 21.1,
     "gp": 12,
-    "fg3_pct": 0.319,
-    "min": 21.3,
     "season": {
      "pts": 9.8,
      "reb": 2.7,
@@ -594,48 +1363,196 @@
      "fg3m": 1.8,
      "min": 21.7
     },
-    "recent": {
-     "pts": 9.3,
-     "reb": 2.8,
-     "ast": 0.8,
-     "fg3m": 1.7,
-     "min": 21.3
-    },
-    "proj": {
-     "pts": 9.6,
-     "reb": 2.6,
-     "ast": 0.8,
-     "fg3m": 1.5
-    },
-    "lines": {
+    "last10": [
+     {
+      "date": "2026-10-11T17:00:00Z",
+      "min": 15.5,
+      "pts": 5,
+      "reb": 2,
+      "ast": 1,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-10-17T17:00:00Z",
+      "min": 22.7,
+      "pts": 13,
+      "reb": 2,
+      "ast": 2,
+      "fg3m": 3
+     },
+     {
+      "date": "2026-10-25T18:00:00Z",
+      "min": 25.4,
+      "pts": 3,
+      "reb": 2,
+      "ast": 0,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-11-01T18:00:00Z",
+      "min": 21.7,
+      "pts": 11,
+      "reb": 3,
+      "ast": 1,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-11-07T18:00:00Z",
+      "min": 31.8,
+      "pts": 8,
+      "reb": 5,
+      "ast": 1,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-15T18:00:00Z",
+      "min": 12.6,
+      "pts": 0,
+      "reb": 4,
+      "ast": 0,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-22T18:00:00Z",
+      "min": 21.4,
+      "pts": 18,
+      "reb": 3,
+      "ast": 0,
+      "fg3m": 3
+     },
+     {
+      "date": "2026-12-05T18:00:00Z",
+      "min": 20.9,
+      "pts": 16,
+      "reb": 2,
+      "ast": 2,
+      "fg3m": 4
+     },
+     {
+      "date": "2026-12-08T18:00:00Z",
+      "min": 18.9,
+      "pts": 8,
+      "reb": 3,
+      "ast": 1,
+      "fg3m": 2
+     },
+     {
+      "date": "2026-12-13T18:00:00Z",
+      "min": 22.2,
+      "pts": 11,
+      "reb": 2,
+      "ast": 0,
+      "fg3m": 2
+     }
+    ],
+    "stats": {
      "pts": {
-      "line": 9.5,
-      "hits": 5,
-      "n": 10
+      "mu": 9.38,
+      "alpha": 0.22,
+      "lines": [
+       {
+        "line": 5.5,
+        "over": 0.746
+       },
+       {
+        "line": 7.5,
+        "over": 0.583
+       },
+       {
+        "line": 9.5,
+        "over": 0.427
+       },
+       {
+        "line": 11.5,
+        "over": 0.298
+       },
+       {
+        "line": 13.5,
+        "over": 0.199
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "reb": {
-      "line": 2.5,
-      "hits": 5,
-      "n": 10
+      "mu": 2.72,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.91
+       },
+       {
+        "line": 1.5,
+        "over": 0.717
+       },
+       {
+        "line": 2.5,
+        "over": 0.491
+       },
+       {
+        "line": 3.5,
+        "over": 0.297
+       },
+       {
+        "line": 4.5,
+        "over": 0.162
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "ast": {
-      "line": 0.5,
-      "hits": 6,
-      "n": 10
+      "mu": 0.95,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.596
+       },
+       {
+        "line": 1.5,
+        "over": 0.246
+       },
+       {
+        "line": 2.5,
+        "over": 0.079
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "fg3m": {
-      "line": 1.5,
-      "hits": 5,
-      "n": 10
+      "mu": 1.49,
+      "alpha": 0.25,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.718
+       },
+       {
+        "line": 1.5,
+        "over": 0.412
+       },
+       {
+        "line": 2.5,
+        "over": 0.204
+       },
+       {
+        "line": 3.5,
+        "over": 0.092
+       }
+      ],
+      "call": null,
+      "call_hits": null
      }
     }
    },
    {
     "id": "acb-pagaln-acb-monbus-obradoiro",
     "name": "A. Galán",
+    "min": 17.1,
     "gp": 12,
-    "fg3_pct": 0.259,
-    "min": 17.8,
     "season": {
      "pts": 5.0,
      "reb": 2.3,
@@ -643,48 +1560,192 @@
      "fg3m": 0.6,
      "min": 17.8
     },
-    "recent": {
-     "pts": 5.6,
-     "reb": 2.2,
-     "ast": 0.8,
-     "fg3m": 0.7,
-     "min": 17.8
-    },
-    "proj": {
-     "pts": 5.4,
-     "reb": 2.1,
-     "ast": 0.7,
-     "fg3m": 0.6
-    },
-    "lines": {
+    "last10": [
+     {
+      "date": "2026-10-11T17:00:00Z",
+      "min": 24.5,
+      "pts": 11,
+      "reb": 3,
+      "ast": 0,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-10-17T17:00:00Z",
+      "min": 20.0,
+      "pts": 0,
+      "reb": 4,
+      "ast": 2,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-10-25T18:00:00Z",
+      "min": 14.9,
+      "pts": 7,
+      "reb": 3,
+      "ast": 3,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-11-01T18:00:00Z",
+      "min": 14.6,
+      "pts": 4,
+      "reb": 1,
+      "ast": 0,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-07T18:00:00Z",
+      "min": 16.4,
+      "pts": 4,
+      "reb": 4,
+      "ast": 0,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-15T18:00:00Z",
+      "min": 17.0,
+      "pts": 4,
+      "reb": 1,
+      "ast": 2,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-22T18:00:00Z",
+      "min": 22.0,
+      "pts": 11,
+      "reb": 3,
+      "ast": 1,
+      "fg3m": 3
+     },
+     {
+      "date": "2026-12-05T18:00:00Z",
+      "min": 19.4,
+      "pts": 5,
+      "reb": 1,
+      "ast": 0,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-08T18:00:00Z",
+      "min": 15.7,
+      "pts": 5,
+      "reb": 1,
+      "ast": 0,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-12-13T18:00:00Z",
+      "min": 13.1,
+      "pts": 5,
+      "reb": 1,
+      "ast": 0,
+      "fg3m": 1
+     }
+    ],
+    "stats": {
      "pts": {
-      "line": 5.5,
-      "hits": 3,
-      "n": 10
+      "mu": 5.12,
+      "alpha": 0.22,
+      "lines": [
+       {
+        "line": 1.5,
+        "over": 0.89
+       },
+       {
+        "line": 3.5,
+        "over": 0.642
+       },
+       {
+        "line": 5.5,
+        "over": 0.39
+       },
+       {
+        "line": 7.5,
+        "over": 0.209
+       },
+       {
+        "line": 9.5,
+        "over": 0.101
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "reb": {
-      "line": 2.5,
-      "hits": 5,
-      "n": 10
+      "mu": 2.22,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.865
+       },
+       {
+        "line": 1.5,
+        "over": 0.621
+       },
+       {
+        "line": 2.5,
+        "over": 0.376
+       },
+       {
+        "line": 3.5,
+        "over": 0.199
+       },
+       {
+        "line": 4.5,
+        "over": 0.094
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "ast": {
-      "line": 0.5,
-      "hits": 4,
-      "n": 10
+      "mu": 0.7,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.491
+       },
+       {
+        "line": 1.5,
+        "over": 0.159
+       },
+       {
+        "line": 2.5,
+        "over": 0.039
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "fg3m": {
-      "line": 0.5,
-      "hits": 5,
-      "n": 10
+      "mu": 0.55,
+      "alpha": 0.25,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.401
+       },
+       {
+        "line": 1.5,
+        "over": 0.113
+       },
+       {
+        "line": 2.5,
+        "over": 0.026
+       }
+      ],
+      "call": null,
+      "call_hits": null
      }
     }
    },
    {
     "id": "acb-pcagada-acb-monbus-obradoiro",
     "name": "C. Agada",
+    "min": 16.9,
     "gp": 12,
-    "fg3_pct": 0.286,
-    "min": 17.3,
     "season": {
      "pts": 8.9,
      "reb": 2.8,
@@ -692,48 +1753,200 @@
      "fg3m": 0.8,
      "min": 17.4
     },
-    "recent": {
-     "pts": 8.4,
-     "reb": 2.5,
-     "ast": 2.9,
-     "fg3m": 0.7,
-     "min": 17.3
-    },
-    "proj": {
-     "pts": 8.7,
-     "reb": 2.5,
-     "ast": 2.9,
-     "fg3m": 0.6
-    },
-    "lines": {
+    "last10": [
+     {
+      "date": "2026-10-11T17:00:00Z",
+      "min": 17.9,
+      "pts": 12,
+      "reb": 2,
+      "ast": 2,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-10-17T17:00:00Z",
+      "min": 15.7,
+      "pts": 5,
+      "reb": 3,
+      "ast": 4,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-10-25T18:00:00Z",
+      "min": 19.1,
+      "pts": 6,
+      "reb": 1,
+      "ast": 5,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-01T18:00:00Z",
+      "min": 19.4,
+      "pts": 11,
+      "reb": 1,
+      "ast": 3,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-07T18:00:00Z",
+      "min": 23.2,
+      "pts": 2,
+      "reb": 2,
+      "ast": 2,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-15T18:00:00Z",
+      "min": 16.9,
+      "pts": 12,
+      "reb": 3,
+      "ast": 5,
+      "fg3m": 2
+     },
+     {
+      "date": "2026-11-22T18:00:00Z",
+      "min": 15.5,
+      "pts": 13,
+      "reb": 3,
+      "ast": 4,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-12-05T18:00:00Z",
+      "min": 8.4,
+      "pts": 2,
+      "reb": 2,
+      "ast": 1,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-08T18:00:00Z",
+      "min": 17.9,
+      "pts": 11,
+      "reb": 4,
+      "ast": 1,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-12-13T18:00:00Z",
+      "min": 18.7,
+      "pts": 10,
+      "reb": 4,
+      "ast": 2,
+      "fg3m": 2
+     }
+    ],
+    "stats": {
      "pts": {
-      "line": 8.5,
-      "hits": 6,
-      "n": 10
+      "mu": 8.34,
+      "alpha": 0.22,
+      "lines": [
+       {
+        "line": 4.5,
+        "over": 0.774
+       },
+       {
+        "line": 6.5,
+        "over": 0.594
+       },
+       {
+        "line": 8.5,
+        "over": 0.423
+       },
+       {
+        "line": 10.5,
+        "over": 0.283
+       },
+       {
+        "line": 12.5,
+        "over": 0.18
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "reb": {
-      "line": 2.5,
-      "hits": 5,
-      "n": 10
+      "mu": 2.72,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.91
+       },
+       {
+        "line": 1.5,
+        "over": 0.717
+       },
+       {
+        "line": 2.5,
+        "over": 0.491
+       },
+       {
+        "line": 3.5,
+        "over": 0.297
+       },
+       {
+        "line": 4.5,
+        "over": 0.162
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "ast": {
-      "line": 2.5,
-      "hits": 5,
-      "n": 10
+      "mu": 2.65,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.905
+       },
+       {
+        "line": 1.5,
+        "over": 0.706
+       },
+       {
+        "line": 2.5,
+        "over": 0.476
+       },
+       {
+        "line": 3.5,
+        "over": 0.283
+       },
+       {
+        "line": 4.5,
+        "over": 0.152
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "fg3m": {
-      "line": 0.5,
-      "hits": 5,
-      "n": 10
+      "mu": 0.71,
+      "alpha": 0.25,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.481
+       },
+       {
+        "line": 1.5,
+        "over": 0.167
+       },
+       {
+        "line": 2.5,
+        "over": 0.048
+       }
+      ],
+      "call": null,
+      "call_hits": null
      }
     }
    },
    {
     "id": "acb-pfdosanjos-acb-monbus-obradoiro",
     "name": "F. Dos Anjos",
+    "min": 15.7,
     "gp": 12,
-    "fg3_pct": null,
-    "min": 14.9,
     "season": {
      "pts": 7.1,
      "reb": 4.0,
@@ -741,48 +1954,195 @@
      "fg3m": 0.0,
      "min": 15.3
     },
-    "recent": {
-     "pts": 6.4,
-     "reb": 3.4,
-     "ast": 0.1,
-     "fg3m": 0.0,
-     "min": 14.9
-    },
-    "proj": {
-     "pts": 6.7,
-     "reb": 3.5,
-     "ast": 0.1,
-     "fg3m": 0.0
-    },
-    "lines": {
+    "last10": [
+     {
+      "date": "2026-10-11T17:00:00Z",
+      "min": 14.3,
+      "pts": 10,
+      "reb": 1,
+      "ast": 0,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-10-17T17:00:00Z",
+      "min": 11.7,
+      "pts": 4,
+      "reb": 4,
+      "ast": 0,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-10-25T18:00:00Z",
+      "min": 12.1,
+      "pts": 1,
+      "reb": 3,
+      "ast": 0,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-01T18:00:00Z",
+      "min": 11.6,
+      "pts": 2,
+      "reb": 2,
+      "ast": 1,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-07T18:00:00Z",
+      "min": 11.8,
+      "pts": 2,
+      "reb": 3,
+      "ast": 0,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-15T18:00:00Z",
+      "min": 19.2,
+      "pts": 12,
+      "reb": 5,
+      "ast": 0,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-22T18:00:00Z",
+      "min": 18.4,
+      "pts": 10,
+      "reb": 6,
+      "ast": 0,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-05T18:00:00Z",
+      "min": 18.0,
+      "pts": 8,
+      "reb": 3,
+      "ast": 0,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-08T18:00:00Z",
+      "min": 16.3,
+      "pts": 7,
+      "reb": 2,
+      "ast": 0,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-13T18:00:00Z",
+      "min": 15.7,
+      "pts": 8,
+      "reb": 5,
+      "ast": 0,
+      "fg3m": 0
+     }
+    ],
+    "stats": {
      "pts": {
-      "line": 6.5,
-      "hits": 6,
-      "n": 10
+      "mu": 7.0,
+      "alpha": 0.22,
+      "lines": [
+       {
+        "line": 3.5,
+        "over": 0.79
+       },
+       {
+        "line": 5.5,
+        "over": 0.584
+       },
+       {
+        "line": 7.5,
+        "over": 0.391
+       },
+       {
+        "line": 9.5,
+        "over": 0.241
+       },
+       {
+        "line": 11.5,
+        "over": 0.14
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "reb": {
-      "line": 3.5,
-      "hits": 4,
-      "n": 10
+      "mu": 3.83,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 1.5,
+        "over": 0.853
+       },
+       {
+        "line": 2.5,
+        "over": 0.689
+       },
+       {
+        "line": 3.5,
+        "over": 0.506
+       },
+       {
+        "line": 4.5,
+        "over": 0.342
+       },
+       {
+        "line": 5.5,
+        "over": 0.214
+       }
+      ],
+      "call": {
+       "line": 1.5,
+       "p": 0.853
+      },
+      "call_hits": 9
      },
      "ast": {
-      "line": 0.5,
-      "hits": 1,
-      "n": 10
+      "mu": 0.33,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.275
+       },
+       {
+        "line": 1.5,
+        "over": 0.045
+       },
+       {
+        "line": 2.5,
+        "over": 0.006
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "fg3m": {
-      "line": 0.5,
-      "hits": 0,
-      "n": 10
+      "mu": 0.09,
+      "alpha": 0.25,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.082
+       },
+       {
+        "line": 1.5,
+        "over": 0.004
+       },
+       {
+        "line": 2.5,
+        "over": 0.0
+       }
+      ],
+      "call": null,
+      "call_hits": null
      }
     }
    },
    {
     "id": "acb-psquintela-acb-monbus-obradoiro",
     "name": "S. Quintela",
+    "min": 14.0,
     "gp": 12,
-    "fg3_pct": 0.143,
-    "min": 13.3,
     "season": {
      "pts": 4.1,
      "reb": 1.5,
@@ -790,39 +2150,184 @@
      "fg3m": 0.2,
      "min": 13.2
     },
-    "recent": {
-     "pts": 4.2,
-     "reb": 1.6,
-     "ast": 2.2,
-     "fg3m": 0.1,
-     "min": 13.3
-    },
-    "proj": {
-     "pts": 4.2,
-     "reb": 1.5,
-     "ast": 2.0,
-     "fg3m": 0.1
-    },
-    "lines": {
+    "last10": [
+     {
+      "date": "2026-10-11T17:00:00Z",
+      "min": 16.2,
+      "pts": 2,
+      "reb": 0,
+      "ast": 3,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-10-17T17:00:00Z",
+      "min": 15.3,
+      "pts": 7,
+      "reb": 4,
+      "ast": 4,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-10-25T18:00:00Z",
+      "min": 9.9,
+      "pts": 4,
+      "reb": 0,
+      "ast": 1,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-01T18:00:00Z",
+      "min": 14.4,
+      "pts": 4,
+      "reb": 2,
+      "ast": 1,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-07T18:00:00Z",
+      "min": 9.8,
+      "pts": 0,
+      "reb": 1,
+      "ast": 0,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-15T18:00:00Z",
+      "min": 6.9,
+      "pts": 4,
+      "reb": 0,
+      "ast": 0,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-22T18:00:00Z",
+      "min": 12.2,
+      "pts": 2,
+      "reb": 0,
+      "ast": 4,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-05T18:00:00Z",
+      "min": 13.1,
+      "pts": 5,
+      "reb": 3,
+      "ast": 2,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-08T18:00:00Z",
+      "min": 14.2,
+      "pts": 3,
+      "reb": 3,
+      "ast": 3,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-13T18:00:00Z",
+      "min": 21.2,
+      "pts": 11,
+      "reb": 3,
+      "ast": 4,
+      "fg3m": 0
+     }
+    ],
+    "stats": {
      "pts": {
-      "line": 4.5,
-      "hits": 3,
-      "n": 10
+      "mu": 4.59,
+      "alpha": 0.22,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.958
+       },
+       {
+        "line": 2.5,
+        "over": 0.729
+       },
+       {
+        "line": 4.5,
+        "over": 0.445
+       },
+       {
+        "line": 6.5,
+        "over": 0.231
+       },
+       {
+        "line": 8.5,
+        "over": 0.107
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "reb": {
-      "line": 1.5,
-      "hits": 5,
-      "n": 10
+      "mu": 1.75,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.801
+       },
+       {
+        "line": 1.5,
+        "over": 0.505
+       },
+       {
+        "line": 2.5,
+        "over": 0.261
+       },
+       {
+        "line": 3.5,
+        "over": 0.116
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "ast": {
-      "line": 1.5,
-      "hits": 6,
-      "n": 10
+      "mu": 1.84,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.815
+       },
+       {
+        "line": 1.5,
+        "over": 0.527
+       },
+       {
+        "line": 2.5,
+        "over": 0.282
+       },
+       {
+        "line": 3.5,
+        "over": 0.13
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "fg3m": {
-      "line": 0.5,
-      "hits": 1,
-      "n": 10
+      "mu": 0.2,
+      "alpha": 0.25,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.174
+       },
+       {
+        "line": 1.5,
+        "over": 0.02
+       },
+       {
+        "line": 2.5,
+        "over": 0.002
+       }
+      ],
+      "call": null,
+      "call_hits": null
      }
     }
    }
@@ -831,9 +2336,8 @@
    {
     "id": "acb-pmforrest-acb-ucam-murcia",
     "name": "M. Forrest",
-    "gp": 12,
-    "fg3_pct": 0.434,
     "min": 25.3,
+    "gp": 12,
     "season": {
      "pts": 17.2,
      "reb": 1.8,
@@ -841,48 +2345,410 @@
      "fg3m": 3.6,
      "min": 23.3
     },
-    "recent": {
-     "pts": 18.1,
-     "reb": 1.7,
-     "ast": 2.3,
-     "fg3m": 3.9,
-     "min": 25.3
-    },
-    "proj": {
-     "pts": 18.0,
-     "reb": 1.8,
-     "ast": 2.7,
-     "fg3m": 4.0
-    },
-    "lines": {
+    "last10": [
+     {
+      "date": "2026-10-11T17:00:00Z",
+      "min": 32.3,
+      "pts": 8,
+      "reb": 2,
+      "ast": 3,
+      "fg3m": 2
+     },
+     {
+      "date": "2026-10-18T17:00:00Z",
+      "min": 21.6,
+      "pts": 18,
+      "reb": 0,
+      "ast": 2,
+      "fg3m": 4
+     },
+     {
+      "date": "2026-10-24T17:00:00Z",
+      "min": 22.4,
+      "pts": 22,
+      "reb": 0,
+      "ast": 2,
+      "fg3m": 5
+     },
+     {
+      "date": "2026-10-31T18:00:00Z",
+      "min": 21.3,
+      "pts": 22,
+      "reb": 1,
+      "ast": 2,
+      "fg3m": 5
+     },
+     {
+      "date": "2026-11-08T18:00:00Z",
+      "min": 25.3,
+      "pts": 7,
+      "reb": 1,
+      "ast": 3,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-11-15T18:00:00Z",
+      "min": 26.1,
+      "pts": 29,
+      "reb": 3,
+      "ast": 2,
+      "fg3m": 6
+     },
+     {
+      "date": "2026-11-21T18:00:00Z",
+      "min": 27.8,
+      "pts": 20,
+      "reb": 5,
+      "ast": 2,
+      "fg3m": 4
+     },
+     {
+      "date": "2026-12-06T18:00:00Z",
+      "min": 28.8,
+      "pts": 23,
+      "reb": 2,
+      "ast": 5,
+      "fg3m": 6
+     },
+     {
+      "date": "2026-12-10T18:00:00Z",
+      "min": 20.3,
+      "pts": 12,
+      "reb": 2,
+      "ast": 0,
+      "fg3m": 2
+     },
+     {
+      "date": "2026-12-13T18:00:00Z",
+      "min": 26.9,
+      "pts": 20,
+      "reb": 1,
+      "ast": 2,
+      "fg3m": 4
+     }
+    ],
+    "stats": {
      "pts": {
-      "line": 17.5,
-      "hits": 7,
-      "n": 10
+      "mu": 18.42,
+      "alpha": 0.22,
+      "lines": [
+       {
+        "line": 14.5,
+        "over": 0.608
+       },
+       {
+        "line": 16.5,
+        "over": 0.518
+       },
+       {
+        "line": 18.5,
+        "over": 0.434
+       },
+       {
+        "line": 20.5,
+        "over": 0.357
+       },
+       {
+        "line": 22.5,
+        "over": 0.29
+       }
+      ],
+      "call": {
+       "line": 8.5,
+       "p": 0.865
+      },
+      "call_hits": 8
      },
      "reb": {
-      "line": 1.5,
-      "hits": 5,
-      "n": 10
+      "mu": 2.21,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.864
+       },
+       {
+        "line": 1.5,
+        "over": 0.617
+       },
+       {
+        "line": 2.5,
+        "over": 0.373
+       },
+       {
+        "line": 3.5,
+        "over": 0.196
+       },
+       {
+        "line": 4.5,
+        "over": 0.092
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "ast": {
-      "line": 2.5,
-      "hits": 3,
-      "n": 10
+      "mu": 2.56,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.898
+       },
+       {
+        "line": 1.5,
+        "over": 0.69
+       },
+       {
+        "line": 2.5,
+        "over": 0.456
+       },
+       {
+        "line": 3.5,
+        "over": 0.265
+       },
+       {
+        "line": 4.5,
+        "over": 0.139
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "fg3m": {
-      "line": 4.5,
-      "hits": 4,
-      "n": 10
+      "mu": 4.05,
+      "alpha": 0.25,
+      "lines": [
+       {
+        "line": 2.5,
+        "over": 0.662
+       },
+       {
+        "line": 3.5,
+        "over": 0.507
+       },
+       {
+        "line": 4.5,
+        "over": 0.37
+       },
+       {
+        "line": 5.5,
+        "over": 0.26
+       },
+       {
+        "line": 6.5,
+        "over": 0.177
+       }
+      ],
+      "call": {
+       "line": 0.5,
+       "p": 0.939
+      },
+      "call_hits": 10
+     }
+    }
+   },
+   {
+    "id": "acb-phsantroos-acb-ucam-murcia",
+    "name": "H. Sant-Roos",
+    "min": 23.0,
+    "gp": 9,
+    "season": {
+     "pts": 9.0,
+     "reb": 5.0,
+     "ast": 1.4,
+     "fg3m": 1.4,
+     "min": 22.7
+    },
+    "last10": [
+     {
+      "date": "2026-10-11T17:00:00Z",
+      "min": 18.3,
+      "pts": 4,
+      "reb": 4,
+      "ast": 1,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-10-18T17:00:00Z",
+      "min": 14.2,
+      "pts": 3,
+      "reb": 1,
+      "ast": 1,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-10-31T18:00:00Z",
+      "min": 21.6,
+      "pts": 24,
+      "reb": 5,
+      "ast": 1,
+      "fg3m": 5
+     },
+     {
+      "date": "2026-11-08T18:00:00Z",
+      "min": 25.5,
+      "pts": 10,
+      "reb": 7,
+      "ast": 0,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-11-15T18:00:00Z",
+      "min": 27.6,
+      "pts": 10,
+      "reb": 6,
+      "ast": 0,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-11-21T18:00:00Z",
+      "min": 32.6,
+      "pts": 9,
+      "reb": 8,
+      "ast": 4,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-06T18:00:00Z",
+      "min": 21.7,
+      "pts": 7,
+      "reb": 3,
+      "ast": 2,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-12-10T18:00:00Z",
+      "min": 25.1,
+      "pts": 8,
+      "reb": 9,
+      "ast": 1,
+      "fg3m": 2
+     },
+     {
+      "date": "2026-12-13T18:00:00Z",
+      "min": 17.4,
+      "pts": 6,
+      "reb": 2,
+      "ast": 3,
+      "fg3m": 1
+     }
+    ],
+    "stats": {
+     "pts": {
+      "mu": 9.27,
+      "alpha": 0.22,
+      "lines": [
+       {
+        "line": 5.5,
+        "over": 0.741
+       },
+       {
+        "line": 7.5,
+        "over": 0.575
+       },
+       {
+        "line": 9.5,
+        "over": 0.42
+       },
+       {
+        "line": 11.5,
+        "over": 0.29
+       },
+       {
+        "line": 13.5,
+        "over": 0.193
+       }
+      ],
+      "call": null,
+      "call_hits": null
+     },
+     "reb": {
+      "mu": 5.2,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 3.5,
+        "over": 0.702
+       },
+       {
+        "line": 4.5,
+        "over": 0.553
+       },
+       {
+        "line": 5.5,
+        "over": 0.41
+       },
+       {
+        "line": 6.5,
+        "over": 0.289
+       },
+       {
+        "line": 7.5,
+        "over": 0.193
+       }
+      ],
+      "call": {
+       "line": 1.5,
+       "p": 0.933
+      },
+      "call_hits": 8
+     },
+     "ast": {
+      "mu": 1.71,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.794
+       },
+       {
+        "line": 1.5,
+        "over": 0.492
+       },
+       {
+        "line": 2.5,
+        "over": 0.251
+       },
+       {
+        "line": 3.5,
+        "over": 0.109
+       }
+      ],
+      "call": null,
+      "call_hits": null
+     },
+     "fg3m": {
+      "mu": 1.53,
+      "alpha": 0.25,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.727
+       },
+       {
+        "line": 1.5,
+        "over": 0.425
+       },
+       {
+        "line": 2.5,
+        "over": 0.215
+       },
+       {
+        "line": 3.5,
+        "over": 0.099
+       }
+      ],
+      "call": null,
+      "call_hits": null
      }
     }
    },
    {
     "id": "acb-pdennis-acb-ucam-murcia",
     "name": "D. Ennis",
+    "min": 22.5,
     "gp": 12,
-    "fg3_pct": 0.304,
-    "min": 23.3,
     "season": {
      "pts": 13.4,
      "reb": 2.6,
@@ -890,48 +2756,207 @@
      "fg3m": 1.4,
      "min": 21.9
     },
-    "recent": {
-     "pts": 14.5,
-     "reb": 2.9,
-     "ast": 2.4,
-     "fg3m": 1.5,
-     "min": 23.3
-    },
-    "proj": {
-     "pts": 14.2,
-     "reb": 2.9,
-     "ast": 2.7,
-     "fg3m": 1.6
-    },
-    "lines": {
+    "last10": [
+     {
+      "date": "2026-10-11T17:00:00Z",
+      "min": 29.2,
+      "pts": 14,
+      "reb": 3,
+      "ast": 3,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-10-18T17:00:00Z",
+      "min": 21.0,
+      "pts": 28,
+      "reb": 2,
+      "ast": 0,
+      "fg3m": 5
+     },
+     {
+      "date": "2026-10-24T17:00:00Z",
+      "min": 26.2,
+      "pts": 24,
+      "reb": 4,
+      "ast": 4,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-10-31T18:00:00Z",
+      "min": 21.1,
+      "pts": 19,
+      "reb": 1,
+      "ast": 2,
+      "fg3m": 3
+     },
+     {
+      "date": "2026-11-08T18:00:00Z",
+      "min": 27.4,
+      "pts": 15,
+      "reb": 1,
+      "ast": 1,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-11-15T18:00:00Z",
+      "min": 24.1,
+      "pts": 7,
+      "reb": 5,
+      "ast": 3,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-11-21T18:00:00Z",
+      "min": 22.8,
+      "pts": 7,
+      "reb": 4,
+      "ast": 2,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-12-06T18:00:00Z",
+      "min": 15.3,
+      "pts": 0,
+      "reb": 1,
+      "ast": 2,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-10T18:00:00Z",
+      "min": 26.5,
+      "pts": 15,
+      "reb": 5,
+      "ast": 5,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-12-13T18:00:00Z",
+      "min": 19.7,
+      "pts": 16,
+      "reb": 3,
+      "ast": 2,
+      "fg3m": 2
+     }
+    ],
+    "stats": {
      "pts": {
-      "line": 14.5,
-      "hits": 6,
-      "n": 10
+      "mu": 13.39,
+      "alpha": 0.22,
+      "lines": [
+       {
+        "line": 9.5,
+        "over": 0.665
+       },
+       {
+        "line": 11.5,
+        "over": 0.544
+       },
+       {
+        "line": 13.5,
+        "over": 0.431
+       },
+       {
+        "line": 15.5,
+        "over": 0.332
+       },
+       {
+        "line": 17.5,
+        "over": 0.249
+       }
+      ],
+      "call": {
+       "line": 5.5,
+       "p": 0.884
+      },
+      "call_hits": 9
      },
      "reb": {
-      "line": 2.5,
-      "hits": 6,
-      "n": 10
+      "mu": 2.97,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.926
+       },
+       {
+        "line": 1.5,
+        "over": 0.756
+       },
+       {
+        "line": 2.5,
+        "over": 0.542
+       },
+       {
+        "line": 3.5,
+        "over": 0.346
+       },
+       {
+        "line": 4.5,
+        "over": 0.2
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "ast": {
-      "line": 2.5,
-      "hits": 4,
-      "n": 10
+      "mu": 2.39,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.883
+       },
+       {
+        "line": 1.5,
+        "over": 0.657
+       },
+       {
+        "line": 2.5,
+        "over": 0.417
+       },
+       {
+        "line": 3.5,
+        "over": 0.232
+       },
+       {
+        "line": 4.5,
+        "over": 0.115
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "fg3m": {
-      "line": 1.5,
-      "hits": 3,
-      "n": 10
+      "mu": 1.54,
+      "alpha": 0.25,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.728
+       },
+       {
+        "line": 1.5,
+        "over": 0.425
+       },
+       {
+        "line": 2.5,
+        "over": 0.215
+       },
+       {
+        "line": 3.5,
+        "over": 0.099
+       }
+      ],
+      "call": null,
+      "call_hits": null
      }
     }
    },
    {
     "id": "acb-pecate-acb-ucam-murcia",
     "name": "E. Cate",
+    "min": 21.1,
     "gp": 12,
-    "fg3_pct": 1.0,
-    "min": 21.2,
     "season": {
      "pts": 8.4,
      "reb": 4.8,
@@ -939,97 +2964,344 @@
      "fg3m": 0.1,
      "min": 20.5
     },
-    "recent": {
-     "pts": 8.2,
-     "reb": 5.0,
-     "ast": 1.7,
-     "fg3m": 0.1,
-     "min": 21.2
-    },
-    "proj": {
-     "pts": 8.4,
-     "reb": 5.1,
-     "ast": 1.9,
-     "fg3m": 0.1
-    },
-    "lines": {
+    "last10": [
+     {
+      "date": "2026-10-11T17:00:00Z",
+      "min": 17.6,
+      "pts": 12,
+      "reb": 7,
+      "ast": 0,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-10-18T17:00:00Z",
+      "min": 17.7,
+      "pts": 4,
+      "reb": 1,
+      "ast": 2,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-10-24T17:00:00Z",
+      "min": 25.2,
+      "pts": 6,
+      "reb": 10,
+      "ast": 5,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-10-31T18:00:00Z",
+      "min": 28.4,
+      "pts": 14,
+      "reb": 7,
+      "ast": 2,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-08T18:00:00Z",
+      "min": 22.9,
+      "pts": 5,
+      "reb": 3,
+      "ast": 2,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-11-15T18:00:00Z",
+      "min": 23.9,
+      "pts": 10,
+      "reb": 3,
+      "ast": 0,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-21T18:00:00Z",
+      "min": 16.7,
+      "pts": 0,
+      "reb": 4,
+      "ast": 2,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-06T18:00:00Z",
+      "min": 13.2,
+      "pts": 8,
+      "reb": 2,
+      "ast": 1,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-10T18:00:00Z",
+      "min": 21.8,
+      "pts": 9,
+      "reb": 7,
+      "ast": 2,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-13T18:00:00Z",
+      "min": 24.6,
+      "pts": 14,
+      "reb": 6,
+      "ast": 1,
+      "fg3m": 0
+     }
+    ],
+    "stats": {
      "pts": {
-      "line": 8.5,
-      "hits": 5,
-      "n": 10
+      "mu": 8.84,
+      "alpha": 0.22,
+      "lines": [
+       {
+        "line": 4.5,
+        "over": 0.799
+       },
+       {
+        "line": 6.5,
+        "over": 0.63
+       },
+       {
+        "line": 8.5,
+        "over": 0.463
+       },
+       {
+        "line": 10.5,
+        "over": 0.32
+       },
+       {
+        "line": 12.5,
+        "over": 0.211
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "reb": {
-      "line": 5.5,
-      "hits": 5,
-      "n": 10
+      "mu": 4.98,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 2.5,
+        "over": 0.817
+       },
+       {
+        "line": 3.5,
+        "over": 0.675
+       },
+       {
+        "line": 4.5,
+        "over": 0.522
+       },
+       {
+        "line": 5.5,
+        "over": 0.379
+       },
+       {
+        "line": 6.5,
+        "over": 0.26
+       }
+      ],
+      "call": {
+       "line": 1.5,
+       "p": 0.924
+      },
+      "call_hits": 9
      },
      "ast": {
-      "line": 1.5,
-      "hits": 6,
-      "n": 10
+      "mu": 1.77,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.805
+       },
+       {
+        "line": 1.5,
+        "over": 0.511
+       },
+       {
+        "line": 2.5,
+        "over": 0.267
+       },
+       {
+        "line": 3.5,
+        "over": 0.12
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "fg3m": {
-      "line": 0.5,
-      "hits": 1,
-      "n": 10
+      "mu": 0.2,
+      "alpha": 0.25,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.178
+       },
+       {
+        "line": 1.5,
+        "over": 0.021
+       },
+       {
+        "line": 2.5,
+        "over": 0.002
+       }
+      ],
+      "call": null,
+      "call_hits": null
      }
     }
    },
    {
-    "id": "acb-phsantroos-acb-ucam-murcia",
-    "name": "H. Sant-Roos",
-    "gp": 9,
-    "fg3_pct": 0.481,
-    "min": 22.7,
+    "id": "acb-pjthomasson-acb-ucam-murcia",
+    "name": "J. Thomasson",
+    "min": 19.8,
+    "gp": 3,
     "season": {
-     "pts": 9.0,
-     "reb": 5.0,
-     "ast": 1.4,
-     "fg3m": 1.4,
-     "min": 22.7
+     "pts": 6.0,
+     "reb": 3.7,
+     "ast": 2.3,
+     "fg3m": 0.7,
+     "min": 19.9
     },
-    "recent": {
-     "pts": 9.0,
-     "reb": 5.0,
-     "ast": 1.4,
-     "fg3m": 1.4,
-     "min": 22.7
-    },
-    "proj": {
-     "pts": 9.1,
-     "reb": 5.2,
-     "ast": 1.6,
-     "fg3m": 1.5
-    },
-    "lines": {
+    "last10": [
+     {
+      "date": "2026-12-06T18:00:00Z",
+      "min": 23.6,
+      "pts": 9,
+      "reb": 4,
+      "ast": 3,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-12-10T18:00:00Z",
+      "min": 14.8,
+      "pts": 5,
+      "reb": 4,
+      "ast": 2,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-12-13T18:00:00Z",
+      "min": 21.3,
+      "pts": 4,
+      "reb": 3,
+      "ast": 2,
+      "fg3m": 0
+     }
+    ],
+    "stats": {
      "pts": {
-      "line": 9.5,
-      "hits": 3,
-      "n": 9
+      "mu": 6.82,
+      "alpha": 0.22,
+      "lines": [
+       {
+        "line": 2.5,
+        "over": 0.872
+       },
+       {
+        "line": 4.5,
+        "over": 0.675
+       },
+       {
+        "line": 6.5,
+        "over": 0.466
+       },
+       {
+        "line": 8.5,
+        "over": 0.294
+       },
+       {
+        "line": 10.5,
+        "over": 0.172
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "reb": {
-      "line": 5.5,
-      "hits": 4,
-      "n": 9
+      "mu": 3.72,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 1.5,
+        "over": 0.843
+       },
+       {
+        "line": 2.5,
+        "over": 0.672
+       },
+       {
+        "line": 3.5,
+        "over": 0.486
+       },
+       {
+        "line": 4.5,
+        "over": 0.323
+       },
+       {
+        "line": 5.5,
+        "over": 0.199
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "ast": {
-      "line": 1.5,
-      "hits": 3,
-      "n": 9
+      "mu": 2.35,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.879
+       },
+       {
+        "line": 1.5,
+        "over": 0.648
+       },
+       {
+        "line": 2.5,
+        "over": 0.407
+       },
+       {
+        "line": 3.5,
+        "over": 0.223
+       },
+       {
+        "line": 4.5,
+        "over": 0.11
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "fg3m": {
-      "line": 1.5,
-      "hits": 2,
-      "n": 9
+      "mu": 0.83,
+      "alpha": 0.25,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.528
+       },
+       {
+        "line": 1.5,
+        "over": 0.205
+       },
+       {
+        "line": 2.5,
+        "over": 0.067
+       }
+      ],
+      "call": null,
+      "call_hits": null
      }
     }
    },
    {
     "id": "acb-pjradebaugh-acb-ucam-murcia",
     "name": "J. Radebaugh",
+    "min": 18.2,
     "gp": 12,
-    "fg3_pct": 0.38,
-    "min": 18.1,
     "season": {
      "pts": 6.7,
      "reb": 2.2,
@@ -1037,48 +3309,200 @@
      "fg3m": 1.6,
      "min": 18.7
     },
-    "recent": {
-     "pts": 5.8,
-     "reb": 2.0,
-     "ast": 1.9,
-     "fg3m": 1.3,
-     "min": 18.1
-    },
-    "proj": {
-     "pts": 6.2,
-     "reb": 2.1,
-     "ast": 2.2,
-     "fg3m": 1.5
-    },
-    "lines": {
+    "last10": [
+     {
+      "date": "2026-10-11T17:00:00Z",
+      "min": 26.2,
+      "pts": 8,
+      "reb": 0,
+      "ast": 3,
+      "fg3m": 2
+     },
+     {
+      "date": "2026-10-18T17:00:00Z",
+      "min": 17.9,
+      "pts": 3,
+      "reb": 0,
+      "ast": 0,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-10-24T17:00:00Z",
+      "min": 19.4,
+      "pts": 5,
+      "reb": 3,
+      "ast": 1,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-10-31T18:00:00Z",
+      "min": 15.5,
+      "pts": 8,
+      "reb": 2,
+      "ast": 1,
+      "fg3m": 2
+     },
+     {
+      "date": "2026-11-08T18:00:00Z",
+      "min": 12.9,
+      "pts": 5,
+      "reb": 2,
+      "ast": 3,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-11-15T18:00:00Z",
+      "min": 7.5,
+      "pts": 5,
+      "reb": 1,
+      "ast": 0,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-21T18:00:00Z",
+      "min": 18.2,
+      "pts": 3,
+      "reb": 2,
+      "ast": 3,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-12-06T18:00:00Z",
+      "min": 26.0,
+      "pts": 11,
+      "reb": 3,
+      "ast": 4,
+      "fg3m": 3
+     },
+     {
+      "date": "2026-12-10T18:00:00Z",
+      "min": 15.4,
+      "pts": 5,
+      "reb": 2,
+      "ast": 1,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-12-13T18:00:00Z",
+      "min": 21.7,
+      "pts": 5,
+      "reb": 5,
+      "ast": 3,
+      "fg3m": 1
+     }
+    ],
+    "stats": {
      "pts": {
-      "line": 6.5,
-      "hits": 3,
-      "n": 10
+      "mu": 6.68,
+      "alpha": 0.22,
+      "lines": [
+       {
+        "line": 2.5,
+        "over": 0.866
+       },
+       {
+        "line": 4.5,
+        "over": 0.664
+       },
+       {
+        "line": 6.5,
+        "over": 0.452
+       },
+       {
+        "line": 8.5,
+        "over": 0.281
+       },
+       {
+        "line": 10.5,
+        "over": 0.162
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "reb": {
-      "line": 2.5,
-      "hits": 3,
-      "n": 10
+      "mu": 2.4,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.884
+       },
+       {
+        "line": 1.5,
+        "over": 0.659
+       },
+       {
+        "line": 2.5,
+        "over": 0.419
+       },
+       {
+        "line": 3.5,
+        "over": 0.233
+       },
+       {
+        "line": 4.5,
+        "over": 0.117
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "ast": {
-      "line": 2.5,
-      "hits": 5,
-      "n": 10
+      "mu": 1.92,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.828
+       },
+       {
+        "line": 1.5,
+        "over": 0.55
+       },
+       {
+        "line": 2.5,
+        "over": 0.304
+       },
+       {
+        "line": 3.5,
+        "over": 0.145
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "fg3m": {
-      "line": 1.5,
-      "hits": 3,
-      "n": 10
+      "mu": 1.57,
+      "alpha": 0.25,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.735
+       },
+       {
+        "line": 1.5,
+        "over": 0.436
+       },
+       {
+        "line": 2.5,
+        "over": 0.224
+       },
+       {
+        "line": 3.5,
+        "over": 0.104
+       }
+      ],
+      "call": null,
+      "call_hits": null
      }
     }
    },
    {
     "id": "acb-pjpansa-acb-ucam-murcia",
     "name": "J. Pansa",
+    "min": 16.4,
     "gp": 12,
-    "fg3_pct": 0.0,
-    "min": 15.6,
     "season": {
      "pts": 9.3,
      "reb": 4.9,
@@ -1086,48 +3510,195 @@
      "fg3m": 0.0,
      "min": 16.5
     },
-    "recent": {
-     "pts": 9.5,
-     "reb": 4.0,
-     "ast": 0.9,
-     "fg3m": 0.0,
-     "min": 15.6
-    },
-    "proj": {
-     "pts": 9.5,
-     "reb": 4.5,
-     "ast": 1.0,
-     "fg3m": 0.0
-    },
-    "lines": {
+    "last10": [
+     {
+      "date": "2026-10-11T17:00:00Z",
+      "min": 16.0,
+      "pts": 13,
+      "reb": 5,
+      "ast": 1,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-10-18T17:00:00Z",
+      "min": 10.2,
+      "pts": 4,
+      "reb": 1,
+      "ast": 1,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-10-24T17:00:00Z",
+      "min": 14.8,
+      "pts": 4,
+      "reb": 2,
+      "ast": 1,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-10-31T18:00:00Z",
+      "min": 11.4,
+      "pts": 10,
+      "reb": 8,
+      "ast": 1,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-08T18:00:00Z",
+      "min": 14.6,
+      "pts": 11,
+      "reb": 3,
+      "ast": 0,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-15T18:00:00Z",
+      "min": 16.1,
+      "pts": 4,
+      "reb": 5,
+      "ast": 0,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-21T18:00:00Z",
+      "min": 14.5,
+      "pts": 10,
+      "reb": 2,
+      "ast": 0,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-06T18:00:00Z",
+      "min": 26.7,
+      "pts": 19,
+      "reb": 8,
+      "ast": 4,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-10T18:00:00Z",
+      "min": 16.2,
+      "pts": 8,
+      "reb": 3,
+      "ast": 1,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-13T18:00:00Z",
+      "min": 15.4,
+      "pts": 12,
+      "reb": 3,
+      "ast": 0,
+      "fg3m": 0
+     }
+    ],
+    "stats": {
      "pts": {
-      "line": 9.5,
-      "hits": 6,
-      "n": 10
+      "mu": 9.39,
+      "alpha": 0.22,
+      "lines": [
+       {
+        "line": 5.5,
+        "over": 0.747
+       },
+       {
+        "line": 7.5,
+        "over": 0.584
+       },
+       {
+        "line": 9.5,
+        "over": 0.428
+       },
+       {
+        "line": 11.5,
+        "over": 0.298
+       },
+       {
+        "line": 13.5,
+        "over": 0.199
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "reb": {
-      "line": 4.5,
-      "hits": 4,
-      "n": 10
+      "mu": 4.7,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 2.5,
+        "over": 0.791
+       },
+       {
+        "line": 3.5,
+        "over": 0.639
+       },
+       {
+        "line": 4.5,
+        "over": 0.48
+       },
+       {
+        "line": 5.5,
+        "over": 0.338
+       },
+       {
+        "line": 6.5,
+        "over": 0.225
+       }
+      ],
+      "call": {
+       "line": 1.5,
+       "p": 0.911
+      },
+      "call_hits": 9
      },
      "ast": {
-      "line": 1.5,
-      "hits": 1,
-      "n": 10
+      "mu": 0.99,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.613
+       },
+       {
+        "line": 1.5,
+        "over": 0.262
+       },
+       {
+        "line": 2.5,
+        "over": 0.088
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "fg3m": {
-      "line": 0.5,
-      "hits": 0,
-      "n": 10
+      "mu": 0.11,
+      "alpha": 0.25,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.102
+       },
+       {
+        "line": 1.5,
+        "over": 0.007
+       },
+       {
+        "line": 2.5,
+        "over": 0.0
+       }
+      ],
+      "call": null,
+      "call_hits": null
      }
     }
    },
    {
     "id": "acb-psraieste-acb-ucam-murcia",
     "name": "S. Raieste",
+    "min": 16.1,
     "gp": 11,
-    "fg3_pct": 0.353,
-    "min": 16.0,
     "season": {
      "pts": 5.3,
      "reb": 3.5,
@@ -1135,48 +3706,192 @@
      "fg3m": 0.5,
      "min": 16.6
     },
-    "recent": {
-     "pts": 5.7,
-     "reb": 3.6,
-     "ast": 0.7,
-     "fg3m": 0.6,
-     "min": 16.0
-    },
-    "proj": {
-     "pts": 5.6,
-     "reb": 3.7,
-     "ast": 0.8,
-     "fg3m": 0.6
-    },
-    "lines": {
+    "last10": [
+     {
+      "date": "2026-10-04T17:00:00Z",
+      "min": 22.6,
+      "pts": 7,
+      "reb": 3,
+      "ast": 0,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-10-11T17:00:00Z",
+      "min": 10.3,
+      "pts": 4,
+      "reb": 2,
+      "ast": 0,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-10-18T17:00:00Z",
+      "min": 25.9,
+      "pts": 4,
+      "reb": 10,
+      "ast": 0,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-10-24T17:00:00Z",
+      "min": 13.7,
+      "pts": 0,
+      "reb": 5,
+      "ast": 2,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-10-31T18:00:00Z",
+      "min": 16.8,
+      "pts": 5,
+      "reb": 4,
+      "ast": 3,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-08T18:00:00Z",
+      "min": 14.5,
+      "pts": 0,
+      "reb": 1,
+      "ast": 0,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-15T18:00:00Z",
+      "min": 12.0,
+      "pts": 5,
+      "reb": 4,
+      "ast": 0,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-11-21T18:00:00Z",
+      "min": 18.5,
+      "pts": 5,
+      "reb": 2,
+      "ast": 0,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-12-06T18:00:00Z",
+      "min": 19.2,
+      "pts": 15,
+      "reb": 4,
+      "ast": 0,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-12-10T18:00:00Z",
+      "min": 12.9,
+      "pts": 13,
+      "reb": 0,
+      "ast": 1,
+      "fg3m": 2
+     }
+    ],
+    "stats": {
      "pts": {
-      "line": 5.5,
-      "hits": 2,
-      "n": 9
+      "mu": 5.89,
+      "alpha": 0.22,
+      "lines": [
+       {
+        "line": 1.5,
+        "over": 0.919
+       },
+       {
+        "line": 3.5,
+        "over": 0.714
+       },
+       {
+        "line": 5.5,
+        "over": 0.477
+       },
+       {
+        "line": 7.5,
+        "over": 0.284
+       },
+       {
+        "line": 9.5,
+        "over": 0.155
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "reb": {
-      "line": 3.5,
-      "hits": 5,
-      "n": 9
+      "mu": 3.41,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 1.5,
+        "over": 0.811
+       },
+       {
+        "line": 2.5,
+        "over": 0.622
+       },
+       {
+        "line": 3.5,
+        "over": 0.43
+       },
+       {
+        "line": 4.5,
+        "over": 0.271
+       },
+       {
+        "line": 5.5,
+        "over": 0.158
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "ast": {
-      "line": 0.5,
-      "hits": 3,
-      "n": 9
+      "mu": 0.77,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.525
+       },
+       {
+        "line": 1.5,
+        "over": 0.184
+       },
+       {
+        "line": 2.5,
+        "over": 0.05
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "fg3m": {
-      "line": 0.5,
-      "hits": 4,
-      "n": 9
+      "mu": 0.69,
+      "alpha": 0.25,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.471
+       },
+       {
+        "line": 1.5,
+        "over": 0.159
+       },
+       {
+        "line": 2.5,
+        "over": 0.045
+       }
+      ],
+      "call": null,
+      "call_hits": null
      }
     }
    },
    {
     "id": "acb-pkgates-acb-ucam-murcia",
     "name": "K. Gates",
+    "min": 16.0,
     "gp": 8,
-    "fg3_pct": 0.256,
-    "min": 16.5,
     "season": {
      "pts": 5.1,
      "reb": 2.8,
@@ -1184,93 +3899,494 @@
      "fg3m": 1.4,
      "min": 16.5
     },
-    "recent": {
-     "pts": 5.1,
-     "reb": 2.8,
-     "ast": 0.8,
-     "fg3m": 1.4,
-     "min": 16.5
-    },
-    "proj": {
-     "pts": 5.2,
-     "reb": 2.9,
-     "ast": 0.9,
-     "fg3m": 1.5
-    },
-    "lines": {
+    "last10": [
+     {
+      "date": "2026-10-24T17:00:00Z",
+      "min": 16.9,
+      "pts": 7,
+      "reb": 3,
+      "ast": 0,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-10-31T18:00:00Z",
+      "min": 16.5,
+      "pts": 2,
+      "reb": 1,
+      "ast": 0,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-08T18:00:00Z",
+      "min": 16.0,
+      "pts": 6,
+      "reb": 2,
+      "ast": 0,
+      "fg3m": 2
+     },
+     {
+      "date": "2026-11-15T18:00:00Z",
+      "min": 26.4,
+      "pts": 3,
+      "reb": 8,
+      "ast": 1,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-11-21T18:00:00Z",
+      "min": 17.9,
+      "pts": 3,
+      "reb": 2,
+      "ast": 1,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-12-06T18:00:00Z",
+      "min": 7.6,
+      "pts": 2,
+      "reb": 2,
+      "ast": 0,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-10T18:00:00Z",
+      "min": 10.6,
+      "pts": 6,
+      "reb": 1,
+      "ast": 1,
+      "fg3m": 2
+     },
+     {
+      "date": "2026-12-13T18:00:00Z",
+      "min": 19.8,
+      "pts": 12,
+      "reb": 3,
+      "ast": 3,
+      "fg3m": 4
+     }
+    ],
+    "stats": {
      "pts": {
-      "line": 5.5,
-      "hits": 4,
-      "n": 8
+      "mu": 5.56,
+      "alpha": 0.22,
+      "lines": [
+       {
+        "line": 1.5,
+        "over": 0.907
+       },
+       {
+        "line": 3.5,
+        "over": 0.685
+       },
+       {
+        "line": 5.5,
+        "over": 0.441
+       },
+       {
+        "line": 7.5,
+        "over": 0.252
+       },
+       {
+        "line": 9.5,
+        "over": 0.131
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "reb": {
-      "line": 2.5,
-      "hits": 3,
-      "n": 8
+      "mu": 2.8,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.916
+       },
+       {
+        "line": 1.5,
+        "over": 0.731
+       },
+       {
+        "line": 2.5,
+        "over": 0.508
+       },
+       {
+        "line": 3.5,
+        "over": 0.313
+       },
+       {
+        "line": 4.5,
+        "over": 0.174
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "ast": {
-      "line": 0.5,
-      "hits": 4,
-      "n": 8
+      "mu": 0.98,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.607
+       },
+       {
+        "line": 1.5,
+        "over": 0.257
+       },
+       {
+        "line": 2.5,
+        "over": 0.085
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "fg3m": {
-      "line": 1.5,
-      "hits": 3,
-      "n": 8
+      "mu": 1.46,
+      "alpha": 0.25,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.712
+       },
+       {
+        "line": 1.5,
+        "over": 0.404
+       },
+       {
+        "line": 2.5,
+        "over": 0.198
+       },
+       {
+        "line": 3.5,
+        "over": 0.088
+       }
+      ],
+      "call": null,
+      "call_hits": null
      }
     }
    },
    {
-    "id": "acb-pwfalk-acb-ucam-murcia",
-    "name": "W. Falk",
-    "gp": 12,
-    "fg3_pct": 0.091,
-    "min": 12.7,
+    "id": "acb-pjmarcos-acb-ucam-murcia",
+    "name": "J. Marcos",
+    "min": 13.3,
+    "gp": 9,
     "season": {
-     "pts": 3.0,
-     "reb": 2.8,
-     "ast": 0.8,
-     "fg3m": 0.1,
-     "min": 12.8
+     "pts": 3.6,
+     "reb": 2.1,
+     "ast": 2.6,
+     "fg3m": 0.6,
+     "min": 14.0
     },
-    "recent": {
-     "pts": 3.4,
-     "reb": 2.8,
-     "ast": 0.8,
-     "fg3m": 0.1,
-     "min": 12.7
-    },
-    "proj": {
-     "pts": 3.3,
-     "reb": 2.9,
-     "ast": 0.9,
-     "fg3m": 0.1
-    },
-    "lines": {
+    "last10": [
+     {
+      "date": "2026-09-27T17:00:00Z",
+      "min": 21.9,
+      "pts": 4,
+      "reb": 4,
+      "ast": 4,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-10-04T17:00:00Z",
+      "min": 19.4,
+      "pts": 8,
+      "reb": 3,
+      "ast": 5,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-10-11T17:00:00Z",
+      "min": 6.0,
+      "pts": 0,
+      "reb": 0,
+      "ast": 2,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-10-31T18:00:00Z",
+      "min": 18.7,
+      "pts": 6,
+      "reb": 1,
+      "ast": 4,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-08T18:00:00Z",
+      "min": 14.4,
+      "pts": 3,
+      "reb": 1,
+      "ast": 2,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-11-15T18:00:00Z",
+      "min": 7.6,
+      "pts": 0,
+      "reb": 2,
+      "ast": 2,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-06T18:00:00Z",
+      "min": 4.8,
+      "pts": 0,
+      "reb": 1,
+      "ast": 0,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-10T18:00:00Z",
+      "min": 19.7,
+      "pts": 0,
+      "reb": 4,
+      "ast": 1,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-13T18:00:00Z",
+      "min": 13.1,
+      "pts": 11,
+      "reb": 3,
+      "ast": 3,
+      "fg3m": 3
+     }
+    ],
+    "stats": {
      "pts": {
-      "line": 3.5,
-      "hits": 4,
-      "n": 10
+      "mu": 3.93,
+      "alpha": 0.22,
+      "lines": [
+       {
+        "line": 1.5,
+        "over": 0.817
+       },
+       {
+        "line": 3.5,
+        "over": 0.496
+       },
+       {
+        "line": 5.5,
+        "over": 0.243
+       },
+       {
+        "line": 7.5,
+        "over": 0.102
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "reb": {
-      "line": 2.5,
-      "hits": 4,
-      "n": 10
+      "mu": 2.19,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.861
+       },
+       {
+        "line": 1.5,
+        "over": 0.613
+       },
+       {
+        "line": 2.5,
+        "over": 0.368
+       },
+       {
+        "line": 3.5,
+        "over": 0.192
+       },
+       {
+        "line": 4.5,
+        "over": 0.09
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "ast": {
-      "line": 0.5,
-      "hits": 4,
-      "n": 10
+      "mu": 2.35,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.879
+       },
+       {
+        "line": 1.5,
+        "over": 0.648
+       },
+       {
+        "line": 2.5,
+        "over": 0.406
+       },
+       {
+        "line": 3.5,
+        "over": 0.223
+       },
+       {
+        "line": 4.5,
+        "over": 0.109
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "fg3m": {
-      "line": 0.5,
-      "hits": 1,
-      "n": 10
+      "mu": 0.66,
+      "alpha": 0.25,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.458
+       },
+       {
+        "line": 1.5,
+        "over": 0.15
+       },
+       {
+        "line": 2.5,
+        "over": 0.041
+       }
+      ],
+      "call": null,
+      "call_hits": null
      }
     }
    }
   ]
  },
+ "player_calls": [
+  {
+   "pid": "acb-pabarcello-acb-monbus-obradoiro",
+   "name": "A. Barcello",
+   "side": "home",
+   "stat": "pts",
+   "line": 4.5,
+   "p": 0.892,
+   "mu": 11.68
+  },
+  {
+   "pid": "acb-pbchildress-acb-monbus-obradoiro",
+   "name": "B. Childress",
+   "side": "home",
+   "stat": "pts",
+   "line": 5.5,
+   "p": 0.87,
+   "mu": 12.8
+  },
+  {
+   "pid": "acb-pbchildress-acb-monbus-obradoiro",
+   "name": "B. Childress",
+   "side": "home",
+   "stat": "ast",
+   "line": 1.5,
+   "p": 0.855,
+   "mu": 3.86
+  },
+  {
+   "pid": "acb-pmsalash-acb-monbus-obradoiro",
+   "name": "M. Salash",
+   "side": "home",
+   "stat": "reb",
+   "line": 2.5,
+   "p": 0.866,
+   "mu": 5.65
+  },
+  {
+   "pid": "acb-pjsoriano-acb-monbus-obradoiro",
+   "name": "J. Soriano",
+   "side": "home",
+   "stat": "pts",
+   "line": 5.5,
+   "p": 0.874,
+   "mu": 12.95
+  },
+  {
+   "pid": "acb-pjsoriano-acb-monbus-obradoiro",
+   "name": "J. Soriano",
+   "side": "home",
+   "stat": "reb",
+   "line": 2.5,
+   "p": 0.919,
+   "mu": 6.74
+  },
+  {
+   "pid": "acb-plmeindl-acb-monbus-obradoiro",
+   "name": "L. Meindl",
+   "side": "home",
+   "stat": "reb",
+   "line": 2.5,
+   "p": 0.866,
+   "mu": 5.64
+  },
+  {
+   "pid": "acb-pfdosanjos-acb-monbus-obradoiro",
+   "name": "F. Dos Anjos",
+   "side": "home",
+   "stat": "reb",
+   "line": 1.5,
+   "p": 0.853,
+   "mu": 3.83
+  },
+  {
+   "pid": "acb-pmforrest-acb-ucam-murcia",
+   "name": "M. Forrest",
+   "side": "away",
+   "stat": "pts",
+   "line": 8.5,
+   "p": 0.865,
+   "mu": 18.42
+  },
+  {
+   "pid": "acb-pmforrest-acb-ucam-murcia",
+   "name": "M. Forrest",
+   "side": "away",
+   "stat": "fg3m",
+   "line": 0.5,
+   "p": 0.939,
+   "mu": 4.05
+  },
+  {
+   "pid": "acb-phsantroos-acb-ucam-murcia",
+   "name": "H. Sant-Roos",
+   "side": "away",
+   "stat": "reb",
+   "line": 1.5,
+   "p": 0.933,
+   "mu": 5.2
+  },
+  {
+   "pid": "acb-pdennis-acb-ucam-murcia",
+   "name": "D. Ennis",
+   "side": "away",
+   "stat": "pts",
+   "line": 5.5,
+   "p": 0.884,
+   "mu": 13.39
+  },
+  {
+   "pid": "acb-pecate-acb-ucam-murcia",
+   "name": "E. Cate",
+   "side": "away",
+   "stat": "reb",
+   "line": 1.5,
+   "p": 0.924,
+   "mu": 4.98
+  },
+  {
+   "pid": "acb-pjpansa-acb-ucam-murcia",
+   "name": "J. Pansa",
+   "side": "away",
+   "stat": "reb",
+   "line": 1.5,
+   "p": 0.911,
+   "mu": 4.7
+  }
+ ],
  "calls": [
   {
    "stat": "pts",

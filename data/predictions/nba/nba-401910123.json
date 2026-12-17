@@ -2,32 +2,32 @@
  "id": "nba-401910123",
  "league": "nba",
  "date": "2026-12-17T00:30:00Z",
- "made_at": "2026-12-16T23:51:29Z",
- "model": "1.1",
+ "made_at": "2026-12-17T00:03:18Z",
+ "model": "1.2",
  "home": "nba-28",
  "away": "nba-24",
  "win": {
-  "home": 0.204,
-  "away": 0.796
+  "home": 0.408,
+  "away": 0.592
  },
  "margin": {
-  "mean": -10.0,
+  "mean": -2.8,
   "sd": 12.13
  },
  "spread": {
   "fav": "away",
-  "line": 10.5,
-  "p": 0.484
+  "line": 2.5,
+  "p": 0.51
  },
  "score": {
   "home": 100,
-  "away": 110
+  "away": 103
  },
  "stats": {
   "pts": {
    "home": 100.5,
-   "away": 110.5,
-   "total": 211.1,
+   "away": 103.3,
+   "total": 203.9,
    "sd_total": 18.96,
    "sd_margin": 12.13,
    "parts": {
@@ -48,7 +48,7 @@
    },
    "out": {
     "home": -10.34,
-    "away": -2.82
+    "away": -10.03
    },
    "league_total": 225.3,
    "season_avg": {
@@ -57,38 +57,38 @@
    },
    "lines": [
     {
-     "line": 201.5,
-     "over": 0.693
+     "line": 193.5,
+     "over": 0.708
     },
     {
-     "line": 206.5,
-     "over": 0.596
+     "line": 198.5,
+     "over": 0.612
     },
     {
-     "line": 211.5,
-     "over": 0.491
+     "line": 203.5,
+     "over": 0.508
     },
     {
-     "line": 216.5,
-     "over": 0.388
+     "line": 208.5,
+     "over": 0.404
     },
     {
-     "line": 221.5,
-     "over": 0.291
+     "line": 213.5,
+     "over": 0.306
     }
    ],
    "call": {
     "side": "under",
-    "line": 231.5,
-    "p": 0.859
+    "line": 224.5,
+    "p": 0.862
    },
    "why": [
     "Toronto Raptors: 111.0 points expected (the opposing defence allows 4.2 fewer than average; home court adds +1.6; fatigue (back-to-back games) moves it +1.5).",
     "San Antonio Spurs: 113.3 points expected (their offence produces 2.2 more than average; fatigue (back-to-back games) moves it -0.6).",
     "Toronto Raptors absences: -10.3 points.",
-    "San Antonio Spurs absences: -2.8 points.",
-    "In total, 211.1: 14.2 below a typical game in this league (225.3).",
-    "Call: under 231.5 (86% chance)."
+    "San Antonio Spurs absences: -10.0 points.",
+    "In total, 203.9: 21.5 below a typical game in this league (225.3).",
+    "Call: under 224.5 (86% chance)."
    ],
    "margin_adj": {
     "home": -0.11,
@@ -97,8 +97,8 @@
   },
   "reb": {
    "home": 37.4,
-   "away": 42.2,
-   "total": 79.6,
+   "away": 38.5,
+   "total": 75.8,
    "sd_total": 8.82,
    "sd_margin": 8.98,
    "parts": {
@@ -119,7 +119,7 @@
    },
    "out": {
     "home": -4.7,
-    "away": -2.44
+    "away": -6.16
    },
    "league_total": 87.1,
    "season_avg": {
@@ -128,44 +128,44 @@
    },
    "lines": [
     {
-     "line": 73.5,
-     "over": 0.754
+     "line": 69.5,
+     "over": 0.764
     },
     {
-     "line": 76.5,
-     "over": 0.636
+     "line": 72.5,
+     "over": 0.647
     },
     {
-     "line": 79.5,
-     "over": 0.503
+     "line": 75.5,
+     "over": 0.515
     },
     {
-     "line": 82.5,
-     "over": 0.369
+     "line": 78.5,
+     "over": 0.381
     },
     {
-     "line": 85.5,
-     "over": 0.25
+     "line": 81.5,
+     "over": 0.261
     }
    ],
    "call": {
     "side": "under",
-    "line": 89.5,
-    "p": 0.87
+    "line": 85.5,
+    "p": 0.863
    },
    "why": [
     "Toronto Raptors: 42.1 rebounds expected (their offence produces 1.4 fewer than average; home court adds +0.0; fatigue (back-to-back games) moves it -0.0).",
     "San Antonio Spurs: 44.6 rebounds expected (their offence produces 2.4 more than average; the opposing defence allows 0.9 fewer than average; fatigue (back-to-back games) moves it -0.4).",
     "Toronto Raptors absences: -4.7 rebounds.",
-    "San Antonio Spurs absences: -2.4 rebounds.",
-    "In total, 79.6: 7.5 below a typical game in this league (87.1).",
-    "Call: under 89.5 (87% chance)."
+    "San Antonio Spurs absences: -6.2 rebounds.",
+    "In total, 75.8: 11.2 below a typical game in this league (87.1).",
+    "Call: under 85.5 (86% chance)."
    ]
   },
   "ast": {
    "home": 27.3,
-   "away": 24.4,
-   "total": 51.7,
+   "away": 21.2,
+   "total": 48.5,
    "sd_total": 7.39,
    "sd_margin": 6.91,
    "parts": {
@@ -186,7 +186,7 @@
    },
    "out": {
     "home": -1.14,
-    "away": -0.78
+    "away": -3.94
    },
    "league_total": 52.6,
    "season_avg": {
@@ -195,44 +195,44 @@
    },
    "lines": [
     {
+     "line": 42.5,
+     "over": 0.792
+    },
+    {
      "line": 45.5,
-     "over": 0.798
+     "over": 0.658
     },
     {
      "line": 48.5,
-     "over": 0.666
+     "over": 0.5
     },
     {
      "line": 51.5,
-     "over": 0.509
+     "over": 0.342
     },
     {
      "line": 54.5,
-     "over": 0.35
-    },
-    {
-     "line": 57.5,
-     "over": 0.215
+     "over": 0.208
     }
    ],
    "call": {
     "side": "under",
-    "line": 59.5,
-    "p": 0.856
+    "line": 56.5,
+    "p": 0.861
    },
    "why": [
     "Toronto Raptors: 28.4 assists expected (their offence produces 1.7 more than average; the opposing defence allows 0.7 fewer than average; home court adds +0.9; fatigue (back-to-back games) moves it +0.8).",
     "San Antonio Spurs: 25.1 assists expected (their offence produces 1.3 more than average; the opposing defence allows 1.6 fewer than average; fatigue (back-to-back games) moves it -0.3).",
     "Toronto Raptors absences: -1.1 assists.",
-    "San Antonio Spurs absences: -0.8 assists.",
-    "In total, 51.7: 0.9 below a typical game in this league (52.6).",
-    "Call: under 59.5 (86% chance)."
+    "San Antonio Spurs absences: -3.9 assists.",
+    "In total, 48.5: 4.1 below a typical game in this league (52.6).",
+    "Call: under 56.5 (86% chance)."
    ]
   },
   "fg3m": {
    "home": 10.1,
-   "away": 11.9,
-   "total": 22.1,
+   "away": 11.4,
+   "total": 21.5,
    "sd_total": 5.08,
    "sd_margin": 5.35,
    "parts": {
@@ -253,7 +253,7 @@
    },
    "out": {
     "home": -1.44,
-    "away": -0.2
+    "away": -0.72
    },
    "league_total": 26.7,
    "season_avg": {
@@ -262,38 +262,38 @@
    },
    "lines": [
     {
-     "line": 18.5,
-     "over": 0.759
+     "line": 17.5,
+     "over": 0.787
     },
     {
-     "line": 20.5,
-     "over": 0.621
+     "line": 19.5,
+     "over": 0.656
     },
     {
-     "line": 22.5,
-     "over": 0.466
+     "line": 21.5,
+     "over": 0.503
     },
     {
-     "line": 24.5,
-     "over": 0.316
+     "line": 23.5,
+     "over": 0.35
     },
     {
-     "line": 26.5,
-     "over": 0.191
+     "line": 25.5,
+     "over": 0.218
     }
    ],
    "call": {
     "side": "under",
     "line": 27.5,
-    "p": 0.858
+    "p": 0.88
    },
    "why": [
     "Toronto Raptors: 11.6 threes expected (their offence produces 1.7 fewer than average; the opposing defence allows 0.4 fewer than average; home court adds +0.2; fatigue (back-to-back games) moves it +0.4).",
     "San Antonio Spurs: 12.1 threes expected (the opposing defence allows 0.9 fewer than average; fatigue (back-to-back games) moves it +0.1).",
     "Toronto Raptors absences: -1.4 threes.",
-    "San Antonio Spurs absences: -0.2 threes.",
-    "In total, 22.1: 4.6 below a typical game in this league (26.7).",
-    "Call: under 27.5 (86% chance)."
+    "San Antonio Spurs absences: -0.7 threes.",
+    "In total, 21.5: 5.1 below a typical game in this league (26.7).",
+    "Call: under 27.5 (88% chance)."
    ]
   }
  },
@@ -411,6 +411,44 @@
     "name": "Jayden Quaintance",
     "status": "Out",
     "effect": null
+   },
+   {
+    "id": "nba-p4066259",
+    "name": "De'Aaron Fox",
+    "status": "Out",
+    "effect": {
+     "pts": -4.3,
+     "reb": -1.6,
+     "ast": -2.3,
+     "fg3m": -0.4
+    },
+    "season": {
+     "pts": 12.3,
+     "reb": 4.1,
+     "ast": 5.7,
+     "fg3m": 0.9,
+     "min": 29.3
+    },
+    "half": false
+   },
+   {
+    "id": "nba-p4395723",
+    "name": "Keldon Johnson",
+    "status": "Out",
+    "effect": {
+     "pts": -2.9,
+     "reb": -2.1,
+     "ast": -0.9,
+     "fg3m": -0.2
+    },
+    "season": {
+     "pts": 8.3,
+     "reb": 5.2,
+     "ast": 2.2,
+     "fg3m": 0.4,
+     "min": 23.3
+    },
+    "half": false
    }
   ]
  },
@@ -508,9 +546,8 @@
    {
     "id": "nba-p4433134",
     "name": "Scottie Barnes",
+    "min": 36.9,
     "gp": 19,
-    "fg3_pct": 0.286,
-    "min": 37.2,
     "season": {
      "pts": 28.7,
      "reb": 6.9,
@@ -518,97 +555,209 @@
      "fg3m": 0.9,
      "min": 35.4
     },
-    "recent": {
-     "pts": 34.2,
-     "reb": 6.4,
-     "ast": 6.8,
-     "fg3m": 1.0,
-     "min": 37.2
-    },
-    "proj": {
-     "pts": 28.5,
-     "reb": 6.0,
-     "ast": 6.2,
-     "fg3m": 0.9
-    },
-    "lines": {
-     "pts": {
-      "line": 28.5,
-      "hits": 7,
-      "n": 9
+    "last10": [
+     {
+      "date": "2026-11-18T00:30:00Z",
+      "min": 34.0,
+      "pts": 20,
+      "reb": 4,
+      "ast": 2,
+      "fg3m": 1
      },
-     "reb": {
-      "line": 6.5,
-      "hits": 3,
-      "n": 9
+     {
+      "date": "2026-11-21T00:30:00Z",
+      "min": 37.0,
+      "pts": 29,
+      "reb": 5,
+      "ast": 5,
+      "fg3m": 0
      },
-     "ast": {
-      "line": 6.5,
-      "hits": 4,
-      "n": 9
+     {
+      "date": "2026-11-24T00:30:00Z",
+      "min": 38.0,
+      "pts": 31,
+      "reb": 5,
+      "ast": 8,
+      "fg3m": 2
      },
-     "fg3m": {
-      "line": 0.5,
-      "hits": 5,
-      "n": 9
+     {
+      "date": "2026-11-28T00:30:00Z",
+      "min": 36.0,
+      "pts": 34,
+      "reb": 1,
+      "ast": 5,
+      "fg3m": 2
+     },
+     {
+      "date": "2026-11-29T23:00:00Z",
+      "min": 38.0,
+      "pts": 41,
+      "reb": 10,
+      "ast": 4,
+      "fg3m": 2
+     },
+     {
+      "date": "2026-12-02T01:30:00Z",
+      "min": 38.0,
+      "pts": 39,
+      "reb": 4,
+      "ast": 9,
+      "fg3m": 2
+     },
+     {
+      "date": "2026-12-08T00:30:00Z",
+      "min": 39.0,
+      "pts": 54,
+      "reb": 7,
+      "ast": 7,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-12-11T01:00:00Z",
+      "min": 38.0,
+      "pts": 27,
+      "reb": 6,
+      "ast": 11,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-13T20:30:00Z",
+      "min": 35.0,
+      "pts": 24,
+      "reb": 14,
+      "ast": 6,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-15T00:00:00Z",
+      "min": 36.0,
+      "pts": 29,
+      "reb": 6,
+      "ast": 6,
+      "fg3m": 0
      }
-    }
-   },
-   {
-    "id": "nba-p4684272",
-    "name": "Ja'Kobe Walter",
-    "gp": 25,
-    "fg3_pct": 0.333,
-    "min": 31.2,
-    "season": {
-     "pts": 11.1,
-     "reb": 3.8,
-     "ast": 2.0,
-     "fg3m": 2.1,
-     "min": 31.3
-    },
-    "recent": {
-     "pts": 9.4,
-     "reb": 3.6,
-     "ast": 1.8,
-     "fg3m": 1.4,
-     "min": 31.2
-    },
-    "proj": {
-     "pts": 9.0,
-     "reb": 3.4,
-     "ast": 1.8,
-     "fg3m": 1.5
-    },
-    "lines": {
+    ],
+    "stats": {
      "pts": {
-      "line": 8.5,
-      "hits": 4,
-      "n": 10
+      "mu": 26.75,
+      "alpha": 0.19,
+      "lines": [
+       {
+        "line": 22.5,
+        "over": 0.58
+       },
+       {
+        "line": 24.5,
+        "over": 0.513
+       },
+       {
+        "line": 26.5,
+        "over": 0.45
+       },
+       {
+        "line": 28.5,
+        "over": 0.39
+       },
+       {
+        "line": 30.5,
+        "over": 0.335
+       }
+      ],
+      "call": {
+       "line": 13.5,
+       "p": 0.866
+      },
+      "call_hits": 10
      },
      "reb": {
-      "line": 3.5,
-      "hits": 4,
-      "n": 10
+      "mu": 7.08,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 5.5,
+        "over": 0.641
+       },
+       {
+        "line": 6.5,
+        "over": 0.521
+       },
+       {
+        "line": 7.5,
+        "over": 0.407
+       },
+       {
+        "line": 8.5,
+        "over": 0.307
+       },
+       {
+        "line": 9.5,
+        "over": 0.224
+       }
+      ],
+      "call": {
+       "line": 3.5,
+       "p": 0.857
+      },
+      "call_hits": 9
      },
      "ast": {
-      "line": 1.5,
-      "hits": 6,
-      "n": 10
+      "mu": 6.3,
+      "alpha": 0.07,
+      "lines": [
+       {
+        "line": 4.5,
+        "over": 0.702
+       },
+       {
+        "line": 5.5,
+        "over": 0.566
+       },
+       {
+        "line": 6.5,
+        "over": 0.432
+       },
+       {
+        "line": 7.5,
+        "over": 0.313
+       },
+       {
+        "line": 8.5,
+        "over": 0.217
+       }
+      ],
+      "call": {
+       "line": 2.5,
+       "p": 0.916
+      },
+      "call_hits": 9
      },
      "fg3m": {
-      "line": 1.5,
-      "hits": 4,
-      "n": 10
+      "mu": 0.94,
+      "alpha": 0.12,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.591
+       },
+       {
+        "line": 1.5,
+        "over": 0.244
+       },
+       {
+        "line": 2.5,
+        "over": 0.08
+       }
+      ],
+      "call": null,
+      "call_hits": null
      }
     }
    },
    {
     "id": "nba-p4395724",
     "name": "Immanuel Quickley",
+    "min": 33.3,
     "gp": 22,
-    "fg3_pct": 0.331,
-    "min": 33.4,
     "season": {
      "pts": 16.9,
      "reb": 4.0,
@@ -616,244 +765,220 @@
      "fg3m": 2.5,
      "min": 32.6
     },
-    "recent": {
-     "pts": 15.7,
-     "reb": 4.6,
-     "ast": 9.7,
-     "fg3m": 2.2,
-     "min": 33.4
-    },
-    "proj": {
-     "pts": 14.4,
-     "reb": 4.0,
-     "ast": 8.5,
-     "fg3m": 2.1
-    },
-    "lines": {
-     "pts": {
-      "line": 14.5,
-      "hits": 6,
-      "n": 9
+    "last10": [
+     {
+      "date": "2026-11-19T00:30:00Z",
+      "min": 34.0,
+      "pts": 24,
+      "reb": 3,
+      "ast": 5,
+      "fg3m": 4
      },
-     "reb": {
-      "line": 3.5,
-      "hits": 5,
-      "n": 9
+     {
+      "date": "2026-11-21T00:30:00Z",
+      "min": 33.0,
+      "pts": 18,
+      "reb": 3,
+      "ast": 10,
+      "fg3m": 3
      },
-     "ast": {
-      "line": 8.5,
-      "hits": 7,
-      "n": 9
+     {
+      "date": "2026-11-24T00:30:00Z",
+      "min": 32.0,
+      "pts": 13,
+      "reb": 3,
+      "ast": 6,
+      "fg3m": 2
      },
-     "fg3m": {
-      "line": 2.5,
-      "hits": 5,
-      "n": 9
+     {
+      "date": "2026-11-28T00:30:00Z",
+      "min": 38.0,
+      "pts": 24,
+      "reb": 10,
+      "ast": 14,
+      "fg3m": 4
+     },
+     {
+      "date": "2026-11-29T23:00:00Z",
+      "min": 33.0,
+      "pts": 18,
+      "reb": 1,
+      "ast": 14,
+      "fg3m": 3
+     },
+     {
+      "date": "2026-12-02T01:30:00Z",
+      "min": 33.0,
+      "pts": 15,
+      "reb": 3,
+      "ast": 9,
+      "fg3m": 3
+     },
+     {
+      "date": "2026-12-08T00:30:00Z",
+      "min": 32.0,
+      "pts": 8,
+      "reb": 4,
+      "ast": 10,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-12-11T01:00:00Z",
+      "min": 35.0,
+      "pts": 16,
+      "reb": 7,
+      "ast": 11,
+      "fg3m": 3
+     },
+     {
+      "date": "2026-12-13T20:30:00Z",
+      "min": 33.0,
+      "pts": 12,
+      "reb": 5,
+      "ast": 11,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-12-15T00:00:00Z",
+      "min": 32.0,
+      "pts": 17,
+      "reb": 5,
+      "ast": 2,
+      "fg3m": 0
      }
-    }
-   },
-   {
-    "id": "nba-p3134908",
-    "name": "Jakob Poeltl",
-    "gp": 23,
-    "fg3_pct": null,
-    "min": 29.9,
-    "season": {
-     "pts": 10.1,
-     "reb": 7.5,
-     "ast": 1.8,
-     "fg3m": 0.0,
-     "min": 26.2
-    },
-    "recent": {
-     "pts": 12.7,
-     "reb": 8.6,
-     "ast": 2.1,
-     "fg3m": 0.0,
-     "min": 29.9
-    },
-    "proj": {
-     "pts": 10.4,
-     "reb": 7.5,
-     "ast": 1.9,
-     "fg3m": 0.0
-    },
-    "lines": {
+    ],
+    "stats": {
      "pts": {
-      "line": 10.5,
-      "hits": 6,
-      "n": 10
+      "mu": 16.11,
+      "alpha": 0.19,
+      "lines": [
+       {
+        "line": 12.5,
+        "over": 0.629
+       },
+       {
+        "line": 14.5,
+        "over": 0.522
+       },
+       {
+        "line": 16.5,
+        "over": 0.423
+       },
+       {
+        "line": 18.5,
+        "over": 0.334
+       },
+       {
+        "line": 20.5,
+        "over": 0.258
+       }
+      ],
+      "call": {
+       "line": 7.5,
+       "p": 0.874
+      },
+      "call_hits": 10
      },
      "reb": {
-      "line": 7.5,
-      "hits": 8,
-      "n": 10
+      "mu": 4.16,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 2.5,
+        "over": 0.732
+       },
+       {
+        "line": 3.5,
+        "over": 0.56
+       },
+       {
+        "line": 4.5,
+        "over": 0.396
+       },
+       {
+        "line": 5.5,
+        "over": 0.261
+       },
+       {
+        "line": 6.5,
+        "over": 0.161
+       }
+      ],
+      "call": {
+       "line": 1.5,
+       "p": 0.879
+      },
+      "call_hits": 9
      },
      "ast": {
-      "line": 1.5,
-      "hits": 7,
-      "n": 10
+      "mu": 7.13,
+      "alpha": 0.07,
+      "lines": [
+       {
+        "line": 5.5,
+        "over": 0.663
+       },
+       {
+        "line": 6.5,
+        "over": 0.537
+       },
+       {
+        "line": 7.5,
+        "over": 0.415
+       },
+       {
+        "line": 8.5,
+        "over": 0.307
+       },
+       {
+        "line": 9.5,
+        "over": 0.218
+       }
+      ],
+      "call": {
+       "line": 3.5,
+       "p": 0.878
+      },
+      "call_hits": 9
      },
      "fg3m": {
-      "line": 0.5,
-      "hits": 0,
-      "n": 10
-     }
-    }
-   },
-   {
-    "id": "nba-p5149115",
-    "name": "Allen Graves",
-    "gp": 25,
-    "fg3_pct": 0.343,
-    "min": 25.0,
-    "season": {
-     "pts": 6.3,
-     "reb": 3.7,
-     "ast": 0.8,
-     "fg3m": 0.9,
-     "min": 18.9
-    },
-    "recent": {
-     "pts": 8.9,
-     "reb": 5.1,
-     "ast": 0.7,
-     "fg3m": 1.4,
-     "min": 25.0
-    },
-    "proj": {
-     "pts": 7.0,
-     "reb": 4.1,
-     "ast": 0.7,
-     "fg3m": 1.1
-    },
-    "lines": {
-     "pts": {
-      "line": 7.5,
-      "hits": 4,
-      "n": 10
-     },
-     "reb": {
-      "line": 4.5,
-      "hits": 4,
-      "n": 10
-     },
-     "ast": {
-      "line": 0.5,
-      "hits": 5,
-      "n": 10
-     },
-     "fg3m": {
-      "line": 1.5,
-      "hits": 5,
-      "n": 10
-     }
-    }
-   },
-   {
-    "id": "nba-p4432241",
-    "name": "Jamal Shead",
-    "gp": 25,
-    "fg3_pct": 0.312,
-    "min": 22.0,
-    "season": {
-     "pts": 8.0,
-     "reb": 1.8,
-     "ast": 5.9,
-     "fg3m": 1.0,
-     "min": 23.1
-    },
-    "recent": {
-     "pts": 7.7,
-     "reb": 1.5,
-     "ast": 5.0,
-     "fg3m": 1.0,
-     "min": 22.0
-    },
-    "proj": {
-     "pts": 7.0,
-     "reb": 1.5,
-     "ast": 5.2,
-     "fg3m": 0.9
-    },
-    "lines": {
-     "pts": {
-      "line": 6.5,
-      "hits": 5,
-      "n": 10
-     },
-     "reb": {
-      "line": 1.5,
-      "hits": 5,
-      "n": 10
-     },
-     "ast": {
-      "line": 5.5,
-      "hits": 5,
-      "n": 10
-     },
-     "fg3m": {
-      "line": 0.5,
-      "hits": 6,
-      "n": 10
-     }
-    }
-   },
-   {
-    "id": "nba-p4702656",
-    "name": "Alijah Martin",
-    "gp": 23,
-    "fg3_pct": 0.472,
-    "min": 13.9,
-    "season": {
-     "pts": 5.0,
-     "reb": 1.9,
-     "ast": 0.8,
-     "fg3m": 0.7,
-     "min": 12.9
-    },
-    "recent": {
-     "pts": 4.3,
-     "reb": 1.8,
-     "ast": 0.8,
-     "fg3m": 0.4,
-     "min": 13.9
-    },
-    "proj": {
-     "pts": 4.1,
-     "reb": 1.7,
-     "ast": 0.8,
-     "fg3m": 0.5
-    },
-    "lines": {
-     "pts": {
-      "line": 4.5,
-      "hits": 5,
-      "n": 9
-     },
-     "reb": {
-      "line": 1.5,
-      "hits": 5,
-      "n": 9
-     },
-     "ast": {
-      "line": 0.5,
-      "hits": 5,
-      "n": 9
-     },
-     "fg3m": {
-      "line": 0.5,
-      "hits": 4,
-      "n": 9
+      "mu": 2.33,
+      "alpha": 0.12,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.872
+       },
+       {
+        "line": 1.5,
+        "over": 0.639
+       },
+       {
+        "line": 2.5,
+        "over": 0.401
+       },
+       {
+        "line": 3.5,
+        "over": 0.222
+       },
+       {
+        "line": 4.5,
+        "over": 0.111
+       }
+      ],
+      "call": {
+       "line": 0.5,
+       "p": 0.872
+      },
+      "call_hits": 9
      }
     }
    },
    {
     "id": "nba-p4395625",
     "name": "RJ Barrett",
+    "min": 32.7,
     "gp": 16,
-    "fg3_pct": 0.298,
-    "min": 26.0,
     "season": {
      "pts": 20.3,
      "reb": 5.9,
@@ -861,197 +986,1219 @@
      "fg3m": 1.6,
      "min": 33.1
     },
-    "recent": {
-     "pts": 16.5,
-     "reb": 2.5,
-     "ast": 4.0,
-     "fg3m": 2.0,
-     "min": 26.0
-    },
-    "proj": {
-     "pts": 16.1,
-     "reb": 3.5,
-     "ast": 4.0,
-     "fg3m": 1.6
-    },
-    "lines": {
+    "last10": [
+     {
+      "date": "2026-11-03T03:00:00Z",
+      "min": 37.0,
+      "pts": 26,
+      "reb": 6,
+      "ast": 3,
+      "fg3m": 2
+     },
+     {
+      "date": "2026-11-05T02:00:00Z",
+      "min": 33.0,
+      "pts": 22,
+      "reb": 5,
+      "ast": 3,
+      "fg3m": 3
+     },
+     {
+      "date": "2026-11-07T01:00:00Z",
+      "min": 37.0,
+      "pts": 27,
+      "reb": 7,
+      "ast": 4,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-10T00:30:00Z",
+      "min": 36.0,
+      "pts": 19,
+      "reb": 3,
+      "ast": 2,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-11-12T00:00:00Z",
+      "min": 31.0,
+      "pts": 12,
+      "reb": 8,
+      "ast": 7,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-13T00:00:00Z",
+      "min": 37.0,
+      "pts": 31,
+      "reb": 14,
+      "ast": 5,
+      "fg3m": 4
+     },
+     {
+      "date": "2026-11-15T23:00:00Z",
+      "min": 37.0,
+      "pts": 14,
+      "reb": 5,
+      "ast": 6,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-18T00:30:00Z",
+      "min": 39.0,
+      "pts": 22,
+      "reb": 5,
+      "ast": 5,
+      "fg3m": 2
+     },
+     {
+      "date": "2026-12-11T01:00:00Z",
+      "min": 23.0,
+      "pts": 17,
+      "reb": 3,
+      "ast": 3,
+      "fg3m": 2
+     },
+     {
+      "date": "2026-12-13T20:30:00Z",
+      "min": 29.0,
+      "pts": 16,
+      "reb": 2,
+      "ast": 5,
+      "fg3m": 2
+     }
+    ],
+    "stats": {
      "pts": {
-      "line": 16.5,
-      "hits": 1,
-      "n": 2
+      "mu": 19.26,
+      "alpha": 0.19,
+      "lines": [
+       {
+        "line": 15.5,
+        "over": 0.608
+       },
+       {
+        "line": 17.5,
+        "over": 0.517
+       },
+       {
+        "line": 19.5,
+        "over": 0.432
+       },
+       {
+        "line": 21.5,
+        "over": 0.354
+       },
+       {
+        "line": 23.5,
+        "over": 0.286
+       }
+      ],
+      "call": {
+       "line": 9.5,
+       "p": 0.863
+      },
+      "call_hits": 10
      },
      "reb": {
-      "line": 3.5,
-      "hits": 0,
-      "n": 2
+      "mu": 5.74,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 3.5,
+        "over": 0.758
+       },
+       {
+        "line": 4.5,
+        "over": 0.622
+       },
+       {
+        "line": 5.5,
+        "over": 0.484
+       },
+       {
+        "line": 6.5,
+        "over": 0.358
+       },
+       {
+        "line": 7.5,
+        "over": 0.253
+       }
+      ],
+      "call": {
+       "line": 2.5,
+       "p": 0.872
+      },
+      "call_hits": 9
      },
      "ast": {
-      "line": 3.5,
-      "hits": 1,
-      "n": 2
+      "mu": 3.88,
+      "alpha": 0.07,
+      "lines": [
+       {
+        "line": 1.5,
+        "over": 0.869
+       },
+       {
+        "line": 2.5,
+        "over": 0.709
+       },
+       {
+        "line": 3.5,
+        "over": 0.522
+       },
+       {
+        "line": 4.5,
+        "over": 0.35
+       },
+       {
+        "line": 5.5,
+        "over": 0.215
+       }
+      ],
+      "call": {
+       "line": 1.5,
+       "p": 0.869
+      },
+      "call_hits": 10
      },
      "fg3m": {
-      "line": 1.5,
-      "hits": 2,
-      "n": 2
+      "mu": 1.61,
+      "alpha": 0.12,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.77
+       },
+       {
+        "line": 1.5,
+        "over": 0.461
+       },
+       {
+        "line": 2.5,
+        "over": 0.227
+       },
+       {
+        "line": 3.5,
+        "over": 0.096
+       }
+      ],
+      "call": null,
+      "call_hits": null
      }
     }
    },
    {
-    "id": "nba-p4397784",
-    "name": "Malachi Smith",
-    "gp": 6,
-    "fg3_pct": 0.333,
-    "min": 12.0,
+    "id": "nba-p4684272",
+    "name": "Ja'Kobe Walter",
+    "min": 31.2,
+    "gp": 25,
     "season": {
-     "pts": 3.3,
-     "reb": 1.0,
-     "ast": 0.8,
-     "fg3m": 0.3,
-     "min": 7.8
+     "pts": 11.1,
+     "reb": 3.8,
+     "ast": 2.0,
+     "fg3m": 2.1,
+     "min": 31.3
     },
-    "recent": {
-     "pts": 6.7,
-     "reb": 1.7,
-     "ast": 0.7,
-     "fg3m": 0.7,
-     "min": 12.0
-    },
-    "proj": {
-     "pts": 4.8,
-     "reb": 1.3,
-     "ast": 0.7,
-     "fg3m": 0.5
-    },
-    "lines": {
+    "last10": [
+     {
+      "date": "2026-11-21T00:30:00Z",
+      "min": 33.0,
+      "pts": 8,
+      "reb": 3,
+      "ast": 3,
+      "fg3m": 2
+     },
+     {
+      "date": "2026-11-24T00:30:00Z",
+      "min": 36.0,
+      "pts": 15,
+      "reb": 6,
+      "ast": 2,
+      "fg3m": 2
+     },
+     {
+      "date": "2026-11-28T00:30:00Z",
+      "min": 24.0,
+      "pts": 3,
+      "reb": 3,
+      "ast": 3,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-29T23:00:00Z",
+      "min": 36.0,
+      "pts": 15,
+      "reb": 4,
+      "ast": 2,
+      "fg3m": 3
+     },
+     {
+      "date": "2026-12-02T01:30:00Z",
+      "min": 34.0,
+      "pts": 12,
+      "reb": 2,
+      "ast": 1,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-12-03T01:00:00Z",
+      "min": 20.0,
+      "pts": 8,
+      "reb": 2,
+      "ast": 0,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-12-08T00:30:00Z",
+      "min": 30.0,
+      "pts": 5,
+      "reb": 4,
+      "ast": 1,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-12-11T01:00:00Z",
+      "min": 33.0,
+      "pts": 5,
+      "reb": 3,
+      "ast": 3,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-12-13T20:30:00Z",
+      "min": 36.0,
+      "pts": 21,
+      "reb": 6,
+      "ast": 1,
+      "fg3m": 3
+     },
+     {
+      "date": "2026-12-15T00:00:00Z",
+      "min": 30.0,
+      "pts": 2,
+      "reb": 3,
+      "ast": 2,
+      "fg3m": 0
+     }
+    ],
+    "stats": {
      "pts": {
-      "line": 4.5,
-      "hits": 2,
-      "n": 3
+      "mu": 10.56,
+      "alpha": 0.19,
+      "lines": [
+       {
+        "line": 6.5,
+        "over": 0.746
+       },
+       {
+        "line": 8.5,
+        "over": 0.593
+       },
+       {
+        "line": 10.5,
+        "over": 0.445
+       },
+       {
+        "line": 12.5,
+        "over": 0.317
+       },
+       {
+        "line": 14.5,
+        "over": 0.217
+       }
+      ],
+      "call": {
+       "line": 4.5,
+       "p": 0.878
+      },
+      "call_hits": 8
      },
      "reb": {
-      "line": 1.5,
-      "hits": 2,
-      "n": 3
+      "mu": 3.79,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 1.5,
+        "over": 0.85
+       },
+       {
+        "line": 2.5,
+        "over": 0.683
+       },
+       {
+        "line": 3.5,
+        "over": 0.499
+       },
+       {
+        "line": 4.5,
+        "over": 0.335
+       },
+       {
+        "line": 5.5,
+        "over": 0.209
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "ast": {
-      "line": 0.5,
-      "hits": 2,
-      "n": 3
+      "mu": 1.88,
+      "alpha": 0.07,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.829
+       },
+       {
+        "line": 1.5,
+        "over": 0.545
+       },
+       {
+        "line": 2.5,
+        "over": 0.293
+       },
+       {
+        "line": 3.5,
+        "over": 0.133
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "fg3m": {
-      "line": 0.5,
-      "hits": 1,
-      "n": 3
+      "mu": 1.95,
+      "alpha": 0.12,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.827
+       },
+       {
+        "line": 1.5,
+        "over": 0.553
+       },
+       {
+        "line": 2.5,
+        "over": 0.311
+       },
+       {
+        "line": 3.5,
+        "over": 0.152
+       }
+      ],
+      "call": null,
+      "call_hits": null
+     }
+    }
+   },
+   {
+    "id": "nba-p3134908",
+    "name": "Jakob Poeltl",
+    "min": 29.7,
+    "gp": 23,
+    "season": {
+     "pts": 10.1,
+     "reb": 7.5,
+     "ast": 1.8,
+     "fg3m": 0.0,
+     "min": 26.2
+    },
+    "last10": [
+     {
+      "date": "2026-11-21T00:30:00Z",
+      "min": 32.0,
+      "pts": 10,
+      "reb": 9,
+      "ast": 3,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-24T00:30:00Z",
+      "min": 28.0,
+      "pts": 15,
+      "reb": 10,
+      "ast": 3,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-28T00:30:00Z",
+      "min": 35.0,
+      "pts": 17,
+      "reb": 9,
+      "ast": 2,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-29T23:00:00Z",
+      "min": 27.0,
+      "pts": 6,
+      "reb": 7,
+      "ast": 3,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-02T01:30:00Z",
+      "min": 28.0,
+      "pts": 11,
+      "reb": 8,
+      "ast": 2,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-03T01:00:00Z",
+      "min": 30.0,
+      "pts": 16,
+      "reb": 10,
+      "ast": 5,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-08T00:30:00Z",
+      "min": 34.0,
+      "pts": 18,
+      "reb": 10,
+      "ast": 2,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-11T01:00:00Z",
+      "min": 23.0,
+      "pts": 10,
+      "reb": 9,
+      "ast": 0,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-13T20:30:00Z",
+      "min": 33.0,
+      "pts": 14,
+      "reb": 13,
+      "ast": 1,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-15T00:00:00Z",
+      "min": 29.0,
+      "pts": 10,
+      "reb": 1,
+      "ast": 0,
+      "fg3m": 0
+     }
+    ],
+    "stats": {
+     "pts": {
+      "mu": 11.63,
+      "alpha": 0.19,
+      "lines": [
+       {
+        "line": 7.5,
+        "over": 0.727
+       },
+       {
+        "line": 9.5,
+        "over": 0.586
+       },
+       {
+        "line": 11.5,
+        "over": 0.449
+       },
+       {
+        "line": 13.5,
+        "over": 0.33
+       },
+       {
+        "line": 15.5,
+        "over": 0.233
+       }
+      ],
+      "call": {
+       "line": 5.5,
+       "p": 0.854
+      },
+      "call_hits": 10
+     },
+     "reb": {
+      "mu": 8.28,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 6.5,
+        "over": 0.643
+       },
+       {
+        "line": 7.5,
+        "over": 0.535
+       },
+       {
+        "line": 8.5,
+        "over": 0.432
+       },
+       {
+        "line": 9.5,
+        "over": 0.338
+       },
+       {
+        "line": 10.5,
+        "over": 0.258
+       }
+      ],
+      "call": {
+       "line": 3.5,
+       "p": 0.91
+      },
+      "call_hits": 9
+     },
+     "ast": {
+      "mu": 2.09,
+      "alpha": 0.07,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.857
+       },
+       {
+        "line": 1.5,
+        "over": 0.598
+       },
+       {
+        "line": 2.5,
+        "over": 0.345
+       },
+       {
+        "line": 3.5,
+        "over": 0.17
+       },
+       {
+        "line": 4.5,
+        "over": 0.073
+       }
+      ],
+      "call": null,
+      "call_hits": null
+     },
+     "fg3m": {
+      "mu": 0.06,
+      "alpha": 0.12,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.062
+       },
+       {
+        "line": 1.5,
+        "over": 0.002
+       },
+       {
+        "line": 2.5,
+        "over": 0.0
+       }
+      ],
+      "call": null,
+      "call_hits": null
+     }
+    }
+   },
+   {
+    "id": "nba-p4432241",
+    "name": "Jamal Shead",
+    "min": 22.0,
+    "gp": 25,
+    "season": {
+     "pts": 8.0,
+     "reb": 1.8,
+     "ast": 5.9,
+     "fg3m": 1.0,
+     "min": 23.1
+    },
+    "last10": [
+     {
+      "date": "2026-11-21T00:30:00Z",
+      "min": 15.0,
+      "pts": 0,
+      "reb": 1,
+      "ast": 4,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-24T00:30:00Z",
+      "min": 26.0,
+      "pts": 11,
+      "reb": 2,
+      "ast": 6,
+      "fg3m": 3
+     },
+     {
+      "date": "2026-11-28T00:30:00Z",
+      "min": 18.0,
+      "pts": 4,
+      "reb": 2,
+      "ast": 7,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-29T23:00:00Z",
+      "min": 20.0,
+      "pts": 4,
+      "reb": 3,
+      "ast": 6,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-02T01:30:00Z",
+      "min": 19.0,
+      "pts": 10,
+      "reb": 0,
+      "ast": 3,
+      "fg3m": 2
+     },
+     {
+      "date": "2026-12-03T01:00:00Z",
+      "min": 37.0,
+      "pts": 23,
+      "reb": 1,
+      "ast": 9,
+      "fg3m": 2
+     },
+     {
+      "date": "2026-12-08T00:30:00Z",
+      "min": 26.0,
+      "pts": 3,
+      "reb": 3,
+      "ast": 8,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-11T01:00:00Z",
+      "min": 21.0,
+      "pts": 10,
+      "reb": 2,
+      "ast": 4,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-12-13T20:30:00Z",
+      "min": 20.0,
+      "pts": 9,
+      "reb": 1,
+      "ast": 3,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-12-15T00:00:00Z",
+      "min": 18.0,
+      "pts": 3,
+      "reb": 0,
+      "ast": 0,
+      "fg3m": 1
+     }
+    ],
+    "stats": {
+     "pts": {
+      "mu": 7.35,
+      "alpha": 0.19,
+      "lines": [
+       {
+        "line": 3.5,
+        "over": 0.823
+       },
+       {
+        "line": 5.5,
+        "over": 0.625
+       },
+       {
+        "line": 7.5,
+        "over": 0.425
+       },
+       {
+        "line": 9.5,
+        "over": 0.265
+       },
+       {
+        "line": 11.5,
+        "over": 0.154
+       }
+      ],
+      "call": null,
+      "call_hits": null
+     },
+     "reb": {
+      "mu": 1.63,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.779
+       },
+       {
+        "line": 1.5,
+        "over": 0.469
+       },
+       {
+        "line": 2.5,
+        "over": 0.231
+       },
+       {
+        "line": 3.5,
+        "over": 0.097
+       }
+      ],
+      "call": null,
+      "call_hits": null
+     },
+     "ast": {
+      "mu": 4.96,
+      "alpha": 0.07,
+      "lines": [
+       {
+        "line": 2.5,
+        "over": 0.831
+       },
+       {
+        "line": 3.5,
+        "over": 0.687
+       },
+       {
+        "line": 4.5,
+        "over": 0.527
+       },
+       {
+        "line": 5.5,
+        "over": 0.376
+       },
+       {
+        "line": 6.5,
+        "over": 0.252
+       }
+      ],
+      "call": {
+       "line": 1.5,
+       "p": 0.934
+      },
+      "call_hits": 9
+     },
+     "fg3m": {
+      "mu": 0.98,
+      "alpha": 0.12,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.604
+       },
+       {
+        "line": 1.5,
+        "over": 0.257
+       },
+       {
+        "line": 2.5,
+        "over": 0.086
+       }
+      ],
+      "call": null,
+      "call_hits": null
+     }
+    }
+   },
+   {
+    "id": "nba-p5149115",
+    "name": "Allen Graves",
+    "min": 21.7,
+    "gp": 25,
+    "season": {
+     "pts": 6.3,
+     "reb": 3.7,
+     "ast": 0.8,
+     "fg3m": 0.9,
+     "min": 18.9
+    },
+    "last10": [
+     {
+      "date": "2026-11-21T00:30:00Z",
+      "min": 33.0,
+      "pts": 20,
+      "reb": 10,
+      "ast": 1,
+      "fg3m": 2
+     },
+     {
+      "date": "2026-11-24T00:30:00Z",
+      "min": 31.0,
+      "pts": 7,
+      "reb": 2,
+      "ast": 0,
+      "fg3m": 2
+     },
+     {
+      "date": "2026-11-28T00:30:00Z",
+      "min": 33.0,
+      "pts": 9,
+      "reb": 9,
+      "ast": 1,
+      "fg3m": 3
+     },
+     {
+      "date": "2026-11-29T23:00:00Z",
+      "min": 23.0,
+      "pts": 7,
+      "reb": 3,
+      "ast": 1,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-12-02T01:30:00Z",
+      "min": 29.0,
+      "pts": 12,
+      "reb": 7,
+      "ast": 0,
+      "fg3m": 2
+     },
+     {
+      "date": "2026-12-03T01:00:00Z",
+      "min": 37.0,
+      "pts": 25,
+      "reb": 8,
+      "ast": 3,
+      "fg3m": 3
+     },
+     {
+      "date": "2026-12-08T00:30:00Z",
+      "min": 20.0,
+      "pts": 0,
+      "reb": 4,
+      "ast": 0,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-11T01:00:00Z",
+      "min": 16.0,
+      "pts": 2,
+      "reb": 3,
+      "ast": 1,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-13T20:30:00Z",
+      "min": 13.0,
+      "pts": 0,
+      "reb": 3,
+      "ast": 0,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-15T00:00:00Z",
+      "min": 15.0,
+      "pts": 7,
+      "reb": 2,
+      "ast": 0,
+      "fg3m": 1
+     }
+    ],
+    "stats": {
+     "pts": {
+      "mu": 7.12,
+      "alpha": 0.19,
+      "lines": [
+       {
+        "line": 3.5,
+        "over": 0.811
+       },
+       {
+        "line": 5.5,
+        "over": 0.605
+       },
+       {
+        "line": 7.5,
+        "over": 0.404
+       },
+       {
+        "line": 9.5,
+        "over": 0.247
+       },
+       {
+        "line": 11.5,
+        "over": 0.14
+       }
+      ],
+      "call": null,
+      "call_hits": null
+     },
+     "reb": {
+      "mu": 4.23,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 2.5,
+        "over": 0.741
+       },
+       {
+        "line": 3.5,
+        "over": 0.571
+       },
+       {
+        "line": 4.5,
+        "over": 0.407
+       },
+       {
+        "line": 5.5,
+        "over": 0.271
+       },
+       {
+        "line": 6.5,
+        "over": 0.169
+       }
+      ],
+      "call": {
+       "line": 1.5,
+       "p": 0.883
+      },
+      "call_hits": 10
+     },
+     "ast": {
+      "mu": 0.87,
+      "alpha": 0.07,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.569
+       },
+       {
+        "line": 1.5,
+        "over": 0.217
+       },
+       {
+        "line": 2.5,
+        "over": 0.063
+       }
+      ],
+      "call": null,
+      "call_hits": null
+     },
+     "fg3m": {
+      "mu": 1.06,
+      "alpha": 0.12,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.631
+       },
+       {
+        "line": 1.5,
+        "over": 0.284
+       },
+       {
+        "line": 2.5,
+        "over": 0.102
+       },
+       {
+        "line": 3.5,
+        "over": 0.031
+       }
+      ],
+      "call": null,
+      "call_hits": null
+     }
+    }
+   },
+   {
+    "id": "nba-p4702656",
+    "name": "Alijah Martin",
+    "min": 14.6,
+    "gp": 23,
+    "season": {
+     "pts": 5.0,
+     "reb": 1.9,
+     "ast": 0.8,
+     "fg3m": 0.7,
+     "min": 12.9
+    },
+    "last10": [
+     {
+      "date": "2026-11-19T00:30:00Z",
+      "min": 17.0,
+      "pts": 2,
+      "reb": 2,
+      "ast": 0,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-21T00:30:00Z",
+      "min": 16.0,
+      "pts": 0,
+      "reb": 2,
+      "ast": 1,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-24T00:30:00Z",
+      "min": 8.0,
+      "pts": 0,
+      "reb": 2,
+      "ast": 0,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-28T00:30:00Z",
+      "min": 7.0,
+      "pts": 5,
+      "reb": 0,
+      "ast": 0,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-11-29T23:00:00Z",
+      "min": 5.0,
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-03T01:00:00Z",
+      "min": 32.0,
+      "pts": 12,
+      "reb": 3,
+      "ast": 3,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-08T00:30:00Z",
+      "min": 19.0,
+      "pts": 9,
+      "reb": 1,
+      "ast": 1,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-11T01:00:00Z",
+      "min": 5.0,
+      "pts": 5,
+      "reb": 1,
+      "ast": 0,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-12-13T20:30:00Z",
+      "min": 17.0,
+      "pts": 5,
+      "reb": 4,
+      "ast": 1,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-12-15T00:00:00Z",
+      "min": 16.0,
+      "pts": 3,
+      "reb": 3,
+      "ast": 1,
+      "fg3m": 1
+     }
+    ],
+    "stats": {
+     "pts": {
+      "mu": 5.24,
+      "alpha": 0.19,
+      "lines": [
+       {
+        "line": 1.5,
+        "over": 0.904
+       },
+       {
+        "line": 3.5,
+        "over": 0.666
+       },
+       {
+        "line": 5.5,
+        "over": 0.407
+       },
+       {
+        "line": 7.5,
+        "over": 0.216
+       },
+       {
+        "line": 9.5,
+        "over": 0.103
+       }
+      ],
+      "call": null,
+      "call_hits": null
+     },
+     "reb": {
+      "mu": 2.14,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.856
+       },
+       {
+        "line": 1.5,
+        "over": 0.603
+       },
+       {
+        "line": 2.5,
+        "over": 0.357
+       },
+       {
+        "line": 3.5,
+        "over": 0.184
+       },
+       {
+        "line": 4.5,
+        "over": 0.084
+       }
+      ],
+      "call": null,
+      "call_hits": null
+     },
+     "ast": {
+      "mu": 0.9,
+      "alpha": 0.07,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.582
+       },
+       {
+        "line": 1.5,
+        "over": 0.229
+       },
+       {
+        "line": 2.5,
+        "over": 0.068
+       }
+      ],
+      "call": null,
+      "call_hits": null
+     },
+     "fg3m": {
+      "mu": 0.72,
+      "alpha": 0.12,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.499
+       },
+       {
+        "line": 1.5,
+        "over": 0.167
+       },
+       {
+        "line": 2.5,
+        "over": 0.043
+       }
+      ],
+      "call": null,
+      "call_hits": null
      }
     }
    }
   ],
   "away": [
    {
-    "id": "nba-p4395630",
-    "name": "Devin Vassell",
-    "gp": 26,
-    "fg3_pct": 0.358,
-    "min": 33.7,
-    "season": {
-     "pts": 12.1,
-     "reb": 3.8,
-     "ast": 2.9,
-     "fg3m": 1.9,
-     "min": 31.6
-    },
-    "recent": {
-     "pts": 12.9,
-     "reb": 3.5,
-     "ast": 3.0,
-     "fg3m": 2.4,
-     "min": 33.7
-    },
-    "proj": {
-     "pts": 12.0,
-     "reb": 3.3,
-     "ast": 2.6,
-     "fg3m": 2.0
-    },
-    "lines": {
-     "pts": {
-      "line": 11.5,
-      "hits": 7,
-      "n": 10
-     },
-     "reb": {
-      "line": 3.5,
-      "hits": 4,
-      "n": 10
-     },
-     "ast": {
-      "line": 2.5,
-      "hits": 6,
-      "n": 10
-     },
-     "fg3m": {
-      "line": 2.5,
-      "hits": 4,
-      "n": 10
-     }
-    }
-   },
-   {
-    "id": "nba-p5104157",
-    "name": "Victor Wembanyama",
-    "gp": 26,
-    "fg3_pct": 0.333,
-    "min": 35.1,
-    "season": {
-     "pts": 32.3,
-     "reb": 12.4,
-     "ast": 3.1,
-     "fg3m": 2.2,
-     "min": 32.0
-    },
-    "recent": {
-     "pts": 37.0,
-     "reb": 12.7,
-     "ast": 2.9,
-     "fg3m": 2.4,
-     "min": 35.1
-    },
-    "proj": {
-     "pts": 33.5,
-     "reb": 11.3,
-     "ast": 2.6,
-     "fg3m": 2.2
-    },
-    "lines": {
-     "pts": {
-      "line": 33.5,
-      "hits": 7,
-      "n": 9
-     },
-     "reb": {
-      "line": 11.5,
-      "hits": 6,
-      "n": 9
-     },
-     "ast": {
-      "line": 2.5,
-      "hits": 4,
-      "n": 9
-     },
-     "fg3m": {
-      "line": 2.5,
-      "hits": 4,
-      "n": 9
-     }
-    }
-   },
-   {
     "id": "nba-p4845367",
     "name": "Stephon Castle",
+    "min": 35.6,
     "gp": 27,
-    "fg3_pct": 0.387,
-    "min": 35.0,
     "season": {
      "pts": 17.7,
      "reb": 5.6,
@@ -1059,48 +2206,653 @@
      "fg3m": 2.5,
      "min": 31.6
     },
-    "recent": {
-     "pts": 19.9,
-     "reb": 6.1,
-     "ast": 7.6,
-     "fg3m": 2.9,
-     "min": 35.0
-    },
-    "proj": {
-     "pts": 18.1,
-     "reb": 5.3,
-     "ast": 6.3,
-     "fg3m": 2.6
-    },
-    "lines": {
+    "last10": [
+     {
+      "date": "2026-11-24T03:00:00Z",
+      "min": 37.0,
+      "pts": 28,
+      "reb": 8,
+      "ast": 11,
+      "fg3m": 4
+     },
+     {
+      "date": "2026-11-26T03:00:00Z",
+      "min": 34.0,
+      "pts": 20,
+      "reb": 6,
+      "ast": 9,
+      "fg3m": 2
+     },
+     {
+      "date": "2026-11-28T02:30:00Z",
+      "min": 36.0,
+      "pts": 26,
+      "reb": 4,
+      "ast": 9,
+      "fg3m": 4
+     },
+     {
+      "date": "2026-11-29T21:00:00Z",
+      "min": 31.0,
+      "pts": 17,
+      "reb": 4,
+      "ast": 9,
+      "fg3m": 3
+     },
+     {
+      "date": "2026-12-01T01:00:00Z",
+      "min": 36.0,
+      "pts": 27,
+      "reb": 11,
+      "ast": 8,
+      "fg3m": 5
+     },
+     {
+      "date": "2026-12-05T02:30:00Z",
+      "min": 34.0,
+      "pts": 14,
+      "reb": 9,
+      "ast": 4,
+      "fg3m": 3
+     },
+     {
+      "date": "2026-12-09T02:30:00Z",
+      "min": 32.0,
+      "pts": 20,
+      "reb": 4,
+      "ast": 4,
+      "fg3m": 2
+     },
+     {
+      "date": "2026-12-12T01:00:00Z",
+      "min": 36.0,
+      "pts": 15,
+      "reb": 5,
+      "ast": 5,
+      "fg3m": 3
+     },
+     {
+      "date": "2026-12-14T00:00:00Z",
+      "min": 40.0,
+      "pts": 17,
+      "reb": 6,
+      "ast": 6,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-12-16T01:00:00Z",
+      "min": 36.0,
+      "pts": 23,
+      "reb": 6,
+      "ast": 14,
+      "fg3m": 3
+     }
+    ],
+    "stats": {
      "pts": {
-      "line": 18.5,
-      "hits": 5,
-      "n": 9
+      "mu": 19.8,
+      "alpha": 0.19,
+      "lines": [
+       {
+        "line": 15.5,
+        "over": 0.628
+       },
+       {
+        "line": 17.5,
+        "over": 0.539
+       },
+       {
+        "line": 19.5,
+        "over": 0.454
+       },
+       {
+        "line": 21.5,
+        "over": 0.376
+       },
+       {
+        "line": 23.5,
+        "over": 0.306
+       }
+      ],
+      "call": {
+       "line": 9.5,
+       "p": 0.873
+      },
+      "call_hits": 10
      },
      "reb": {
-      "line": 5.5,
-      "hits": 5,
-      "n": 9
+      "mu": 6.0,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 4.5,
+        "over": 0.653
+       },
+       {
+        "line": 5.5,
+        "over": 0.518
+       },
+       {
+        "line": 6.5,
+        "over": 0.391
+       },
+       {
+        "line": 7.5,
+        "over": 0.283
+       },
+       {
+        "line": 8.5,
+        "over": 0.196
+       }
+      ],
+      "call": {
+       "line": 2.5,
+       "p": 0.887
+      },
+      "call_hits": 10
      },
      "ast": {
-      "line": 6.5,
-      "hits": 5,
-      "n": 9
+      "mu": 7.05,
+      "alpha": 0.07,
+      "lines": [
+       {
+        "line": 5.5,
+        "over": 0.654
+       },
+       {
+        "line": 6.5,
+        "over": 0.527
+       },
+       {
+        "line": 7.5,
+        "over": 0.405
+       },
+       {
+        "line": 8.5,
+        "over": 0.298
+       },
+       {
+        "line": 9.5,
+        "over": 0.21
+       }
+      ],
+      "call": {
+       "line": 3.5,
+       "p": 0.873
+      },
+      "call_hits": 10
      },
      "fg3m": {
-      "line": 2.5,
-      "hits": 6,
-      "n": 9
+      "mu": 2.42,
+      "alpha": 0.12,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.88
+       },
+       {
+        "line": 1.5,
+        "over": 0.656
+       },
+       {
+        "line": 2.5,
+        "over": 0.421
+       },
+       {
+        "line": 3.5,
+        "over": 0.239
+       },
+       {
+        "line": 4.5,
+        "over": 0.122
+       }
+      ],
+      "call": {
+       "line": 0.5,
+       "p": 0.88
+      },
+      "call_hits": 10
+     }
+    }
+   },
+   {
+    "id": "nba-p5104157",
+    "name": "Victor Wembanyama",
+    "min": 35.1,
+    "gp": 26,
+    "season": {
+     "pts": 32.3,
+     "reb": 12.4,
+     "ast": 3.1,
+     "fg3m": 2.2,
+     "min": 32.0
+    },
+    "last10": [
+     {
+      "date": "2026-11-22T01:00:00Z",
+      "min": 32.0,
+      "pts": 50,
+      "reb": 18,
+      "ast": 1,
+      "fg3m": 5
+     },
+     {
+      "date": "2026-11-26T03:00:00Z",
+      "min": 35.0,
+      "pts": 44,
+      "reb": 16,
+      "ast": 3,
+      "fg3m": 3
+     },
+     {
+      "date": "2026-11-28T02:30:00Z",
+      "min": 35.0,
+      "pts": 25,
+      "reb": 16,
+      "ast": 2,
+      "fg3m": 2
+     },
+     {
+      "date": "2026-11-29T21:00:00Z",
+      "min": 31.0,
+      "pts": 40,
+      "reb": 10,
+      "ast": 3,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-12-03T01:00:00Z",
+      "min": 35.0,
+      "pts": 34,
+      "reb": 11,
+      "ast": 5,
+      "fg3m": 3
+     },
+     {
+      "date": "2026-12-05T02:30:00Z",
+      "min": 36.0,
+      "pts": 40,
+      "reb": 6,
+      "ast": 2,
+      "fg3m": 3
+     },
+     {
+      "date": "2026-12-09T02:30:00Z",
+      "min": 35.0,
+      "pts": 35,
+      "reb": 14,
+      "ast": 1,
+      "fg3m": 4
+     },
+     {
+      "date": "2026-12-12T01:00:00Z",
+      "min": 39.0,
+      "pts": 30,
+      "reb": 14,
+      "ast": 1,
+      "fg3m": 2
+     },
+     {
+      "date": "2026-12-14T00:00:00Z",
+      "min": 39.0,
+      "pts": 46,
+      "reb": 15,
+      "ast": 8,
+      "fg3m": 2
+     },
+     {
+      "date": "2026-12-16T01:00:00Z",
+      "min": 31.0,
+      "pts": 39,
+      "reb": 12,
+      "ast": 1,
+      "fg3m": 2
+     }
+    ],
+    "stats": {
+     "pts": {
+      "mu": 34.01,
+      "alpha": 0.19,
+      "lines": [
+       {
+        "line": 30.5,
+        "over": 0.532
+       },
+       {
+        "line": 32.5,
+        "over": 0.48
+       },
+       {
+        "line": 34.5,
+        "over": 0.43
+       },
+       {
+        "line": 36.5,
+        "over": 0.383
+       },
+       {
+        "line": 38.5,
+        "over": 0.339
+       }
+      ],
+      "call": {
+       "line": 17.5,
+       "p": 0.865
+      },
+      "call_hits": 10
+     },
+     "reb": {
+      "mu": 12.74,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 10.5,
+        "over": 0.627
+       },
+       {
+        "line": 11.5,
+        "over": 0.55
+       },
+       {
+        "line": 12.5,
+        "over": 0.474
+       },
+       {
+        "line": 13.5,
+        "over": 0.402
+       },
+       {
+        "line": 14.5,
+        "over": 0.335
+       }
+      ],
+      "call": {
+       "line": 6.5,
+       "p": 0.892
+      },
+      "call_hits": 9
+     },
+     "ast": {
+      "mu": 3.07,
+      "alpha": 0.07,
+      "lines": [
+       {
+        "line": 1.5,
+        "over": 0.781
+       },
+       {
+        "line": 2.5,
+        "over": 0.569
+       },
+       {
+        "line": 3.5,
+        "over": 0.366
+       },
+       {
+        "line": 4.5,
+        "over": 0.211
+       },
+       {
+        "line": 5.5,
+        "over": 0.11
+       }
+      ],
+      "call": null,
+      "call_hits": null
+     },
+     "fg3m": {
+      "mu": 2.21,
+      "alpha": 0.12,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.86
+       },
+       {
+        "line": 1.5,
+        "over": 0.614
+       },
+       {
+        "line": 2.5,
+        "over": 0.374
+       },
+       {
+        "line": 3.5,
+        "over": 0.2
+       },
+       {
+        "line": 4.5,
+        "over": 0.096
+       }
+      ],
+      "call": {
+       "line": 0.5,
+       "p": 0.86
+      },
+      "call_hits": 10
+     }
+    }
+   },
+   {
+    "id": "nba-p4395630",
+    "name": "Devin Vassell",
+    "min": 34.2,
+    "gp": 26,
+    "season": {
+     "pts": 12.1,
+     "reb": 3.8,
+     "ast": 2.9,
+     "fg3m": 1.9,
+     "min": 31.6
+    },
+    "last10": [
+     {
+      "date": "2026-11-26T03:00:00Z",
+      "min": 38.0,
+      "pts": 18,
+      "reb": 3,
+      "ast": 1,
+      "fg3m": 3
+     },
+     {
+      "date": "2026-11-28T02:30:00Z",
+      "min": 35.0,
+      "pts": 5,
+      "reb": 5,
+      "ast": 3,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-11-29T21:00:00Z",
+      "min": 23.0,
+      "pts": 8,
+      "reb": 2,
+      "ast": 3,
+      "fg3m": 2
+     },
+     {
+      "date": "2026-12-01T01:00:00Z",
+      "min": 36.0,
+      "pts": 17,
+      "reb": 4,
+      "ast": 9,
+      "fg3m": 5
+     },
+     {
+      "date": "2026-12-03T01:00:00Z",
+      "min": 32.0,
+      "pts": 17,
+      "reb": 3,
+      "ast": 3,
+      "fg3m": 2
+     },
+     {
+      "date": "2026-12-05T02:30:00Z",
+      "min": 32.0,
+      "pts": 7,
+      "reb": 2,
+      "ast": 2,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-12-09T02:30:00Z",
+      "min": 35.0,
+      "pts": 16,
+      "reb": 3,
+      "ast": 5,
+      "fg3m": 3
+     },
+     {
+      "date": "2026-12-12T01:00:00Z",
+      "min": 32.0,
+      "pts": 13,
+      "reb": 6,
+      "ast": 3,
+      "fg3m": 3
+     },
+     {
+      "date": "2026-12-14T00:00:00Z",
+      "min": 38.0,
+      "pts": 12,
+      "reb": 5,
+      "ast": 1,
+      "fg3m": 2
+     },
+     {
+      "date": "2026-12-16T01:00:00Z",
+      "min": 36.0,
+      "pts": 16,
+      "reb": 2,
+      "ast": 0,
+      "fg3m": 2
+     }
+    ],
+    "stats": {
+     "pts": {
+      "mu": 13.26,
+      "alpha": 0.19,
+      "lines": [
+       {
+        "line": 9.5,
+        "over": 0.674
+       },
+       {
+        "line": 11.5,
+        "over": 0.547
+       },
+       {
+        "line": 13.5,
+        "over": 0.427
+       },
+       {
+        "line": 15.5,
+        "over": 0.323
+       },
+       {
+        "line": 17.5,
+        "over": 0.237
+       }
+      ],
+      "call": {
+       "line": 5.5,
+       "p": 0.896
+      },
+      "call_hits": 9
+     },
+     "reb": {
+      "mu": 4.21,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 2.5,
+        "over": 0.739
+       },
+       {
+        "line": 3.5,
+        "over": 0.568
+       },
+       {
+        "line": 4.5,
+        "over": 0.404
+       },
+       {
+        "line": 5.5,
+        "over": 0.268
+       },
+       {
+        "line": 6.5,
+        "over": 0.167
+       }
+      ],
+      "call": {
+       "line": 1.5,
+       "p": 0.882
+      },
+      "call_hits": 10
+     },
+     "ast": {
+      "mu": 2.82,
+      "alpha": 0.07,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.924
+       },
+       {
+        "line": 1.5,
+        "over": 0.745
+       },
+       {
+        "line": 2.5,
+        "over": 0.519
+       },
+       {
+        "line": 3.5,
+        "over": 0.316
+       },
+       {
+        "line": 4.5,
+        "over": 0.172
+       }
+      ],
+      "call": null,
+      "call_hits": null
+     },
+     "fg3m": {
+      "mu": 2.06,
+      "alpha": 0.12,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.842
+       },
+       {
+        "line": 1.5,
+        "over": 0.58
+       },
+       {
+        "line": 2.5,
+        "over": 0.337
+       },
+       {
+        "line": 3.5,
+        "over": 0.172
+       },
+       {
+        "line": 4.5,
+        "over": 0.079
+       }
+      ],
+      "call": null,
+      "call_hits": null
      }
     }
    },
    {
     "id": "nba-p4592479",
     "name": "Julian Champagnie",
+    "min": 30.3,
     "gp": 28,
-    "fg3_pct": 0.372,
-    "min": 30.6,
     "season": {
      "pts": 10.1,
      "reb": 4.5,
@@ -1108,146 +2860,213 @@
      "fg3m": 2.5,
      "min": 28.0
     },
-    "recent": {
-     "pts": 8.4,
-     "reb": 5.0,
-     "ast": 1.9,
-     "fg3m": 1.7,
-     "min": 30.6
-    },
-    "proj": {
-     "pts": 8.6,
-     "reb": 4.3,
-     "ast": 1.6,
-     "fg3m": 1.9
-    },
-    "lines": {
-     "pts": {
-      "line": 8.5,
-      "hits": 3,
-      "n": 10
+    "last10": [
+     {
+      "date": "2026-11-26T03:00:00Z",
+      "min": 37.0,
+      "pts": 11,
+      "reb": 4,
+      "ast": 1,
+      "fg3m": 1
      },
-     "reb": {
-      "line": 4.5,
-      "hits": 5,
-      "n": 10
+     {
+      "date": "2026-11-28T02:30:00Z",
+      "min": 31.0,
+      "pts": 7,
+      "reb": 4,
+      "ast": 3,
+      "fg3m": 1
      },
-     "ast": {
-      "line": 1.5,
-      "hits": 7,
-      "n": 10
+     {
+      "date": "2026-11-29T21:00:00Z",
+      "min": 30.0,
+      "pts": 14,
+      "reb": 10,
+      "ast": 0,
+      "fg3m": 2
      },
-     "fg3m": {
-      "line": 1.5,
-      "hits": 4,
-      "n": 10
+     {
+      "date": "2026-12-01T01:00:00Z",
+      "min": 35.0,
+      "pts": 27,
+      "reb": 5,
+      "ast": 4,
+      "fg3m": 7
+     },
+     {
+      "date": "2026-12-03T01:00:00Z",
+      "min": 28.0,
+      "pts": 0,
+      "reb": 5,
+      "ast": 2,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-05T02:30:00Z",
+      "min": 21.0,
+      "pts": 6,
+      "reb": 2,
+      "ast": 2,
+      "fg3m": 2
+     },
+     {
+      "date": "2026-12-09T02:30:00Z",
+      "min": 32.0,
+      "pts": 6,
+      "reb": 7,
+      "ast": 2,
+      "fg3m": 2
+     },
+     {
+      "date": "2026-12-12T01:00:00Z",
+      "min": 30.0,
+      "pts": 5,
+      "reb": 5,
+      "ast": 3,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-12-14T00:00:00Z",
+      "min": 30.0,
+      "pts": 2,
+      "reb": 4,
+      "ast": 0,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-16T01:00:00Z",
+      "min": 32.0,
+      "pts": 6,
+      "reb": 4,
+      "ast": 2,
+      "fg3m": 1
      }
-    }
-   },
-   {
-    "id": "nba-p5061568",
-    "name": "Carter Bryant",
-    "gp": 27,
-    "fg3_pct": 0.333,
-    "min": 21.2,
-    "season": {
-     "pts": 4.0,
-     "reb": 2.3,
-     "ast": 0.9,
-     "fg3m": 1.0,
-     "min": 14.9
-    },
-    "recent": {
-     "pts": 4.9,
-     "reb": 4.2,
-     "ast": 1.3,
-     "fg3m": 1.1,
-     "min": 21.2
-    },
-    "proj": {
-     "pts": 4.3,
-     "reb": 3.1,
-     "ast": 1.0,
-     "fg3m": 1.0
-    },
-    "lines": {
+    ],
+    "stats": {
      "pts": {
-      "line": 4.5,
-      "hits": 6,
-      "n": 10
+      "mu": 10.53,
+      "alpha": 0.19,
+      "lines": [
+       {
+        "line": 6.5,
+        "over": 0.744
+       },
+       {
+        "line": 8.5,
+        "over": 0.591
+       },
+       {
+        "line": 10.5,
+        "over": 0.442
+       },
+       {
+        "line": 12.5,
+        "over": 0.315
+       },
+       {
+        "line": 14.5,
+        "over": 0.215
+       }
+      ],
+      "call": {
+       "line": 4.5,
+       "p": 0.877
+      },
+      "call_hits": 8
      },
      "reb": {
-      "line": 3.5,
-      "hits": 5,
-      "n": 10
+      "mu": 4.98,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 2.5,
+        "over": 0.818
+       },
+       {
+        "line": 3.5,
+        "over": 0.676
+       },
+       {
+        "line": 4.5,
+        "over": 0.522
+       },
+       {
+        "line": 5.5,
+        "over": 0.379
+       },
+       {
+        "line": 6.5,
+        "over": 0.261
+       }
+      ],
+      "call": {
+       "line": 1.5,
+       "p": 0.924
+      },
+      "call_hits": 10
      },
      "ast": {
-      "line": 0.5,
-      "hits": 7,
-      "n": 10
+      "mu": 1.77,
+      "alpha": 0.07,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.811
+       },
+       {
+        "line": 1.5,
+        "over": 0.513
+       },
+       {
+        "line": 2.5,
+        "over": 0.263
+       },
+       {
+        "line": 3.5,
+        "over": 0.114
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "fg3m": {
-      "line": 0.5,
-      "hits": 7,
-      "n": 10
-     }
-    }
-   },
-   {
-    "id": "nba-p4066259",
-    "name": "De'Aaron Fox",
-    "gp": 23,
-    "fg3_pct": 0.27,
-    "min": 29.9,
-    "season": {
-     "pts": 12.3,
-     "reb": 4.1,
-     "ast": 5.7,
-     "fg3m": 0.9,
-     "min": 29.3
-    },
-    "recent": {
-     "pts": 12.1,
-     "reb": 4.4,
-     "ast": 5.7,
-     "fg3m": 1.0,
-     "min": 29.9
-    },
-    "proj": {
-     "pts": 11.6,
-     "reb": 3.9,
-     "ast": 5.0,
-     "fg3m": 0.9
-    },
-    "lines": {
-     "pts": {
-      "line": 11.5,
-      "hits": 5,
-      "n": 7
-     },
-     "reb": {
-      "line": 3.5,
-      "hits": 5,
-      "n": 7
-     },
-     "ast": {
-      "line": 4.5,
-      "hits": 5,
-      "n": 7
-     },
-     "fg3m": {
-      "line": 0.5,
-      "hits": 5,
-      "n": 7
+      "mu": 2.28,
+      "alpha": 0.12,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.867
+       },
+       {
+        "line": 1.5,
+        "over": 0.628
+       },
+       {
+        "line": 2.5,
+        "over": 0.388
+       },
+       {
+        "line": 3.5,
+        "over": 0.212
+       },
+       {
+        "line": 4.5,
+        "over": 0.104
+       }
+      ],
+      "call": {
+       "line": 0.5,
+       "p": 0.867
+      },
+      "call_hits": 8
      }
     }
    },
    {
     "id": "nba-p5037871",
     "name": "Dylan Harper",
+    "min": 27.4,
     "gp": 21,
-    "fg3_pct": 0.301,
-    "min": 26.2,
     "season": {
      "pts": 18.5,
      "reb": 4.9,
@@ -1255,97 +3074,407 @@
      "fg3m": 1.0,
      "min": 30.1
     },
-    "recent": {
-     "pts": 18.8,
-     "reb": 3.5,
-     "ast": 4.0,
-     "fg3m": 0.8,
-     "min": 26.2
-    },
-    "proj": {
-     "pts": 17.8,
-     "reb": 3.7,
-     "ast": 3.6,
-     "fg3m": 0.8
-    },
-    "lines": {
+    "last10": [
+     {
+      "date": "2026-11-12T01:00:00Z",
+      "min": 36.0,
+      "pts": 18,
+      "reb": 6,
+      "ast": 10,
+      "fg3m": 2
+     },
+     {
+      "date": "2026-11-14T02:30:00Z",
+      "min": 25.0,
+      "pts": 9,
+      "reb": 3,
+      "ast": 4,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-11-15T22:00:00Z",
+      "min": 34.0,
+      "pts": 31,
+      "reb": 9,
+      "ast": 4,
+      "fg3m": 2
+     },
+     {
+      "date": "2026-11-18T01:00:00Z",
+      "min": 35.0,
+      "pts": 20,
+      "reb": 4,
+      "ast": 2,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-28T02:30:00Z",
+      "min": 24.0,
+      "pts": 14,
+      "reb": 4,
+      "ast": 3,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-29T21:00:00Z",
+      "min": 27.0,
+      "pts": 21,
+      "reb": 5,
+      "ast": 6,
+      "fg3m": 3
+     },
+     {
+      "date": "2026-12-03T01:00:00Z",
+      "min": 30.0,
+      "pts": 31,
+      "reb": 4,
+      "ast": 4,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-05T02:30:00Z",
+      "min": 36.0,
+      "pts": 31,
+      "reb": 3,
+      "ast": 4,
+      "fg3m": 2
+     },
+     {
+      "date": "2026-12-09T02:30:00Z",
+      "min": 8.0,
+      "pts": 5,
+      "reb": 1,
+      "ast": 0,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-12T01:00:00Z",
+      "min": 32.0,
+      "pts": 11,
+      "reb": 4,
+      "ast": 7,
+      "fg3m": 0
+     }
+    ],
+    "stats": {
      "pts": {
-      "line": 17.5,
-      "hits": 3,
-      "n": 6
+      "mu": 16.58,
+      "alpha": 0.19,
+      "lines": [
+       {
+        "line": 12.5,
+        "over": 0.649
+       },
+       {
+        "line": 14.5,
+        "over": 0.544
+       },
+       {
+        "line": 16.5,
+        "over": 0.445
+       },
+       {
+        "line": 18.5,
+        "over": 0.355
+       },
+       {
+        "line": 20.5,
+        "over": 0.278
+       }
+      ],
+      "call": {
+       "line": 7.5,
+       "p": 0.883
+      },
+      "call_hits": 9
      },
      "reb": {
-      "line": 3.5,
-      "hits": 4,
-      "n": 6
+      "mu": 4.44,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 2.5,
+        "over": 0.765
+       },
+       {
+        "line": 3.5,
+        "over": 0.603
+       },
+       {
+        "line": 4.5,
+        "over": 0.44
+       },
+       {
+        "line": 5.5,
+        "over": 0.301
+       },
+       {
+        "line": 6.5,
+        "over": 0.193
+       }
+      ],
+      "call": {
+       "line": 1.5,
+       "p": 0.897
+      },
+      "call_hits": 9
      },
      "ast": {
-      "line": 3.5,
-      "hits": 4,
-      "n": 6
+      "mu": 3.6,
+      "alpha": 0.07,
+      "lines": [
+       {
+        "line": 1.5,
+        "over": 0.844
+       },
+       {
+        "line": 2.5,
+        "over": 0.666
+       },
+       {
+        "line": 3.5,
+        "over": 0.471
+       },
+       {
+        "line": 4.5,
+        "over": 0.301
+       },
+       {
+        "line": 5.5,
+        "over": 0.176
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "fg3m": {
-      "line": 0.5,
-      "hits": 2,
-      "n": 6
+      "mu": 0.93,
+      "alpha": 0.12,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.586
+       },
+       {
+        "line": 1.5,
+        "over": 0.24
+       },
+       {
+        "line": 2.5,
+        "over": 0.077
+       }
+      ],
+      "call": null,
+      "call_hits": null
      }
     }
    },
    {
-    "id": "nba-p4395723",
-    "name": "Keldon Johnson",
-    "gp": 25,
-    "fg3_pct": 0.234,
-    "min": 21.3,
+    "id": "nba-p5061568",
+    "name": "Carter Bryant",
+    "min": 22.7,
+    "gp": 27,
     "season": {
-     "pts": 8.3,
-     "reb": 5.2,
-     "ast": 2.2,
-     "fg3m": 0.4,
-     "min": 23.3
+     "pts": 4.0,
+     "reb": 2.3,
+     "ast": 0.9,
+     "fg3m": 1.0,
+     "min": 14.9
     },
-    "recent": {
-     "pts": 6.7,
-     "reb": 4.6,
-     "ast": 1.3,
-     "fg3m": 0.6,
-     "min": 21.3
-    },
-    "proj": {
-     "pts": 7.0,
-     "reb": 4.4,
-     "ast": 1.5,
-     "fg3m": 0.5
-    },
-    "lines": {
+    "last10": [
+     {
+      "date": "2026-11-26T03:00:00Z",
+      "min": 14.0,
+      "pts": 2,
+      "reb": 6,
+      "ast": 1,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-28T02:30:00Z",
+      "min": 14.0,
+      "pts": 3,
+      "reb": 3,
+      "ast": 0,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-11-29T21:00:00Z",
+      "min": 25.0,
+      "pts": 9,
+      "reb": 8,
+      "ast": 3,
+      "fg3m": 3
+     },
+     {
+      "date": "2026-12-01T01:00:00Z",
+      "min": 23.0,
+      "pts": 12,
+      "reb": 4,
+      "ast": 1,
+      "fg3m": 3
+     },
+     {
+      "date": "2026-12-03T01:00:00Z",
+      "min": 26.0,
+      "pts": 5,
+      "reb": 7,
+      "ast": 2,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-12-05T02:30:00Z",
+      "min": 14.0,
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-09T02:30:00Z",
+      "min": 17.0,
+      "pts": 0,
+      "reb": 2,
+      "ast": 1,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-12T01:00:00Z",
+      "min": 22.0,
+      "pts": 7,
+      "reb": 3,
+      "ast": 0,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-12-14T00:00:00Z",
+      "min": 31.0,
+      "pts": 6,
+      "reb": 6,
+      "ast": 2,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-12-16T01:00:00Z",
+      "min": 26.0,
+      "pts": 5,
+      "reb": 3,
+      "ast": 3,
+      "fg3m": 1
+     }
+    ],
+    "stats": {
      "pts": {
-      "line": 6.5,
-      "hits": 3,
-      "n": 7
+      "mu": 6.35,
+      "alpha": 0.19,
+      "lines": [
+       {
+        "line": 2.5,
+        "over": 0.863
+       },
+       {
+        "line": 4.5,
+        "over": 0.648
+       },
+       {
+        "line": 6.5,
+        "over": 0.424
+       },
+       {
+        "line": 8.5,
+        "over": 0.248
+       },
+       {
+        "line": 10.5,
+        "over": 0.134
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "reb": {
-      "line": 4.5,
-      "hits": 2,
-      "n": 7
+      "mu": 3.76,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 1.5,
+        "over": 0.847
+       },
+       {
+        "line": 2.5,
+        "over": 0.678
+       },
+       {
+        "line": 3.5,
+        "over": 0.494
+       },
+       {
+        "line": 4.5,
+        "over": 0.33
+       },
+       {
+        "line": 5.5,
+        "over": 0.205
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "ast": {
-      "line": 1.5,
-      "hits": 3,
-      "n": 7
+      "mu": 1.39,
+      "alpha": 0.07,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.735
+       },
+       {
+        "line": 1.5,
+        "over": 0.399
+       },
+       {
+        "line": 2.5,
+        "over": 0.171
+       },
+       {
+        "line": 3.5,
+        "over": 0.061
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "fg3m": {
-      "line": 0.5,
-      "hits": 3,
-      "n": 7
+      "mu": 1.28,
+      "alpha": 0.12,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.695
+       },
+       {
+        "line": 1.5,
+        "over": 0.358
+       },
+       {
+        "line": 2.5,
+        "over": 0.149
+       },
+       {
+        "line": 3.5,
+        "over": 0.053
+       }
+      ],
+      "call": null,
+      "call_hits": null
      }
     }
    },
    {
     "id": "nba-p6578",
     "name": "Harrison Barnes",
+    "min": 13.3,
     "gp": 25,
-    "fg3_pct": 0.356,
-    "min": 11.7,
     "season": {
      "pts": 4.6,
      "reb": 1.3,
@@ -1353,68 +3482,830 @@
      "fg3m": 0.8,
      "min": 14.0
     },
-    "recent": {
-     "pts": 3.0,
-     "reb": 1.2,
-     "ast": 1.0,
-     "fg3m": 0.6,
-     "min": 11.7
-    },
-    "proj": {
-     "pts": 3.5,
-     "reb": 1.1,
-     "ast": 0.8,
-     "fg3m": 0.6
-    },
-    "lines": {
+    "last10": [
+     {
+      "date": "2026-11-24T03:00:00Z",
+      "min": 26.0,
+      "pts": 9,
+      "reb": 2,
+      "ast": 2,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-11-26T03:00:00Z",
+      "min": 15.0,
+      "pts": 5,
+      "reb": 0,
+      "ast": 1,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-11-28T02:30:00Z",
+      "min": 3.0,
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-29T21:00:00Z",
+      "min": 5.0,
+      "pts": 6,
+      "reb": 0,
+      "ast": 1,
+      "fg3m": 2
+     },
+     {
+      "date": "2026-12-01T01:00:00Z",
+      "min": 12.0,
+      "pts": 4,
+      "reb": 3,
+      "ast": 1,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-12-03T01:00:00Z",
+      "min": 13.0,
+      "pts": 4,
+      "reb": 0,
+      "ast": 1,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-09T02:30:00Z",
+      "min": 11.0,
+      "pts": 0,
+      "reb": 2,
+      "ast": 3,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-12T01:00:00Z",
+      "min": 14.0,
+      "pts": 0,
+      "reb": 2,
+      "ast": 0,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-14T00:00:00Z",
+      "min": 19.0,
+      "pts": 4,
+      "reb": 2,
+      "ast": 1,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-16T01:00:00Z",
+      "min": 13.0,
+      "pts": 4,
+      "reb": 2,
+      "ast": 1,
+      "fg3m": 1
+     }
+    ],
+    "stats": {
      "pts": {
-      "line": 3.5,
-      "hits": 6,
-      "n": 9
+      "mu": 4.25,
+      "alpha": 0.19,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.956
+       },
+       {
+        "line": 2.5,
+        "over": 0.706
+       },
+       {
+        "line": 4.5,
+        "over": 0.403
+       },
+       {
+        "line": 6.5,
+        "over": 0.19
+       },
+       {
+        "line": 8.5,
+        "over": 0.078
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "reb": {
-      "line": 1.5,
-      "hits": 5,
-      "n": 9
+      "mu": 1.44,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.741
+       },
+       {
+        "line": 1.5,
+        "over": 0.413
+       },
+       {
+        "line": 2.5,
+        "over": 0.186
+       },
+       {
+        "line": 3.5,
+        "over": 0.071
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "ast": {
-      "line": 0.5,
-      "hits": 7,
-      "n": 9
+      "mu": 0.86,
+      "alpha": 0.07,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.568
+       },
+       {
+        "line": 1.5,
+        "over": 0.216
+       },
+       {
+        "line": 2.5,
+        "over": 0.062
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "fg3m": {
-      "line": 0.5,
-      "hits": 4,
-      "n": 9
+      "mu": 0.68,
+      "alpha": 0.12,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.48
+       },
+       {
+        "line": 1.5,
+        "over": 0.153
+       },
+       {
+        "line": 2.5,
+        "over": 0.038
+       }
+      ],
+      "call": null,
+      "call_hits": null
+     }
+    }
+   },
+   {
+    "id": "nba-p3134916",
+    "name": "Jordan McLaughlin",
+    "min": 11.8,
+    "gp": 20,
+    "season": {
+     "pts": 2.8,
+     "reb": 1.5,
+     "ast": 1.4,
+     "fg3m": 0.3,
+     "min": 10.7
+    },
+    "last10": [
+     {
+      "date": "2026-11-22T01:00:00Z",
+      "min": 18.0,
+      "pts": 0,
+      "reb": 3,
+      "ast": 2,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-24T03:00:00Z",
+      "min": 14.0,
+      "pts": 6,
+      "reb": 2,
+      "ast": 0,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-26T03:00:00Z",
+      "min": 15.0,
+      "pts": 4,
+      "reb": 2,
+      "ast": 0,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-29T21:00:00Z",
+      "min": 5.0,
+      "pts": 0,
+      "reb": 1,
+      "ast": 2,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-01T01:00:00Z",
+      "min": 8.0,
+      "pts": 0,
+      "reb": 1,
+      "ast": 0,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-03T01:00:00Z",
+      "min": 12.0,
+      "pts": 4,
+      "reb": 0,
+      "ast": 1,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-09T02:30:00Z",
+      "min": 11.0,
+      "pts": 8,
+      "reb": 1,
+      "ast": 0,
+      "fg3m": 2
+     },
+     {
+      "date": "2026-12-12T01:00:00Z",
+      "min": 6.0,
+      "pts": 0,
+      "reb": 1,
+      "ast": 0,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-14T00:00:00Z",
+      "min": 15.0,
+      "pts": 1,
+      "reb": 2,
+      "ast": 3,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-16T01:00:00Z",
+      "min": 15.0,
+      "pts": 5,
+      "reb": 1,
+      "ast": 4,
+      "fg3m": 1
+     }
+    ],
+    "stats": {
+     "pts": {
+      "mu": 3.44,
+      "alpha": 0.19,
+      "lines": [
+       {
+        "line": 1.5,
+        "over": 0.782
+       },
+       {
+        "line": 3.5,
+        "over": 0.425
+       },
+       {
+        "line": 5.5,
+        "over": 0.178
+       },
+       {
+        "line": 7.5,
+        "over": 0.062
+       }
+      ],
+      "call": null,
+      "call_hits": null
+     },
+     "reb": {
+      "mu": 1.61,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.776
+       },
+       {
+        "line": 1.5,
+        "over": 0.464
+       },
+       {
+        "line": 2.5,
+        "over": 0.226
+       },
+       {
+        "line": 3.5,
+        "over": 0.094
+       }
+      ],
+      "call": null,
+      "call_hits": null
+     },
+     "ast": {
+      "mu": 1.49,
+      "alpha": 0.07,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.759
+       },
+       {
+        "line": 1.5,
+        "over": 0.432
+       },
+       {
+        "line": 2.5,
+        "over": 0.196
+       },
+       {
+        "line": 3.5,
+        "over": 0.074
+       }
+      ],
+      "call": null,
+      "call_hits": null
+     },
+     "fg3m": {
+      "mu": 0.4,
+      "alpha": 0.12,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.325
+       },
+       {
+        "line": 1.5,
+        "over": 0.066
+       },
+       {
+        "line": 2.5,
+        "over": 0.01
+       }
+      ],
+      "call": null,
+      "call_hits": null
+     }
+    }
+   },
+   {
+    "id": "nba-p5107968",
+    "name": "Ja'Kobi Gillespie",
+    "min": 10.5,
+    "gp": 7,
+    "season": {
+     "pts": 3.6,
+     "reb": 0.7,
+     "ast": 1.1,
+     "fg3m": 1.0,
+     "min": 9.1
+    },
+    "last10": [
+     {
+      "date": "2026-10-21T01:50:00Z",
+      "min": 1.0,
+      "pts": 2,
+      "reb": 0,
+      "ast": 0,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-10-25T00:00:00Z",
+      "min": 3.0,
+      "pts": 3,
+      "reb": 0,
+      "ast": 0,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-11-24T03:00:00Z",
+      "min": 15.0,
+      "pts": 3,
+      "reb": 2,
+      "ast": 4,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-11-26T03:00:00Z",
+      "min": 7.0,
+      "pts": 0,
+      "reb": 1,
+      "ast": 0,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-01T01:00:00Z",
+      "min": 3.0,
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-14T00:00:00Z",
+      "min": 24.0,
+      "pts": 17,
+      "reb": 1,
+      "ast": 2,
+      "fg3m": 5
+     },
+     {
+      "date": "2026-12-16T01:00:00Z",
+      "min": 11.0,
+      "pts": 0,
+      "reb": 1,
+      "ast": 2,
+      "fg3m": 0
+     }
+    ],
+    "stats": {
+     "pts": {
+      "mu": 4.3,
+      "alpha": 0.19,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.957
+       },
+       {
+        "line": 2.5,
+        "over": 0.711
+       },
+       {
+        "line": 4.5,
+        "over": 0.409
+       },
+       {
+        "line": 6.5,
+        "over": 0.195
+       },
+       {
+        "line": 8.5,
+        "over": 0.081
+       }
+      ],
+      "call": null,
+      "call_hits": null
+     },
+     "reb": {
+      "mu": 1.07,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.637
+       },
+       {
+        "line": 1.5,
+        "over": 0.287
+       },
+       {
+        "line": 2.5,
+        "over": 0.102
+       },
+       {
+        "line": 3.5,
+        "over": 0.03
+       }
+      ],
+      "call": null,
+      "call_hits": null
+     },
+     "ast": {
+      "mu": 1.19,
+      "alpha": 0.07,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.68
+       },
+       {
+        "line": 1.5,
+        "over": 0.33
+       },
+       {
+        "line": 2.5,
+        "over": 0.124
+       },
+       {
+        "line": 3.5,
+        "over": 0.039
+       }
+      ],
+      "call": null,
+      "call_hits": null
+     },
+     "fg3m": {
+      "mu": 0.94,
+      "alpha": 0.12,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.59
+       },
+       {
+        "line": 1.5,
+        "over": 0.244
+       },
+       {
+        "line": 2.5,
+        "over": 0.079
+       }
+      ],
+      "call": null,
+      "call_hits": null
      }
     }
    }
   ]
  },
+ "player_calls": [
+  {
+   "pid": "nba-p4433134",
+   "name": "Scottie Barnes",
+   "side": "home",
+   "stat": "pts",
+   "line": 13.5,
+   "p": 0.866,
+   "mu": 26.75
+  },
+  {
+   "pid": "nba-p4433134",
+   "name": "Scottie Barnes",
+   "side": "home",
+   "stat": "reb",
+   "line": 3.5,
+   "p": 0.857,
+   "mu": 7.08
+  },
+  {
+   "pid": "nba-p4433134",
+   "name": "Scottie Barnes",
+   "side": "home",
+   "stat": "ast",
+   "line": 2.5,
+   "p": 0.916,
+   "mu": 6.3
+  },
+  {
+   "pid": "nba-p4395724",
+   "name": "Immanuel Quickley",
+   "side": "home",
+   "stat": "pts",
+   "line": 7.5,
+   "p": 0.874,
+   "mu": 16.11
+  },
+  {
+   "pid": "nba-p4395724",
+   "name": "Immanuel Quickley",
+   "side": "home",
+   "stat": "reb",
+   "line": 1.5,
+   "p": 0.879,
+   "mu": 4.16
+  },
+  {
+   "pid": "nba-p4395724",
+   "name": "Immanuel Quickley",
+   "side": "home",
+   "stat": "ast",
+   "line": 3.5,
+   "p": 0.878,
+   "mu": 7.13
+  },
+  {
+   "pid": "nba-p4395724",
+   "name": "Immanuel Quickley",
+   "side": "home",
+   "stat": "fg3m",
+   "line": 0.5,
+   "p": 0.872,
+   "mu": 2.33
+  },
+  {
+   "pid": "nba-p4395625",
+   "name": "RJ Barrett",
+   "side": "home",
+   "stat": "pts",
+   "line": 9.5,
+   "p": 0.863,
+   "mu": 19.26
+  },
+  {
+   "pid": "nba-p4395625",
+   "name": "RJ Barrett",
+   "side": "home",
+   "stat": "reb",
+   "line": 2.5,
+   "p": 0.872,
+   "mu": 5.74
+  },
+  {
+   "pid": "nba-p4395625",
+   "name": "RJ Barrett",
+   "side": "home",
+   "stat": "ast",
+   "line": 1.5,
+   "p": 0.869,
+   "mu": 3.88
+  },
+  {
+   "pid": "nba-p4684272",
+   "name": "Ja'Kobe Walter",
+   "side": "home",
+   "stat": "pts",
+   "line": 4.5,
+   "p": 0.878,
+   "mu": 10.56
+  },
+  {
+   "pid": "nba-p3134908",
+   "name": "Jakob Poeltl",
+   "side": "home",
+   "stat": "pts",
+   "line": 5.5,
+   "p": 0.854,
+   "mu": 11.63
+  },
+  {
+   "pid": "nba-p3134908",
+   "name": "Jakob Poeltl",
+   "side": "home",
+   "stat": "reb",
+   "line": 3.5,
+   "p": 0.91,
+   "mu": 8.28
+  },
+  {
+   "pid": "nba-p4432241",
+   "name": "Jamal Shead",
+   "side": "home",
+   "stat": "ast",
+   "line": 1.5,
+   "p": 0.934,
+   "mu": 4.96
+  },
+  {
+   "pid": "nba-p5149115",
+   "name": "Allen Graves",
+   "side": "home",
+   "stat": "reb",
+   "line": 1.5,
+   "p": 0.883,
+   "mu": 4.23
+  },
+  {
+   "pid": "nba-p4845367",
+   "name": "Stephon Castle",
+   "side": "away",
+   "stat": "pts",
+   "line": 9.5,
+   "p": 0.873,
+   "mu": 19.8
+  },
+  {
+   "pid": "nba-p4845367",
+   "name": "Stephon Castle",
+   "side": "away",
+   "stat": "reb",
+   "line": 2.5,
+   "p": 0.887,
+   "mu": 6.0
+  },
+  {
+   "pid": "nba-p4845367",
+   "name": "Stephon Castle",
+   "side": "away",
+   "stat": "ast",
+   "line": 3.5,
+   "p": 0.873,
+   "mu": 7.05
+  },
+  {
+   "pid": "nba-p4845367",
+   "name": "Stephon Castle",
+   "side": "away",
+   "stat": "fg3m",
+   "line": 0.5,
+   "p": 0.88,
+   "mu": 2.42
+  },
+  {
+   "pid": "nba-p5104157",
+   "name": "Victor Wembanyama",
+   "side": "away",
+   "stat": "pts",
+   "line": 17.5,
+   "p": 0.865,
+   "mu": 34.01
+  },
+  {
+   "pid": "nba-p5104157",
+   "name": "Victor Wembanyama",
+   "side": "away",
+   "stat": "reb",
+   "line": 6.5,
+   "p": 0.892,
+   "mu": 12.74
+  },
+  {
+   "pid": "nba-p5104157",
+   "name": "Victor Wembanyama",
+   "side": "away",
+   "stat": "fg3m",
+   "line": 0.5,
+   "p": 0.86,
+   "mu": 2.21
+  },
+  {
+   "pid": "nba-p4395630",
+   "name": "Devin Vassell",
+   "side": "away",
+   "stat": "pts",
+   "line": 5.5,
+   "p": 0.896,
+   "mu": 13.26
+  },
+  {
+   "pid": "nba-p4395630",
+   "name": "Devin Vassell",
+   "side": "away",
+   "stat": "reb",
+   "line": 1.5,
+   "p": 0.882,
+   "mu": 4.21
+  },
+  {
+   "pid": "nba-p4592479",
+   "name": "Julian Champagnie",
+   "side": "away",
+   "stat": "pts",
+   "line": 4.5,
+   "p": 0.877,
+   "mu": 10.53
+  },
+  {
+   "pid": "nba-p4592479",
+   "name": "Julian Champagnie",
+   "side": "away",
+   "stat": "reb",
+   "line": 1.5,
+   "p": 0.924,
+   "mu": 4.98
+  },
+  {
+   "pid": "nba-p4592479",
+   "name": "Julian Champagnie",
+   "side": "away",
+   "stat": "fg3m",
+   "line": 0.5,
+   "p": 0.867,
+   "mu": 2.28
+  },
+  {
+   "pid": "nba-p5037871",
+   "name": "Dylan Harper",
+   "side": "away",
+   "stat": "pts",
+   "line": 7.5,
+   "p": 0.883,
+   "mu": 16.58
+  },
+  {
+   "pid": "nba-p5037871",
+   "name": "Dylan Harper",
+   "side": "away",
+   "stat": "reb",
+   "line": 1.5,
+   "p": 0.897,
+   "mu": 4.44
+  }
+ ],
  "calls": [
   {
    "stat": "pts",
    "side": "under",
-   "line": 231.5,
-   "p": 0.859
+   "line": 224.5,
+   "p": 0.862
   },
   {
    "stat": "reb",
    "side": "under",
-   "line": 89.5,
-   "p": 0.87
+   "line": 85.5,
+   "p": 0.863
   },
   {
    "stat": "ast",
    "side": "under",
-   "line": 59.5,
-   "p": 0.856
+   "line": 56.5,
+   "p": 0.861
   },
   {
    "stat": "fg3m",
    "side": "under",
    "line": 27.5,
-   "p": 0.858
+   "p": 0.88
   }
  ]
 }

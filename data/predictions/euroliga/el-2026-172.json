@@ -2,8 +2,8 @@
  "id": "el-2026-172",
  "league": "euroliga",
  "date": "2026-12-17T19:00:00Z",
- "made_at": "2026-12-16T23:51:39Z",
- "model": "1.1",
+ "made_at": "2026-12-17T00:03:30Z",
+ "model": "1.2",
  "home": "el-ASV",
  "away": "el-DUB",
  "win": {
@@ -388,9 +388,8 @@
    {
     "id": "el-pP013900",
     "name": "Both Gach",
+    "min": 23.4,
     "gp": 17,
-    "fg3_pct": 0.4,
-    "min": 23.1,
     "season": {
      "pts": 9.3,
      "reb": 2.5,
@@ -398,48 +397,196 @@
      "fg3m": 0.9,
      "min": 21.9
     },
-    "recent": {
-     "pts": 10.0,
-     "reb": 3.2,
-     "ast": 1.7,
-     "fg3m": 0.7,
-     "min": 23.1
-    },
-    "proj": {
-     "pts": 9.8,
-     "reb": 3.1,
-     "ast": 1.7,
-     "fg3m": 0.7
-    },
-    "lines": {
+    "last10": [
+     {
+      "date": "2026-10-28T19:00:00Z",
+      "min": 21.8,
+      "pts": 8,
+      "reb": 4,
+      "ast": 0,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-10-30T19:00:00Z",
+      "min": 27.7,
+      "pts": 6,
+      "reb": 3,
+      "ast": 1,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-05T19:00:00Z",
+      "min": 23.3,
+      "pts": 18,
+      "reb": 0,
+      "ast": 2,
+      "fg3m": 3
+     },
+     {
+      "date": "2026-11-13T19:30:00Z",
+      "min": 22.0,
+      "pts": 13,
+      "reb": 2,
+      "ast": 2,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-11-17T18:00:00Z",
+      "min": 20.3,
+      "pts": 8,
+      "reb": 1,
+      "ast": 1,
+      "fg3m": 2
+     },
+     {
+      "date": "2026-11-20T17:30:00Z",
+      "min": 23.3,
+      "pts": 7,
+      "reb": 5,
+      "ast": 3,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-24T19:45:00Z",
+      "min": 21.4,
+      "pts": 14,
+      "reb": 3,
+      "ast": 3,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-12-04T19:15:00Z",
+      "min": 21.3,
+      "pts": 5,
+      "reb": 2,
+      "ast": 3,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-10T18:45:00Z",
+      "min": 20.3,
+      "pts": 6,
+      "reb": 2,
+      "ast": 0,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-15T19:30:00Z",
+      "min": 30.0,
+      "pts": 15,
+      "reb": 10,
+      "ast": 2,
+      "fg3m": 0
+     }
+    ],
+    "stats": {
      "pts": {
-      "line": 9.5,
-      "hits": 4,
-      "n": 10
+      "mu": 9.88,
+      "alpha": 0.23,
+      "lines": [
+       {
+        "line": 5.5,
+        "over": 0.766
+       },
+       {
+        "line": 7.5,
+        "over": 0.611
+       },
+       {
+        "line": 9.5,
+        "over": 0.461
+       },
+       {
+        "line": 11.5,
+        "over": 0.332
+       },
+       {
+        "line": 13.5,
+        "over": 0.229
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "reb": {
-      "line": 3.5,
-      "hits": 3,
-      "n": 10
+      "mu": 2.88,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.921
+       },
+       {
+        "line": 1.5,
+        "over": 0.743
+       },
+       {
+        "line": 2.5,
+        "over": 0.524
+       },
+       {
+        "line": 3.5,
+        "over": 0.328
+       },
+       {
+        "line": 4.5,
+        "over": 0.186
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "ast": {
-      "line": 1.5,
-      "hits": 6,
-      "n": 10
+      "mu": 1.85,
+      "alpha": 0.05,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.829
+       },
+       {
+        "line": 1.5,
+        "over": 0.54
+       },
+       {
+        "line": 2.5,
+        "over": 0.283
+       },
+       {
+        "line": 3.5,
+        "over": 0.124
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "fg3m": {
-      "line": 0.5,
-      "hits": 4,
-      "n": 10
+      "mu": 0.85,
+      "alpha": 0.15,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.549
+       },
+       {
+        "line": 1.5,
+        "over": 0.21
+       },
+       {
+        "line": 2.5,
+        "over": 0.064
+       }
+      ],
+      "call": null,
+      "call_hits": null
      }
     }
    },
    {
     "id": "el-pP015162",
     "name": "Tyty Washington Jr",
+    "min": 21.6,
     "gp": 13,
-    "fg3_pct": 0.444,
-    "min": 21.0,
     "season": {
      "pts": 10.6,
      "reb": 2.8,
@@ -447,146 +594,207 @@
      "fg3m": 1.2,
      "min": 20.8
     },
-    "recent": {
-     "pts": 10.7,
-     "reb": 3.2,
-     "ast": 2.6,
-     "fg3m": 1.2,
-     "min": 21.0
-    },
-    "proj": {
-     "pts": 10.8,
-     "reb": 3.2,
-     "ast": 2.6,
-     "fg3m": 1.1
-    },
-    "lines": {
-     "pts": {
-      "line": 10.5,
-      "hits": 4,
-      "n": 10
+    "last10": [
+     {
+      "date": "2026-10-28T19:00:00Z",
+      "min": 21.1,
+      "pts": 2,
+      "reb": 4,
+      "ast": 6,
+      "fg3m": 0
      },
-     "reb": {
-      "line": 3.5,
-      "hits": 5,
-      "n": 10
+     {
+      "date": "2026-10-30T19:00:00Z",
+      "min": 22.6,
+      "pts": 21,
+      "reb": 5,
+      "ast": 4,
+      "fg3m": 2
      },
-     "ast": {
-      "line": 2.5,
-      "hits": 4,
-      "n": 10
+     {
+      "date": "2026-11-05T19:00:00Z",
+      "min": 24.0,
+      "pts": 9,
+      "reb": 4,
+      "ast": 2,
+      "fg3m": 1
      },
-     "fg3m": {
-      "line": 1.5,
-      "hits": 4,
-      "n": 10
+     {
+      "date": "2026-11-13T19:30:00Z",
+      "min": 18.2,
+      "pts": 2,
+      "reb": 3,
+      "ast": 4,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-17T18:00:00Z",
+      "min": 19.6,
+      "pts": 9,
+      "reb": 1,
+      "ast": 2,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-11-20T17:30:00Z",
+      "min": 15.1,
+      "pts": 6,
+      "reb": 1,
+      "ast": 1,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-24T19:45:00Z",
+      "min": 24.3,
+      "pts": 19,
+      "reb": 6,
+      "ast": 1,
+      "fg3m": 2
+     },
+     {
+      "date": "2026-12-04T19:15:00Z",
+      "min": 15.4,
+      "pts": 9,
+      "reb": 1,
+      "ast": 1,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-12-10T18:45:00Z",
+      "min": 20.9,
+      "pts": 12,
+      "reb": 2,
+      "ast": 1,
+      "fg3m": 2
+     },
+     {
+      "date": "2026-12-15T19:30:00Z",
+      "min": 29.2,
+      "pts": 18,
+      "reb": 5,
+      "ast": 4,
+      "fg3m": 3
      }
-    }
-   },
-   {
-    "id": "el-pP015165",
-    "name": "Tremont Waters",
-    "gp": 16,
-    "fg3_pct": 0.279,
-    "min": 18.1,
-    "season": {
-     "pts": 9.2,
-     "reb": 1.1,
-     "ast": 3.9,
-     "fg3m": 1.5,
-     "min": 18.7
-    },
-    "recent": {
-     "pts": 8.8,
-     "reb": 0.8,
-     "ast": 4.5,
-     "fg3m": 1.4,
-     "min": 18.1
-    },
-    "proj": {
-     "pts": 9.1,
-     "reb": 1.0,
-     "ast": 4.0,
-     "fg3m": 1.3
-    },
-    "lines": {
+    ],
+    "stats": {
      "pts": {
-      "line": 9.5,
-      "hits": 3,
-      "n": 10
+      "mu": 10.91,
+      "alpha": 0.23,
+      "lines": [
+       {
+        "line": 6.5,
+        "over": 0.741
+       },
+       {
+        "line": 8.5,
+        "over": 0.599
+       },
+       {
+        "line": 10.5,
+        "over": 0.461
+       },
+       {
+        "line": 12.5,
+        "over": 0.341
+       },
+       {
+        "line": 14.5,
+        "over": 0.244
+       }
+      ],
+      "call": {
+       "line": 4.5,
+       "p": 0.868
+      },
+      "call_hits": 8
      },
      "reb": {
-      "line": 0.5,
-      "hits": 5,
-      "n": 10
+      "mu": 2.83,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.917
+       },
+       {
+        "line": 1.5,
+        "over": 0.735
+       },
+       {
+        "line": 2.5,
+        "over": 0.513
+       },
+       {
+        "line": 3.5,
+        "over": 0.318
+       },
+       {
+        "line": 4.5,
+        "over": 0.178
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "ast": {
-      "line": 4.5,
-      "hits": 4,
-      "n": 10
+      "mu": 2.69,
+      "alpha": 0.05,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.92
+       },
+       {
+        "line": 1.5,
+        "over": 0.729
+       },
+       {
+        "line": 2.5,
+        "over": 0.493
+       },
+       {
+        "line": 3.5,
+        "over": 0.287
+       },
+       {
+        "line": 4.5,
+        "over": 0.147
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "fg3m": {
-      "line": 1.5,
-      "hits": 3,
-      "n": 10
-     }
-    }
-   },
-   {
-    "id": "el-pP015164",
-    "name": "Hugo Besson",
-    "gp": 16,
-    "fg3_pct": 0.439,
-    "min": 18.3,
-    "season": {
-     "pts": 10.7,
-     "reb": 2.8,
-     "ast": 2.3,
-     "fg3m": 1.6,
-     "min": 18.8
-    },
-    "recent": {
-     "pts": 9.3,
-     "reb": 2.7,
-     "ast": 1.9,
-     "fg3m": 1.6,
-     "min": 18.3
-    },
-    "proj": {
-     "pts": 10.0,
-     "reb": 2.9,
-     "ast": 2.0,
-     "fg3m": 1.5
-    },
-    "lines": {
-     "pts": {
-      "line": 9.5,
-      "hits": 4,
-      "n": 9
-     },
-     "reb": {
-      "line": 2.5,
-      "hits": 6,
-      "n": 9
-     },
-     "ast": {
-      "line": 1.5,
-      "hits": 6,
-      "n": 9
-     },
-     "fg3m": {
-      "line": 1.5,
-      "hits": 4,
-      "n": 9
+      "mu": 1.21,
+      "alpha": 0.15,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.67
+       },
+       {
+        "line": 1.5,
+        "over": 0.333
+       },
+       {
+        "line": 2.5,
+        "over": 0.135
+       },
+       {
+        "line": 3.5,
+        "over": 0.047
+       }
+      ],
+      "call": null,
+      "call_hits": null
      }
     }
    },
    {
     "id": "el-pP009035",
     "name": "Joel Bolomboy",
+    "min": 19.8,
     "gp": 15,
-    "fg3_pct": 0.0,
-    "min": 19.3,
     "season": {
      "pts": 6.1,
      "reb": 4.0,
@@ -594,146 +802,604 @@
      "fg3m": 0.0,
      "min": 19.1
     },
-    "recent": {
-     "pts": 7.1,
-     "reb": 3.1,
-     "ast": 0.8,
-     "fg3m": 0.0,
-     "min": 19.3
-    },
-    "proj": {
-     "pts": 6.8,
-     "reb": 3.6,
-     "ast": 0.7,
-     "fg3m": 0.0
-    },
-    "lines": {
+    "last10": [
+     {
+      "date": "2026-10-15T19:00:00Z",
+      "min": 23.9,
+      "pts": 12,
+      "reb": 7,
+      "ast": 2,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-10-23T17:00:00Z",
+      "min": 15.2,
+      "pts": 4,
+      "reb": 1,
+      "ast": 0,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-10-28T19:00:00Z",
+      "min": 16.8,
+      "pts": 12,
+      "reb": 4,
+      "ast": 1,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-10-30T19:00:00Z",
+      "min": 16.1,
+      "pts": 9,
+      "reb": 3,
+      "ast": 1,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-05T19:00:00Z",
+      "min": 25.2,
+      "pts": 8,
+      "reb": 2,
+      "ast": 2,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-13T19:30:00Z",
+      "min": 13.7,
+      "pts": 4,
+      "reb": 5,
+      "ast": 0,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-24T19:45:00Z",
+      "min": 21.3,
+      "pts": 6,
+      "reb": 4,
+      "ast": 2,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-04T19:15:00Z",
+      "min": 18.5,
+      "pts": 7,
+      "reb": 4,
+      "ast": 0,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-10T18:45:00Z",
+      "min": 20.5,
+      "pts": 7,
+      "reb": 1,
+      "ast": 0,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-15T19:30:00Z",
+      "min": 22.5,
+      "pts": 4,
+      "reb": 2,
+      "ast": 0,
+      "fg3m": 0
+     }
+    ],
+    "stats": {
      "pts": {
-      "line": 6.5,
-      "hits": 5,
-      "n": 8
+      "mu": 6.62,
+      "alpha": 0.23,
+      "lines": [
+       {
+        "line": 2.5,
+        "over": 0.859
+       },
+       {
+        "line": 4.5,
+        "over": 0.655
+       },
+       {
+        "line": 6.5,
+        "over": 0.446
+       },
+       {
+        "line": 8.5,
+        "over": 0.277
+       },
+       {
+        "line": 10.5,
+        "over": 0.161
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "reb": {
-      "line": 3.5,
-      "hits": 4,
-      "n": 8
+      "mu": 3.96,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 1.5,
+        "over": 0.864
+       },
+       {
+        "line": 2.5,
+        "over": 0.706
+       },
+       {
+        "line": 3.5,
+        "over": 0.528
+       },
+       {
+        "line": 4.5,
+        "over": 0.363
+       },
+       {
+        "line": 5.5,
+        "over": 0.232
+       }
+      ],
+      "call": {
+       "line": 1.5,
+       "p": 0.864
+      },
+      "call_hits": 8
      },
      "ast": {
-      "line": 0.5,
-      "hits": 4,
-      "n": 8
+      "mu": 0.69,
+      "alpha": 0.05,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.493
+       },
+       {
+        "line": 1.5,
+        "over": 0.155
+       },
+       {
+        "line": 2.5,
+        "over": 0.036
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "fg3m": {
-      "line": 0.5,
-      "hits": 0,
-      "n": 8
+      "mu": 0.11,
+      "alpha": 0.15,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.101
+       },
+       {
+        "line": 1.5,
+        "over": 0.006
+       },
+       {
+        "line": 2.5,
+        "over": 0.0
+       }
+      ],
+      "call": null,
+      "call_hits": null
      }
     }
    },
    {
-    "id": "el-pP012618",
-    "name": "Bodian Massa",
-    "gp": 17,
-    "fg3_pct": null,
-    "min": 15.3,
+    "id": "el-pP015165",
+    "name": "Tremont Waters",
+    "min": 18.9,
+    "gp": 16,
     "season": {
-     "pts": 3.2,
-     "reb": 2.9,
-     "ast": 0.8,
-     "fg3m": 0.0,
-     "min": 14.9
+     "pts": 9.2,
+     "reb": 1.1,
+     "ast": 3.9,
+     "fg3m": 1.5,
+     "min": 18.7
     },
-    "recent": {
-     "pts": 3.7,
-     "reb": 3.1,
-     "ast": 0.9,
-     "fg3m": 0.0,
-     "min": 15.3
-    },
-    "proj": {
-     "pts": 3.5,
-     "reb": 3.2,
-     "ast": 0.8,
-     "fg3m": 0.0
-    },
-    "lines": {
+    "last10": [
+     {
+      "date": "2026-10-28T19:00:00Z",
+      "min": 21.7,
+      "pts": 14,
+      "reb": 3,
+      "ast": 7,
+      "fg3m": 3
+     },
+     {
+      "date": "2026-10-30T19:00:00Z",
+      "min": 16.3,
+      "pts": 5,
+      "reb": 2,
+      "ast": 4,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-11-05T19:00:00Z",
+      "min": 10.5,
+      "pts": 5,
+      "reb": 0,
+      "ast": 4,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-11-13T19:30:00Z",
+      "min": 25.9,
+      "pts": 26,
+      "reb": 1,
+      "ast": 3,
+      "fg3m": 3
+     },
+     {
+      "date": "2026-11-17T18:00:00Z",
+      "min": 15.1,
+      "pts": 3,
+      "reb": 0,
+      "ast": 6,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-11-20T17:30:00Z",
+      "min": 14.7,
+      "pts": 5,
+      "reb": 0,
+      "ast": 3,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-11-24T19:45:00Z",
+      "min": 13.0,
+      "pts": 4,
+      "reb": 0,
+      "ast": 5,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-04T19:15:00Z",
+      "min": 17.9,
+      "pts": 6,
+      "reb": 0,
+      "ast": 4,
+      "fg3m": 2
+     },
+     {
+      "date": "2026-12-10T18:45:00Z",
+      "min": 22.5,
+      "pts": 8,
+      "reb": 1,
+      "ast": 5,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-12-15T19:30:00Z",
+      "min": 23.7,
+      "pts": 12,
+      "reb": 1,
+      "ast": 4,
+      "fg3m": 1
+     }
+    ],
+    "stats": {
      "pts": {
-      "line": 3.5,
-      "hits": 6,
-      "n": 10
+      "mu": 8.98,
+      "alpha": 0.23,
+      "lines": [
+       {
+        "line": 4.5,
+        "over": 0.8
+       },
+       {
+        "line": 6.5,
+        "over": 0.635
+       },
+       {
+        "line": 8.5,
+        "over": 0.471
+       },
+       {
+        "line": 10.5,
+        "over": 0.33
+       },
+       {
+        "line": 12.5,
+        "over": 0.221
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "reb": {
-      "line": 3.5,
-      "hits": 5,
-      "n": 10
+      "mu": 1.1,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.646
+       },
+       {
+        "line": 1.5,
+        "over": 0.297
+       },
+       {
+        "line": 2.5,
+        "over": 0.108
+       },
+       {
+        "line": 3.5,
+        "over": 0.033
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "ast": {
-      "line": 0.5,
-      "hits": 5,
-      "n": 10
+      "mu": 3.72,
+      "alpha": 0.05,
+      "lines": [
+       {
+        "line": 1.5,
+        "over": 0.863
+       },
+       {
+        "line": 2.5,
+        "over": 0.693
+       },
+       {
+        "line": 3.5,
+        "over": 0.497
+       },
+       {
+        "line": 4.5,
+        "over": 0.32
+       },
+       {
+        "line": 5.5,
+        "over": 0.187
+       }
+      ],
+      "call": {
+       "line": 1.5,
+       "p": 0.863
+      },
+      "call_hits": 10
      },
      "fg3m": {
-      "line": 0.5,
-      "hits": 0,
-      "n": 10
+      "mu": 1.32,
+      "alpha": 0.15,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.7
+       },
+       {
+        "line": 1.5,
+        "over": 0.369
+       },
+       {
+        "line": 2.5,
+        "over": 0.16
+       },
+       {
+        "line": 3.5,
+        "over": 0.06
+       }
+      ],
+      "call": null,
+      "call_hits": null
      }
     }
    },
    {
-    "id": "el-pP011980",
-    "name": "Nathan Sestina",
-    "gp": 17,
-    "fg3_pct": 0.452,
-    "min": 14.7,
+    "id": "el-pP015164",
+    "name": "Hugo Besson",
+    "min": 18.4,
+    "gp": 16,
     "season": {
-     "pts": 5.8,
-     "reb": 2.3,
-     "ast": 1.2,
-     "fg3m": 1.1,
-     "min": 14.7
+     "pts": 10.7,
+     "reb": 2.8,
+     "ast": 2.3,
+     "fg3m": 1.6,
+     "min": 18.8
     },
-    "recent": {
-     "pts": 5.5,
-     "reb": 2.2,
-     "ast": 1.3,
-     "fg3m": 1.2,
-     "min": 14.7
-    },
-    "proj": {
-     "pts": 5.7,
-     "reb": 2.4,
-     "ast": 1.2,
-     "fg3m": 1.1
-    },
-    "lines": {
+    "last10": [
+     {
+      "date": "2026-10-23T17:00:00Z",
+      "min": 16.7,
+      "pts": 13,
+      "reb": 5,
+      "ast": 1,
+      "fg3m": 2
+     },
+     {
+      "date": "2026-10-28T19:00:00Z",
+      "min": 19.4,
+      "pts": 8,
+      "reb": 3,
+      "ast": 5,
+      "fg3m": 2
+     },
+     {
+      "date": "2026-10-30T19:00:00Z",
+      "min": 17.5,
+      "pts": 10,
+      "reb": 3,
+      "ast": 2,
+      "fg3m": 2
+     },
+     {
+      "date": "2026-11-05T19:00:00Z",
+      "min": 19.8,
+      "pts": 11,
+      "reb": 3,
+      "ast": 2,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-11-13T19:30:00Z",
+      "min": 16.4,
+      "pts": 7,
+      "reb": 1,
+      "ast": 1,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-11-17T18:00:00Z",
+      "min": 13.6,
+      "pts": 0,
+      "reb": 3,
+      "ast": 2,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-24T19:45:00Z",
+      "min": 18.9,
+      "pts": 6,
+      "reb": 3,
+      "ast": 1,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-12-04T19:15:00Z",
+      "min": 20.4,
+      "pts": 22,
+      "reb": 2,
+      "ast": 2,
+      "fg3m": 5
+     },
+     {
+      "date": "2026-12-10T18:45:00Z",
+      "min": 20.2,
+      "pts": 7,
+      "reb": 4,
+      "ast": 2,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-15T19:30:00Z",
+      "min": 18.2,
+      "pts": 13,
+      "reb": 2,
+      "ast": 0,
+      "fg3m": 2
+     }
+    ],
+    "stats": {
      "pts": {
-      "line": 5.5,
-      "hits": 3,
-      "n": 10
+      "mu": 10.07,
+      "alpha": 0.23,
+      "lines": [
+       {
+        "line": 6.5,
+        "over": 0.7
+       },
+       {
+        "line": 8.5,
+        "over": 0.547
+       },
+       {
+        "line": 10.5,
+        "over": 0.406
+       },
+       {
+        "line": 12.5,
+        "over": 0.289
+       },
+       {
+        "line": 14.5,
+        "over": 0.198
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "reb": {
-      "line": 2.5,
-      "hits": 4,
-      "n": 10
+      "mu": 2.6,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.901
+       },
+       {
+        "line": 1.5,
+        "over": 0.696
+       },
+       {
+        "line": 2.5,
+        "over": 0.464
+       },
+       {
+        "line": 3.5,
+        "over": 0.272
+       },
+       {
+        "line": 4.5,
+        "over": 0.144
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "ast": {
-      "line": 1.5,
-      "hits": 3,
-      "n": 10
+      "mu": 2.0,
+      "alpha": 0.05,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.852
+       },
+       {
+        "line": 1.5,
+        "over": 0.582
+       },
+       {
+        "line": 2.5,
+        "over": 0.324
+       },
+       {
+        "line": 3.5,
+        "over": 0.151
+       },
+       {
+        "line": 4.5,
+        "over": 0.061
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "fg3m": {
-      "line": 1.5,
-      "hits": 2,
-      "n": 10
+      "mu": 1.38,
+      "alpha": 0.15,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.715
+       },
+       {
+        "line": 1.5,
+        "over": 0.389
+       },
+       {
+        "line": 2.5,
+        "over": 0.175
+       },
+       {
+        "line": 3.5,
+        "over": 0.068
+       }
+      ],
+      "call": null,
+      "call_hits": null
      }
     }
    },
    {
     "id": "el-pP015161",
     "name": "Marc-Owen Fodzo Dada",
+    "min": 16.3,
     "gp": 16,
-    "fg3_pct": 0.4,
-    "min": 14.2,
     "season": {
      "pts": 6.6,
      "reb": 1.4,
@@ -741,88 +1407,904 @@
      "fg3m": 0.4,
      "min": 15.1
     },
-    "recent": {
-     "pts": 6.4,
-     "reb": 1.2,
-     "ast": 1.8,
-     "fg3m": 0.2,
-     "min": 14.2
-    },
-    "proj": {
-     "pts": 6.5,
-     "reb": 1.3,
-     "ast": 1.9,
-     "fg3m": 0.3
-    },
-    "lines": {
+    "last10": [
+     {
+      "date": "2026-10-28T19:00:00Z",
+      "min": 7.7,
+      "pts": 2,
+      "reb": 0,
+      "ast": 0,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-10-30T19:00:00Z",
+      "min": 5.3,
+      "pts": 2,
+      "reb": 0,
+      "ast": 1,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-05T19:00:00Z",
+      "min": 7.3,
+      "pts": 2,
+      "reb": 0,
+      "ast": 1,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-13T19:30:00Z",
+      "min": 2.7,
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-17T18:00:00Z",
+      "min": 18.6,
+      "pts": 12,
+      "reb": 1,
+      "ast": 2,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-11-20T17:30:00Z",
+      "min": 24.7,
+      "pts": 16,
+      "reb": 2,
+      "ast": 5,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-11-24T19:45:00Z",
+      "min": 18.6,
+      "pts": 8,
+      "reb": 2,
+      "ast": 2,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-04T19:15:00Z",
+      "min": 22.1,
+      "pts": 8,
+      "reb": 2,
+      "ast": 3,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-10T18:45:00Z",
+      "min": 22.1,
+      "pts": 8,
+      "reb": 2,
+      "ast": 3,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-15T19:30:00Z",
+      "min": 13.0,
+      "pts": 6,
+      "reb": 3,
+      "ast": 1,
+      "fg3m": 0
+     }
+    ],
+    "stats": {
      "pts": {
-      "line": 6.5,
-      "hits": 5,
-      "n": 10
+      "mu": 7.13,
+      "alpha": 0.23,
+      "lines": [
+       {
+        "line": 3.5,
+        "over": 0.793
+       },
+       {
+        "line": 5.5,
+        "over": 0.592
+       },
+       {
+        "line": 7.5,
+        "over": 0.401
+       },
+       {
+        "line": 9.5,
+        "over": 0.252
+       },
+       {
+        "line": 11.5,
+        "over": 0.15
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "reb": {
-      "line": 1.5,
-      "hits": 5,
-      "n": 10
+      "mu": 1.61,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.776
+       },
+       {
+        "line": 1.5,
+        "over": 0.464
+       },
+       {
+        "line": 2.5,
+        "over": 0.226
+       },
+       {
+        "line": 3.5,
+        "over": 0.094
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "ast": {
-      "line": 1.5,
-      "hits": 5,
-      "n": 10
+      "mu": 2.17,
+      "alpha": 0.05,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.872
+       },
+       {
+        "line": 1.5,
+        "over": 0.622
+       },
+       {
+        "line": 2.5,
+        "over": 0.365
+       },
+       {
+        "line": 3.5,
+        "over": 0.182
+       },
+       {
+        "line": 4.5,
+        "over": 0.079
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "fg3m": {
-      "line": 0.5,
-      "hits": 2,
-      "n": 10
+      "mu": 0.36,
+      "alpha": 0.15,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.296
+       },
+       {
+        "line": 1.5,
+        "over": 0.055
+       },
+       {
+        "line": 2.5,
+        "over": 0.008
+       }
+      ],
+      "call": null,
+      "call_hits": null
      }
     }
    },
    {
-    "id": "el-pP015166",
-    "name": "Jae Crowder",
-    "gp": 12,
-    "fg3_pct": 0.395,
-    "min": 22.8,
+    "id": "el-pP011980",
+    "name": "Nathan Sestina",
+    "min": 15.9,
+    "gp": 17,
     "season": {
-     "pts": 9.8,
-     "reb": 3.8,
-     "ast": 3.5,
-     "fg3m": 1.2,
-     "min": 22.8
+     "pts": 5.8,
+     "reb": 2.3,
+     "ast": 1.2,
+     "fg3m": 1.1,
+     "min": 14.7
     },
-    "recent": {
-     "pts": 8.8,
-     "reb": 3.0,
-     "ast": 3.5,
-     "fg3m": 1.2,
-     "min": 22.8
-    },
-    "proj": {
-     "pts": 9.3,
-     "reb": 3.5,
-     "ast": 3.3,
-     "fg3m": 1.1
-    },
-    "lines": {
+    "last10": [
+     {
+      "date": "2026-10-28T19:00:00Z",
+      "min": 8.9,
+      "pts": 2,
+      "reb": 3,
+      "ast": 0,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-10-30T19:00:00Z",
+      "min": 16.8,
+      "pts": 2,
+      "reb": 1,
+      "ast": 2,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-05T19:00:00Z",
+      "min": 11.8,
+      "pts": 6,
+      "reb": 4,
+      "ast": 1,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-11-13T19:30:00Z",
+      "min": 5.2,
+      "pts": 2,
+      "reb": 1,
+      "ast": 1,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-17T18:00:00Z",
+      "min": 18.8,
+      "pts": 5,
+      "reb": 1,
+      "ast": 1,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-11-20T17:30:00Z",
+      "min": 16.8,
+      "pts": 16,
+      "reb": 4,
+      "ast": 1,
+      "fg3m": 4
+     },
+     {
+      "date": "2026-11-24T19:45:00Z",
+      "min": 16.6,
+      "pts": 5,
+      "reb": 1,
+      "ast": 1,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-12-04T19:15:00Z",
+      "min": 19.4,
+      "pts": 2,
+      "reb": 6,
+      "ast": 3,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-10T18:45:00Z",
+      "min": 7.5,
+      "pts": 3,
+      "reb": 0,
+      "ast": 0,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-12-15T19:30:00Z",
+      "min": 24.8,
+      "pts": 12,
+      "reb": 1,
+      "ast": 3,
+      "fg3m": 4
+     }
+    ],
+    "stats": {
      "pts": {
-      "line": 9.5,
-      "hits": 1,
-      "n": 6
+      "mu": 6.19,
+      "alpha": 0.23,
+      "lines": [
+       {
+        "line": 2.5,
+        "over": 0.839
+       },
+       {
+        "line": 4.5,
+        "over": 0.618
+       },
+       {
+        "line": 6.5,
+        "over": 0.403
+       },
+       {
+        "line": 8.5,
+        "over": 0.239
+       },
+       {
+        "line": 10.5,
+        "over": 0.132
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "reb": {
-      "line": 3.5,
-      "hits": 2,
-      "n": 6
+      "mu": 2.28,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.872
+       },
+       {
+        "line": 1.5,
+        "over": 0.634
+       },
+       {
+        "line": 2.5,
+        "over": 0.39
+       },
+       {
+        "line": 3.5,
+        "over": 0.21
+       },
+       {
+        "line": 4.5,
+        "over": 0.101
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "ast": {
-      "line": 3.5,
-      "hits": 2,
-      "n": 6
+      "mu": 1.3,
+      "alpha": 0.05,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.715
+       },
+       {
+        "line": 1.5,
+        "over": 0.369
+       },
+       {
+        "line": 2.5,
+        "over": 0.147
+       },
+       {
+        "line": 3.5,
+        "over": 0.048
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "fg3m": {
-      "line": 1.5,
-      "hits": 3,
-      "n": 6
+      "mu": 1.11,
+      "alpha": 0.15,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.641
+       },
+       {
+        "line": 1.5,
+        "over": 0.3
+       },
+       {
+        "line": 2.5,
+        "over": 0.114
+       },
+       {
+        "line": 3.5,
+        "over": 0.037
+       }
+      ],
+      "call": null,
+      "call_hits": null
+     }
+    }
+   },
+   {
+    "id": "el-pP012618",
+    "name": "Bodian Massa",
+    "min": 15.7,
+    "gp": 17,
+    "season": {
+     "pts": 3.2,
+     "reb": 2.9,
+     "ast": 0.8,
+     "fg3m": 0.0,
+     "min": 14.9
+    },
+    "last10": [
+     {
+      "date": "2026-10-28T19:00:00Z",
+      "min": 14.3,
+      "pts": 7,
+      "reb": 5,
+      "ast": 1,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-10-30T19:00:00Z",
+      "min": 3.0,
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-05T19:00:00Z",
+      "min": 8.1,
+      "pts": 2,
+      "reb": 0,
+      "ast": 0,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-13T19:30:00Z",
+      "min": 19.8,
+      "pts": 4,
+      "reb": 6,
+      "ast": 0,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-17T18:00:00Z",
+      "min": 26.0,
+      "pts": 11,
+      "reb": 3,
+      "ast": 3,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-20T17:30:00Z",
+      "min": 17.3,
+      "pts": 0,
+      "reb": 4,
+      "ast": 0,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-24T19:45:00Z",
+      "min": 15.6,
+      "pts": 4,
+      "reb": 4,
+      "ast": 1,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-04T19:15:00Z",
+      "min": 17.2,
+      "pts": 4,
+      "reb": 2,
+      "ast": 2,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-10T18:45:00Z",
+      "min": 27.8,
+      "pts": 5,
+      "reb": 6,
+      "ast": 2,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-15T19:30:00Z",
+      "min": 3.9,
+      "pts": 0,
+      "reb": 1,
+      "ast": 0,
+      "fg3m": 0
+     }
+    ],
+    "stats": {
+     "pts": {
+      "mu": 3.85,
+      "alpha": 0.23,
+      "lines": [
+       {
+        "line": 1.5,
+        "over": 0.807
+       },
+       {
+        "line": 3.5,
+        "over": 0.483
+       },
+       {
+        "line": 5.5,
+        "over": 0.234
+       },
+       {
+        "line": 7.5,
+        "over": 0.098
+       }
+      ],
+      "call": null,
+      "call_hits": null
+     },
+     "reb": {
+      "mu": 2.98,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.926
+       },
+       {
+        "line": 1.5,
+        "over": 0.758
+       },
+       {
+        "line": 2.5,
+        "over": 0.544
+       },
+       {
+        "line": 3.5,
+        "over": 0.348
+       },
+       {
+        "line": 4.5,
+        "over": 0.202
+       }
+      ],
+      "call": null,
+      "call_hits": null
+     },
+     "ast": {
+      "mu": 0.83,
+      "alpha": 0.05,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.557
+       },
+       {
+        "line": 1.5,
+        "over": 0.203
+       },
+       {
+        "line": 2.5,
+        "over": 0.055
+       }
+      ],
+      "call": null,
+      "call_hits": null
+     },
+     "fg3m": {
+      "mu": 0.06,
+      "alpha": 0.15,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.055
+       },
+       {
+        "line": 1.5,
+        "over": 0.002
+       },
+       {
+        "line": 2.5,
+        "over": 0.0
+       }
+      ],
+      "call": null,
+      "call_hits": null
+     }
+    }
+   },
+   {
+    "id": "el-pP007483",
+    "name": "Mathis Dossou-Yovo",
+    "min": 15.2,
+    "gp": 6,
+    "season": {
+     "pts": 7.8,
+     "reb": 3.3,
+     "ast": 0.8,
+     "fg3m": 0.0,
+     "min": 15.2
+    },
+    "last10": [
+     {
+      "date": "2026-11-13T19:30:00Z",
+      "min": 11.9,
+      "pts": 5,
+      "reb": 3,
+      "ast": 2,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-17T18:00:00Z",
+      "min": 18.3,
+      "pts": 19,
+      "reb": 7,
+      "ast": 1,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-20T17:30:00Z",
+      "min": 16.6,
+      "pts": 5,
+      "reb": 1,
+      "ast": 1,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-24T19:45:00Z",
+      "min": 15.5,
+      "pts": 5,
+      "reb": 2,
+      "ast": 0,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-10T18:45:00Z",
+      "min": 14.5,
+      "pts": 10,
+      "reb": 5,
+      "ast": 1,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-15T19:30:00Z",
+      "min": 14.6,
+      "pts": 3,
+      "reb": 2,
+      "ast": 0,
+      "fg3m": 0
+     }
+    ],
+    "stats": {
+     "pts": {
+      "mu": 7.36,
+      "alpha": 0.23,
+      "lines": [
+       {
+        "line": 3.5,
+        "over": 0.806
+       },
+       {
+        "line": 5.5,
+        "over": 0.611
+       },
+       {
+        "line": 7.5,
+        "over": 0.422
+       },
+       {
+        "line": 9.5,
+        "over": 0.271
+       },
+       {
+        "line": 11.5,
+        "over": 0.165
+       }
+      ],
+      "call": null,
+      "call_hits": null
+     },
+     "reb": {
+      "mu": 2.99,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.927
+       },
+       {
+        "line": 1.5,
+        "over": 0.758
+       },
+       {
+        "line": 2.5,
+        "over": 0.545
+       },
+       {
+        "line": 3.5,
+        "over": 0.349
+       },
+       {
+        "line": 4.5,
+        "over": 0.202
+       }
+      ],
+      "call": null,
+      "call_hits": null
+     },
+     "ast": {
+      "mu": 0.89,
+      "alpha": 0.05,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.581
+       },
+       {
+        "line": 1.5,
+        "over": 0.224
+       },
+       {
+        "line": 2.5,
+        "over": 0.065
+       }
+      ],
+      "call": null,
+      "call_hits": null
+     },
+     "fg3m": {
+      "mu": 0.13,
+      "alpha": 0.15,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.125
+       },
+       {
+        "line": 1.5,
+        "over": 0.009
+       },
+       {
+        "line": 2.5,
+        "over": 0.001
+       }
+      ],
+      "call": null,
+      "call_hits": null
+     }
+    }
+   },
+   {
+    "id": "el-pP000229",
+    "name": "Edwin Jackson",
+    "min": 15.1,
+    "gp": 6,
+    "season": {
+     "pts": 6.8,
+     "reb": 1.2,
+     "ast": 2.0,
+     "fg3m": 1.8,
+     "min": 16.1
+    },
+    "last10": [
+     {
+      "date": "2026-10-15T19:00:00Z",
+      "min": 25.9,
+      "pts": 13,
+      "reb": 1,
+      "ast": 6,
+      "fg3m": 4
+     },
+     {
+      "date": "2026-11-05T19:00:00Z",
+      "min": 9.2,
+      "pts": 3,
+      "reb": 1,
+      "ast": 0,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-11-17T18:00:00Z",
+      "min": 22.8,
+      "pts": 14,
+      "reb": 4,
+      "ast": 4,
+      "fg3m": 3
+     },
+     {
+      "date": "2026-11-20T17:30:00Z",
+      "min": 13.0,
+      "pts": 0,
+      "reb": 0,
+      "ast": 1,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-04T19:15:00Z",
+      "min": 18.7,
+      "pts": 6,
+      "reb": 0,
+      "ast": 0,
+      "fg3m": 2
+     },
+     {
+      "date": "2026-12-10T18:45:00Z",
+      "min": 7.2,
+      "pts": 5,
+      "reb": 1,
+      "ast": 1,
+      "fg3m": 1
+     }
+    ],
+    "stats": {
+     "pts": {
+      "mu": 6.2,
+      "alpha": 0.23,
+      "lines": [
+       {
+        "line": 2.5,
+        "over": 0.839
+       },
+       {
+        "line": 4.5,
+        "over": 0.619
+       },
+       {
+        "line": 6.5,
+        "over": 0.403
+       },
+       {
+        "line": 8.5,
+        "over": 0.24
+       },
+       {
+        "line": 10.5,
+        "over": 0.133
+       }
+      ],
+      "call": null,
+      "call_hits": null
+     },
+     "reb": {
+      "mu": 1.15,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.664
+       },
+       {
+        "line": 1.5,
+        "over": 0.317
+       },
+       {
+        "line": 2.5,
+        "over": 0.119
+       },
+       {
+        "line": 3.5,
+        "over": 0.038
+       }
+      ],
+      "call": null,
+      "call_hits": null
+     },
+     "ast": {
+      "mu": 1.44,
+      "alpha": 0.05,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.75
+       },
+       {
+        "line": 1.5,
+        "over": 0.415
+       },
+       {
+        "line": 2.5,
+        "over": 0.18
+       },
+       {
+        "line": 3.5,
+        "over": 0.064
+       }
+      ],
+      "call": null,
+      "call_hits": null
+     },
+     "fg3m": {
+      "mu": 1.25,
+      "alpha": 0.15,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.683
+       },
+       {
+        "line": 1.5,
+        "over": 0.348
+       },
+       {
+        "line": 2.5,
+        "over": 0.145
+       },
+       {
+        "line": 3.5,
+        "over": 0.053
+       }
+      ],
+      "call": null,
+      "call_hits": null
      }
     }
    }
@@ -831,9 +2313,8 @@
    {
     "id": "el-pP011286",
     "name": "Dwayne Bacon",
+    "min": 26.3,
     "gp": 17,
-    "fg3_pct": 0.305,
-    "min": 27.7,
     "season": {
      "pts": 15.8,
      "reb": 3.9,
@@ -841,48 +2322,210 @@
      "fg3m": 1.1,
      "min": 26.8
     },
-    "recent": {
-     "pts": 15.9,
-     "reb": 4.5,
-     "ast": 2.3,
-     "fg3m": 0.8,
-     "min": 27.7
-    },
-    "proj": {
-     "pts": 16.8,
-     "reb": 4.2,
-     "ast": 2.7,
-     "fg3m": 1.1
-    },
-    "lines": {
+    "last10": [
+     {
+      "date": "2026-10-27T16:00:00Z",
+      "min": 34.0,
+      "pts": 24,
+      "reb": 10,
+      "ast": 2,
+      "fg3m": 2
+     },
+     {
+      "date": "2026-10-30T16:00:00Z",
+      "min": 30.1,
+      "pts": 17,
+      "reb": 5,
+      "ast": 2,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-06T19:30:00Z",
+      "min": 28.2,
+      "pts": 13,
+      "reb": 5,
+      "ast": 5,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-12T19:15:00Z",
+      "min": 30.3,
+      "pts": 20,
+      "reb": 3,
+      "ast": 2,
+      "fg3m": 2
+     },
+     {
+      "date": "2026-11-17T16:00:00Z",
+      "min": 28.9,
+      "pts": 13,
+      "reb": 3,
+      "ast": 2,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-19T17:15:00Z",
+      "min": 27.8,
+      "pts": 18,
+      "reb": 2,
+      "ast": 2,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-11-25T16:00:00Z",
+      "min": 28.3,
+      "pts": 13,
+      "reb": 8,
+      "ast": 1,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-04T18:00:00Z",
+      "min": 19.6,
+      "pts": 15,
+      "reb": 4,
+      "ast": 1,
+      "fg3m": 2
+     },
+     {
+      "date": "2026-12-11T16:00:00Z",
+      "min": 28.2,
+      "pts": 15,
+      "reb": 3,
+      "ast": 4,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-12-15T19:30:00Z",
+      "min": 21.8,
+      "pts": 11,
+      "reb": 2,
+      "ast": 2,
+      "fg3m": 0
+     }
+    ],
+    "stats": {
      "pts": {
-      "line": 16.5,
-      "hits": 4,
-      "n": 10
+      "mu": 16.2,
+      "alpha": 0.23,
+      "lines": [
+       {
+        "line": 12.5,
+        "over": 0.614
+       },
+       {
+        "line": 14.5,
+        "over": 0.515
+       },
+       {
+        "line": 16.5,
+        "over": 0.422
+       },
+       {
+        "line": 18.5,
+        "over": 0.34
+       },
+       {
+        "line": 20.5,
+        "over": 0.269
+       }
+      ],
+      "call": {
+       "line": 7.5,
+       "p": 0.854
+      },
+      "call_hits": 10
      },
      "reb": {
-      "line": 4.5,
-      "hits": 4,
-      "n": 10
+      "mu": 3.85,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 1.5,
+        "over": 0.855
+       },
+       {
+        "line": 2.5,
+        "over": 0.691
+       },
+       {
+        "line": 3.5,
+        "over": 0.51
+       },
+       {
+        "line": 4.5,
+        "over": 0.345
+       },
+       {
+        "line": 5.5,
+        "over": 0.217
+       }
+      ],
+      "call": {
+       "line": 1.5,
+       "p": 0.855
+      },
+      "call_hits": 10
      },
      "ast": {
-      "line": 2.5,
-      "hits": 2,
-      "n": 10
+      "mu": 2.79,
+      "alpha": 0.05,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.927
+       },
+       {
+        "line": 1.5,
+        "over": 0.747
+       },
+       {
+        "line": 2.5,
+        "over": 0.516
+       },
+       {
+        "line": 3.5,
+        "over": 0.308
+       },
+       {
+        "line": 4.5,
+        "over": 0.162
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "fg3m": {
-      "line": 1.5,
-      "hits": 3,
-      "n": 10
+      "mu": 1.18,
+      "alpha": 0.15,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.664
+       },
+       {
+        "line": 1.5,
+        "over": 0.326
+       },
+       {
+        "line": 2.5,
+        "over": 0.13
+       },
+       {
+        "line": 3.5,
+        "over": 0.045
+       }
+      ],
+      "call": null,
+      "call_hits": null
      }
     }
    },
    {
     "id": "el-pP011212",
     "name": "Elie Okobo",
+    "min": 24.4,
     "gp": 17,
-    "fg3_pct": 0.426,
-    "min": 24.5,
     "season": {
      "pts": 9.9,
      "reb": 2.0,
@@ -890,97 +2533,210 @@
      "fg3m": 1.4,
      "min": 25.7
     },
-    "recent": {
-     "pts": 8.3,
-     "reb": 1.9,
-     "ast": 3.7,
-     "fg3m": 1.2,
-     "min": 24.5
-    },
-    "proj": {
-     "pts": 9.5,
-     "reb": 1.9,
-     "ast": 4.4,
-     "fg3m": 1.5
-    },
-    "lines": {
-     "pts": {
-      "line": 9.5,
-      "hits": 4,
-      "n": 10
+    "last10": [
+     {
+      "date": "2026-10-27T16:00:00Z",
+      "min": 26.5,
+      "pts": 5,
+      "reb": 2,
+      "ast": 3,
+      "fg3m": 1
      },
-     "reb": {
-      "line": 1.5,
-      "hits": 5,
-      "n": 10
+     {
+      "date": "2026-10-30T16:00:00Z",
+      "min": 28.6,
+      "pts": 18,
+      "reb": 3,
+      "ast": 5,
+      "fg3m": 2
      },
-     "ast": {
-      "line": 4.5,
-      "hits": 4,
-      "n": 10
+     {
+      "date": "2026-11-06T19:30:00Z",
+      "min": 19.8,
+      "pts": 10,
+      "reb": 0,
+      "ast": 3,
+      "fg3m": 2
      },
-     "fg3m": {
-      "line": 1.5,
-      "hits": 3,
-      "n": 10
+     {
+      "date": "2026-11-12T19:15:00Z",
+      "min": 26.8,
+      "pts": 3,
+      "reb": 1,
+      "ast": 3,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-11-17T16:00:00Z",
+      "min": 20.6,
+      "pts": 2,
+      "reb": 1,
+      "ast": 2,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-19T17:15:00Z",
+      "min": 22.7,
+      "pts": 8,
+      "reb": 4,
+      "ast": 6,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-11-25T16:00:00Z",
+      "min": 24.2,
+      "pts": 4,
+      "reb": 2,
+      "ast": 5,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-04T18:00:00Z",
+      "min": 26.3,
+      "pts": 13,
+      "reb": 4,
+      "ast": 6,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-12-11T16:00:00Z",
+      "min": 25.1,
+      "pts": 13,
+      "reb": 1,
+      "ast": 4,
+      "fg3m": 3
+     },
+     {
+      "date": "2026-12-15T19:30:00Z",
+      "min": 24.1,
+      "pts": 7,
+      "reb": 1,
+      "ast": 0,
+      "fg3m": 1
      }
-    }
-   },
-   {
-    "id": "el-pP012796",
-    "name": "Mfiondu Kabengele",
-    "gp": 17,
-    "fg3_pct": 0.318,
-    "min": 23.6,
-    "season": {
-     "pts": 13.4,
-     "reb": 8.6,
-     "ast": 1.0,
-     "fg3m": 0.8,
-     "min": 23.5
-    },
-    "recent": {
-     "pts": 12.7,
-     "reb": 9.7,
-     "ast": 0.8,
-     "fg3m": 0.6,
-     "min": 23.6
-    },
-    "proj": {
-     "pts": 13.8,
-     "reb": 9.1,
-     "ast": 1.0,
-     "fg3m": 0.8
-    },
-    "lines": {
+    ],
+    "stats": {
      "pts": {
-      "line": 13.5,
-      "hits": 3,
-      "n": 10
+      "mu": 10.39,
+      "alpha": 0.23,
+      "lines": [
+       {
+        "line": 6.5,
+        "over": 0.717
+       },
+       {
+        "line": 8.5,
+        "over": 0.568
+       },
+       {
+        "line": 10.5,
+        "over": 0.428
+       },
+       {
+        "line": 12.5,
+        "over": 0.309
+       },
+       {
+        "line": 14.5,
+        "over": 0.216
+       }
+      ],
+      "call": {
+       "line": 4.5,
+       "p": 0.853
+      },
+      "call_hits": 7
      },
      "reb": {
-      "line": 9.5,
-      "hits": 4,
-      "n": 10
+      "mu": 2.13,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.855
+       },
+       {
+        "line": 1.5,
+        "over": 0.601
+       },
+       {
+        "line": 2.5,
+        "over": 0.355
+       },
+       {
+        "line": 3.5,
+        "over": 0.182
+       },
+       {
+        "line": 4.5,
+        "over": 0.084
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "ast": {
-      "line": 0.5,
-      "hits": 4,
-      "n": 10
+      "mu": 4.59,
+      "alpha": 0.05,
+      "lines": [
+       {
+        "line": 2.5,
+        "over": 0.807
+       },
+       {
+        "line": 3.5,
+        "over": 0.646
+       },
+       {
+        "line": 4.5,
+        "over": 0.474
+       },
+       {
+        "line": 5.5,
+        "over": 0.319
+       },
+       {
+        "line": 6.5,
+        "over": 0.199
+       }
+      ],
+      "call": {
+       "line": 1.5,
+       "p": 0.924
+      },
+      "call_hits": 9
      },
      "fg3m": {
-      "line": 0.5,
-      "hits": 4,
-      "n": 10
+      "mu": 1.43,
+      "alpha": 0.15,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.725
+       },
+       {
+        "line": 1.5,
+        "over": 0.403
+       },
+       {
+        "line": 2.5,
+        "over": 0.185
+       },
+       {
+        "line": 3.5,
+        "over": 0.074
+       }
+      ],
+      "call": null,
+      "call_hits": null
      }
     }
    },
    {
     "id": "el-pP012606",
     "name": "Mckinley Wright Iv",
+    "min": 23.7,
     "gp": 16,
-    "fg3_pct": 0.316,
-    "min": 24.5,
     "season": {
      "pts": 8.0,
      "reb": 2.8,
@@ -988,48 +2744,406 @@
      "fg3m": 0.8,
      "min": 24.2
     },
-    "recent": {
-     "pts": 6.9,
-     "reb": 2.9,
-     "ast": 3.1,
-     "fg3m": 0.6,
-     "min": 24.5
-    },
-    "proj": {
-     "pts": 7.8,
-     "reb": 2.8,
-     "ast": 3.6,
-     "fg3m": 0.8
-    },
-    "lines": {
+    "last10": [
+     {
+      "date": "2026-10-22T18:00:00Z",
+      "min": 23.1,
+      "pts": 15,
+      "reb": 2,
+      "ast": 5,
+      "fg3m": 2
+     },
+     {
+      "date": "2026-10-27T16:00:00Z",
+      "min": 31.7,
+      "pts": 12,
+      "reb": 2,
+      "ast": 6,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-10-30T16:00:00Z",
+      "min": 27.3,
+      "pts": 12,
+      "reb": 6,
+      "ast": 3,
+      "fg3m": 2
+     },
+     {
+      "date": "2026-11-06T19:30:00Z",
+      "min": 28.3,
+      "pts": 16,
+      "reb": 2,
+      "ast": 2,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-11-12T19:15:00Z",
+      "min": 22.1,
+      "pts": 4,
+      "reb": 2,
+      "ast": 2,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-17T16:00:00Z",
+      "min": 19.9,
+      "pts": 4,
+      "reb": 3,
+      "ast": 0,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-19T17:15:00Z",
+      "min": 20.5,
+      "pts": 2,
+      "reb": 1,
+      "ast": 2,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-25T16:00:00Z",
+      "min": 25.7,
+      "pts": 2,
+      "reb": 4,
+      "ast": 5,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-04T18:00:00Z",
+      "min": 20.3,
+      "pts": 2,
+      "reb": 1,
+      "ast": 4,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-11T16:00:00Z",
+      "min": 24.8,
+      "pts": 8,
+      "reb": 5,
+      "ast": 4,
+      "fg3m": 1
+     }
+    ],
+    "stats": {
      "pts": {
-      "line": 7.5,
-      "hits": 4,
-      "n": 9
+      "mu": 9.05,
+      "alpha": 0.23,
+      "lines": [
+       {
+        "line": 5.5,
+        "over": 0.724
+       },
+       {
+        "line": 7.5,
+        "over": 0.556
+       },
+       {
+        "line": 9.5,
+        "over": 0.402
+       },
+       {
+        "line": 11.5,
+        "over": 0.276
+       },
+       {
+        "line": 13.5,
+        "over": 0.182
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "reb": {
-      "line": 2.5,
-      "hits": 4,
-      "n": 9
+      "mu": 2.62,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.902
+       },
+       {
+        "line": 1.5,
+        "over": 0.699
+       },
+       {
+        "line": 2.5,
+        "over": 0.467
+       },
+       {
+        "line": 3.5,
+        "over": 0.275
+       },
+       {
+        "line": 4.5,
+        "over": 0.146
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "ast": {
-      "line": 3.5,
-      "hits": 4,
-      "n": 9
+      "mu": 4.09,
+      "alpha": 0.05,
+      "lines": [
+       {
+        "line": 2.5,
+        "over": 0.747
+       },
+       {
+        "line": 3.5,
+        "over": 0.565
+       },
+       {
+        "line": 4.5,
+        "over": 0.387
+       },
+       {
+        "line": 5.5,
+        "over": 0.242
+       },
+       {
+        "line": 6.5,
+        "over": 0.139
+       }
+      ],
+      "call": {
+       "line": 1.5,
+       "p": 0.894
+      },
+      "call_hits": 9
      },
      "fg3m": {
-      "line": 0.5,
-      "hits": 4,
-      "n": 9
+      "mu": 0.76,
+      "alpha": 0.15,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.512
+       },
+       {
+        "line": 1.5,
+        "over": 0.18
+       },
+       {
+        "line": 2.5,
+        "over": 0.05
+       }
+      ],
+      "call": null,
+      "call_hits": null
+     }
+    }
+   },
+   {
+    "id": "el-pP012796",
+    "name": "Mfiondu Kabengele",
+    "min": 22.7,
+    "gp": 17,
+    "season": {
+     "pts": 13.4,
+     "reb": 8.6,
+     "ast": 1.0,
+     "fg3m": 0.8,
+     "min": 23.5
+    },
+    "last10": [
+     {
+      "date": "2026-10-27T16:00:00Z",
+      "min": 29.9,
+      "pts": 22,
+      "reb": 13,
+      "ast": 1,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-10-30T16:00:00Z",
+      "min": 16.8,
+      "pts": 7,
+      "reb": 7,
+      "ast": 0,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-06T19:30:00Z",
+      "min": 22.6,
+      "pts": 16,
+      "reb": 9,
+      "ast": 0,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-11-12T19:15:00Z",
+      "min": 25.9,
+      "pts": 12,
+      "reb": 6,
+      "ast": 4,
+      "fg3m": 2
+     },
+     {
+      "date": "2026-11-17T16:00:00Z",
+      "min": 30.9,
+      "pts": 18,
+      "reb": 18,
+      "ast": 1,
+      "fg3m": 2
+     },
+     {
+      "date": "2026-11-19T17:15:00Z",
+      "min": 26.4,
+      "pts": 9,
+      "reb": 11,
+      "ast": 0,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-25T16:00:00Z",
+      "min": 23.2,
+      "pts": 11,
+      "reb": 11,
+      "ast": 0,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-04T18:00:00Z",
+      "min": 22.6,
+      "pts": 12,
+      "reb": 5,
+      "ast": 0,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-11T16:00:00Z",
+      "min": 15.6,
+      "pts": 12,
+      "reb": 9,
+      "ast": 2,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-15T19:30:00Z",
+      "min": 22.2,
+      "pts": 8,
+      "reb": 8,
+      "ast": 0,
+      "fg3m": 0
+     }
+    ],
+    "stats": {
+     "pts": {
+      "mu": 14.04,
+      "alpha": 0.23,
+      "lines": [
+       {
+        "line": 10.5,
+        "over": 0.63
+       },
+       {
+        "line": 12.5,
+        "over": 0.517
+       },
+       {
+        "line": 14.5,
+        "over": 0.412
+       },
+       {
+        "line": 16.5,
+        "over": 0.321
+       },
+       {
+        "line": 18.5,
+        "over": 0.245
+       }
+      ],
+      "call": {
+       "line": 5.5,
+       "p": 0.892
+      },
+      "call_hits": 10
+     },
+     "reb": {
+      "mu": 7.75,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 5.5,
+        "over": 0.704
+       },
+       {
+        "line": 6.5,
+        "over": 0.592
+       },
+       {
+        "line": 7.5,
+        "over": 0.48
+       },
+       {
+        "line": 8.5,
+        "over": 0.377
+       },
+       {
+        "line": 9.5,
+        "over": 0.287
+       }
+      ],
+      "call": {
+       "line": 3.5,
+       "p": 0.89
+      },
+      "call_hits": 10
+     },
+     "ast": {
+      "mu": 1.22,
+      "alpha": 0.05,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.694
+       },
+       {
+        "line": 1.5,
+        "over": 0.342
+       },
+       {
+        "line": 2.5,
+        "over": 0.13
+       },
+       {
+        "line": 3.5,
+        "over": 0.04
+       }
+      ],
+      "call": null,
+      "call_hits": null
+     },
+     "fg3m": {
+      "mu": 0.81,
+      "alpha": 0.15,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.532
+       },
+       {
+        "line": 1.5,
+        "over": 0.197
+       },
+       {
+        "line": 2.5,
+        "over": 0.058
+       }
+      ],
+      "call": null,
+      "call_hits": null
      }
     }
    },
    {
     "id": "el-pP006540",
     "name": "Dzanan Musa",
-    "gp": 10,
-    "fg3_pct": 0.353,
     "min": 18.7,
+    "gp": 10,
     "season": {
      "pts": 9.1,
      "reb": 2.6,
@@ -1037,48 +3151,207 @@
      "fg3m": 1.2,
      "min": 18.7
     },
-    "recent": {
-     "pts": 9.1,
-     "reb": 2.6,
-     "ast": 2.9,
-     "fg3m": 1.2,
-     "min": 18.7
-    },
-    "proj": {
-     "pts": 9.6,
-     "reb": 2.6,
-     "ast": 3.3,
-     "fg3m": 1.4
-    },
-    "lines": {
+    "last10": [
+     {
+      "date": "2026-10-27T16:00:00Z",
+      "min": 13.8,
+      "pts": 8,
+      "reb": 1,
+      "ast": 1,
+      "fg3m": 2
+     },
+     {
+      "date": "2026-10-30T16:00:00Z",
+      "min": 17.0,
+      "pts": 3,
+      "reb": 2,
+      "ast": 4,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-06T19:30:00Z",
+      "min": 18.9,
+      "pts": 8,
+      "reb": 4,
+      "ast": 5,
+      "fg3m": 2
+     },
+     {
+      "date": "2026-11-12T19:15:00Z",
+      "min": 23.8,
+      "pts": 9,
+      "reb": 7,
+      "ast": 2,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-11-17T16:00:00Z",
+      "min": 23.7,
+      "pts": 14,
+      "reb": 6,
+      "ast": 7,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-11-19T17:15:00Z",
+      "min": 13.1,
+      "pts": 2,
+      "reb": 1,
+      "ast": 1,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-25T16:00:00Z",
+      "min": 21.9,
+      "pts": 11,
+      "reb": 1,
+      "ast": 0,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-04T18:00:00Z",
+      "min": 20.4,
+      "pts": 11,
+      "reb": 2,
+      "ast": 5,
+      "fg3m": 2
+     },
+     {
+      "date": "2026-12-11T16:00:00Z",
+      "min": 17.3,
+      "pts": 15,
+      "reb": 0,
+      "ast": 2,
+      "fg3m": 3
+     },
+     {
+      "date": "2026-12-15T19:30:00Z",
+      "min": 17.1,
+      "pts": 10,
+      "reb": 2,
+      "ast": 2,
+      "fg3m": 1
+     }
+    ],
+    "stats": {
      "pts": {
-      "line": 9.5,
-      "hits": 5,
-      "n": 10
+      "mu": 10.32,
+      "alpha": 0.23,
+      "lines": [
+       {
+        "line": 6.5,
+        "over": 0.713
+       },
+       {
+        "line": 8.5,
+        "over": 0.563
+       },
+       {
+        "line": 10.5,
+        "over": 0.423
+       },
+       {
+        "line": 12.5,
+        "over": 0.305
+       },
+       {
+        "line": 14.5,
+        "over": 0.212
+       }
+      ],
+      "call": {
+       "line": 4.5,
+       "p": 0.851
+      },
+      "call_hits": 8
      },
      "reb": {
-      "line": 2.5,
-      "hits": 3,
-      "n": 10
+      "mu": 2.6,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.901
+       },
+       {
+        "line": 1.5,
+        "over": 0.697
+       },
+       {
+        "line": 2.5,
+        "over": 0.465
+       },
+       {
+        "line": 3.5,
+        "over": 0.273
+       },
+       {
+        "line": 4.5,
+        "over": 0.144
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "ast": {
-      "line": 3.5,
-      "hits": 4,
-      "n": 10
+      "mu": 2.92,
+      "alpha": 0.05,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.934
+       },
+       {
+        "line": 1.5,
+        "over": 0.767
+       },
+       {
+        "line": 2.5,
+        "over": 0.544
+       },
+       {
+        "line": 3.5,
+        "over": 0.335
+       },
+       {
+        "line": 4.5,
+        "over": 0.183
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "fg3m": {
-      "line": 1.5,
-      "hits": 4,
-      "n": 10
+      "mu": 1.28,
+      "alpha": 0.15,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.689
+       },
+       {
+        "line": 1.5,
+        "over": 0.356
+       },
+       {
+        "line": 2.5,
+        "over": 0.151
+       },
+       {
+        "line": 3.5,
+        "over": 0.055
+       }
+      ],
+      "call": null,
+      "call_hits": null
      }
     }
    },
    {
     "id": "el-pP011231",
     "name": "Jaron Blossomgame",
+    "min": 18.1,
     "gp": 17,
-    "fg3_pct": 0.353,
-    "min": 18.0,
     "season": {
      "pts": 6.6,
      "reb": 2.8,
@@ -1086,48 +3359,192 @@
      "fg3m": 0.4,
      "min": 18.0
     },
-    "recent": {
-     "pts": 6.4,
-     "reb": 2.6,
-     "ast": 0.5,
-     "fg3m": 0.4,
-     "min": 18.0
-    },
-    "proj": {
-     "pts": 6.9,
-     "reb": 2.6,
-     "ast": 0.5,
-     "fg3m": 0.5
-    },
-    "lines": {
+    "last10": [
+     {
+      "date": "2026-10-27T16:00:00Z",
+      "min": 17.0,
+      "pts": 1,
+      "reb": 3,
+      "ast": 0,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-10-30T16:00:00Z",
+      "min": 21.8,
+      "pts": 6,
+      "reb": 6,
+      "ast": 0,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-11-06T19:30:00Z",
+      "min": 18.2,
+      "pts": 9,
+      "reb": 1,
+      "ast": 1,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-11-12T19:15:00Z",
+      "min": 18.9,
+      "pts": 6,
+      "reb": 3,
+      "ast": 1,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-17T16:00:00Z",
+      "min": 6.5,
+      "pts": 2,
+      "reb": 0,
+      "ast": 0,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-19T17:15:00Z",
+      "min": 25.6,
+      "pts": 9,
+      "reb": 0,
+      "ast": 0,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-11-25T16:00:00Z",
+      "min": 17.6,
+      "pts": 13,
+      "reb": 1,
+      "ast": 0,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-12-04T18:00:00Z",
+      "min": 14.6,
+      "pts": 5,
+      "reb": 4,
+      "ast": 2,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-11T16:00:00Z",
+      "min": 23.2,
+      "pts": 11,
+      "reb": 6,
+      "ast": 1,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-15T19:30:00Z",
+      "min": 16.9,
+      "pts": 2,
+      "reb": 2,
+      "ast": 0,
+      "fg3m": 0
+     }
+    ],
+    "stats": {
      "pts": {
-      "line": 6.5,
-      "hits": 4,
-      "n": 10
+      "mu": 7.81,
+      "alpha": 0.23,
+      "lines": [
+       {
+        "line": 3.5,
+        "over": 0.827
+       },
+       {
+        "line": 5.5,
+        "over": 0.644
+       },
+       {
+        "line": 7.5,
+        "over": 0.46
+       },
+       {
+        "line": 9.5,
+        "over": 0.306
+       },
+       {
+        "line": 11.5,
+        "over": 0.193
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "reb": {
-      "line": 2.5,
-      "hits": 5,
-      "n": 10
+      "mu": 2.85,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.918
+       },
+       {
+        "line": 1.5,
+        "over": 0.737
+       },
+       {
+        "line": 2.5,
+        "over": 0.517
+       },
+       {
+        "line": 3.5,
+        "over": 0.321
+       },
+       {
+        "line": 4.5,
+        "over": 0.18
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "ast": {
-      "line": 0.5,
-      "hits": 4,
-      "n": 10
+      "mu": 0.65,
+      "alpha": 0.05,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.473
+       },
+       {
+        "line": 1.5,
+        "over": 0.141
+       },
+       {
+        "line": 2.5,
+        "over": 0.031
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "fg3m": {
-      "line": 0.5,
-      "hits": 4,
-      "n": 10
+      "mu": 0.56,
+      "alpha": 0.15,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.414
+       },
+       {
+        "line": 1.5,
+        "over": 0.113
+       },
+       {
+        "line": 2.5,
+        "over": 0.024
+       }
+      ],
+      "call": null,
+      "call_hits": null
      }
     }
    },
    {
     "id": "el-pP001133",
     "name": "Tornike Shengelia",
+    "min": 17.9,
     "gp": 16,
-    "fg3_pct": 0.407,
-    "min": 17.1,
     "season": {
      "pts": 7.6,
      "reb": 2.8,
@@ -1135,48 +3552,196 @@
      "fg3m": 0.7,
      "min": 16.1
     },
-    "recent": {
-     "pts": 9.2,
-     "reb": 2.9,
-     "ast": 1.8,
-     "fg3m": 0.9,
-     "min": 17.1
-    },
-    "proj": {
-     "pts": 9.1,
-     "reb": 2.8,
-     "ast": 1.8,
-     "fg3m": 1.0
-    },
-    "lines": {
+    "last10": [
+     {
+      "date": "2026-10-27T16:00:00Z",
+      "min": 10.3,
+      "pts": 8,
+      "reb": 0,
+      "ast": 1,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-10-30T16:00:00Z",
+      "min": 18.2,
+      "pts": 9,
+      "reb": 4,
+      "ast": 1,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-11-06T19:30:00Z",
+      "min": 23.6,
+      "pts": 14,
+      "reb": 3,
+      "ast": 4,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-11-12T19:15:00Z",
+      "min": 13.3,
+      "pts": 3,
+      "reb": 1,
+      "ast": 2,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-17T16:00:00Z",
+      "min": 15.3,
+      "pts": 9,
+      "reb": 4,
+      "ast": 0,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-11-19T17:15:00Z",
+      "min": 11.9,
+      "pts": 6,
+      "reb": 2,
+      "ast": 0,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-11-25T16:00:00Z",
+      "min": 22.4,
+      "pts": 2,
+      "reb": 4,
+      "ast": 1,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-04T18:00:00Z",
+      "min": 18.1,
+      "pts": 18,
+      "reb": 7,
+      "ast": 3,
+      "fg3m": 2
+     },
+     {
+      "date": "2026-12-11T16:00:00Z",
+      "min": 16.6,
+      "pts": 11,
+      "reb": 1,
+      "ast": 4,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-12-15T19:30:00Z",
+      "min": 21.6,
+      "pts": 12,
+      "reb": 3,
+      "ast": 2,
+      "fg3m": 2
+     }
+    ],
+    "stats": {
      "pts": {
-      "line": 9.5,
-      "hits": 4,
-      "n": 10
+      "mu": 9.26,
+      "alpha": 0.23,
+      "lines": [
+       {
+        "line": 5.5,
+        "over": 0.735
+       },
+       {
+        "line": 7.5,
+        "over": 0.571
+       },
+       {
+        "line": 9.5,
+        "over": 0.418
+       },
+       {
+        "line": 11.5,
+        "over": 0.291
+       },
+       {
+        "line": 13.5,
+        "over": 0.194
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "reb": {
-      "line": 2.5,
-      "hits": 6,
-      "n": 10
+      "mu": 3.17,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 1.5,
+        "over": 0.783
+       },
+       {
+        "line": 2.5,
+        "over": 0.58
+       },
+       {
+        "line": 3.5,
+        "over": 0.384
+       },
+       {
+        "line": 4.5,
+        "over": 0.231
+       },
+       {
+        "line": 5.5,
+        "over": 0.128
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "ast": {
-      "line": 1.5,
-      "hits": 5,
-      "n": 10
+      "mu": 1.94,
+      "alpha": 0.05,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.842
+       },
+       {
+        "line": 1.5,
+        "over": 0.564
+       },
+       {
+        "line": 2.5,
+        "over": 0.306
+       },
+       {
+        "line": 3.5,
+        "over": 0.14
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "fg3m": {
-      "line": 0.5,
-      "hits": 7,
-      "n": 10
+      "mu": 0.81,
+      "alpha": 0.15,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.534
+       },
+       {
+        "line": 1.5,
+        "over": 0.198
+       },
+       {
+        "line": 2.5,
+        "over": 0.058
+       }
+      ],
+      "call": null,
+      "call_hits": null
      }
     }
    },
    {
     "id": "el-pP011194",
     "name": "Filip Petrusev",
+    "min": 14.3,
     "gp": 16,
-    "fg3_pct": 0.421,
-    "min": 14.8,
     "season": {
      "pts": 8.5,
      "reb": 3.0,
@@ -1184,93 +3749,672 @@
      "fg3m": 0.5,
      "min": 15.0
     },
-    "recent": {
-     "pts": 9.4,
-     "reb": 3.2,
-     "ast": 0.9,
-     "fg3m": 0.3,
-     "min": 14.8
-    },
-    "proj": {
-     "pts": 9.6,
-     "reb": 3.1,
-     "ast": 1.0,
-     "fg3m": 0.4
-    },
-    "lines": {
+    "last10": [
+     {
+      "date": "2026-10-27T16:00:00Z",
+      "min": 14.8,
+      "pts": 8,
+      "reb": 3,
+      "ast": 1,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-10-30T16:00:00Z",
+      "min": 16.9,
+      "pts": 20,
+      "reb": 3,
+      "ast": 1,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-06T19:30:00Z",
+      "min": 12.6,
+      "pts": 3,
+      "reb": 3,
+      "ast": 0,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-12T19:15:00Z",
+      "min": 13.3,
+      "pts": 8,
+      "reb": 4,
+      "ast": 1,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-17T16:00:00Z",
+      "min": 22.5,
+      "pts": 10,
+      "reb": 4,
+      "ast": 1,
+      "fg3m": 2
+     },
+     {
+      "date": "2026-11-19T17:15:00Z",
+      "min": 13.3,
+      "pts": 6,
+      "reb": 1,
+      "ast": 0,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-25T16:00:00Z",
+      "min": 16.8,
+      "pts": 11,
+      "reb": 2,
+      "ast": 1,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-04T18:00:00Z",
+      "min": 14.2,
+      "pts": 12,
+      "reb": 5,
+      "ast": 2,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-11T16:00:00Z",
+      "min": 13.0,
+      "pts": 11,
+      "reb": 3,
+      "ast": 1,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-12-15T19:30:00Z",
+      "min": 10.9,
+      "pts": 5,
+      "reb": 4,
+      "ast": 1,
+      "fg3m": 0
+     }
+    ],
+    "stats": {
      "pts": {
-      "line": 9.5,
-      "hits": 5,
-      "n": 10
+      "mu": 8.12,
+      "alpha": 0.23,
+      "lines": [
+       {
+        "line": 4.5,
+        "over": 0.757
+       },
+       {
+        "line": 6.5,
+        "over": 0.574
+       },
+       {
+        "line": 8.5,
+        "over": 0.404
+       },
+       {
+        "line": 10.5,
+        "over": 0.267
+       },
+       {
+        "line": 12.5,
+        "over": 0.169
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "reb": {
-      "line": 3.5,
-      "hits": 4,
-      "n": 10
+      "mu": 2.86,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.919
+       },
+       {
+        "line": 1.5,
+        "over": 0.739
+       },
+       {
+        "line": 2.5,
+        "over": 0.52
+       },
+       {
+        "line": 3.5,
+        "over": 0.324
+       },
+       {
+        "line": 4.5,
+        "over": 0.183
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "ast": {
-      "line": 0.5,
-      "hits": 8,
-      "n": 10
+      "mu": 1.01,
+      "alpha": 0.05,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.627
+       },
+       {
+        "line": 1.5,
+        "over": 0.268
+       },
+       {
+        "line": 2.5,
+        "over": 0.087
+       },
+       {
+        "line": 3.5,
+        "over": 0.023
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "fg3m": {
-      "line": 0.5,
-      "hits": 2,
-      "n": 10
+      "mu": 0.43,
+      "alpha": 0.15,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.342
+       },
+       {
+        "line": 1.5,
+        "over": 0.075
+       },
+       {
+        "line": 2.5,
+        "over": 0.013
+       }
+      ],
+      "call": null,
+      "call_hits": null
      }
     }
    },
    {
-    "id": "el-pP014027",
-    "name": "Mamadi Diakite",
-    "gp": 16,
-    "fg3_pct": 0.389,
-    "min": 7.7,
+    "id": "el-pP008855",
+    "name": "Thomas Walkup",
+    "min": 14.1,
+    "gp": 10,
     "season": {
-     "pts": 4.1,
-     "reb": 1.6,
-     "ast": 0.4,
-     "fg3m": 0.4,
-     "min": 10.6
+     "pts": 2.4,
+     "reb": 1.8,
+     "ast": 2.3,
+     "fg3m": 0.6,
+     "min": 13.7
     },
-    "recent": {
-     "pts": 2.0,
-     "reb": 0.9,
-     "ast": 0.2,
-     "fg3m": 0.2,
-     "min": 7.7
-    },
-    "proj": {
-     "pts": 3.0,
-     "reb": 1.2,
-     "ast": 0.3,
-     "fg3m": 0.3
-    },
-    "lines": {
+    "last10": [
+     {
+      "date": "2026-09-24T16:00:00Z",
+      "min": 15.7,
+      "pts": 5,
+      "reb": 0,
+      "ast": 0,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-09-29T16:00:00Z",
+      "min": 12.5,
+      "pts": 5,
+      "reb": 3,
+      "ast": 4,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-10-02T17:45:00Z",
+      "min": 5.9,
+      "pts": 0,
+      "reb": 0,
+      "ast": 2,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-10-08T16:00:00Z",
+      "min": 14.7,
+      "pts": 0,
+      "reb": 2,
+      "ast": 3,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-10-13T18:30:00Z",
+      "min": 13.8,
+      "pts": 3,
+      "reb": 3,
+      "ast": 2,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-10-15T18:30:00Z",
+      "min": 14.7,
+      "pts": 0,
+      "reb": 1,
+      "ast": 2,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-17T16:00:00Z",
+      "min": 14.7,
+      "pts": 0,
+      "reb": 5,
+      "ast": 4,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-19T17:15:00Z",
+      "min": 18.6,
+      "pts": 8,
+      "reb": 2,
+      "ast": 5,
+      "fg3m": 2
+     },
+     {
+      "date": "2026-12-11T16:00:00Z",
+      "min": 10.2,
+      "pts": 3,
+      "reb": 0,
+      "ast": 0,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-12-15T19:30:00Z",
+      "min": 15.8,
+      "pts": 0,
+      "reb": 2,
+      "ast": 1,
+      "fg3m": 0
+     }
+    ],
+    "stats": {
      "pts": {
-      "line": 3.5,
-      "hits": 1,
-      "n": 9
+      "mu": 3.32,
+      "alpha": 0.23,
+      "lines": [
+       {
+        "line": 1.5,
+        "over": 0.755
+       },
+       {
+        "line": 3.5,
+        "over": 0.4
+       },
+       {
+        "line": 5.5,
+        "over": 0.168
+       },
+       {
+        "line": 7.5,
+        "over": 0.061
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "reb": {
-      "line": 1.5,
-      "hits": 2,
-      "n": 9
+      "mu": 1.77,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.805
+       },
+       {
+        "line": 1.5,
+        "over": 0.51
+       },
+       {
+        "line": 2.5,
+        "over": 0.267
+       },
+       {
+        "line": 3.5,
+        "over": 0.12
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "ast": {
-      "line": 0.5,
-      "hits": 2,
-      "n": 9
+      "mu": 3.17,
+      "alpha": 0.05,
+      "lines": [
+       {
+        "line": 1.5,
+        "over": 0.803
+       },
+       {
+        "line": 2.5,
+        "over": 0.596
+       },
+       {
+        "line": 3.5,
+        "over": 0.388
+       },
+       {
+        "line": 4.5,
+        "over": 0.224
+       },
+       {
+        "line": 5.5,
+        "over": 0.117
+       }
+      ],
+      "call": null,
+      "call_hits": null
      },
      "fg3m": {
-      "line": 0.5,
-      "hits": 2,
-      "n": 9
+      "mu": 0.72,
+      "alpha": 0.15,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.494
+       },
+       {
+        "line": 1.5,
+        "over": 0.166
+       },
+       {
+        "line": 2.5,
+        "over": 0.044
+       }
+      ],
+      "call": null,
+      "call_hits": null
+     }
+    }
+   },
+   {
+    "id": "el-pP003458",
+    "name": "Davis Bertans",
+    "min": 11.6,
+    "gp": 9,
+    "season": {
+     "pts": 3.9,
+     "reb": 1.4,
+     "ast": 0.3,
+     "fg3m": 1.0,
+     "min": 11.6
+    },
+    "last10": [
+     {
+      "date": "2026-09-24T16:00:00Z",
+      "min": 10.9,
+      "pts": 3,
+      "reb": 0,
+      "ast": 0,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-09-29T16:00:00Z",
+      "min": 13.8,
+      "pts": 3,
+      "reb": 2,
+      "ast": 0,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-10-02T17:45:00Z",
+      "min": 10.4,
+      "pts": 0,
+      "reb": 3,
+      "ast": 0,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-10-13T18:30:00Z",
+      "min": 3.9,
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-10-15T18:30:00Z",
+      "min": 15.8,
+      "pts": 11,
+      "reb": 4,
+      "ast": 1,
+      "fg3m": 2
+     },
+     {
+      "date": "2026-10-22T18:00:00Z",
+      "min": 23.6,
+      "pts": 9,
+      "reb": 2,
+      "ast": 1,
+      "fg3m": 3
+     },
+     {
+      "date": "2026-10-27T16:00:00Z",
+      "min": 3.1,
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-10-30T16:00:00Z",
+      "min": 9.9,
+      "pts": 0,
+      "reb": 0,
+      "ast": 1,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-15T19:30:00Z",
+      "min": 12.9,
+      "pts": 9,
+      "reb": 2,
+      "ast": 0,
+      "fg3m": 2
+     }
+    ],
+    "stats": {
+     "pts": {
+      "mu": 4.96,
+      "alpha": 0.23,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.963
+       },
+       {
+        "line": 2.5,
+        "over": 0.758
+       },
+       {
+        "line": 4.5,
+        "over": 0.489
+       },
+       {
+        "line": 6.5,
+        "over": 0.272
+       },
+       {
+        "line": 8.5,
+        "over": 0.136
+       }
+      ],
+      "call": null,
+      "call_hits": null
+     },
+     "reb": {
+      "mu": 1.51,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.755
+       },
+       {
+        "line": 1.5,
+        "over": 0.434
+       },
+       {
+        "line": 2.5,
+        "over": 0.202
+       },
+       {
+        "line": 3.5,
+        "over": 0.08
+       }
+      ],
+      "call": null,
+      "call_hits": null
+     },
+     "ast": {
+      "mu": 0.7,
+      "alpha": 0.05,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.495
+       },
+       {
+        "line": 1.5,
+        "over": 0.156
+       },
+       {
+        "line": 2.5,
+        "over": 0.036
+       }
+      ],
+      "call": null,
+      "call_hits": null
+     },
+     "fg3m": {
+      "mu": 1.23,
+      "alpha": 0.15,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.677
+       },
+       {
+        "line": 1.5,
+        "over": 0.341
+       },
+       {
+        "line": 2.5,
+        "over": 0.141
+       },
+       {
+        "line": 3.5,
+        "over": 0.05
+       }
+      ],
+      "call": null,
+      "call_hits": null
      }
     }
    }
   ]
  },
+ "player_calls": [
+  {
+   "pid": "el-pP015162",
+   "name": "Tyty Washington Jr",
+   "side": "home",
+   "stat": "pts",
+   "line": 4.5,
+   "p": 0.868,
+   "mu": 10.91
+  },
+  {
+   "pid": "el-pP009035",
+   "name": "Joel Bolomboy",
+   "side": "home",
+   "stat": "reb",
+   "line": 1.5,
+   "p": 0.864,
+   "mu": 3.96
+  },
+  {
+   "pid": "el-pP015165",
+   "name": "Tremont Waters",
+   "side": "home",
+   "stat": "ast",
+   "line": 1.5,
+   "p": 0.863,
+   "mu": 3.72
+  },
+  {
+   "pid": "el-pP011286",
+   "name": "Dwayne Bacon",
+   "side": "away",
+   "stat": "pts",
+   "line": 7.5,
+   "p": 0.854,
+   "mu": 16.2
+  },
+  {
+   "pid": "el-pP011286",
+   "name": "Dwayne Bacon",
+   "side": "away",
+   "stat": "reb",
+   "line": 1.5,
+   "p": 0.855,
+   "mu": 3.85
+  },
+  {
+   "pid": "el-pP011212",
+   "name": "Elie Okobo",
+   "side": "away",
+   "stat": "pts",
+   "line": 4.5,
+   "p": 0.853,
+   "mu": 10.39
+  },
+  {
+   "pid": "el-pP011212",
+   "name": "Elie Okobo",
+   "side": "away",
+   "stat": "ast",
+   "line": 1.5,
+   "p": 0.924,
+   "mu": 4.59
+  },
+  {
+   "pid": "el-pP012606",
+   "name": "Mckinley Wright Iv",
+   "side": "away",
+   "stat": "ast",
+   "line": 1.5,
+   "p": 0.894,
+   "mu": 4.09
+  },
+  {
+   "pid": "el-pP012796",
+   "name": "Mfiondu Kabengele",
+   "side": "away",
+   "stat": "pts",
+   "line": 5.5,
+   "p": 0.892,
+   "mu": 14.04
+  },
+  {
+   "pid": "el-pP012796",
+   "name": "Mfiondu Kabengele",
+   "side": "away",
+   "stat": "reb",
+   "line": 3.5,
+   "p": 0.89,
+   "mu": 7.75
+  },
+  {
+   "pid": "el-pP006540",
+   "name": "Dzanan Musa",
+   "side": "away",
+   "stat": "pts",
+   "line": 4.5,
+   "p": 0.851,
+   "mu": 10.32
+  }
+ ],
  "calls": [
   {
    "stat": "pts",
