@@ -271,3 +271,6 @@ details.fold[open] > summary { margin-bottom: 6px; }
 .legedit { margin: 6px 0 4px; }
 .lnk.edit { color: var(--court); }
 @media (prefers-color-scheme: dark) { .lnk.edit { color: var(--ink); } }
+/* justified paragraphs (centred ones keep their own alignment) */
+main p:not([style*="text-align:center"]):not(.loading):not(.empty), main li, .note, .foot p { text-align: justify; text-justify: inter-word; hyphens: auto; -webkit-hyphens: auto; }
+main .fx p, main .kpi p, main .day { text-align: left; }

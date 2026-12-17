@@ -1,6 +1,6 @@
 # Hoops by Numbers
 
-Game stats and estimates for the **NBA**, the **EuroLeague** and **Liga ACB**: win probability, expected points, rebounds, assists and threes with the reasoning behind them, over/under lines, player estimates and a track record. It updates itself every 3 hours with GitHub Actions and is published for free on GitHub Pages.
+Game stats and estimates for the **NBA**, the **EuroLeague** and **Liga ACB**: win probability, expected points, rebounds, assists and threes with the reasoning behind them, over/under lines, player estimates and a track record. It updates itself every hour with GitHub Actions and is published for free on GitHub Pages.
 
 Team names are always shown exactly as each source publishes them, never translated or shortened.
 
@@ -10,7 +10,7 @@ Team names are always shown exactly as each source publishes them, never transla
 2. Create a new **public** repository (for example `hoops-by-numbers`) and upload everything in this folder (*Add file → Upload files*, dragging the folders in). The `.github` folder must be uploaded too: if your browser hides it, upload it separately or use GitHub Desktop.
 3. In the repository: **Settings → Pages → Build and deployment → Source: GitHub Actions**.
 4. In **Settings → Actions → General → Workflow permissions** choose *Read and write permissions* and save.
-5. Go to **Actions → Update data and site → Run workflow**. The first run downloads two full seasons and takes about 30–45 minutes. After that, every 3 hours, it takes a few minutes.
+5. Go to **Actions → Update data and site → Run workflow**. The first run downloads two full seasons and takes about 30–45 minutes. After that, every hour, it takes a few minutes.
 6. The site will be at `https://YOUR-USERNAME.github.io/hoops-by-numbers/`.
 
 ## How it is built
