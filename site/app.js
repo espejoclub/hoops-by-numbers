@@ -413,9 +413,9 @@ async function renderMatch(id) {
     ${P && P.live ? `<p class="note" style="margin-top:14px"><b>Live update</b> (${ago(P.live.at)}, ${fx(P.live.share_played * 100, 0)}% of the game played): chances below add what has already happened to the pre-game expectation for the time left. The track record will judge the estimate frozen before tip-off, not this one. Updates arrive once an hour, so check the live score before betting.</p>` : ""}
     ${P && P.live ? "" : P ? `<p class="sub small" style="margin-top:14px">${P.frozen ? `Estimate frozen at tip-off (made ${ago(P.made_at)})` : `Estimate updated ${ago(P.made_at)}; it is redone on every update until tip-off`}.</p>` : `<p class="note" style="margin-top:20px">${fin ? "There was no estimate before this game." : "Estimates are made for games in the next 14 days."}</p>`}
     ${calls}
+    ${P ? playerCallsSection(P, g, R) : ""}
     ${P ? `<section class="section"><h2>Expected stats</h2><div class="tabs" role="tablist" data-stabs>${STATS.map((k, i) => `<button role="tab" aria-selected="${i === 0}" data-k="${k}">${SN[k]}</button>`).join("")}</div>
       <div data-sbody>${STATS.map((k, i) => `<div data-k="${k}" ${i ? "hidden" : ""}>${statPanel(k, P, g, R)}</div>`).join("")}</div></section>` : ""}
-    ${P ? playerCallsSection(P, g, R) : ""}
     ${P ? playersSection(P, g, R) : ""}
     ${P ? outSection(P, g) : ""}
     ${boxSection(g)}
