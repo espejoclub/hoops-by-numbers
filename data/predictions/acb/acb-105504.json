@@ -2,8 +2,8 @@
  "id": "acb-105504",
  "league": "acb",
  "date": "2026-12-30T18:00:00Z",
- "made_at": "2026-12-17T00:42:51Z",
- "model": "1.6",
+ "made_at": "2026-12-17T00:49:41Z",
+ "model": "1.7",
  "home": "acb-ucam-murcia",
  "away": "acb-asisa-joventut",
  "win": {
@@ -41,7 +41,7 @@
     "away": {
      "average": 91.27,
      "home": 0.0,
-     "attack": -3.1,
+     "attack": -3.09,
      "opp_defence": -2.52,
      "fatigue": 0.0
     }
@@ -8867,7 +8867,8 @@
    "dir": "over",
    "line": 7.5,
    "p": 0.884,
-   "mu": 17.49
+   "mu": 17.49,
+   "safe": false
   },
   {
    "pid": "acb-pmforrest-acb-ucam-murcia",
@@ -8877,7 +8878,8 @@
    "dir": "under",
    "line": 27.5,
    "p": 0.863,
-   "mu": 17.49
+   "mu": 17.49,
+   "safe": false
   },
   {
    "pid": "acb-pmforrest-acb-ucam-murcia",
@@ -8887,7 +8889,8 @@
    "dir": "under",
    "line": 4.5,
    "p": 0.919,
-   "mu": 2.11
+   "mu": 2.11,
+   "safe": false
   },
   {
    "pid": "acb-pmforrest-acb-ucam-murcia",
@@ -8897,7 +8900,8 @@
    "dir": "under",
    "line": 4.5,
    "p": 0.892,
-   "mu": 2.33
+   "mu": 2.33,
+   "safe": false
   },
   {
    "pid": "acb-pmforrest-acb-ucam-murcia",
@@ -8907,7 +8911,8 @@
    "dir": "over",
    "line": 0.5,
    "p": 0.926,
-   "mu": 3.67
+   "mu": 3.67,
+   "safe": true
   },
   {
    "pid": "acb-pmforrest-acb-ucam-murcia",
@@ -8917,7 +8922,8 @@
    "dir": "under",
    "line": 6.5,
    "p": 0.861,
-   "mu": 3.67
+   "mu": 3.67,
+   "safe": false
   },
   {
    "pid": "acb-pmforrest-acb-ucam-murcia",
@@ -8927,7 +8933,8 @@
    "dir": "over",
    "line": 11.5,
    "p": 0.874,
-   "mu": 21.94
+   "mu": 21.94,
+   "safe": false
   },
   {
    "pid": "acb-pmforrest-acb-ucam-murcia",
@@ -8937,7 +8944,8 @@
    "dir": "under",
    "line": 32.5,
    "p": 0.862,
-   "mu": 21.94
+   "mu": 21.94,
+   "safe": false
   },
   {
    "pid": "acb-pmforrest-acb-ucam-murcia",
@@ -8947,7 +8955,8 @@
    "dir": "over",
    "line": 9.5,
    "p": 0.875,
-   "mu": 19.61
+   "mu": 19.61,
+   "safe": false
   },
   {
    "pid": "acb-pmforrest-acb-ucam-murcia",
@@ -8957,7 +8966,8 @@
    "dir": "under",
    "line": 29.5,
    "p": 0.856,
-   "mu": 19.61
+   "mu": 19.61,
+   "safe": false
   },
   {
    "pid": "acb-pmforrest-acb-ucam-murcia",
@@ -8967,7 +8977,8 @@
    "dir": "over",
    "line": 9.5,
    "p": 0.879,
-   "mu": 19.83
+   "mu": 19.83,
+   "safe": false
   },
   {
    "pid": "acb-pmforrest-acb-ucam-murcia",
@@ -8977,7 +8988,8 @@
    "dir": "under",
    "line": 29.5,
    "p": 0.85,
-   "mu": 19.83
+   "mu": 19.83,
+   "safe": false
   },
   {
    "pid": "acb-pmforrest-acb-ucam-murcia",
@@ -8987,7 +8999,8 @@
    "dir": "under",
    "line": 7.5,
    "p": 0.879,
-   "mu": 4.44
+   "mu": 4.44,
+   "safe": false
   },
   {
    "pid": "acb-phsantroos-acb-ucam-murcia",
@@ -8997,7 +9010,8 @@
    "dir": "under",
    "line": 14.5,
    "p": 0.869,
-   "mu": 8.81
+   "mu": 8.81,
+   "safe": false
   },
   {
    "pid": "acb-phsantroos-acb-ucam-murcia",
@@ -9007,7 +9021,8 @@
    "dir": "over",
    "line": 1.5,
    "p": 0.924,
-   "mu": 4.98
+   "mu": 4.98,
+   "safe": false
   },
   {
    "pid": "acb-phsantroos-acb-ucam-murcia",
@@ -9017,7 +9032,8 @@
    "dir": "under",
    "line": 8.5,
    "p": 0.894,
-   "mu": 4.98
+   "mu": 4.98,
+   "safe": false
   },
   {
    "pid": "acb-phsantroos-acb-ucam-murcia",
@@ -9027,7 +9043,8 @@
    "dir": "under",
    "line": 3.5,
    "p": 0.914,
-   "mu": 1.56
+   "mu": 1.56,
+   "safe": false
   },
   {
    "pid": "acb-phsantroos-acb-ucam-murcia",
@@ -9037,7 +9054,8 @@
    "dir": "under",
    "line": 3.5,
    "p": 0.922,
-   "mu": 1.39
+   "mu": 1.39,
+   "safe": false
   },
   {
    "pid": "acb-phsantroos-acb-ucam-murcia",
@@ -9047,7 +9065,8 @@
    "dir": "under",
    "line": 23.5,
    "p": 0.872,
-   "mu": 15.35
+   "mu": 15.35,
+   "safe": false
   },
   {
    "pid": "acb-phsantroos-acb-ucam-murcia",
@@ -9057,7 +9076,8 @@
    "dir": "under",
    "line": 21.5,
    "p": 0.867,
-   "mu": 13.79
+   "mu": 13.79,
+   "safe": false
   },
   {
    "pid": "acb-phsantroos-acb-ucam-murcia",
@@ -9067,7 +9087,8 @@
    "dir": "under",
    "line": 16.5,
    "p": 0.869,
-   "mu": 10.36
+   "mu": 10.36,
+   "safe": false
   },
   {
    "pid": "acb-phsantroos-acb-ucam-murcia",
@@ -9077,7 +9098,8 @@
    "dir": "under",
    "line": 10.5,
    "p": 0.878,
-   "mu": 6.54
+   "mu": 6.54,
+   "safe": false
   },
   {
    "pid": "acb-pdennis-acb-ucam-murcia",
@@ -9087,7 +9109,8 @@
    "dir": "over",
    "line": 5.5,
    "p": 0.868,
-   "mu": 12.72
+   "mu": 12.72,
+   "safe": false
   },
   {
    "pid": "acb-pdennis-acb-ucam-murcia",
@@ -9097,7 +9120,8 @@
    "dir": "under",
    "line": 20.5,
    "p": 0.869,
-   "mu": 12.72
+   "mu": 12.72,
+   "safe": false
   },
   {
    "pid": "acb-pdennis-acb-ucam-murcia",
@@ -9107,7 +9131,8 @@
    "dir": "under",
    "line": 5.5,
    "p": 0.907,
-   "mu": 2.85
+   "mu": 2.85,
+   "safe": false
   },
   {
    "pid": "acb-pdennis-acb-ucam-murcia",
@@ -9117,7 +9142,8 @@
    "dir": "under",
    "line": 4.5,
    "p": 0.911,
-   "mu": 2.18
+   "mu": 2.18,
+   "safe": false
   },
   {
    "pid": "acb-pdennis-acb-ucam-murcia",
@@ -9127,7 +9153,8 @@
    "dir": "under",
    "line": 3.5,
    "p": 0.921,
-   "mu": 1.39
+   "mu": 1.39,
+   "safe": false
   },
   {
    "pid": "acb-pdennis-acb-ucam-murcia",
@@ -9137,7 +9164,8 @@
    "dir": "over",
    "line": 9.5,
    "p": 0.857,
-   "mu": 17.74
+   "mu": 17.74,
+   "safe": false
   },
   {
    "pid": "acb-pdennis-acb-ucam-murcia",
@@ -9147,7 +9175,8 @@
    "dir": "under",
    "line": 26.5,
    "p": 0.862,
-   "mu": 17.74
+   "mu": 17.74,
+   "safe": false
   },
   {
    "pid": "acb-pdennis-acb-ucam-murcia",
@@ -9157,7 +9186,8 @@
    "dir": "over",
    "line": 7.5,
    "p": 0.868,
-   "mu": 15.57
+   "mu": 15.57,
+   "safe": false
   },
   {
    "pid": "acb-pdennis-acb-ucam-murcia",
@@ -9167,7 +9197,8 @@
    "dir": "under",
    "line": 23.5,
    "p": 0.853,
-   "mu": 15.57
+   "mu": 15.57,
+   "safe": false
   },
   {
    "pid": "acb-pdennis-acb-ucam-murcia",
@@ -9177,7 +9208,8 @@
    "dir": "over",
    "line": 7.5,
    "p": 0.852,
-   "mu": 14.9
+   "mu": 14.9,
+   "safe": false
   },
   {
    "pid": "acb-pdennis-acb-ucam-murcia",
@@ -9187,7 +9219,8 @@
    "dir": "under",
    "line": 22.5,
    "p": 0.852,
-   "mu": 14.9
+   "mu": 14.9,
+   "safe": false
   },
   {
    "pid": "acb-pdennis-acb-ucam-murcia",
@@ -9197,7 +9230,8 @@
    "dir": "under",
    "line": 8.5,
    "p": 0.887,
-   "mu": 5.03
+   "mu": 5.03,
+   "safe": false
   },
   {
    "pid": "acb-pecate-acb-ucam-murcia",
@@ -9207,7 +9241,8 @@
    "dir": "under",
    "line": 13.5,
    "p": 0.856,
-   "mu": 8.4
+   "mu": 8.4,
+   "safe": false
   },
   {
    "pid": "acb-pecate-acb-ucam-murcia",
@@ -9217,7 +9252,8 @@
    "dir": "over",
    "line": 1.5,
    "p": 0.914,
-   "mu": 4.77
+   "mu": 4.77,
+   "safe": false
   },
   {
    "pid": "acb-pecate-acb-ucam-murcia",
@@ -9227,7 +9263,8 @@
    "dir": "under",
    "line": 7.5,
    "p": 0.851,
-   "mu": 4.77
+   "mu": 4.77,
+   "safe": false
   },
   {
    "pid": "acb-pecate-acb-ucam-murcia",
@@ -9237,7 +9274,8 @@
    "dir": "under",
    "line": 3.5,
    "p": 0.905,
-   "mu": 1.62
+   "mu": 1.62,
+   "safe": false
   },
   {
    "pid": "acb-pecate-acb-ucam-murcia",
@@ -9247,7 +9285,8 @@
    "dir": "under",
    "line": 1.5,
    "p": 0.983,
-   "mu": 0.18
+   "mu": 0.18,
+   "safe": false
   },
   {
    "pid": "acb-pecate-acb-ucam-murcia",
@@ -9257,7 +9296,8 @@
    "dir": "under",
    "line": 22.5,
    "p": 0.867,
-   "mu": 14.79
+   "mu": 14.79,
+   "safe": false
   },
   {
    "pid": "acb-pecate-acb-ucam-murcia",
@@ -9267,7 +9307,8 @@
    "dir": "under",
    "line": 20.5,
    "p": 0.865,
-   "mu": 13.17
+   "mu": 13.17,
+   "safe": false
   },
   {
    "pid": "acb-pecate-acb-ucam-murcia",
@@ -9277,7 +9318,8 @@
    "dir": "under",
    "line": 15.5,
    "p": 0.854,
-   "mu": 10.01
+   "mu": 10.01,
+   "safe": false
   },
   {
    "pid": "acb-pecate-acb-ucam-murcia",
@@ -9287,7 +9329,8 @@
    "dir": "under",
    "line": 10.5,
    "p": 0.888,
-   "mu": 6.39
+   "mu": 6.39,
+   "safe": false
   },
   {
    "pid": "acb-pjthomasson-acb-ucam-murcia",
@@ -9297,7 +9340,8 @@
    "dir": "under",
    "line": 10.5,
    "p": 0.851,
-   "mu": 6.48
+   "mu": 6.48,
+   "safe": false
   },
   {
    "pid": "acb-pjthomasson-acb-ucam-murcia",
@@ -9307,7 +9351,8 @@
    "dir": "under",
    "line": 6.5,
    "p": 0.901,
-   "mu": 3.56
+   "mu": 3.56,
+   "safe": false
   },
   {
    "pid": "acb-pjthomasson-acb-ucam-murcia",
@@ -9317,7 +9362,8 @@
    "dir": "under",
    "line": 4.5,
    "p": 0.916,
-   "mu": 2.14
+   "mu": 2.14,
+   "safe": false
   },
   {
    "pid": "acb-pjthomasson-acb-ucam-murcia",
@@ -9327,7 +9373,8 @@
    "dir": "under",
    "line": 2.5,
    "p": 0.946,
-   "mu": 0.75
+   "mu": 0.75,
+   "safe": false
   },
   {
    "pid": "acb-pjthomasson-acb-ucam-murcia",
@@ -9337,7 +9384,8 @@
    "dir": "under",
    "line": 18.5,
    "p": 0.861,
-   "mu": 12.17
+   "mu": 12.17,
+   "safe": false
   },
   {
    "pid": "acb-pjthomasson-acb-ucam-murcia",
@@ -9347,7 +9395,8 @@
    "dir": "under",
    "line": 15.5,
    "p": 0.852,
-   "mu": 10.04
+   "mu": 10.04,
+   "safe": false
   },
   {
    "pid": "acb-pjthomasson-acb-ucam-murcia",
@@ -9357,7 +9406,8 @@
    "dir": "under",
    "line": 13.5,
    "p": 0.855,
-   "mu": 8.61
+   "mu": 8.61,
+   "safe": false
   },
   {
    "pid": "acb-pjthomasson-acb-ucam-murcia",
@@ -9367,7 +9417,8 @@
    "dir": "under",
    "line": 9.5,
    "p": 0.888,
-   "mu": 5.7
+   "mu": 5.7,
+   "safe": false
   },
   {
    "pid": "acb-pjradebaugh-acb-ucam-murcia",
@@ -9377,7 +9428,8 @@
    "dir": "under",
    "line": 10.5,
    "p": 0.86,
-   "mu": 6.34
+   "mu": 6.34,
+   "safe": false
   },
   {
    "pid": "acb-pjradebaugh-acb-ucam-murcia",
@@ -9387,7 +9439,8 @@
    "dir": "under",
    "line": 4.5,
    "p": 0.897,
-   "mu": 2.3
+   "mu": 2.3,
+   "safe": false
   },
   {
    "pid": "acb-pjradebaugh-acb-ucam-murcia",
@@ -9397,7 +9450,8 @@
    "dir": "under",
    "line": 3.5,
    "p": 0.884,
-   "mu": 1.75
+   "mu": 1.75,
+   "safe": false
   },
   {
    "pid": "acb-pjradebaugh-acb-ucam-murcia",
@@ -9407,7 +9461,8 @@
    "dir": "under",
    "line": 3.5,
    "p": 0.917,
-   "mu": 1.43
+   "mu": 1.43,
+   "safe": false
   },
   {
    "pid": "acb-pjradebaugh-acb-ucam-murcia",
@@ -9417,7 +9472,8 @@
    "dir": "under",
    "line": 16.5,
    "p": 0.878,
-   "mu": 10.39
+   "mu": 10.39,
+   "safe": false
   },
   {
    "pid": "acb-pjradebaugh-acb-ucam-murcia",
@@ -9427,7 +9483,8 @@
    "dir": "under",
    "line": 13.5,
    "p": 0.853,
-   "mu": 8.64
+   "mu": 8.64,
+   "safe": false
   },
   {
    "pid": "acb-pjradebaugh-acb-ucam-murcia",
@@ -9437,7 +9494,8 @@
    "dir": "under",
    "line": 13.5,
    "p": 0.883,
-   "mu": 8.09
+   "mu": 8.09,
+   "safe": false
   },
   {
    "pid": "acb-pjradebaugh-acb-ucam-murcia",
@@ -9447,7 +9505,8 @@
    "dir": "under",
    "line": 7.5,
    "p": 0.912,
-   "mu": 4.05
+   "mu": 4.05,
+   "safe": false
   },
   {
    "pid": "acb-pjpansa-acb-ucam-murcia",
@@ -9457,7 +9516,8 @@
    "dir": "under",
    "line": 14.5,
    "p": 0.863,
-   "mu": 8.92
+   "mu": 8.92,
+   "safe": false
   },
   {
    "pid": "acb-pjpansa-acb-ucam-murcia",
@@ -9467,7 +9527,8 @@
    "dir": "over",
    "line": 1.5,
    "p": 0.9,
-   "mu": 4.5
+   "mu": 4.5,
+   "safe": false
   },
   {
    "pid": "acb-pjpansa-acb-ucam-murcia",
@@ -9477,7 +9538,8 @@
    "dir": "under",
    "line": 7.5,
    "p": 0.877,
-   "mu": 4.5
+   "mu": 4.5,
+   "safe": false
   },
   {
    "pid": "acb-pjpansa-acb-ucam-murcia",
@@ -9487,7 +9549,8 @@
    "dir": "under",
    "line": 2.5,
    "p": 0.929,
-   "mu": 0.91
+   "mu": 0.91,
+   "safe": false
   },
   {
    "pid": "acb-pjpansa-acb-ucam-murcia",
@@ -9497,7 +9560,8 @@
    "dir": "under",
    "line": 0.5,
    "p": 0.907,
-   "mu": 0.1
+   "mu": 0.1,
+   "safe": false
   },
   {
    "pid": "acb-pjpansa-acb-ucam-murcia",
@@ -9507,7 +9571,8 @@
    "dir": "under",
    "line": 21.5,
    "p": 0.859,
-   "mu": 14.32
+   "mu": 14.32,
+   "safe": false
   },
   {
    "pid": "acb-pjpansa-acb-ucam-murcia",
@@ -9517,7 +9582,8 @@
    "dir": "under",
    "line": 20.5,
    "p": 0.855,
-   "mu": 13.42
+   "mu": 13.42,
+   "safe": false
   },
   {
    "pid": "acb-pjpansa-acb-ucam-murcia",
@@ -9527,7 +9593,8 @@
    "dir": "under",
    "line": 15.5,
    "p": 0.863,
-   "mu": 9.82
+   "mu": 9.82,
+   "safe": false
   },
   {
    "pid": "acb-pjpansa-acb-ucam-murcia",
@@ -9537,7 +9604,8 @@
    "dir": "under",
    "line": 8.5,
    "p": 0.856,
-   "mu": 5.41
+   "mu": 5.41,
+   "safe": false
   },
   {
    "pid": "acb-psraieste-acb-ucam-murcia",
@@ -9547,7 +9615,8 @@
    "dir": "under",
    "line": 9.5,
    "p": 0.866,
-   "mu": 5.6
+   "mu": 5.6,
+   "safe": false
   },
   {
    "pid": "acb-psraieste-acb-ucam-murcia",
@@ -9557,7 +9626,8 @@
    "dir": "under",
    "line": 5.5,
    "p": 0.86,
-   "mu": 3.26
+   "mu": 3.26,
+   "safe": false
   },
   {
    "pid": "acb-psraieste-acb-ucam-murcia",
@@ -9567,7 +9637,8 @@
    "dir": "under",
    "line": 2.5,
    "p": 0.96,
-   "mu": 0.7
+   "mu": 0.7,
+   "safe": false
   },
   {
    "pid": "acb-psraieste-acb-ucam-murcia",
@@ -9577,7 +9648,8 @@
    "dir": "under",
    "line": 1.5,
    "p": 0.862,
-   "mu": 0.63
+   "mu": 0.63,
+   "safe": false
   },
   {
    "pid": "acb-psraieste-acb-ucam-murcia",
@@ -9587,7 +9659,8 @@
    "dir": "under",
    "line": 14.5,
    "p": 0.851,
-   "mu": 9.56
+   "mu": 9.56,
+   "safe": false
   },
   {
    "pid": "acb-psraieste-acb-ucam-murcia",
@@ -9597,7 +9670,8 @@
    "dir": "under",
    "line": 14.5,
    "p": 0.877,
-   "mu": 8.86
+   "mu": 8.86,
+   "safe": false
   },
   {
    "pid": "acb-psraieste-acb-ucam-murcia",
@@ -9607,7 +9681,8 @@
    "dir": "under",
    "line": 10.5,
    "p": 0.872,
-   "mu": 6.3
+   "mu": 6.3,
+   "safe": false
   },
   {
    "pid": "acb-psraieste-acb-ucam-murcia",
@@ -9617,7 +9692,8 @@
    "dir": "under",
    "line": 6.5,
    "p": 0.858,
-   "mu": 3.97
+   "mu": 3.97,
+   "safe": false
   },
   {
    "pid": "acb-pkgates-acb-ucam-murcia",
@@ -9627,7 +9703,8 @@
    "dir": "under",
    "line": 9.5,
    "p": 0.888,
-   "mu": 5.28
+   "mu": 5.28,
+   "safe": false
   },
   {
    "pid": "acb-pkgates-acb-ucam-murcia",
@@ -9637,7 +9714,8 @@
    "dir": "under",
    "line": 5.5,
    "p": 0.923,
-   "mu": 2.69
+   "mu": 2.69,
+   "safe": false
   },
   {
    "pid": "acb-pkgates-acb-ucam-murcia",
@@ -9647,7 +9725,8 @@
    "dir": "under",
    "line": 2.5,
    "p": 0.931,
-   "mu": 0.89
+   "mu": 0.89,
+   "safe": false
   },
   {
    "pid": "acb-pkgates-acb-ucam-murcia",
@@ -9657,7 +9736,8 @@
    "dir": "under",
    "line": 3.5,
    "p": 0.931,
-   "mu": 1.32
+   "mu": 1.32,
+   "safe": false
   },
   {
    "pid": "acb-pkgates-acb-ucam-murcia",
@@ -9667,7 +9747,8 @@
    "dir": "under",
    "line": 13.5,
    "p": 0.85,
-   "mu": 8.86
+   "mu": 8.86,
+   "safe": false
   },
   {
    "pid": "acb-pkgates-acb-ucam-murcia",
@@ -9677,7 +9758,8 @@
    "dir": "under",
    "line": 12.5,
    "p": 0.853,
-   "mu": 7.97
+   "mu": 7.97,
+   "safe": false
   },
   {
    "pid": "acb-pkgates-acb-ucam-murcia",
@@ -9687,7 +9769,8 @@
    "dir": "under",
    "line": 10.5,
    "p": 0.88,
-   "mu": 6.18
+   "mu": 6.18,
+   "safe": false
   },
   {
    "pid": "acb-pkgates-acb-ucam-murcia",
@@ -9697,7 +9780,8 @@
    "dir": "under",
    "line": 6.5,
    "p": 0.897,
-   "mu": 3.58
+   "mu": 3.58,
+   "safe": false
   },
   {
    "pid": "acb-pjmarcos-acb-ucam-murcia",
@@ -9707,7 +9791,8 @@
    "dir": "under",
    "line": 6.5,
    "p": 0.86,
-   "mu": 3.73
+   "mu": 3.73,
+   "safe": false
   },
   {
    "pid": "acb-pjmarcos-acb-ucam-murcia",
@@ -9717,7 +9802,8 @@
    "dir": "under",
    "line": 4.5,
    "p": 0.921,
-   "mu": 2.09
+   "mu": 2.09,
+   "safe": false
   },
   {
    "pid": "acb-pjmarcos-acb-ucam-murcia",
@@ -9727,7 +9813,8 @@
    "dir": "under",
    "line": 4.5,
    "p": 0.916,
-   "mu": 2.14
+   "mu": 2.14,
+   "safe": false
   },
   {
    "pid": "acb-pjmarcos-acb-ucam-murcia",
@@ -9737,7 +9824,8 @@
    "dir": "under",
    "line": 1.5,
    "p": 0.87,
-   "mu": 0.6
+   "mu": 0.6,
+   "safe": false
   },
   {
    "pid": "acb-pjmarcos-acb-ucam-murcia",
@@ -9747,7 +9835,8 @@
    "dir": "under",
    "line": 12.5,
    "p": 0.862,
-   "mu": 7.96
+   "mu": 7.96,
+   "safe": false
   },
   {
    "pid": "acb-pjmarcos-acb-ucam-murcia",
@@ -9757,7 +9846,8 @@
    "dir": "under",
    "line": 9.5,
    "p": 0.859,
-   "mu": 5.82
+   "mu": 5.82,
+   "safe": false
   },
   {
    "pid": "acb-pjmarcos-acb-ucam-murcia",
@@ -9767,7 +9857,8 @@
    "dir": "under",
    "line": 9.5,
    "p": 0.856,
-   "mu": 5.87
+   "mu": 5.87,
+   "safe": false
   },
   {
    "pid": "acb-pjmarcos-acb-ucam-murcia",
@@ -9777,7 +9868,8 @@
    "dir": "under",
    "line": 7.5,
    "p": 0.897,
-   "mu": 4.23
+   "mu": 4.23,
+   "safe": false
   },
   {
    "pid": "acb-pnlaprovittola-acb-asisa-joventut",
@@ -9787,7 +9879,8 @@
    "dir": "over",
    "line": 7.5,
    "p": 0.883,
-   "mu": 17.46
+   "mu": 17.46,
+   "safe": false
   },
   {
    "pid": "acb-pnlaprovittola-acb-asisa-joventut",
@@ -9797,7 +9890,8 @@
    "dir": "under",
    "line": 27.5,
    "p": 0.864,
-   "mu": 17.46
+   "mu": 17.46,
+   "safe": false
   },
   {
    "pid": "acb-pnlaprovittola-acb-asisa-joventut",
@@ -9807,7 +9901,8 @@
    "dir": "under",
    "line": 5.5,
    "p": 0.892,
-   "mu": 2.98
+   "mu": 2.98,
+   "safe": false
   },
   {
    "pid": "acb-pnlaprovittola-acb-asisa-joventut",
@@ -9817,7 +9912,8 @@
    "dir": "over",
    "line": 1.5,
    "p": 0.93,
-   "mu": 5.14
+   "mu": 5.14,
+   "safe": true
   },
   {
    "pid": "acb-pnlaprovittola-acb-asisa-joventut",
@@ -9827,7 +9923,8 @@
    "dir": "under",
    "line": 8.5,
    "p": 0.882,
-   "mu": 5.14
+   "mu": 5.14,
+   "safe": false
   },
   {
    "pid": "acb-pnlaprovittola-acb-asisa-joventut",
@@ -9837,7 +9934,8 @@
    "dir": "over",
    "line": 0.5,
    "p": 0.87,
-   "mu": 2.66
+   "mu": 2.66,
+   "safe": false
   },
   {
    "pid": "acb-pnlaprovittola-acb-asisa-joventut",
@@ -9847,7 +9945,8 @@
    "dir": "under",
    "line": 5.5,
    "p": 0.902,
-   "mu": 2.66
+   "mu": 2.66,
+   "safe": false
   },
   {
    "pid": "acb-pnlaprovittola-acb-asisa-joventut",
@@ -9857,7 +9956,8 @@
    "dir": "over",
    "line": 13.5,
    "p": 0.877,
-   "mu": 25.58
+   "mu": 25.58,
+   "safe": false
   },
   {
    "pid": "acb-pnlaprovittola-acb-asisa-joventut",
@@ -9867,7 +9967,8 @@
    "dir": "under",
    "line": 37.5,
    "p": 0.859,
-   "mu": 25.58
+   "mu": 25.58,
+   "safe": false
   },
   {
    "pid": "acb-pnlaprovittola-acb-asisa-joventut",
@@ -9877,7 +9978,8 @@
    "dir": "over",
    "line": 10.5,
    "p": 0.858,
-   "mu": 20.45
+   "mu": 20.45,
+   "safe": false
   },
   {
    "pid": "acb-pnlaprovittola-acb-asisa-joventut",
@@ -9887,7 +9989,8 @@
    "dir": "under",
    "line": 30.5,
    "p": 0.852,
-   "mu": 20.45
+   "mu": 20.45,
+   "safe": false
   },
   {
    "pid": "acb-pnlaprovittola-acb-asisa-joventut",
@@ -9897,7 +10000,8 @@
    "dir": "over",
    "line": 11.5,
    "p": 0.864,
-   "mu": 22.6
+   "mu": 22.6,
+   "safe": false
   },
   {
    "pid": "acb-pnlaprovittola-acb-asisa-joventut",
@@ -9907,7 +10011,8 @@
    "dir": "under",
    "line": 33.5,
    "p": 0.85,
-   "mu": 22.6
+   "mu": 22.6,
+   "safe": false
   },
   {
    "pid": "acb-pnlaprovittola-acb-asisa-joventut",
@@ -9917,7 +10022,8 @@
    "dir": "over",
    "line": 3.5,
    "p": 0.899,
-   "mu": 8.12
+   "mu": 8.12,
+   "safe": false
   },
   {
    "pid": "acb-pnlaprovittola-acb-asisa-joventut",
@@ -9927,7 +10033,8 @@
    "dir": "under",
    "line": 12.5,
    "p": 0.867,
-   "mu": 8.12
+   "mu": 8.12,
+   "safe": false
   },
   {
    "pid": "acb-pareyes-acb-asisa-joventut",
@@ -9937,7 +10044,8 @@
    "dir": "over",
    "line": 4.5,
    "p": 0.865,
-   "mu": 10.62
+   "mu": 10.62,
+   "safe": false
   },
   {
    "pid": "acb-pareyes-acb-asisa-joventut",
@@ -9947,7 +10055,8 @@
    "dir": "under",
    "line": 17.5,
    "p": 0.874,
-   "mu": 10.62
+   "mu": 10.62,
+   "safe": false
   },
   {
    "pid": "acb-pareyes-acb-asisa-joventut",
@@ -9957,7 +10066,8 @@
    "dir": "under",
    "line": 5.5,
    "p": 0.876,
-   "mu": 3.13
+   "mu": 3.13,
+   "safe": false
   },
   {
    "pid": "acb-pareyes-acb-asisa-joventut",
@@ -9967,7 +10077,8 @@
    "dir": "under",
    "line": 1.5,
    "p": 0.911,
-   "mu": 0.48
+   "mu": 0.48,
+   "safe": false
   },
   {
    "pid": "acb-pareyes-acb-asisa-joventut",
@@ -9977,7 +10088,8 @@
    "dir": "under",
    "line": 3.5,
    "p": 0.88,
-   "mu": 1.68
+   "mu": 1.68,
+   "safe": false
   },
   {
    "pid": "acb-pareyes-acb-asisa-joventut",
@@ -9987,7 +10099,8 @@
    "dir": "under",
    "line": 21.5,
    "p": 0.862,
-   "mu": 14.24
+   "mu": 14.24,
+   "safe": false
   },
   {
    "pid": "acb-pareyes-acb-asisa-joventut",
@@ -9997,7 +10110,8 @@
    "dir": "under",
    "line": 21.5,
    "p": 0.868,
-   "mu": 13.75
+   "mu": 13.75,
+   "safe": false
   },
   {
    "pid": "acb-pareyes-acb-asisa-joventut",
@@ -10007,7 +10121,8 @@
    "dir": "under",
    "line": 17.5,
    "p": 0.866,
-   "mu": 11.1
+   "mu": 11.1,
+   "safe": false
   },
   {
    "pid": "acb-pareyes-acb-asisa-joventut",
@@ -10017,7 +10132,8 @@
    "dir": "under",
    "line": 6.5,
    "p": 0.893,
-   "mu": 3.62
+   "mu": 3.62,
+   "safe": false
   },
   {
    "pid": "acb-prrubio-acb-asisa-joventut",
@@ -10027,7 +10143,8 @@
    "dir": "under",
    "line": 15.5,
    "p": 0.861,
-   "mu": 9.63
+   "mu": 9.63,
+   "safe": false
   },
   {
    "pid": "acb-prrubio-acb-asisa-joventut",
@@ -10037,7 +10154,8 @@
    "dir": "under",
    "line": 6.5,
    "p": 0.889,
-   "mu": 3.68
+   "mu": 3.68,
+   "safe": false
   },
   {
    "pid": "acb-prrubio-acb-asisa-joventut",
@@ -10047,7 +10165,8 @@
    "dir": "over",
    "line": 2.5,
    "p": 0.866,
-   "mu": 5.64
+   "mu": 5.64,
+   "safe": false
   },
   {
    "pid": "acb-prrubio-acb-asisa-joventut",
@@ -10057,7 +10176,8 @@
    "dir": "under",
    "line": 9.5,
    "p": 0.896,
-   "mu": 5.64
+   "mu": 5.64,
+   "safe": false
   },
   {
    "pid": "acb-prrubio-acb-asisa-joventut",
@@ -10067,7 +10187,8 @@
    "dir": "under",
    "line": 2.5,
    "p": 0.926,
-   "mu": 0.87
+   "mu": 0.87,
+   "safe": false
   },
   {
    "pid": "acb-prrubio-acb-asisa-joventut",
@@ -10077,7 +10198,8 @@
    "dir": "over",
    "line": 9.5,
    "p": 0.883,
-   "mu": 18.95
+   "mu": 18.95,
+   "safe": false
   },
   {
    "pid": "acb-prrubio-acb-asisa-joventut",
@@ -10087,7 +10209,8 @@
    "dir": "under",
    "line": 28.5,
    "p": 0.868,
-   "mu": 18.95
+   "mu": 18.95,
+   "safe": false
   },
   {
    "pid": "acb-prrubio-acb-asisa-joventut",
@@ -10097,7 +10220,8 @@
    "dir": "under",
    "line": 20.5,
    "p": 0.86,
-   "mu": 13.31
+   "mu": 13.31,
+   "safe": false
   },
   {
    "pid": "acb-prrubio-acb-asisa-joventut",
@@ -10107,7 +10231,8 @@
    "dir": "over",
    "line": 7.5,
    "p": 0.861,
-   "mu": 15.27
+   "mu": 15.27,
+   "safe": false
   },
   {
    "pid": "acb-prrubio-acb-asisa-joventut",
@@ -10117,7 +10242,8 @@
    "dir": "under",
    "line": 23.5,
    "p": 0.863,
-   "mu": 15.27
+   "mu": 15.27,
+   "safe": false
   },
   {
    "pid": "acb-prrubio-acb-asisa-joventut",
@@ -10127,7 +10253,8 @@
    "dir": "over",
    "line": 4.5,
    "p": 0.88,
-   "mu": 9.32
+   "mu": 9.32,
+   "safe": false
   },
   {
    "pid": "acb-prrubio-acb-asisa-joventut",
@@ -10137,7 +10264,8 @@
    "dir": "under",
    "line": 14.5,
    "p": 0.879,
-   "mu": 9.32
+   "mu": 9.32,
+   "safe": false
   },
   {
    "pid": "acb-pykraag-acb-asisa-joventut",
@@ -10147,7 +10275,8 @@
    "dir": "under",
    "line": 11.5,
    "p": 0.88,
-   "mu": 6.67
+   "mu": 6.67,
+   "safe": false
   },
   {
    "pid": "acb-pykraag-acb-asisa-joventut",
@@ -10157,7 +10286,8 @@
    "dir": "over",
    "line": 1.5,
    "p": 0.862,
-   "mu": 3.94
+   "mu": 3.94,
+   "safe": false
   },
   {
    "pid": "acb-pykraag-acb-asisa-joventut",
@@ -10167,7 +10297,8 @@
    "dir": "under",
    "line": 6.5,
    "p": 0.863,
-   "mu": 3.94
+   "mu": 3.94,
+   "safe": false
   },
   {
    "pid": "acb-pykraag-acb-asisa-joventut",
@@ -10177,7 +10308,8 @@
    "dir": "under",
    "line": 1.5,
    "p": 0.856,
-   "mu": 0.66
+   "mu": 0.66,
+   "safe": false
   },
   {
    "pid": "acb-pykraag-acb-asisa-joventut",
@@ -10187,7 +10319,8 @@
    "dir": "under",
    "line": 1.5,
    "p": 0.898,
-   "mu": 0.51
+   "mu": 0.51,
+   "safe": false
   },
   {
    "pid": "acb-pykraag-acb-asisa-joventut",
@@ -10197,7 +10330,8 @@
    "dir": "under",
    "line": 17.5,
    "p": 0.87,
-   "mu": 11.27
+   "mu": 11.27,
+   "safe": false
   },
   {
    "pid": "acb-pykraag-acb-asisa-joventut",
@@ -10207,7 +10341,8 @@
    "dir": "under",
    "line": 16.5,
    "p": 0.858,
-   "mu": 10.61
+   "mu": 10.61,
+   "safe": false
   },
   {
    "pid": "acb-pykraag-acb-asisa-joventut",
@@ -10217,7 +10352,8 @@
    "dir": "under",
    "line": 12.5,
    "p": 0.889,
-   "mu": 7.33
+   "mu": 7.33,
+   "safe": false
   },
   {
    "pid": "acb-pykraag-acb-asisa-joventut",
@@ -10227,7 +10363,8 @@
    "dir": "under",
    "line": 7.5,
    "p": 0.865,
-   "mu": 4.6
+   "mu": 4.6,
+   "safe": false
   },
   {
    "pid": "acb-psbirgander-acb-asisa-joventut",
@@ -10237,7 +10374,8 @@
    "dir": "under",
    "line": 14.5,
    "p": 0.876,
-   "mu": 8.64
+   "mu": 8.64,
+   "safe": false
   },
   {
    "pid": "acb-psbirgander-acb-asisa-joventut",
@@ -10247,7 +10385,8 @@
    "dir": "over",
    "line": 2.5,
    "p": 0.859,
-   "mu": 5.54
+   "mu": 5.54,
+   "safe": false
   },
   {
    "pid": "acb-psbirgander-acb-asisa-joventut",
@@ -10257,7 +10396,8 @@
    "dir": "under",
    "line": 9.5,
    "p": 0.902,
-   "mu": 5.54
+   "mu": 5.54,
+   "safe": false
   },
   {
    "pid": "acb-psbirgander-acb-asisa-joventut",
@@ -10267,7 +10407,8 @@
    "dir": "under",
    "line": 3.5,
    "p": 0.919,
-   "mu": 1.52
+   "mu": 1.52,
+   "safe": false
   },
   {
    "pid": "acb-psbirgander-acb-asisa-joventut",
@@ -10277,7 +10418,8 @@
    "dir": "under",
    "line": 0.5,
    "p": 0.917,
-   "mu": 0.09
+   "mu": 0.09,
+   "safe": false
   },
   {
    "pid": "acb-psbirgander-acb-asisa-joventut",
@@ -10287,7 +10429,8 @@
    "dir": "under",
    "line": 23.5,
    "p": 0.86,
-   "mu": 15.7
+   "mu": 15.7,
+   "safe": false
   },
   {
    "pid": "acb-psbirgander-acb-asisa-joventut",
@@ -10297,7 +10440,8 @@
    "dir": "under",
    "line": 21.5,
    "p": 0.853,
-   "mu": 14.18
+   "mu": 14.18,
+   "safe": false
   },
   {
    "pid": "acb-psbirgander-acb-asisa-joventut",
@@ -10307,7 +10451,8 @@
    "dir": "under",
    "line": 16.5,
    "p": 0.878,
-   "mu": 10.16
+   "mu": 10.16,
+   "safe": false
   },
   {
    "pid": "acb-psbirgander-acb-asisa-joventut",
@@ -10317,7 +10462,8 @@
    "dir": "under",
    "line": 11.5,
    "p": 0.889,
-   "mu": 7.06
+   "mu": 7.06,
+   "safe": false
   },
   {
    "pid": "acb-pesulejmanovic-acb-asisa-joventut",
@@ -10327,7 +10473,8 @@
    "dir": "under",
    "line": 14.5,
    "p": 0.874,
-   "mu": 8.69
+   "mu": 8.69,
+   "safe": false
   },
   {
    "pid": "acb-pesulejmanovic-acb-asisa-joventut",
@@ -10337,7 +10484,8 @@
    "dir": "over",
    "line": 2.5,
    "p": 0.883,
-   "mu": 5.93
+   "mu": 5.93,
+   "safe": false
   },
   {
    "pid": "acb-pesulejmanovic-acb-asisa-joventut",
@@ -10347,7 +10495,8 @@
    "dir": "under",
    "line": 9.5,
    "p": 0.874,
-   "mu": 5.93
+   "mu": 5.93,
+   "safe": false
   },
   {
    "pid": "acb-pesulejmanovic-acb-asisa-joventut",
@@ -10357,7 +10506,8 @@
    "dir": "under",
    "line": 2.5,
    "p": 0.907,
-   "mu": 1.02
+   "mu": 1.02,
+   "safe": false
   },
   {
    "pid": "acb-pesulejmanovic-acb-asisa-joventut",
@@ -10367,7 +10517,8 @@
    "dir": "under",
    "line": 2.5,
    "p": 0.958,
-   "mu": 0.67
+   "mu": 0.67,
+   "safe": false
   },
   {
    "pid": "acb-pesulejmanovic-acb-asisa-joventut",
@@ -10377,7 +10528,8 @@
    "dir": "under",
    "line": 23.5,
    "p": 0.862,
-   "mu": 15.65
+   "mu": 15.65,
+   "safe": false
   },
   {
    "pid": "acb-pesulejmanovic-acb-asisa-joventut",
@@ -10387,7 +10539,8 @@
    "dir": "under",
    "line": 22.5,
    "p": 0.861,
-   "mu": 14.63
+   "mu": 14.63,
+   "safe": false
   },
   {
    "pid": "acb-pesulejmanovic-acb-asisa-joventut",
@@ -10397,7 +10550,8 @@
    "dir": "under",
    "line": 15.5,
    "p": 0.868,
-   "mu": 9.72
+   "mu": 9.72,
+   "safe": false
   },
   {
    "pid": "acb-pesulejmanovic-acb-asisa-joventut",
@@ -10407,7 +10561,8 @@
    "dir": "under",
    "line": 11.5,
    "p": 0.895,
-   "mu": 6.96
+   "mu": 6.96,
+   "safe": false
   },
   {
    "pid": "acb-pkcheatham-acb-asisa-joventut",
@@ -10417,7 +10572,8 @@
    "dir": "under",
    "line": 10.5,
    "p": 0.888,
-   "mu": 5.9
+   "mu": 5.9,
+   "safe": false
   },
   {
    "pid": "acb-pkcheatham-acb-asisa-joventut",
@@ -10427,7 +10583,8 @@
    "dir": "under",
    "line": 5.5,
    "p": 0.923,
-   "mu": 2.68
+   "mu": 2.68,
+   "safe": false
   },
   {
    "pid": "acb-pkcheatham-acb-asisa-joventut",
@@ -10437,7 +10594,8 @@
    "dir": "under",
    "line": 1.5,
    "p": 0.908,
-   "mu": 0.49
+   "mu": 0.49,
+   "safe": false
   },
   {
    "pid": "acb-pkcheatham-acb-asisa-joventut",
@@ -10447,7 +10605,8 @@
    "dir": "under",
    "line": 2.5,
    "p": 0.94,
-   "mu": 0.79
+   "mu": 0.79,
+   "safe": false
   },
   {
    "pid": "acb-pkcheatham-acb-asisa-joventut",
@@ -10457,7 +10616,8 @@
    "dir": "under",
    "line": 14.5,
    "p": 0.876,
-   "mu": 9.07
+   "mu": 9.07,
+   "safe": false
   },
   {
    "pid": "acb-pkcheatham-acb-asisa-joventut",
@@ -10467,7 +10627,8 @@
    "dir": "under",
    "line": 13.5,
    "p": 0.857,
-   "mu": 8.58
+   "mu": 8.58,
+   "safe": false
   },
   {
    "pid": "acb-pkcheatham-acb-asisa-joventut",
@@ -10477,7 +10638,8 @@
    "dir": "under",
    "line": 10.5,
    "p": 0.866,
-   "mu": 6.39
+   "mu": 6.39,
+   "safe": false
   },
   {
    "pid": "acb-pkcheatham-acb-asisa-joventut",
@@ -10487,7 +10649,8 @@
    "dir": "under",
    "line": 5.5,
    "p": 0.869,
-   "mu": 3.17
+   "mu": 3.17,
+   "safe": false
   },
   {
    "pid": "acb-patomic-acb-asisa-joventut",
@@ -10497,7 +10660,8 @@
    "dir": "under",
    "line": 13.5,
    "p": 0.88,
-   "mu": 7.92
+   "mu": 7.92,
+   "safe": false
   },
   {
    "pid": "acb-patomic-acb-asisa-joventut",
@@ -10507,7 +10671,8 @@
    "dir": "under",
    "line": 6.5,
    "p": 0.891,
-   "mu": 3.66
+   "mu": 3.66,
+   "safe": false
   },
   {
    "pid": "acb-patomic-acb-asisa-joventut",
@@ -10517,7 +10682,8 @@
    "dir": "under",
    "line": 3.5,
    "p": 0.946,
-   "mu": 1.3
+   "mu": 1.3,
+   "safe": false
   },
   {
    "pid": "acb-patomic-acb-asisa-joventut",
@@ -10527,7 +10693,8 @@
    "dir": "under",
    "line": 1.5,
    "p": 0.983,
-   "mu": 0.18
+   "mu": 0.18,
+   "safe": false
   },
   {
    "pid": "acb-patomic-acb-asisa-joventut",
@@ -10537,7 +10704,8 @@
    "dir": "under",
    "line": 19.5,
    "p": 0.86,
-   "mu": 12.89
+   "mu": 12.89,
+   "safe": false
   },
   {
    "pid": "acb-patomic-acb-asisa-joventut",
@@ -10547,7 +10715,8 @@
    "dir": "under",
    "line": 18.5,
    "p": 0.874,
-   "mu": 11.58
+   "mu": 11.58,
+   "safe": false
   },
   {
    "pid": "acb-patomic-acb-asisa-joventut",
@@ -10557,7 +10726,8 @@
    "dir": "under",
    "line": 14.5,
    "p": 0.859,
-   "mu": 9.23
+   "mu": 9.23,
+   "safe": false
   },
   {
    "pid": "acb-patomic-acb-asisa-joventut",
@@ -10567,7 +10737,8 @@
    "dir": "under",
    "line": 8.5,
    "p": 0.892,
-   "mu": 4.96
+   "mu": 4.96,
+   "safe": false
   },
   {
    "pid": "acb-pnradicevic-acb-asisa-joventut",
@@ -10577,7 +10748,8 @@
    "dir": "under",
    "line": 6.5,
    "p": 0.899,
-   "mu": 3.32
+   "mu": 3.32,
+   "safe": false
   },
   {
    "pid": "acb-pnradicevic-acb-asisa-joventut",
@@ -10587,7 +10759,8 @@
    "dir": "under",
    "line": 2.5,
    "p": 0.903,
-   "mu": 1.04
+   "mu": 1.04,
+   "safe": false
   },
   {
    "pid": "acb-pnradicevic-acb-asisa-joventut",
@@ -10597,7 +10770,8 @@
    "dir": "under",
    "line": 3.5,
    "p": 0.878,
-   "mu": 1.79
+   "mu": 1.79,
+   "safe": false
   },
   {
    "pid": "acb-pnradicevic-acb-asisa-joventut",
@@ -10607,7 +10781,8 @@
    "dir": "under",
    "line": 1.5,
    "p": 0.923,
-   "mu": 0.43
+   "mu": 0.43,
+   "safe": false
   },
   {
    "pid": "acb-pnradicevic-acb-asisa-joventut",
@@ -10617,7 +10792,8 @@
    "dir": "under",
    "line": 10.5,
    "p": 0.89,
-   "mu": 6.15
+   "mu": 6.15,
+   "safe": false
   },
   {
    "pid": "acb-pnradicevic-acb-asisa-joventut",
@@ -10627,7 +10803,8 @@
    "dir": "under",
    "line": 7.5,
    "p": 0.87,
-   "mu": 4.36
+   "mu": 4.36,
+   "safe": false
   },
   {
    "pid": "acb-pnradicevic-acb-asisa-joventut",
@@ -10637,7 +10814,8 @@
    "dir": "under",
    "line": 8.5,
    "p": 0.863,
-   "mu": 5.11
+   "mu": 5.11,
+   "safe": false
   },
   {
    "pid": "acb-pnradicevic-acb-asisa-joventut",
@@ -10647,7 +10825,8 @@
    "dir": "under",
    "line": 5.5,
    "p": 0.906,
-   "mu": 2.83
+   "mu": 2.83,
+   "safe": false
   },
   {
    "pid": "acb-pbellis-acb-asisa-joventut",
@@ -10657,7 +10836,8 @@
    "dir": "under",
    "line": 12.5,
    "p": 0.866,
-   "mu": 7.55
+   "mu": 7.55,
+   "safe": false
   },
   {
    "pid": "acb-pbellis-acb-asisa-joventut",
@@ -10667,7 +10847,8 @@
    "dir": "under",
    "line": 3.5,
    "p": 0.938,
-   "mu": 1.37
+   "mu": 1.37,
+   "safe": false
   },
   {
    "pid": "acb-pbellis-acb-asisa-joventut",
@@ -10677,7 +10858,8 @@
    "dir": "under",
    "line": 2.5,
    "p": 0.936,
-   "mu": 0.86
+   "mu": 0.86,
+   "safe": false
   },
   {
    "pid": "acb-pbellis-acb-asisa-joventut",
@@ -10687,7 +10869,8 @@
    "dir": "under",
    "line": 1.5,
    "p": 0.864,
-   "mu": 0.62
+   "mu": 0.62,
+   "safe": false
   },
   {
    "pid": "acb-pbellis-acb-asisa-joventut",
@@ -10697,7 +10880,8 @@
    "dir": "under",
    "line": 15.5,
    "p": 0.875,
-   "mu": 9.79
+   "mu": 9.79,
+   "safe": false
   },
   {
    "pid": "acb-pbellis-acb-asisa-joventut",
@@ -10707,7 +10891,8 @@
    "dir": "under",
    "line": 14.5,
    "p": 0.874,
-   "mu": 8.92
+   "mu": 8.92,
+   "safe": false
   },
   {
    "pid": "acb-pbellis-acb-asisa-joventut",
@@ -10717,7 +10902,8 @@
    "dir": "under",
    "line": 13.5,
    "p": 0.866,
-   "mu": 8.42
+   "mu": 8.42,
+   "safe": false
   },
   {
    "pid": "acb-pbellis-acb-asisa-joventut",
@@ -10727,7 +10913,8 @@
    "dir": "under",
    "line": 4.5,
    "p": 0.903,
-   "mu": 2.24
+   "mu": 2.24,
+   "safe": false
   }
  ],
  "market": null,

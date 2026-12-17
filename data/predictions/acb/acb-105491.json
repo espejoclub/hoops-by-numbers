@@ -2,8 +2,8 @@
  "id": "acb-105491",
  "league": "acb",
  "date": "2026-12-20T18:00:00Z",
- "made_at": "2026-12-17T00:42:51Z",
- "model": "1.6",
+ "made_at": "2026-12-17T00:49:41Z",
+ "model": "1.7",
  "home": "acb-casademont-zaragoza",
  "away": "acb-real-madrid",
  "win": {
@@ -4710,441 +4710,6 @@
   ],
   "away": [
    {
-    "id": "acb-pjpradilla-acb-real-madrid",
-    "name": "J. Pradilla",
-    "min": 20.1,
-    "gp": 12,
-    "season": {
-     "pts": 9.3,
-     "reb": 6.2,
-     "ast": 1.2,
-     "fg3m": 0.9,
-     "min": 20.2
-    },
-    "last10": [
-     {
-      "date": "2026-10-11T17:00:00Z",
-      "min": 17.9,
-      "pts": 10,
-      "reb": 9,
-      "ast": 1,
-      "fg3m": 0
-     },
-     {
-      "date": "2026-10-18T17:00:00Z",
-      "min": 22.4,
-      "pts": 7,
-      "reb": 9,
-      "ast": 0,
-      "fg3m": 0
-     },
-     {
-      "date": "2026-10-25T18:00:00Z",
-      "min": 16.2,
-      "pts": 7,
-      "reb": 5,
-      "ast": 2,
-      "fg3m": 1
-     },
-     {
-      "date": "2026-11-01T18:00:00Z",
-      "min": 20.6,
-      "pts": 9,
-      "reb": 9,
-      "ast": 3,
-      "fg3m": 1
-     },
-     {
-      "date": "2026-11-08T18:00:00Z",
-      "min": 24.9,
-      "pts": 15,
-      "reb": 7,
-      "ast": 0,
-      "fg3m": 1
-     },
-     {
-      "date": "2026-11-15T18:00:00Z",
-      "min": 16.4,
-      "pts": 4,
-      "reb": 4,
-      "ast": 2,
-      "fg3m": 0
-     },
-     {
-      "date": "2026-11-22T18:00:00Z",
-      "min": 28.2,
-      "pts": 11,
-      "reb": 8,
-      "ast": 3,
-      "fg3m": 2
-     },
-     {
-      "date": "2026-12-06T18:00:00Z",
-      "min": 17.8,
-      "pts": 11,
-      "reb": 5,
-      "ast": 1,
-      "fg3m": 1
-     },
-     {
-      "date": "2026-12-08T18:00:00Z",
-      "min": 19.9,
-      "pts": 13,
-      "reb": 4,
-      "ast": 0,
-      "fg3m": 2
-     },
-     {
-      "date": "2026-12-12T18:00:00Z",
-      "min": 17.6,
-      "pts": 10,
-      "reb": 5,
-      "ast": 1,
-      "fg3m": 2
-     }
-    ],
-    "stats": {
-     "pts": {
-      "mu": 9.3,
-      "alpha": 0.22,
-      "call": null,
-      "call_hits": null,
-      "under": {
-       "line": 15.5,
-       "p": 0.876
-      },
-      "under_hits": 10,
-      "ms": [
-       {
-        "x": 5,
-        "p": 0.819
-       },
-       {
-        "x": 10,
-        "p": 0.422
-       },
-       {
-        "x": 15,
-        "p": 0.156
-       },
-       {
-        "x": 20,
-        "p": 0.047
-       },
-       {
-        "x": 25,
-        "p": 0.012
-       },
-       {
-        "x": 30,
-        "p": 0.003
-       },
-       {
-        "x": 35,
-        "p": 0.001
-       },
-       {
-        "x": 40,
-        "p": 0.0
-       }
-      ]
-     },
-     "reb": {
-      "mu": 5.78,
-      "alpha": 0.1,
-      "call": {
-       "line": 2.5,
-       "p": 0.874
-      },
-      "call_hits": 10,
-      "under": {
-       "line": 9.5,
-       "p": 0.886
-      },
-      "under_hits": 10,
-      "ms": [
-       {
-        "x": 2,
-        "p": 0.951
-       },
-       {
-        "x": 4,
-        "p": 0.761
-       },
-       {
-        "x": 6,
-        "p": 0.489
-       },
-       {
-        "x": 8,
-        "p": 0.257
-       },
-       {
-        "x": 10,
-        "p": 0.114
-       },
-       {
-        "x": 12,
-        "p": 0.045
-       },
-       {
-        "x": 14,
-        "p": 0.016
-       }
-      ]
-     },
-     "ast": {
-      "mu": 1.26,
-      "alpha": 0.1,
-      "call": null,
-      "call_hits": null,
-      "under": {
-       "line": 2.5,
-       "p": 0.857
-      },
-      "under_hits": 8,
-      "ms": [
-       {
-        "x": 2,
-        "p": 0.353
-       },
-       {
-        "x": 4,
-        "p": 0.049
-       },
-       {
-        "x": 6,
-        "p": 0.004
-       },
-       {
-        "x": 8,
-        "p": 0.0
-       },
-       {
-        "x": 10,
-        "p": 0.0
-       },
-       {
-        "x": 12,
-        "p": 0.0
-       }
-      ]
-     },
-     "fg3m": {
-      "mu": 1.03,
-      "alpha": 0.25,
-      "call": null,
-      "call_hits": null,
-      "under": {
-       "line": 2.5,
-       "p": 0.894
-      },
-      "under_hits": 10,
-      "ms": [
-       {
-        "x": 1,
-        "p": 0.602
-       },
-       {
-        "x": 2,
-        "p": 0.274
-       },
-       {
-        "x": 3,
-        "p": 0.106
-       },
-       {
-        "x": 4,
-        "p": 0.037
-       },
-       {
-        "x": 5,
-        "p": 0.012
-       },
-       {
-        "x": 6,
-        "p": 0.004
-       }
-      ]
-     },
-     "pra": {
-      "mu": 16.34,
-      "alpha": 0.15,
-      "call": null,
-      "call_hits": null,
-      "under": {
-       "line": 24.5,
-       "p": 0.862
-      },
-      "under_hits": 10,
-      "ms": [
-       {
-        "x": 10,
-        "p": 0.82
-       },
-       {
-        "x": 15,
-        "p": 0.548
-       },
-       {
-        "x": 20,
-        "p": 0.298
-       },
-       {
-        "x": 25,
-        "p": 0.138
-       },
-       {
-        "x": 30,
-        "p": 0.056
-       },
-       {
-        "x": 35,
-        "p": 0.021
-       },
-       {
-        "x": 40,
-        "p": 0.007
-       },
-       {
-        "x": 45,
-        "p": 0.002
-       },
-       {
-        "x": 50,
-        "p": 0.001
-       }
-      ]
-     },
-     "pr": {
-      "mu": 15.08,
-      "alpha": 0.18,
-      "call": {
-       "line": 7.5,
-       "p": 0.856
-      },
-      "call_hits": 10,
-      "under": {
-       "line": 23.5,
-       "p": 0.869
-      },
-      "under_hits": 10,
-      "ms": [
-       {
-        "x": 10,
-        "p": 0.757
-       },
-       {
-        "x": 15,
-        "p": 0.474
-       },
-       {
-        "x": 20,
-        "p": 0.246
-       },
-       {
-        "x": 25,
-        "p": 0.111
-       },
-       {
-        "x": 30,
-        "p": 0.045
-       },
-       {
-        "x": 35,
-        "p": 0.017
-       },
-       {
-        "x": 40,
-        "p": 0.006
-       }
-      ]
-     },
-     "pa": {
-      "mu": 10.56,
-      "alpha": 0.18,
-      "call": null,
-      "call_hits": null,
-      "under": {
-       "line": 16.5,
-       "p": 0.86
-      },
-      "under_hits": 10,
-      "ms": [
-       {
-        "x": 10,
-        "p": 0.52
-       },
-       {
-        "x": 15,
-        "p": 0.214
-       },
-       {
-        "x": 20,
-        "p": 0.069
-       },
-       {
-        "x": 25,
-        "p": 0.019
-       },
-       {
-        "x": 30,
-        "p": 0.005
-       },
-       {
-        "x": 35,
-        "p": 0.001
-       },
-       {
-        "x": 40,
-        "p": 0.0
-       }
-      ]
-     },
-     "ra": {
-      "mu": 7.04,
-      "alpha": 0.11,
-      "call": null,
-      "call_hits": null,
-      "under": {
-       "line": 11.5,
-       "p": 0.89
-      },
-      "under_hits": 9,
-      "ms": [
-       {
-        "x": 4,
-        "p": 0.849
-       },
-       {
-        "x": 6,
-        "p": 0.632
-       },
-       {
-        "x": 8,
-        "p": 0.402
-       },
-       {
-        "x": 10,
-        "p": 0.223
-       },
-       {
-        "x": 12,
-        "p": 0.11
-       },
-       {
-        "x": 14,
-        "p": 0.049
-       },
-       {
-        "x": 16,
-        "p": 0.021
-       }
-      ]
-     }
-    }
-   },
-   {
     "id": "acb-pluwawucabarrot-acb-real-madrid",
     "name": "Luwawu-Cabarrot",
     "min": 20.1,
@@ -5577,6 +5142,441 @@
        {
         "x": 16,
         "p": 0.001
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "acb-pjpradilla-acb-real-madrid",
+    "name": "J. Pradilla",
+    "min": 20.1,
+    "gp": 12,
+    "season": {
+     "pts": 9.3,
+     "reb": 6.2,
+     "ast": 1.2,
+     "fg3m": 0.9,
+     "min": 20.2
+    },
+    "last10": [
+     {
+      "date": "2026-10-11T17:00:00Z",
+      "min": 17.9,
+      "pts": 10,
+      "reb": 9,
+      "ast": 1,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-10-18T17:00:00Z",
+      "min": 22.4,
+      "pts": 7,
+      "reb": 9,
+      "ast": 0,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-10-25T18:00:00Z",
+      "min": 16.2,
+      "pts": 7,
+      "reb": 5,
+      "ast": 2,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-11-01T18:00:00Z",
+      "min": 20.6,
+      "pts": 9,
+      "reb": 9,
+      "ast": 3,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-11-08T18:00:00Z",
+      "min": 24.9,
+      "pts": 15,
+      "reb": 7,
+      "ast": 0,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-11-15T18:00:00Z",
+      "min": 16.4,
+      "pts": 4,
+      "reb": 4,
+      "ast": 2,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-22T18:00:00Z",
+      "min": 28.2,
+      "pts": 11,
+      "reb": 8,
+      "ast": 3,
+      "fg3m": 2
+     },
+     {
+      "date": "2026-12-06T18:00:00Z",
+      "min": 17.8,
+      "pts": 11,
+      "reb": 5,
+      "ast": 1,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-12-08T18:00:00Z",
+      "min": 19.9,
+      "pts": 13,
+      "reb": 4,
+      "ast": 0,
+      "fg3m": 2
+     },
+     {
+      "date": "2026-12-12T18:00:00Z",
+      "min": 17.6,
+      "pts": 10,
+      "reb": 5,
+      "ast": 1,
+      "fg3m": 2
+     }
+    ],
+    "stats": {
+     "pts": {
+      "mu": 9.3,
+      "alpha": 0.22,
+      "call": null,
+      "call_hits": null,
+      "under": {
+       "line": 15.5,
+       "p": 0.876
+      },
+      "under_hits": 10,
+      "ms": [
+       {
+        "x": 5,
+        "p": 0.819
+       },
+       {
+        "x": 10,
+        "p": 0.422
+       },
+       {
+        "x": 15,
+        "p": 0.156
+       },
+       {
+        "x": 20,
+        "p": 0.047
+       },
+       {
+        "x": 25,
+        "p": 0.012
+       },
+       {
+        "x": 30,
+        "p": 0.003
+       },
+       {
+        "x": 35,
+        "p": 0.001
+       },
+       {
+        "x": 40,
+        "p": 0.0
+       }
+      ]
+     },
+     "reb": {
+      "mu": 5.78,
+      "alpha": 0.1,
+      "call": {
+       "line": 2.5,
+       "p": 0.874
+      },
+      "call_hits": 10,
+      "under": {
+       "line": 9.5,
+       "p": 0.886
+      },
+      "under_hits": 10,
+      "ms": [
+       {
+        "x": 2,
+        "p": 0.951
+       },
+       {
+        "x": 4,
+        "p": 0.761
+       },
+       {
+        "x": 6,
+        "p": 0.489
+       },
+       {
+        "x": 8,
+        "p": 0.257
+       },
+       {
+        "x": 10,
+        "p": 0.114
+       },
+       {
+        "x": 12,
+        "p": 0.045
+       },
+       {
+        "x": 14,
+        "p": 0.016
+       }
+      ]
+     },
+     "ast": {
+      "mu": 1.26,
+      "alpha": 0.1,
+      "call": null,
+      "call_hits": null,
+      "under": {
+       "line": 2.5,
+       "p": 0.857
+      },
+      "under_hits": 8,
+      "ms": [
+       {
+        "x": 2,
+        "p": 0.353
+       },
+       {
+        "x": 4,
+        "p": 0.049
+       },
+       {
+        "x": 6,
+        "p": 0.004
+       },
+       {
+        "x": 8,
+        "p": 0.0
+       },
+       {
+        "x": 10,
+        "p": 0.0
+       },
+       {
+        "x": 12,
+        "p": 0.0
+       }
+      ]
+     },
+     "fg3m": {
+      "mu": 1.03,
+      "alpha": 0.25,
+      "call": null,
+      "call_hits": null,
+      "under": {
+       "line": 2.5,
+       "p": 0.894
+      },
+      "under_hits": 10,
+      "ms": [
+       {
+        "x": 1,
+        "p": 0.602
+       },
+       {
+        "x": 2,
+        "p": 0.274
+       },
+       {
+        "x": 3,
+        "p": 0.106
+       },
+       {
+        "x": 4,
+        "p": 0.037
+       },
+       {
+        "x": 5,
+        "p": 0.012
+       },
+       {
+        "x": 6,
+        "p": 0.004
+       }
+      ]
+     },
+     "pra": {
+      "mu": 16.34,
+      "alpha": 0.15,
+      "call": null,
+      "call_hits": null,
+      "under": {
+       "line": 24.5,
+       "p": 0.862
+      },
+      "under_hits": 10,
+      "ms": [
+       {
+        "x": 10,
+        "p": 0.82
+       },
+       {
+        "x": 15,
+        "p": 0.548
+       },
+       {
+        "x": 20,
+        "p": 0.298
+       },
+       {
+        "x": 25,
+        "p": 0.138
+       },
+       {
+        "x": 30,
+        "p": 0.056
+       },
+       {
+        "x": 35,
+        "p": 0.021
+       },
+       {
+        "x": 40,
+        "p": 0.007
+       },
+       {
+        "x": 45,
+        "p": 0.002
+       },
+       {
+        "x": 50,
+        "p": 0.001
+       }
+      ]
+     },
+     "pr": {
+      "mu": 15.08,
+      "alpha": 0.18,
+      "call": {
+       "line": 7.5,
+       "p": 0.856
+      },
+      "call_hits": 10,
+      "under": {
+       "line": 23.5,
+       "p": 0.869
+      },
+      "under_hits": 10,
+      "ms": [
+       {
+        "x": 10,
+        "p": 0.757
+       },
+       {
+        "x": 15,
+        "p": 0.474
+       },
+       {
+        "x": 20,
+        "p": 0.246
+       },
+       {
+        "x": 25,
+        "p": 0.111
+       },
+       {
+        "x": 30,
+        "p": 0.045
+       },
+       {
+        "x": 35,
+        "p": 0.017
+       },
+       {
+        "x": 40,
+        "p": 0.006
+       }
+      ]
+     },
+     "pa": {
+      "mu": 10.56,
+      "alpha": 0.18,
+      "call": null,
+      "call_hits": null,
+      "under": {
+       "line": 16.5,
+       "p": 0.86
+      },
+      "under_hits": 10,
+      "ms": [
+       {
+        "x": 10,
+        "p": 0.52
+       },
+       {
+        "x": 15,
+        "p": 0.214
+       },
+       {
+        "x": 20,
+        "p": 0.069
+       },
+       {
+        "x": 25,
+        "p": 0.019
+       },
+       {
+        "x": 30,
+        "p": 0.005
+       },
+       {
+        "x": 35,
+        "p": 0.001
+       },
+       {
+        "x": 40,
+        "p": 0.0
+       }
+      ]
+     },
+     "ra": {
+      "mu": 7.04,
+      "alpha": 0.11,
+      "call": null,
+      "call_hits": null,
+      "under": {
+       "line": 11.5,
+       "p": 0.89
+      },
+      "under_hits": 9,
+      "ms": [
+       {
+        "x": 4,
+        "p": 0.849
+       },
+       {
+        "x": 6,
+        "p": 0.632
+       },
+       {
+        "x": 8,
+        "p": 0.402
+       },
+       {
+        "x": 10,
+        "p": 0.223
+       },
+       {
+        "x": 12,
+        "p": 0.11
+       },
+       {
+        "x": 14,
+        "p": 0.049
+       },
+       {
+        "x": 16,
+        "p": 0.021
        }
       ]
      }
@@ -8974,7 +8974,8 @@
    "dir": "over",
    "line": 5.5,
    "p": 0.859,
-   "mu": 12.37
+   "mu": 12.37,
+   "safe": false
   },
   {
    "pid": "acb-pjjaworski-acb-casademont-zaragoza",
@@ -8984,7 +8985,8 @@
    "dir": "under",
    "line": 19.5,
    "p": 0.857,
-   "mu": 12.37
+   "mu": 12.37,
+   "safe": false
   },
   {
    "pid": "acb-pjjaworski-acb-casademont-zaragoza",
@@ -8994,7 +8996,8 @@
    "dir": "under",
    "line": 3.5,
    "p": 0.865,
-   "mu": 1.86
+   "mu": 1.86,
+   "safe": false
   },
   {
    "pid": "acb-pjjaworski-acb-casademont-zaragoza",
@@ -9004,7 +9007,8 @@
    "dir": "under",
    "line": 3.5,
    "p": 0.931,
-   "mu": 1.43
+   "mu": 1.43,
+   "safe": false
   },
   {
    "pid": "acb-pjjaworski-acb-casademont-zaragoza",
@@ -9014,7 +9018,8 @@
    "dir": "under",
    "line": 3.5,
    "p": 0.853,
-   "mu": 1.84
+   "mu": 1.84,
+   "safe": false
   },
   {
    "pid": "acb-pjjaworski-acb-casademont-zaragoza",
@@ -9024,7 +9029,8 @@
    "dir": "under",
    "line": 23.5,
    "p": 0.861,
-   "mu": 15.66
+   "mu": 15.66,
+   "safe": false
   },
   {
    "pid": "acb-pjjaworski-acb-casademont-zaragoza",
@@ -9034,7 +9040,8 @@
    "dir": "under",
    "line": 21.5,
    "p": 0.851,
-   "mu": 14.23
+   "mu": 14.23,
+   "safe": false
   },
   {
    "pid": "acb-pjjaworski-acb-casademont-zaragoza",
@@ -9044,7 +9051,8 @@
    "dir": "under",
    "line": 21.5,
    "p": 0.867,
-   "mu": 13.8
+   "mu": 13.8,
+   "safe": false
   },
   {
    "pid": "acb-pjjaworski-acb-casademont-zaragoza",
@@ -9054,7 +9062,8 @@
    "dir": "under",
    "line": 5.5,
    "p": 0.854,
-   "mu": 3.3
+   "mu": 3.3,
+   "safe": false
   },
   {
    "pid": "acb-ptbellhaynes-acb-casademont-zaragoza",
@@ -9064,7 +9073,8 @@
    "dir": "over",
    "line": 6.5,
    "p": 0.86,
-   "mu": 14.34
+   "mu": 14.34,
+   "safe": false
   },
   {
    "pid": "acb-ptbellhaynes-acb-casademont-zaragoza",
@@ -9074,7 +9084,8 @@
    "dir": "under",
    "line": 22.5,
    "p": 0.858,
-   "mu": 14.34
+   "mu": 14.34,
+   "safe": false
   },
   {
    "pid": "acb-ptbellhaynes-acb-casademont-zaragoza",
@@ -9084,7 +9095,8 @@
    "dir": "under",
    "line": 6.5,
    "p": 0.894,
-   "mu": 3.63
+   "mu": 3.63,
+   "safe": false
   },
   {
    "pid": "acb-ptbellhaynes-acb-casademont-zaragoza",
@@ -9094,7 +9106,8 @@
    "dir": "over",
    "line": 1.5,
    "p": 0.917,
-   "mu": 4.82
+   "mu": 4.82,
+   "safe": false
   },
   {
    "pid": "acb-ptbellhaynes-acb-casademont-zaragoza",
@@ -9104,7 +9117,8 @@
    "dir": "under",
    "line": 8.5,
    "p": 0.906,
-   "mu": 4.82
+   "mu": 4.82,
+   "safe": false
   },
   {
    "pid": "acb-ptbellhaynes-acb-casademont-zaragoza",
@@ -9114,7 +9128,8 @@
    "dir": "under",
    "line": 3.5,
    "p": 0.919,
-   "mu": 1.41
+   "mu": 1.41,
+   "safe": false
   },
   {
    "pid": "acb-ptbellhaynes-acb-casademont-zaragoza",
@@ -9124,7 +9139,8 @@
    "dir": "over",
    "line": 12.5,
    "p": 0.858,
-   "mu": 22.78
+   "mu": 22.78,
+   "safe": false
   },
   {
    "pid": "acb-ptbellhaynes-acb-casademont-zaragoza",
@@ -9134,7 +9150,8 @@
    "dir": "under",
    "line": 33.5,
    "p": 0.859,
-   "mu": 22.78
+   "mu": 22.78,
+   "safe": false
   },
   {
    "pid": "acb-ptbellhaynes-acb-casademont-zaragoza",
@@ -9144,7 +9161,8 @@
    "dir": "over",
    "line": 8.5,
    "p": 0.879,
-   "mu": 17.96
+   "mu": 17.96,
+   "safe": false
   },
   {
    "pid": "acb-ptbellhaynes-acb-casademont-zaragoza",
@@ -9154,7 +9172,8 @@
    "dir": "under",
    "line": 27.5,
    "p": 0.864,
-   "mu": 17.96
+   "mu": 17.96,
+   "safe": false
   },
   {
    "pid": "acb-ptbellhaynes-acb-casademont-zaragoza",
@@ -9164,7 +9183,8 @@
    "dir": "over",
    "line": 9.5,
    "p": 0.867,
-   "mu": 19.16
+   "mu": 19.16,
+   "safe": false
   },
   {
    "pid": "acb-ptbellhaynes-acb-casademont-zaragoza",
@@ -9174,7 +9194,8 @@
    "dir": "under",
    "line": 29.5,
    "p": 0.868,
-   "mu": 19.16
+   "mu": 19.16,
+   "safe": false
   },
   {
    "pid": "acb-ptbellhaynes-acb-casademont-zaragoza",
@@ -9184,7 +9205,8 @@
    "dir": "over",
    "line": 3.5,
    "p": 0.911,
-   "mu": 8.45
+   "mu": 8.45,
+   "safe": false
   },
   {
    "pid": "acb-ptbellhaynes-acb-casademont-zaragoza",
@@ -9194,7 +9216,8 @@
    "dir": "under",
    "line": 13.5,
    "p": 0.888,
-   "mu": 8.45
+   "mu": 8.45,
+   "safe": false
   },
   {
    "pid": "acb-prblumbergs-acb-casademont-zaragoza",
@@ -9204,7 +9227,8 @@
    "dir": "under",
    "line": 12.5,
    "p": 0.868,
-   "mu": 7.52
+   "mu": 7.52,
+   "safe": false
   },
   {
    "pid": "acb-prblumbergs-acb-casademont-zaragoza",
@@ -9214,7 +9238,8 @@
    "dir": "over",
    "line": 1.5,
    "p": 0.85,
-   "mu": 3.8
+   "mu": 3.8,
+   "safe": false
   },
   {
    "pid": "acb-prblumbergs-acb-casademont-zaragoza",
@@ -9224,7 +9249,8 @@
    "dir": "under",
    "line": 6.5,
    "p": 0.878,
-   "mu": 3.8
+   "mu": 3.8,
+   "safe": false
   },
   {
    "pid": "acb-prblumbergs-acb-casademont-zaragoza",
@@ -9234,7 +9260,8 @@
    "dir": "under",
    "line": 2.5,
    "p": 0.879,
-   "mu": 1.16
+   "mu": 1.16,
+   "safe": false
   },
   {
    "pid": "acb-prblumbergs-acb-casademont-zaragoza",
@@ -9244,7 +9271,8 @@
    "dir": "under",
    "line": 2.5,
    "p": 0.909,
-   "mu": 0.96
+   "mu": 0.96,
+   "safe": false
   },
   {
    "pid": "acb-prblumbergs-acb-casademont-zaragoza",
@@ -9254,7 +9282,8 @@
    "dir": "under",
    "line": 19.5,
    "p": 0.876,
-   "mu": 12.48
+   "mu": 12.48,
+   "safe": false
   },
   {
    "pid": "acb-prblumbergs-acb-casademont-zaragoza",
@@ -9264,7 +9293,8 @@
    "dir": "under",
    "line": 17.5,
    "p": 0.857,
-   "mu": 11.32
+   "mu": 11.32,
+   "safe": false
   },
   {
    "pid": "acb-prblumbergs-acb-casademont-zaragoza",
@@ -9274,7 +9304,8 @@
    "dir": "under",
    "line": 13.5,
    "p": 0.852,
-   "mu": 8.68
+   "mu": 8.68,
+   "safe": false
   },
   {
    "pid": "acb-prblumbergs-acb-casademont-zaragoza",
@@ -9284,7 +9315,8 @@
    "dir": "under",
    "line": 8.5,
    "p": 0.893,
-   "mu": 4.96
+   "mu": 4.96,
+   "safe": false
   },
   {
    "pid": "acb-pnbrussino-acb-casademont-zaragoza",
@@ -9294,7 +9326,8 @@
    "dir": "under",
    "line": 15.5,
    "p": 0.851,
-   "mu": 9.83
+   "mu": 9.83,
+   "safe": false
   },
   {
    "pid": "acb-pnbrussino-acb-casademont-zaragoza",
@@ -9304,7 +9337,8 @@
    "dir": "under",
    "line": 6.5,
    "p": 0.896,
-   "mu": 3.61
+   "mu": 3.61,
+   "safe": false
   },
   {
    "pid": "acb-pnbrussino-acb-casademont-zaragoza",
@@ -9314,7 +9348,8 @@
    "dir": "under",
    "line": 3.5,
    "p": 0.909,
-   "mu": 1.59
+   "mu": 1.59,
+   "safe": false
   },
   {
    "pid": "acb-pnbrussino-acb-casademont-zaragoza",
@@ -9324,7 +9359,8 @@
    "dir": "under",
    "line": 3.5,
    "p": 0.883,
-   "mu": 1.66
+   "mu": 1.66,
+   "safe": false
   },
   {
    "pid": "acb-pnbrussino-acb-casademont-zaragoza",
@@ -9334,7 +9370,8 @@
    "dir": "under",
    "line": 22.5,
    "p": 0.859,
-   "mu": 15.03
+   "mu": 15.03,
+   "safe": false
   },
   {
    "pid": "acb-pnbrussino-acb-casademont-zaragoza",
@@ -9344,7 +9381,8 @@
    "dir": "under",
    "line": 20.5,
    "p": 0.855,
-   "mu": 13.44
+   "mu": 13.44,
+   "safe": false
   },
   {
    "pid": "acb-pnbrussino-acb-casademont-zaragoza",
@@ -9354,7 +9392,8 @@
    "dir": "under",
    "line": 17.5,
    "p": 0.852,
-   "mu": 11.42
+   "mu": 11.42,
+   "safe": false
   },
   {
    "pid": "acb-pnbrussino-acb-casademont-zaragoza",
@@ -9364,7 +9403,8 @@
    "dir": "under",
    "line": 8.5,
    "p": 0.873,
-   "mu": 5.2
+   "mu": 5.2,
+   "safe": false
   },
   {
    "pid": "acb-plbirutis-acb-casademont-zaragoza",
@@ -9374,7 +9414,8 @@
    "dir": "over",
    "line": 6.5,
    "p": 0.875,
-   "mu": 14.99
+   "mu": 14.99,
+   "safe": false
   },
   {
    "pid": "acb-plbirutis-acb-casademont-zaragoza",
@@ -9384,7 +9425,8 @@
    "dir": "under",
    "line": 23.5,
    "p": 0.859,
-   "mu": 14.99
+   "mu": 14.99,
+   "safe": false
   },
   {
    "pid": "acb-plbirutis-acb-casademont-zaragoza",
@@ -9394,7 +9436,8 @@
    "dir": "over",
    "line": 2.5,
    "p": 0.884,
-   "mu": 5.96
+   "mu": 5.96,
+   "safe": false
   },
   {
    "pid": "acb-plbirutis-acb-casademont-zaragoza",
@@ -9404,7 +9447,8 @@
    "dir": "under",
    "line": 9.5,
    "p": 0.872,
-   "mu": 5.96
+   "mu": 5.96,
+   "safe": false
   },
   {
    "pid": "acb-plbirutis-acb-casademont-zaragoza",
@@ -9414,7 +9458,8 @@
    "dir": "under",
    "line": 4.5,
    "p": 0.93,
-   "mu": 2.01
+   "mu": 2.01,
+   "safe": false
   },
   {
    "pid": "acb-plbirutis-acb-casademont-zaragoza",
@@ -9424,7 +9469,8 @@
    "dir": "under",
    "line": 0.5,
    "p": 0.909,
-   "mu": 0.1
+   "mu": 0.1,
+   "safe": false
   },
   {
    "pid": "acb-plbirutis-acb-casademont-zaragoza",
@@ -9434,7 +9480,8 @@
    "dir": "over",
    "line": 12.5,
    "p": 0.861,
-   "mu": 22.96
+   "mu": 22.96,
+   "safe": false
   },
   {
    "pid": "acb-plbirutis-acb-casademont-zaragoza",
@@ -9444,7 +9491,8 @@
    "dir": "under",
    "line": 33.5,
    "p": 0.854,
-   "mu": 22.96
+   "mu": 22.96,
+   "safe": false
   },
   {
    "pid": "acb-plbirutis-acb-casademont-zaragoza",
@@ -9454,7 +9502,8 @@
    "dir": "over",
    "line": 10.5,
    "p": 0.867,
-   "mu": 20.95
+   "mu": 20.95,
+   "safe": false
   },
   {
    "pid": "acb-plbirutis-acb-casademont-zaragoza",
@@ -9464,7 +9513,8 @@
    "dir": "under",
    "line": 31.5,
    "p": 0.857,
-   "mu": 20.95
+   "mu": 20.95,
+   "safe": false
   },
   {
    "pid": "acb-plbirutis-acb-casademont-zaragoza",
@@ -9474,7 +9524,8 @@
    "dir": "over",
    "line": 8.5,
    "p": 0.86,
-   "mu": 17.0
+   "mu": 17.0,
+   "safe": false
   },
   {
    "pid": "acb-plbirutis-acb-casademont-zaragoza",
@@ -9484,7 +9535,8 @@
    "dir": "under",
    "line": 25.5,
    "p": 0.851,
-   "mu": 17.0
+   "mu": 17.0,
+   "safe": false
   },
   {
    "pid": "acb-plbirutis-acb-casademont-zaragoza",
@@ -9494,7 +9546,8 @@
    "dir": "over",
    "line": 3.5,
    "p": 0.894,
-   "mu": 7.97
+   "mu": 7.97,
+   "safe": false
   },
   {
    "pid": "acb-plbirutis-acb-casademont-zaragoza",
@@ -9504,7 +9557,8 @@
    "dir": "under",
    "line": 12.5,
    "p": 0.876,
-   "mu": 7.97
+   "mu": 7.97,
+   "safe": false
   },
   {
    "pid": "acb-pgvives-acb-casademont-zaragoza",
@@ -9514,7 +9568,8 @@
    "dir": "under",
    "line": 15.5,
    "p": 0.88,
-   "mu": 9.2
+   "mu": 9.2,
+   "safe": false
   },
   {
    "pid": "acb-pgvives-acb-casademont-zaragoza",
@@ -9524,7 +9579,8 @@
    "dir": "under",
    "line": 3.5,
    "p": 0.855,
-   "mu": 1.92
+   "mu": 1.92,
+   "safe": false
   },
   {
    "pid": "acb-pgvives-acb-casademont-zaragoza",
@@ -9534,7 +9590,8 @@
    "dir": "over",
    "line": 1.5,
    "p": 0.929,
-   "mu": 5.11
+   "mu": 5.11,
+   "safe": false
   },
   {
    "pid": "acb-pgvives-acb-casademont-zaragoza",
@@ -9544,7 +9601,8 @@
    "dir": "under",
    "line": 8.5,
    "p": 0.884,
-   "mu": 5.11
+   "mu": 5.11,
+   "safe": false
   },
   {
    "pid": "acb-pgvives-acb-casademont-zaragoza",
@@ -9554,7 +9612,8 @@
    "dir": "under",
    "line": 3.5,
    "p": 0.92,
-   "mu": 1.41
+   "mu": 1.41,
+   "safe": false
   },
   {
    "pid": "acb-pgvives-acb-casademont-zaragoza",
@@ -9564,7 +9623,8 @@
    "dir": "under",
    "line": 24.5,
    "p": 0.866,
-   "mu": 16.23
+   "mu": 16.23,
+   "safe": false
   },
   {
    "pid": "acb-pgvives-acb-casademont-zaragoza",
@@ -9574,7 +9634,8 @@
    "dir": "under",
    "line": 17.5,
    "p": 0.866,
-   "mu": 11.12
+   "mu": 11.12,
+   "safe": false
   },
   {
    "pid": "acb-pgvives-acb-casademont-zaragoza",
@@ -9584,7 +9645,8 @@
    "dir": "under",
    "line": 22.5,
    "p": 0.872,
-   "mu": 14.31
+   "mu": 14.31,
+   "safe": false
   },
   {
    "pid": "acb-pgvives-acb-casademont-zaragoza",
@@ -9594,7 +9656,8 @@
    "dir": "under",
    "line": 11.5,
    "p": 0.89,
-   "mu": 7.03
+   "mu": 7.03,
+   "safe": false
   },
   {
    "pid": "acb-paolaseni-acb-casademont-zaragoza",
@@ -9604,7 +9667,8 @@
    "dir": "under",
    "line": 12.5,
    "p": 0.883,
-   "mu": 7.24
+   "mu": 7.24,
+   "safe": false
   },
   {
    "pid": "acb-paolaseni-acb-casademont-zaragoza",
@@ -9614,7 +9678,8 @@
    "dir": "over",
    "line": 1.5,
    "p": 0.935,
-   "mu": 5.26
+   "mu": 5.26,
+   "safe": false
   },
   {
    "pid": "acb-paolaseni-acb-casademont-zaragoza",
@@ -9624,7 +9689,8 @@
    "dir": "under",
    "line": 8.5,
    "p": 0.871,
-   "mu": 5.26
+   "mu": 5.26,
+   "safe": false
   },
   {
    "pid": "acb-paolaseni-acb-casademont-zaragoza",
@@ -9634,7 +9700,8 @@
    "dir": "under",
    "line": 2.5,
    "p": 0.868,
-   "mu": 1.21
+   "mu": 1.21,
+   "safe": false
   },
   {
    "pid": "acb-paolaseni-acb-casademont-zaragoza",
@@ -9644,7 +9711,8 @@
    "dir": "under",
    "line": 0.5,
    "p": 0.912,
-   "mu": 0.09
+   "mu": 0.09,
+   "safe": false
   },
   {
    "pid": "acb-paolaseni-acb-casademont-zaragoza",
@@ -9654,7 +9722,8 @@
    "dir": "under",
    "line": 20.5,
    "p": 0.855,
-   "mu": 13.71
+   "mu": 13.71,
+   "safe": false
   },
   {
    "pid": "acb-paolaseni-acb-casademont-zaragoza",
@@ -9664,7 +9733,8 @@
    "dir": "under",
    "line": 19.5,
    "p": 0.864,
-   "mu": 12.5
+   "mu": 12.5,
+   "safe": false
   },
   {
    "pid": "acb-paolaseni-acb-casademont-zaragoza",
@@ -9674,7 +9744,8 @@
    "dir": "under",
    "line": 13.5,
    "p": 0.864,
-   "mu": 8.45
+   "mu": 8.45,
+   "safe": false
   },
   {
    "pid": "acb-paolaseni-acb-casademont-zaragoza",
@@ -9684,7 +9755,8 @@
    "dir": "under",
    "line": 10.5,
    "p": 0.882,
-   "mu": 6.47
+   "mu": 6.47,
+   "safe": false
   },
   {
    "pid": "acb-pchomesley-acb-casademont-zaragoza",
@@ -9694,7 +9766,8 @@
    "dir": "under",
    "line": 12.5,
    "p": 0.87,
-   "mu": 7.47
+   "mu": 7.47,
+   "safe": false
   },
   {
    "pid": "acb-pchomesley-acb-casademont-zaragoza",
@@ -9704,7 +9777,8 @@
    "dir": "under",
    "line": 4.5,
    "p": 0.913,
-   "mu": 2.16
+   "mu": 2.16,
+   "safe": false
   },
   {
    "pid": "acb-pchomesley-acb-casademont-zaragoza",
@@ -9714,7 +9788,8 @@
    "dir": "under",
    "line": 1.5,
    "p": 0.858,
-   "mu": 0.65
+   "mu": 0.65,
+   "safe": false
   },
   {
    "pid": "acb-pchomesley-acb-casademont-zaragoza",
@@ -9724,7 +9799,8 @@
    "dir": "under",
    "line": 2.5,
    "p": 0.87,
-   "mu": 1.15
+   "mu": 1.15,
+   "safe": false
   },
   {
    "pid": "acb-pchomesley-acb-casademont-zaragoza",
@@ -9734,7 +9810,8 @@
    "dir": "under",
    "line": 15.5,
    "p": 0.85,
-   "mu": 10.29
+   "mu": 10.29,
+   "safe": false
   },
   {
    "pid": "acb-pchomesley-acb-casademont-zaragoza",
@@ -9744,7 +9821,8 @@
    "dir": "under",
    "line": 15.5,
    "p": 0.872,
-   "mu": 9.64
+   "mu": 9.64,
+   "safe": false
   },
   {
    "pid": "acb-pchomesley-acb-casademont-zaragoza",
@@ -9754,7 +9832,8 @@
    "dir": "under",
    "line": 13.5,
    "p": 0.881,
-   "mu": 8.13
+   "mu": 8.13,
+   "safe": false
   },
   {
    "pid": "acb-pchomesley-acb-casademont-zaragoza",
@@ -9764,7 +9843,8 @@
    "dir": "under",
    "line": 5.5,
    "p": 0.908,
-   "mu": 2.81
+   "mu": 2.81,
+   "safe": false
   },
   {
    "pid": "acb-psgarca-acb-casademont-zaragoza",
@@ -9774,7 +9854,8 @@
    "dir": "under",
    "line": 7.5,
    "p": 0.873,
-   "mu": 4.23
+   "mu": 4.23,
+   "safe": false
   },
   {
    "pid": "acb-psgarca-acb-casademont-zaragoza",
@@ -9784,7 +9865,8 @@
    "dir": "under",
    "line": 2.5,
    "p": 0.933,
-   "mu": 0.88
+   "mu": 0.88,
+   "safe": false
   },
   {
    "pid": "acb-psgarca-acb-casademont-zaragoza",
@@ -9794,7 +9876,8 @@
    "dir": "under",
    "line": 2.5,
    "p": 0.928,
-   "mu": 0.91
+   "mu": 0.91,
+   "safe": false
   },
   {
    "pid": "acb-psgarca-acb-casademont-zaragoza",
@@ -9804,7 +9887,8 @@
    "dir": "under",
    "line": 2.5,
    "p": 0.953,
-   "mu": 0.7
+   "mu": 0.7,
+   "safe": false
   },
   {
    "pid": "acb-psgarca-acb-casademont-zaragoza",
@@ -9814,7 +9898,8 @@
    "dir": "under",
    "line": 9.5,
    "p": 0.852,
-   "mu": 6.02
+   "mu": 6.02,
+   "safe": false
   },
   {
    "pid": "acb-psgarca-acb-casademont-zaragoza",
@@ -9824,7 +9909,8 @@
    "dir": "under",
    "line": 8.5,
    "p": 0.862,
-   "mu": 5.11
+   "mu": 5.11,
+   "safe": false
   },
   {
    "pid": "acb-psgarca-acb-casademont-zaragoza",
@@ -9834,7 +9920,8 @@
    "dir": "under",
    "line": 8.5,
    "p": 0.86,
-   "mu": 5.14
+   "mu": 5.14,
+   "safe": false
   },
   {
    "pid": "acb-psgarca-acb-casademont-zaragoza",
@@ -9844,7 +9931,8 @@
    "dir": "under",
    "line": 3.5,
    "p": 0.877,
-   "mu": 1.79
+   "mu": 1.79,
+   "safe": false
   },
   {
    "pid": "acb-pmgonzlez-acb-casademont-zaragoza",
@@ -9854,7 +9942,8 @@
    "dir": "under",
    "line": 5.5,
    "p": 0.858,
-   "mu": 3.1
+   "mu": 3.1,
+   "safe": false
   },
   {
    "pid": "acb-pmgonzlez-acb-casademont-zaragoza",
@@ -9864,7 +9953,8 @@
    "dir": "under",
    "line": 3.5,
    "p": 0.867,
-   "mu": 1.86
+   "mu": 1.86,
+   "safe": false
   },
   {
    "pid": "acb-pmgonzlez-acb-casademont-zaragoza",
@@ -9874,7 +9964,8 @@
    "dir": "under",
    "line": 1.5,
    "p": 0.9,
-   "mu": 0.52
+   "mu": 0.52,
+   "safe": false
   },
   {
    "pid": "acb-pmgonzlez-acb-casademont-zaragoza",
@@ -9884,7 +9975,8 @@
    "dir": "under",
    "line": 1.5,
    "p": 0.889,
-   "mu": 0.54
+   "mu": 0.54,
+   "safe": false
   },
   {
    "pid": "acb-pmgonzlez-acb-casademont-zaragoza",
@@ -9894,7 +9986,8 @@
    "dir": "under",
    "line": 9.5,
    "p": 0.892,
-   "mu": 5.48
+   "mu": 5.48,
+   "safe": false
   },
   {
    "pid": "acb-pmgonzlez-acb-casademont-zaragoza",
@@ -9904,7 +9997,8 @@
    "dir": "under",
    "line": 8.5,
    "p": 0.874,
-   "mu": 4.96
+   "mu": 4.96,
+   "safe": false
   },
   {
    "pid": "acb-pmgonzlez-acb-casademont-zaragoza",
@@ -9914,7 +10008,8 @@
    "dir": "under",
    "line": 7.5,
    "p": 0.928,
-   "mu": 3.62
+   "mu": 3.62,
+   "safe": false
   },
   {
    "pid": "acb-pmgonzlez-acb-casademont-zaragoza",
@@ -9924,107 +10019,8 @@
    "dir": "under",
    "line": 4.5,
    "p": 0.885,
-   "mu": 2.38
-  },
-  {
-   "pid": "acb-pjpradilla-acb-real-madrid",
-   "name": "J. Pradilla",
-   "side": "away",
-   "stat": "pts",
-   "dir": "under",
-   "line": 15.5,
-   "p": 0.876,
-   "mu": 9.3
-  },
-  {
-   "pid": "acb-pjpradilla-acb-real-madrid",
-   "name": "J. Pradilla",
-   "side": "away",
-   "stat": "reb",
-   "dir": "over",
-   "line": 2.5,
-   "p": 0.874,
-   "mu": 5.78
-  },
-  {
-   "pid": "acb-pjpradilla-acb-real-madrid",
-   "name": "J. Pradilla",
-   "side": "away",
-   "stat": "reb",
-   "dir": "under",
-   "line": 9.5,
-   "p": 0.886,
-   "mu": 5.78
-  },
-  {
-   "pid": "acb-pjpradilla-acb-real-madrid",
-   "name": "J. Pradilla",
-   "side": "away",
-   "stat": "ast",
-   "dir": "under",
-   "line": 2.5,
-   "p": 0.857,
-   "mu": 1.26
-  },
-  {
-   "pid": "acb-pjpradilla-acb-real-madrid",
-   "name": "J. Pradilla",
-   "side": "away",
-   "stat": "fg3m",
-   "dir": "under",
-   "line": 2.5,
-   "p": 0.894,
-   "mu": 1.03
-  },
-  {
-   "pid": "acb-pjpradilla-acb-real-madrid",
-   "name": "J. Pradilla",
-   "side": "away",
-   "stat": "pra",
-   "dir": "under",
-   "line": 24.5,
-   "p": 0.862,
-   "mu": 16.34
-  },
-  {
-   "pid": "acb-pjpradilla-acb-real-madrid",
-   "name": "J. Pradilla",
-   "side": "away",
-   "stat": "pr",
-   "dir": "over",
-   "line": 7.5,
-   "p": 0.856,
-   "mu": 15.08
-  },
-  {
-   "pid": "acb-pjpradilla-acb-real-madrid",
-   "name": "J. Pradilla",
-   "side": "away",
-   "stat": "pr",
-   "dir": "under",
-   "line": 23.5,
-   "p": 0.869,
-   "mu": 15.08
-  },
-  {
-   "pid": "acb-pjpradilla-acb-real-madrid",
-   "name": "J. Pradilla",
-   "side": "away",
-   "stat": "pa",
-   "dir": "under",
-   "line": 16.5,
-   "p": 0.86,
-   "mu": 10.56
-  },
-  {
-   "pid": "acb-pjpradilla-acb-real-madrid",
-   "name": "J. Pradilla",
-   "side": "away",
-   "stat": "ra",
-   "dir": "under",
-   "line": 11.5,
-   "p": 0.89,
-   "mu": 7.04
+   "mu": 2.38,
+   "safe": false
   },
   {
    "pid": "acb-pluwawucabarrot-acb-real-madrid",
@@ -10034,7 +10030,8 @@
    "dir": "over",
    "line": 5.5,
    "p": 0.873,
-   "mu": 12.89
+   "mu": 12.89,
+   "safe": false
   },
   {
    "pid": "acb-pluwawucabarrot-acb-real-madrid",
@@ -10044,7 +10041,8 @@
    "dir": "under",
    "line": 20.5,
    "p": 0.862,
-   "mu": 12.89
+   "mu": 12.89,
+   "safe": false
   },
   {
    "pid": "acb-pluwawucabarrot-acb-real-madrid",
@@ -10054,7 +10052,8 @@
    "dir": "under",
    "line": 5.5,
    "p": 0.873,
-   "mu": 3.16
+   "mu": 3.16,
+   "safe": false
   },
   {
    "pid": "acb-pluwawucabarrot-acb-real-madrid",
@@ -10064,7 +10063,8 @@
    "dir": "under",
    "line": 3.5,
    "p": 0.906,
-   "mu": 1.61
+   "mu": 1.61,
+   "safe": false
   },
   {
    "pid": "acb-pluwawucabarrot-acb-real-madrid",
@@ -10074,7 +10074,8 @@
    "dir": "under",
    "line": 4.5,
    "p": 0.868,
-   "mu": 2.36
+   "mu": 2.36,
+   "safe": false
   },
   {
    "pid": "acb-pluwawucabarrot-acb-real-madrid",
@@ -10084,7 +10085,8 @@
    "dir": "over",
    "line": 9.5,
    "p": 0.855,
-   "mu": 17.66
+   "mu": 17.66,
+   "safe": false
   },
   {
    "pid": "acb-pluwawucabarrot-acb-real-madrid",
@@ -10094,7 +10096,8 @@
    "dir": "under",
    "line": 26.5,
    "p": 0.865,
-   "mu": 17.66
+   "mu": 17.66,
+   "safe": false
   },
   {
    "pid": "acb-pluwawucabarrot-acb-real-madrid",
@@ -10104,7 +10107,8 @@
    "dir": "over",
    "line": 7.5,
    "p": 0.879,
-   "mu": 16.05
+   "mu": 16.05,
+   "safe": false
   },
   {
    "pid": "acb-pluwawucabarrot-acb-real-madrid",
@@ -10114,7 +10118,8 @@
    "dir": "under",
    "line": 24.5,
    "p": 0.86,
-   "mu": 16.05
+   "mu": 16.05,
+   "safe": false
   },
   {
    "pid": "acb-pluwawucabarrot-acb-real-madrid",
@@ -10124,7 +10129,8 @@
    "dir": "under",
    "line": 22.5,
    "p": 0.866,
-   "mu": 14.5
+   "mu": 14.5,
+   "safe": false
   },
   {
    "pid": "acb-pluwawucabarrot-acb-real-madrid",
@@ -10134,7 +10140,118 @@
    "dir": "under",
    "line": 8.5,
    "p": 0.907,
-   "mu": 4.77
+   "mu": 4.77,
+   "safe": false
+  },
+  {
+   "pid": "acb-pjpradilla-acb-real-madrid",
+   "name": "J. Pradilla",
+   "side": "away",
+   "stat": "pts",
+   "dir": "under",
+   "line": 15.5,
+   "p": 0.876,
+   "mu": 9.3,
+   "safe": false
+  },
+  {
+   "pid": "acb-pjpradilla-acb-real-madrid",
+   "name": "J. Pradilla",
+   "side": "away",
+   "stat": "reb",
+   "dir": "over",
+   "line": 2.5,
+   "p": 0.874,
+   "mu": 5.78,
+   "safe": false
+  },
+  {
+   "pid": "acb-pjpradilla-acb-real-madrid",
+   "name": "J. Pradilla",
+   "side": "away",
+   "stat": "reb",
+   "dir": "under",
+   "line": 9.5,
+   "p": 0.886,
+   "mu": 5.78,
+   "safe": false
+  },
+  {
+   "pid": "acb-pjpradilla-acb-real-madrid",
+   "name": "J. Pradilla",
+   "side": "away",
+   "stat": "ast",
+   "dir": "under",
+   "line": 2.5,
+   "p": 0.857,
+   "mu": 1.26,
+   "safe": false
+  },
+  {
+   "pid": "acb-pjpradilla-acb-real-madrid",
+   "name": "J. Pradilla",
+   "side": "away",
+   "stat": "fg3m",
+   "dir": "under",
+   "line": 2.5,
+   "p": 0.894,
+   "mu": 1.03,
+   "safe": false
+  },
+  {
+   "pid": "acb-pjpradilla-acb-real-madrid",
+   "name": "J. Pradilla",
+   "side": "away",
+   "stat": "pra",
+   "dir": "under",
+   "line": 24.5,
+   "p": 0.862,
+   "mu": 16.34,
+   "safe": false
+  },
+  {
+   "pid": "acb-pjpradilla-acb-real-madrid",
+   "name": "J. Pradilla",
+   "side": "away",
+   "stat": "pr",
+   "dir": "over",
+   "line": 7.5,
+   "p": 0.856,
+   "mu": 15.08,
+   "safe": false
+  },
+  {
+   "pid": "acb-pjpradilla-acb-real-madrid",
+   "name": "J. Pradilla",
+   "side": "away",
+   "stat": "pr",
+   "dir": "under",
+   "line": 23.5,
+   "p": 0.869,
+   "mu": 15.08,
+   "safe": false
+  },
+  {
+   "pid": "acb-pjpradilla-acb-real-madrid",
+   "name": "J. Pradilla",
+   "side": "away",
+   "stat": "pa",
+   "dir": "under",
+   "line": 16.5,
+   "p": 0.86,
+   "mu": 10.56,
+   "safe": false
+  },
+  {
+   "pid": "acb-pjpradilla-acb-real-madrid",
+   "name": "J. Pradilla",
+   "side": "away",
+   "stat": "ra",
+   "dir": "under",
+   "line": 11.5,
+   "p": 0.89,
+   "mu": 7.04,
+   "safe": false
   },
   {
    "pid": "acb-pafeliz-acb-real-madrid",
@@ -10144,7 +10261,8 @@
    "dir": "over",
    "line": 4.5,
    "p": 0.893,
-   "mu": 11.69
+   "mu": 11.69,
+   "safe": false
   },
   {
    "pid": "acb-pafeliz-acb-real-madrid",
@@ -10154,7 +10272,8 @@
    "dir": "under",
    "line": 18.5,
    "p": 0.858,
-   "mu": 11.69
+   "mu": 11.69,
+   "safe": false
   },
   {
    "pid": "acb-pafeliz-acb-real-madrid",
@@ -10164,7 +10283,8 @@
    "dir": "over",
    "line": 1.5,
    "p": 0.87,
-   "mu": 4.04
+   "mu": 4.04,
+   "safe": false
   },
   {
    "pid": "acb-pafeliz-acb-real-madrid",
@@ -10174,7 +10294,8 @@
    "dir": "under",
    "line": 6.5,
    "p": 0.852,
-   "mu": 4.04
+   "mu": 4.04,
+   "safe": false
   },
   {
    "pid": "acb-pafeliz-acb-real-madrid",
@@ -10184,7 +10305,8 @@
    "dir": "under",
    "line": 4.5,
    "p": 0.857,
-   "mu": 2.6
+   "mu": 2.6,
+   "safe": false
   },
   {
    "pid": "acb-pafeliz-acb-real-madrid",
@@ -10194,7 +10316,8 @@
    "dir": "under",
    "line": 2.5,
    "p": 0.864,
-   "mu": 1.18
+   "mu": 1.18,
+   "safe": false
   },
   {
    "pid": "acb-pafeliz-acb-real-madrid",
@@ -10204,7 +10327,8 @@
    "dir": "over",
    "line": 9.5,
    "p": 0.871,
-   "mu": 18.33
+   "mu": 18.33,
+   "safe": false
   },
   {
    "pid": "acb-pafeliz-acb-real-madrid",
@@ -10214,7 +10338,8 @@
    "dir": "under",
    "line": 27.5,
    "p": 0.865,
-   "mu": 18.33
+   "mu": 18.33,
+   "safe": false
   },
   {
    "pid": "acb-pafeliz-acb-real-madrid",
@@ -10224,7 +10349,8 @@
    "dir": "over",
    "line": 7.5,
    "p": 0.872,
-   "mu": 15.74
+   "mu": 15.74,
+   "safe": false
   },
   {
    "pid": "acb-pafeliz-acb-real-madrid",
@@ -10234,7 +10360,8 @@
    "dir": "under",
    "line": 24.5,
    "p": 0.869,
-   "mu": 15.74
+   "mu": 15.74,
+   "safe": false
   },
   {
    "pid": "acb-pafeliz-acb-real-madrid",
@@ -10244,7 +10371,8 @@
    "dir": "under",
    "line": 22.5,
    "p": 0.873,
-   "mu": 14.29
+   "mu": 14.29,
+   "safe": false
   },
   {
    "pid": "acb-pafeliz-acb-real-madrid",
@@ -10254,7 +10382,8 @@
    "dir": "under",
    "line": 10.5,
    "p": 0.871,
-   "mu": 6.64
+   "mu": 6.64,
+   "safe": false
   },
   {
    "pid": "acb-pgprocida-acb-real-madrid",
@@ -10264,7 +10393,8 @@
    "dir": "under",
    "line": 12.5,
    "p": 0.881,
-   "mu": 7.27
+   "mu": 7.27,
+   "safe": false
   },
   {
    "pid": "acb-pgprocida-acb-real-madrid",
@@ -10274,7 +10404,8 @@
    "dir": "under",
    "line": 3.5,
    "p": 0.857,
-   "mu": 1.92
+   "mu": 1.92,
+   "safe": false
   },
   {
    "pid": "acb-pgprocida-acb-real-madrid",
@@ -10284,7 +10415,8 @@
    "dir": "under",
    "line": 3.5,
    "p": 0.918,
-   "mu": 1.53
+   "mu": 1.53,
+   "safe": false
   },
   {
    "pid": "acb-pgprocida-acb-real-madrid",
@@ -10294,7 +10426,8 @@
    "dir": "under",
    "line": 2.5,
    "p": 0.907,
-   "mu": 0.97
+   "mu": 0.97,
+   "safe": false
   },
   {
    "pid": "acb-pgprocida-acb-real-madrid",
@@ -10304,7 +10437,8 @@
    "dir": "under",
    "line": 16.5,
    "p": 0.863,
-   "mu": 10.72
+   "mu": 10.72,
+   "safe": false
   },
   {
    "pid": "acb-pgprocida-acb-real-madrid",
@@ -10314,7 +10448,8 @@
    "dir": "under",
    "line": 14.5,
    "p": 0.861,
-   "mu": 9.19
+   "mu": 9.19,
+   "safe": false
   },
   {
    "pid": "acb-pgprocida-acb-real-madrid",
@@ -10324,7 +10459,8 @@
    "dir": "under",
    "line": 14.5,
    "p": 0.88,
-   "mu": 8.8
+   "mu": 8.8,
+   "safe": false
   },
   {
    "pid": "acb-pgprocida-acb-real-madrid",
@@ -10334,7 +10470,8 @@
    "dir": "under",
    "line": 6.5,
    "p": 0.909,
-   "mu": 3.44
+   "mu": 3.44,
+   "safe": false
   },
   {
    "pid": "acb-ptmaledon-acb-real-madrid",
@@ -10344,7 +10481,8 @@
    "dir": "over",
    "line": 6.5,
    "p": 0.854,
-   "mu": 14.08
+   "mu": 14.08,
+   "safe": false
   },
   {
    "pid": "acb-ptmaledon-acb-real-madrid",
@@ -10354,7 +10492,8 @@
    "dir": "under",
    "line": 22.5,
    "p": 0.867,
-   "mu": 14.08
+   "mu": 14.08,
+   "safe": false
   },
   {
    "pid": "acb-ptmaledon-acb-real-madrid",
@@ -10364,7 +10503,8 @@
    "dir": "under",
    "line": 5.5,
    "p": 0.868,
-   "mu": 3.2
+   "mu": 3.2,
+   "safe": false
   },
   {
    "pid": "acb-ptmaledon-acb-real-madrid",
@@ -10374,7 +10514,8 @@
    "dir": "over",
    "line": 1.5,
    "p": 0.915,
-   "mu": 4.77
+   "mu": 4.77,
+   "safe": false
   },
   {
    "pid": "acb-ptmaledon-acb-real-madrid",
@@ -10384,7 +10525,8 @@
    "dir": "under",
    "line": 7.5,
    "p": 0.851,
-   "mu": 4.77
+   "mu": 4.77,
+   "safe": false
   },
   {
    "pid": "acb-ptmaledon-acb-real-madrid",
@@ -10394,7 +10536,8 @@
    "dir": "under",
    "line": 3.5,
    "p": 0.865,
-   "mu": 1.77
+   "mu": 1.77,
+   "safe": false
   },
   {
    "pid": "acb-ptmaledon-acb-real-madrid",
@@ -10404,7 +10547,8 @@
    "dir": "over",
    "line": 11.5,
    "p": 0.876,
-   "mu": 22.05
+   "mu": 22.05,
+   "safe": false
   },
   {
    "pid": "acb-ptmaledon-acb-real-madrid",
@@ -10414,7 +10558,8 @@
    "dir": "under",
    "line": 32.5,
    "p": 0.859,
-   "mu": 22.05
+   "mu": 22.05,
+   "safe": false
   },
   {
    "pid": "acb-ptmaledon-acb-real-madrid",
@@ -10424,7 +10569,8 @@
    "dir": "over",
    "line": 8.5,
    "p": 0.866,
-   "mu": 17.28
+   "mu": 17.28,
+   "safe": false
   },
   {
    "pid": "acb-ptmaledon-acb-real-madrid",
@@ -10434,7 +10580,8 @@
    "dir": "under",
    "line": 26.5,
    "p": 0.864,
-   "mu": 17.28
+   "mu": 17.28,
+   "safe": false
   },
   {
    "pid": "acb-ptmaledon-acb-real-madrid",
@@ -10444,7 +10591,8 @@
    "dir": "over",
    "line": 9.5,
    "p": 0.861,
-   "mu": 18.86
+   "mu": 18.86,
+   "safe": false
   },
   {
    "pid": "acb-ptmaledon-acb-real-madrid",
@@ -10454,7 +10602,8 @@
    "dir": "under",
    "line": 28.5,
    "p": 0.858,
-   "mu": 18.86
+   "mu": 18.86,
+   "safe": false
   },
   {
    "pid": "acb-ptmaledon-acb-real-madrid",
@@ -10464,7 +10613,8 @@
    "dir": "over",
    "line": 3.5,
    "p": 0.894,
-   "mu": 7.97
+   "mu": 7.97,
+   "safe": false
   },
   {
    "pid": "acb-ptmaledon-acb-real-madrid",
@@ -10474,7 +10624,8 @@
    "dir": "under",
    "line": 12.5,
    "p": 0.876,
-   "mu": 7.97
+   "mu": 7.97,
+   "safe": false
   },
   {
    "pid": "acb-pnsmith-acb-real-madrid",
@@ -10484,7 +10635,8 @@
    "dir": "under",
    "line": 15.5,
    "p": 0.857,
-   "mu": 9.71
+   "mu": 9.71,
+   "safe": false
   },
   {
    "pid": "acb-pnsmith-acb-real-madrid",
@@ -10494,7 +10646,8 @@
    "dir": "under",
    "line": 4.5,
    "p": 0.882,
-   "mu": 2.41
+   "mu": 2.41,
+   "safe": false
   },
   {
    "pid": "acb-pnsmith-acb-real-madrid",
@@ -10504,7 +10657,8 @@
    "dir": "under",
    "line": 3.5,
    "p": 0.899,
-   "mu": 1.66
+   "mu": 1.66,
+   "safe": false
   },
   {
    "pid": "acb-pnsmith-acb-real-madrid",
@@ -10514,7 +10668,8 @@
    "dir": "under",
    "line": 3.5,
    "p": 0.927,
-   "mu": 1.35
+   "mu": 1.35,
+   "safe": false
   },
   {
    "pid": "acb-pnsmith-acb-real-madrid",
@@ -10524,7 +10679,8 @@
    "dir": "under",
    "line": 20.5,
    "p": 0.853,
-   "mu": 13.78
+   "mu": 13.78,
+   "safe": false
   },
   {
    "pid": "acb-pnsmith-acb-real-madrid",
@@ -10534,7 +10690,8 @@
    "dir": "under",
    "line": 18.5,
    "p": 0.852,
-   "mu": 12.12
+   "mu": 12.12,
+   "safe": false
   },
   {
    "pid": "acb-pnsmith-acb-real-madrid",
@@ -10544,7 +10701,8 @@
    "dir": "under",
    "line": 17.5,
    "p": 0.855,
-   "mu": 11.36
+   "mu": 11.36,
+   "safe": false
   },
   {
    "pid": "acb-pnsmith-acb-real-madrid",
@@ -10554,7 +10712,8 @@
    "dir": "under",
    "line": 7.5,
    "p": 0.91,
-   "mu": 4.07
+   "mu": 4.07,
+   "safe": false
   },
   {
    "pid": "acb-pfcampazzo-acb-real-madrid",
@@ -10564,7 +10723,8 @@
    "dir": "over",
    "line": 4.5,
    "p": 0.86,
-   "mu": 10.46
+   "mu": 10.46,
+   "safe": false
   },
   {
    "pid": "acb-pfcampazzo-acb-real-madrid",
@@ -10574,7 +10734,8 @@
    "dir": "under",
    "line": 16.5,
    "p": 0.853,
-   "mu": 10.46
+   "mu": 10.46,
+   "safe": false
   },
   {
    "pid": "acb-pfcampazzo-acb-real-madrid",
@@ -10584,7 +10745,8 @@
    "dir": "under",
    "line": 4.5,
    "p": 0.917,
-   "mu": 2.13
+   "mu": 2.13,
+   "safe": false
   },
   {
    "pid": "acb-pfcampazzo-acb-real-madrid",
@@ -10594,7 +10756,8 @@
    "dir": "over",
    "line": 1.5,
    "p": 0.94,
-   "mu": 5.39
+   "mu": 5.39,
+   "safe": false
   },
   {
    "pid": "acb-pfcampazzo-acb-real-madrid",
@@ -10604,7 +10767,8 @@
    "dir": "under",
    "line": 8.5,
    "p": 0.86,
-   "mu": 5.39
+   "mu": 5.39,
+   "safe": false
   },
   {
    "pid": "acb-pfcampazzo-acb-real-madrid",
@@ -10614,7 +10778,8 @@
    "dir": "under",
    "line": 4.5,
    "p": 0.907,
-   "mu": 2.05
+   "mu": 2.05,
+   "safe": false
   },
   {
    "pid": "acb-pfcampazzo-acb-real-madrid",
@@ -10624,7 +10789,8 @@
    "dir": "over",
    "line": 9.5,
    "p": 0.863,
-   "mu": 17.98
+   "mu": 17.98,
+   "safe": false
   },
   {
    "pid": "acb-pfcampazzo-acb-real-madrid",
@@ -10634,7 +10800,8 @@
    "dir": "under",
    "line": 26.5,
    "p": 0.855,
-   "mu": 17.98
+   "mu": 17.98,
+   "safe": false
   },
   {
    "pid": "acb-pfcampazzo-acb-real-madrid",
@@ -10644,7 +10811,8 @@
    "dir": "under",
    "line": 19.5,
    "p": 0.861,
-   "mu": 12.58
+   "mu": 12.58,
+   "safe": false
   },
   {
    "pid": "acb-pfcampazzo-acb-real-madrid",
@@ -10654,7 +10822,8 @@
    "dir": "over",
    "line": 7.5,
    "p": 0.874,
-   "mu": 15.85
+   "mu": 15.85,
+   "safe": false
   },
   {
    "pid": "acb-pfcampazzo-acb-real-madrid",
@@ -10664,7 +10833,8 @@
    "dir": "under",
    "line": 24.5,
    "p": 0.866,
-   "mu": 15.85
+   "mu": 15.85,
+   "safe": false
   },
   {
    "pid": "acb-pfcampazzo-acb-real-madrid",
@@ -10674,7 +10844,8 @@
    "dir": "over",
    "line": 3.5,
    "p": 0.874,
-   "mu": 7.52
+   "mu": 7.52,
+   "safe": false
   },
   {
    "pid": "acb-pfcampazzo-acb-real-madrid",
@@ -10684,7 +10855,8 @@
    "dir": "under",
    "line": 11.5,
    "p": 0.859,
-   "mu": 7.52
+   "mu": 7.52,
+   "safe": false
   },
   {
    "pid": "acb-pcokeke-acb-real-madrid",
@@ -10694,7 +10866,8 @@
    "dir": "under",
    "line": 9.5,
    "p": 0.889,
-   "mu": 5.26
+   "mu": 5.26,
+   "safe": false
   },
   {
    "pid": "acb-pcokeke-acb-real-madrid",
@@ -10704,7 +10877,8 @@
    "dir": "under",
    "line": 4.5,
    "p": 0.898,
-   "mu": 2.29
+   "mu": 2.29,
+   "safe": false
   },
   {
    "pid": "acb-pcokeke-acb-real-madrid",
@@ -10714,7 +10888,8 @@
    "dir": "under",
    "line": 3.5,
    "p": 0.925,
-   "mu": 1.48
+   "mu": 1.48,
+   "safe": false
   },
   {
    "pid": "acb-pcokeke-acb-real-madrid",
@@ -10724,7 +10899,8 @@
    "dir": "under",
    "line": 2.5,
    "p": 0.923,
-   "mu": 0.88
+   "mu": 0.88,
+   "safe": false
   },
   {
    "pid": "acb-pcokeke-acb-real-madrid",
@@ -10734,7 +10910,8 @@
    "dir": "under",
    "line": 14.5,
    "p": 0.878,
-   "mu": 9.03
+   "mu": 9.03,
+   "safe": false
   },
   {
    "pid": "acb-pcokeke-acb-real-madrid",
@@ -10744,7 +10921,8 @@
    "dir": "under",
    "line": 12.5,
    "p": 0.876,
-   "mu": 7.56
+   "mu": 7.56,
+   "safe": false
   },
   {
    "pid": "acb-pcokeke-acb-real-madrid",
@@ -10754,7 +10932,8 @@
    "dir": "under",
    "line": 11.5,
    "p": 0.885,
-   "mu": 6.74
+   "mu": 6.74,
+   "safe": false
   },
   {
    "pid": "acb-pcokeke-acb-real-madrid",
@@ -10764,7 +10943,8 @@
    "dir": "under",
    "line": 6.5,
    "p": 0.878,
-   "mu": 3.77
+   "mu": 3.77,
+   "safe": false
   },
   {
    "pid": "acb-pdjones-acb-real-madrid",
@@ -10774,7 +10954,8 @@
    "dir": "under",
    "line": 16.5,
    "p": 0.877,
-   "mu": 9.92
+   "mu": 9.92,
+   "safe": false
   },
   {
    "pid": "acb-pdjones-acb-real-madrid",
@@ -10784,7 +10965,8 @@
    "dir": "under",
    "line": 5.5,
    "p": 0.867,
-   "mu": 3.21
+   "mu": 3.21,
+   "safe": false
   },
   {
    "pid": "acb-pdjones-acb-real-madrid",
@@ -10794,7 +10976,8 @@
    "dir": "under",
    "line": 1.5,
    "p": 0.867,
-   "mu": 0.62
+   "mu": 0.62,
+   "safe": false
   },
   {
    "pid": "acb-pdjones-acb-real-madrid",
@@ -10804,7 +10987,8 @@
    "dir": "under",
    "line": 2.5,
    "p": 0.918,
-   "mu": 0.91
+   "mu": 0.91,
+   "safe": false
   },
   {
    "pid": "acb-pdjones-acb-real-madrid",
@@ -10814,7 +10998,8 @@
    "dir": "under",
    "line": 20.5,
    "p": 0.854,
-   "mu": 13.75
+   "mu": 13.75,
+   "safe": false
   },
   {
    "pid": "acb-pdjones-acb-real-madrid",
@@ -10824,7 +11009,8 @@
    "dir": "under",
    "line": 20.5,
    "p": 0.866,
-   "mu": 13.13
+   "mu": 13.13,
+   "safe": false
   },
   {
    "pid": "acb-pdjones-acb-real-madrid",
@@ -10834,7 +11020,8 @@
    "dir": "under",
    "line": 16.5,
    "p": 0.861,
-   "mu": 10.54
+   "mu": 10.54,
+   "safe": false
   },
   {
    "pid": "acb-pdjones-acb-real-madrid",
@@ -10844,7 +11031,8 @@
    "dir": "under",
    "line": 6.5,
    "p": 0.872,
-   "mu": 3.83
+   "mu": 3.83,
+   "safe": false
   },
   {
    "pid": "acb-psllull-acb-real-madrid",
@@ -10854,7 +11042,8 @@
    "dir": "under",
    "line": 13.5,
    "p": 0.866,
-   "mu": 8.2
+   "mu": 8.2,
+   "safe": false
   },
   {
    "pid": "acb-psllull-acb-real-madrid",
@@ -10864,7 +11053,8 @@
    "dir": "under",
    "line": 3.5,
    "p": 0.853,
-   "mu": 1.93
+   "mu": 1.93,
+   "safe": false
   },
   {
    "pid": "acb-psllull-acb-real-madrid",
@@ -10874,7 +11064,8 @@
    "dir": "under",
    "line": 4.5,
    "p": 0.894,
-   "mu": 2.32
+   "mu": 2.32,
+   "safe": false
   },
   {
    "pid": "acb-psllull-acb-real-madrid",
@@ -10884,7 +11075,8 @@
    "dir": "under",
    "line": 3.5,
    "p": 0.882,
-   "mu": 1.66
+   "mu": 1.66,
+   "safe": false
   },
   {
    "pid": "acb-psllull-acb-real-madrid",
@@ -10894,7 +11086,8 @@
    "dir": "under",
    "line": 19.5,
    "p": 0.877,
-   "mu": 12.45
+   "mu": 12.45,
+   "safe": false
   },
   {
    "pid": "acb-psllull-acb-real-madrid",
@@ -10904,7 +11097,8 @@
    "dir": "under",
    "line": 16.5,
    "p": 0.879,
-   "mu": 10.13
+   "mu": 10.13,
+   "safe": false
   },
   {
    "pid": "acb-psllull-acb-real-madrid",
@@ -10914,7 +11108,8 @@
    "dir": "under",
    "line": 16.5,
    "p": 0.862,
-   "mu": 10.52
+   "mu": 10.52,
+   "safe": false
   },
   {
    "pid": "acb-psllull-acb-real-madrid",
@@ -10924,7 +11119,8 @@
    "dir": "under",
    "line": 7.5,
    "p": 0.895,
-   "mu": 4.25
+   "mu": 4.25,
+   "safe": false
   }
  ],
  "market": null,

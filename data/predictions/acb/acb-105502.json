@@ -2,8 +2,8 @@
  "id": "acb-105502",
  "league": "acb",
  "date": "2026-12-30T18:00:00Z",
- "made_at": "2026-12-17T00:42:51Z",
- "model": "1.6",
+ "made_at": "2026-12-17T00:49:41Z",
+ "model": "1.7",
  "home": "acb-rio-breogan",
  "away": "acb-leyma-coruna",
  "win": {
@@ -196,7 +196,7 @@
     },
     {
      "line": 38.5,
-     "over": 0.674
+     "over": 0.673
     },
     {
      "line": 41.5,
@@ -2574,7 +2574,7 @@
        },
        {
         "x": 8,
-        "p": 0.25
+        "p": 0.249
        },
        {
         "x": 10,
@@ -8626,7 +8626,8 @@
    "dir": "over",
    "line": 6.5,
    "p": 0.868,
-   "mu": 14.66
+   "mu": 14.66,
+   "safe": false
   },
   {
    "pid": "acb-ptbrown-acb-rio-breogan",
@@ -8636,7 +8637,8 @@
    "dir": "under",
    "line": 23.5,
    "p": 0.869,
-   "mu": 14.66
+   "mu": 14.66,
+   "safe": false
   },
   {
    "pid": "acb-ptbrown-acb-rio-breogan",
@@ -8646,7 +8648,8 @@
    "dir": "over",
    "line": 1.5,
    "p": 0.86,
-   "mu": 3.91
+   "mu": 3.91,
+   "safe": false
   },
   {
    "pid": "acb-ptbrown-acb-rio-breogan",
@@ -8656,7 +8659,8 @@
    "dir": "under",
    "line": 6.5,
    "p": 0.866,
-   "mu": 3.91
+   "mu": 3.91,
+   "safe": false
   },
   {
    "pid": "acb-ptbrown-acb-rio-breogan",
@@ -8666,7 +8670,8 @@
    "dir": "under",
    "line": 5.5,
    "p": 0.868,
-   "mu": 3.19
+   "mu": 3.19,
+   "safe": false
   },
   {
    "pid": "acb-ptbrown-acb-rio-breogan",
@@ -8676,7 +8681,8 @@
    "dir": "under",
    "line": 4.5,
    "p": 0.869,
-   "mu": 2.35
+   "mu": 2.35,
+   "safe": false
   },
   {
    "pid": "acb-ptbrown-acb-rio-breogan",
@@ -8686,7 +8692,8 @@
    "dir": "over",
    "line": 11.5,
    "p": 0.87,
-   "mu": 21.76
+   "mu": 21.76,
+   "safe": false
   },
   {
    "pid": "acb-ptbrown-acb-rio-breogan",
@@ -8696,7 +8703,8 @@
    "dir": "under",
    "line": 32.5,
    "p": 0.867,
-   "mu": 21.76
+   "mu": 21.76,
+   "safe": false
   },
   {
    "pid": "acb-ptbrown-acb-rio-breogan",
@@ -8706,7 +8714,8 @@
    "dir": "over",
    "line": 9.5,
    "p": 0.855,
-   "mu": 18.57
+   "mu": 18.57,
+   "safe": false
   },
   {
    "pid": "acb-ptbrown-acb-rio-breogan",
@@ -8716,7 +8725,8 @@
    "dir": "under",
    "line": 28.5,
    "p": 0.866,
-   "mu": 18.57
+   "mu": 18.57,
+   "safe": false
   },
   {
    "pid": "acb-ptbrown-acb-rio-breogan",
@@ -8726,7 +8736,8 @@
    "dir": "over",
    "line": 8.5,
    "p": 0.877,
-   "mu": 17.85
+   "mu": 17.85,
+   "safe": false
   },
   {
    "pid": "acb-ptbrown-acb-rio-breogan",
@@ -8736,7 +8747,8 @@
    "dir": "under",
    "line": 27.5,
    "p": 0.867,
-   "mu": 17.85
+   "mu": 17.85,
+   "safe": false
   },
   {
    "pid": "acb-ptbrown-acb-rio-breogan",
@@ -8746,7 +8758,8 @@
    "dir": "over",
    "line": 3.5,
    "p": 0.852,
-   "mu": 7.11
+   "mu": 7.11,
+   "safe": false
   },
   {
    "pid": "acb-ptbrown-acb-rio-breogan",
@@ -8756,7 +8769,8 @@
    "dir": "under",
    "line": 11.5,
    "p": 0.886,
-   "mu": 7.11
+   "mu": 7.11,
+   "safe": false
   },
   {
    "pid": "acb-pfalonso-acb-rio-breogan",
@@ -8766,7 +8780,8 @@
    "dir": "over",
    "line": 7.5,
    "p": 0.875,
-   "mu": 17.0
+   "mu": 17.0,
+   "safe": false
   },
   {
    "pid": "acb-pfalonso-acb-rio-breogan",
@@ -8776,7 +8791,8 @@
    "dir": "under",
    "line": 26.5,
    "p": 0.858,
-   "mu": 17.0
+   "mu": 17.0,
+   "safe": false
   },
   {
    "pid": "acb-pfalonso-acb-rio-breogan",
@@ -8786,7 +8802,8 @@
    "dir": "under",
    "line": 4.5,
    "p": 0.886,
-   "mu": 2.38
+   "mu": 2.38,
+   "safe": false
   },
   {
    "pid": "acb-pfalonso-acb-rio-breogan",
@@ -8796,7 +8813,8 @@
    "dir": "under",
    "line": 4.5,
    "p": 0.868,
-   "mu": 2.52
+   "mu": 2.52,
+   "safe": false
   },
   {
    "pid": "acb-pfalonso-acb-rio-breogan",
@@ -8806,7 +8824,8 @@
    "dir": "over",
    "line": 0.5,
    "p": 0.883,
-   "mu": 2.83
+   "mu": 2.83,
+   "safe": false
   },
   {
    "pid": "acb-pfalonso-acb-rio-breogan",
@@ -8816,7 +8835,8 @@
    "dir": "under",
    "line": 5.5,
    "p": 0.883,
-   "mu": 2.83
+   "mu": 2.83,
+   "safe": false
   },
   {
    "pid": "acb-pfalonso-acb-rio-breogan",
@@ -8826,7 +8846,8 @@
    "dir": "over",
    "line": 11.5,
    "p": 0.873,
-   "mu": 21.9
+   "mu": 21.9,
+   "safe": false
   },
   {
    "pid": "acb-pfalonso-acb-rio-breogan",
@@ -8836,7 +8857,8 @@
    "dir": "under",
    "line": 32.5,
    "p": 0.863,
-   "mu": 21.9
+   "mu": 21.9,
+   "safe": false
   },
   {
    "pid": "acb-pfalonso-acb-rio-breogan",
@@ -8846,7 +8868,8 @@
    "dir": "over",
    "line": 9.5,
    "p": 0.871,
-   "mu": 19.38
+   "mu": 19.38,
+   "safe": false
   },
   {
    "pid": "acb-pfalonso-acb-rio-breogan",
@@ -8856,7 +8879,8 @@
    "dir": "under",
    "line": 29.5,
    "p": 0.862,
-   "mu": 19.38
+   "mu": 19.38,
+   "safe": false
   },
   {
    "pid": "acb-pfalonso-acb-rio-breogan",
@@ -8866,7 +8890,8 @@
    "dir": "over",
    "line": 9.5,
    "p": 0.874,
-   "mu": 19.52
+   "mu": 19.52,
+   "safe": false
   },
   {
    "pid": "acb-pfalonso-acb-rio-breogan",
@@ -8876,7 +8901,8 @@
    "dir": "under",
    "line": 29.5,
    "p": 0.859,
-   "mu": 19.52
+   "mu": 19.52,
+   "safe": false
   },
   {
    "pid": "acb-pfalonso-acb-rio-breogan",
@@ -8886,7 +8912,8 @@
    "dir": "under",
    "line": 8.5,
    "p": 0.897,
-   "mu": 4.9
+   "mu": 4.9,
+   "safe": false
   },
   {
    "pid": "acb-prbolton-acb-rio-breogan",
@@ -8896,7 +8923,8 @@
    "dir": "over",
    "line": 7.5,
    "p": 0.882,
-   "mu": 17.38
+   "mu": 17.38,
+   "safe": false
   },
   {
    "pid": "acb-prbolton-acb-rio-breogan",
@@ -8906,7 +8934,8 @@
    "dir": "under",
    "line": 27.5,
    "p": 0.866,
-   "mu": 17.38
+   "mu": 17.38,
+   "safe": false
   },
   {
    "pid": "acb-prbolton-acb-rio-breogan",
@@ -8916,7 +8945,8 @@
    "dir": "under",
    "line": 5.5,
    "p": 0.915,
-   "mu": 2.76
+   "mu": 2.76,
+   "safe": false
   },
   {
    "pid": "acb-prbolton-acb-rio-breogan",
@@ -8926,7 +8956,8 @@
    "dir": "over",
    "line": 2.5,
    "p": 0.884,
-   "mu": 5.95
+   "mu": 5.95,
+   "safe": false
   },
   {
    "pid": "acb-prbolton-acb-rio-breogan",
@@ -8936,7 +8967,8 @@
    "dir": "under",
    "line": 9.5,
    "p": 0.873,
-   "mu": 5.95
+   "mu": 5.95,
+   "safe": false
   },
   {
    "pid": "acb-prbolton-acb-rio-breogan",
@@ -8946,7 +8978,8 @@
    "dir": "under",
    "line": 3.5,
    "p": 0.88,
-   "mu": 1.68
+   "mu": 1.68,
+   "safe": false
   },
   {
    "pid": "acb-prbolton-acb-rio-breogan",
@@ -8956,7 +8989,8 @@
    "dir": "over",
    "line": 14.5,
    "p": 0.858,
-   "mu": 26.1
+   "mu": 26.1,
+   "safe": false
   },
   {
    "pid": "acb-prbolton-acb-rio-breogan",
@@ -8966,7 +9000,8 @@
    "dir": "under",
    "line": 38.5,
    "p": 0.863,
-   "mu": 26.1
+   "mu": 26.1,
+   "safe": false
   },
   {
    "pid": "acb-prbolton-acb-rio-breogan",
@@ -8976,7 +9011,8 @@
    "dir": "over",
    "line": 10.5,
    "p": 0.852,
-   "mu": 20.15
+   "mu": 20.15,
+   "safe": false
   },
   {
    "pid": "acb-prbolton-acb-rio-breogan",
@@ -8986,7 +9022,8 @@
    "dir": "under",
    "line": 30.5,
    "p": 0.86,
-   "mu": 20.15
+   "mu": 20.15,
+   "safe": false
   },
   {
    "pid": "acb-prbolton-acb-rio-breogan",
@@ -8996,7 +9033,8 @@
    "dir": "over",
    "line": 11.5,
    "p": 0.876,
-   "mu": 23.33
+   "mu": 23.33,
+   "safe": false
   },
   {
    "pid": "acb-prbolton-acb-rio-breogan",
@@ -9006,7 +9044,8 @@
    "dir": "under",
    "line": 35.5,
    "p": 0.865,
-   "mu": 23.33
+   "mu": 23.33,
+   "safe": false
   },
   {
    "pid": "acb-prbolton-acb-rio-breogan",
@@ -9016,7 +9055,8 @@
    "dir": "over",
    "line": 4.5,
    "p": 0.854,
-   "mu": 8.71
+   "mu": 8.71,
+   "safe": false
   },
   {
    "pid": "acb-prbolton-acb-rio-breogan",
@@ -9026,7 +9066,8 @@
    "dir": "under",
    "line": 13.5,
    "p": 0.874,
-   "mu": 8.71
+   "mu": 8.71,
+   "safe": false
   },
   {
    "pid": "acb-pmandric-acb-rio-breogan",
@@ -9036,7 +9077,8 @@
    "dir": "over",
    "line": 4.5,
    "p": 0.852,
-   "mu": 10.2
+   "mu": 10.2,
+   "safe": false
   },
   {
    "pid": "acb-pmandric-acb-rio-breogan",
@@ -9046,7 +9088,8 @@
    "dir": "under",
    "line": 16.5,
    "p": 0.865,
-   "mu": 10.2
+   "mu": 10.2,
+   "safe": false
   },
   {
    "pid": "acb-pmandric-acb-rio-breogan",
@@ -9056,7 +9099,8 @@
    "dir": "under",
    "line": 4.5,
    "p": 0.852,
-   "mu": 2.63
+   "mu": 2.63,
+   "safe": false
   },
   {
    "pid": "acb-pmandric-acb-rio-breogan",
@@ -9066,7 +9110,8 @@
    "dir": "under",
    "line": 3.5,
    "p": 0.901,
-   "mu": 1.65
+   "mu": 1.65,
+   "safe": false
   },
   {
    "pid": "acb-pmandric-acb-rio-breogan",
@@ -9076,7 +9121,8 @@
    "dir": "under",
    "line": 4.5,
    "p": 0.882,
-   "mu": 2.25
+   "mu": 2.25,
+   "safe": false
   },
   {
    "pid": "acb-pmandric-acb-rio-breogan",
@@ -9086,7 +9132,8 @@
    "dir": "under",
    "line": 21.5,
    "p": 0.853,
-   "mu": 14.47
+   "mu": 14.47,
+   "safe": false
   },
   {
    "pid": "acb-pmandric-acb-rio-breogan",
@@ -9096,7 +9143,8 @@
    "dir": "under",
    "line": 19.5,
    "p": 0.852,
-   "mu": 12.82
+   "mu": 12.82,
+   "safe": false
   },
   {
    "pid": "acb-pmandric-acb-rio-breogan",
@@ -9106,7 +9154,8 @@
    "dir": "under",
    "line": 18.5,
    "p": 0.864,
-   "mu": 11.84
+   "mu": 11.84,
+   "safe": false
   },
   {
    "pid": "acb-pmandric-acb-rio-breogan",
@@ -9116,7 +9165,8 @@
    "dir": "under",
    "line": 7.5,
    "p": 0.894,
-   "mu": 4.27
+   "mu": 4.27,
+   "safe": false
   },
   {
    "pid": "acb-pdbrankovic-acb-rio-breogan",
@@ -9126,7 +9176,8 @@
    "dir": "over",
    "line": 4.5,
    "p": 0.896,
-   "mu": 11.83
+   "mu": 11.83,
+   "safe": false
   },
   {
    "pid": "acb-pdbrankovic-acb-rio-breogan",
@@ -9136,7 +9187,8 @@
    "dir": "under",
    "line": 18.5,
    "p": 0.852,
-   "mu": 11.83
+   "mu": 11.83,
+   "safe": false
   },
   {
    "pid": "acb-pdbrankovic-acb-rio-breogan",
@@ -9146,7 +9198,8 @@
    "dir": "over",
    "line": 1.5,
    "p": 0.91,
-   "mu": 4.67
+   "mu": 4.67,
+   "safe": false
   },
   {
    "pid": "acb-pdbrankovic-acb-rio-breogan",
@@ -9156,7 +9209,8 @@
    "dir": "under",
    "line": 7.5,
    "p": 0.861,
-   "mu": 4.67
+   "mu": 4.67,
+   "safe": false
   },
   {
    "pid": "acb-pdbrankovic-acb-rio-breogan",
@@ -9166,7 +9220,8 @@
    "dir": "under",
    "line": 2.5,
    "p": 0.907,
-   "mu": 1.02
+   "mu": 1.02,
+   "safe": false
   },
   {
    "pid": "acb-pdbrankovic-acb-rio-breogan",
@@ -9176,7 +9231,8 @@
    "dir": "under",
    "line": 0.5,
    "p": 0.894,
-   "mu": 0.11
+   "mu": 0.11,
+   "safe": false
   },
   {
    "pid": "acb-pdbrankovic-acb-rio-breogan",
@@ -9186,7 +9242,8 @@
    "dir": "over",
    "line": 9.5,
    "p": 0.852,
-   "mu": 17.53
+   "mu": 17.53,
+   "safe": false
   },
   {
    "pid": "acb-pdbrankovic-acb-rio-breogan",
@@ -9196,7 +9253,8 @@
    "dir": "under",
    "line": 26.5,
    "p": 0.869,
-   "mu": 17.53
+   "mu": 17.53,
+   "safe": false
   },
   {
    "pid": "acb-pdbrankovic-acb-rio-breogan",
@@ -9206,7 +9264,8 @@
    "dir": "over",
    "line": 7.5,
    "p": 0.888,
-   "mu": 16.5
+   "mu": 16.5,
+   "safe": false
   },
   {
    "pid": "acb-pdbrankovic-acb-rio-breogan",
@@ -9216,7 +9275,8 @@
    "dir": "under",
    "line": 25.5,
    "p": 0.867,
-   "mu": 16.5
+   "mu": 16.5,
+   "safe": false
   },
   {
    "pid": "acb-pdbrankovic-acb-rio-breogan",
@@ -9226,7 +9286,8 @@
    "dir": "under",
    "line": 19.5,
    "p": 0.851,
-   "mu": 12.85
+   "mu": 12.85,
+   "safe": false
   },
   {
    "pid": "acb-pdbrankovic-acb-rio-breogan",
@@ -9236,7 +9297,8 @@
    "dir": "under",
    "line": 9.5,
    "p": 0.888,
-   "mu": 5.7
+   "mu": 5.7,
+   "safe": false
   },
   {
    "pid": "acb-pdmavra-acb-rio-breogan",
@@ -9246,7 +9308,8 @@
    "dir": "over",
    "line": 5.5,
    "p": 0.874,
-   "mu": 12.97
+   "mu": 12.97,
+   "safe": false
   },
   {
    "pid": "acb-pdmavra-acb-rio-breogan",
@@ -9256,7 +9319,8 @@
    "dir": "under",
    "line": 20.5,
    "p": 0.86,
-   "mu": 12.97
+   "mu": 12.97,
+   "safe": false
   },
   {
    "pid": "acb-pdmavra-acb-rio-breogan",
@@ -9266,7 +9330,8 @@
    "dir": "under",
    "line": 3.5,
    "p": 0.929,
-   "mu": 1.44
+   "mu": 1.44,
+   "safe": false
   },
   {
    "pid": "acb-pdmavra-acb-rio-breogan",
@@ -9276,7 +9341,8 @@
    "dir": "over",
    "line": 1.5,
    "p": 0.903,
-   "mu": 4.55
+   "mu": 4.55,
+   "safe": false
   },
   {
    "pid": "acb-pdmavra-acb-rio-breogan",
@@ -9286,7 +9352,8 @@
    "dir": "under",
    "line": 7.5,
    "p": 0.872,
-   "mu": 4.55
+   "mu": 4.55,
+   "safe": false
   },
   {
    "pid": "acb-pdmavra-acb-rio-breogan",
@@ -9296,7 +9363,8 @@
    "dir": "under",
    "line": 3.5,
    "p": 0.889,
-   "mu": 1.62
+   "mu": 1.62,
+   "safe": false
   },
   {
    "pid": "acb-pdmavra-acb-rio-breogan",
@@ -9306,7 +9374,8 @@
    "dir": "over",
    "line": 9.5,
    "p": 0.883,
-   "mu": 18.96
+   "mu": 18.96,
+   "safe": false
   },
   {
    "pid": "acb-pdmavra-acb-rio-breogan",
@@ -9316,7 +9385,8 @@
    "dir": "under",
    "line": 28.5,
    "p": 0.867,
-   "mu": 18.96
+   "mu": 18.96,
+   "safe": false
   },
   {
    "pid": "acb-pdmavra-acb-rio-breogan",
@@ -9326,7 +9396,8 @@
    "dir": "under",
    "line": 22.5,
    "p": 0.869,
-   "mu": 14.41
+   "mu": 14.41,
+   "safe": false
   },
   {
    "pid": "acb-pdmavra-acb-rio-breogan",
@@ -9336,7 +9407,8 @@
    "dir": "over",
    "line": 8.5,
    "p": 0.871,
-   "mu": 17.51
+   "mu": 17.51,
+   "safe": false
   },
   {
    "pid": "acb-pdmavra-acb-rio-breogan",
@@ -9346,7 +9418,8 @@
    "dir": "under",
    "line": 26.5,
    "p": 0.857,
-   "mu": 17.51
+   "mu": 17.51,
+   "safe": false
   },
   {
    "pid": "acb-pdmavra-acb-rio-breogan",
@@ -9356,7 +9429,8 @@
    "dir": "under",
    "line": 9.5,
    "p": 0.866,
-   "mu": 5.99
+   "mu": 5.99,
+   "safe": false
   },
   {
    "pid": "acb-paaranitovic-acb-rio-breogan",
@@ -9366,7 +9440,8 @@
    "dir": "under",
    "line": 12.5,
    "p": 0.864,
-   "mu": 7.59
+   "mu": 7.59,
+   "safe": false
   },
   {
    "pid": "acb-paaranitovic-acb-rio-breogan",
@@ -9376,7 +9451,8 @@
    "dir": "under",
    "line": 6.5,
    "p": 0.9,
-   "mu": 3.57
+   "mu": 3.57,
+   "safe": false
   },
   {
    "pid": "acb-paaranitovic-acb-rio-breogan",
@@ -9386,7 +9462,8 @@
    "dir": "under",
    "line": 1.5,
    "p": 0.951,
-   "mu": 0.34
+   "mu": 0.34,
+   "safe": false
   },
   {
    "pid": "acb-paaranitovic-acb-rio-breogan",
@@ -9396,7 +9473,8 @@
    "dir": "under",
    "line": 3.5,
    "p": 0.897,
-   "mu": 1.56
+   "mu": 1.56,
+   "safe": false
   },
   {
    "pid": "acb-paaranitovic-acb-rio-breogan",
@@ -9406,7 +9484,8 @@
    "dir": "under",
    "line": 17.5,
    "p": 0.86,
-   "mu": 11.49
+   "mu": 11.49,
+   "safe": false
   },
   {
    "pid": "acb-paaranitovic-acb-rio-breogan",
@@ -9416,7 +9495,8 @@
    "dir": "under",
    "line": 17.5,
    "p": 0.864,
-   "mu": 11.15
+   "mu": 11.15,
+   "safe": false
   },
   {
    "pid": "acb-paaranitovic-acb-rio-breogan",
@@ -9426,7 +9506,8 @@
    "dir": "under",
    "line": 12.5,
    "p": 0.855,
-   "mu": 7.93
+   "mu": 7.93,
+   "safe": false
   },
   {
    "pid": "acb-paaranitovic-acb-rio-breogan",
@@ -9436,7 +9517,8 @@
    "dir": "under",
    "line": 6.5,
    "p": 0.864,
-   "mu": 3.91
+   "mu": 3.91,
+   "safe": false
   },
   {
    "pid": "acb-pagarca-acb-rio-breogan",
@@ -9446,7 +9528,8 @@
    "dir": "under",
    "line": 12.5,
    "p": 0.854,
-   "mu": 7.77
+   "mu": 7.77,
+   "safe": false
   },
   {
    "pid": "acb-pagarca-acb-rio-breogan",
@@ -9456,7 +9539,8 @@
    "dir": "over",
    "line": 1.5,
    "p": 0.916,
-   "mu": 4.79
+   "mu": 4.79,
+   "safe": false
   },
   {
    "pid": "acb-pagarca-acb-rio-breogan",
@@ -9466,7 +9550,8 @@
    "dir": "under",
    "line": 8.5,
    "p": 0.908,
-   "mu": 4.79
+   "mu": 4.79,
+   "safe": false
   },
   {
    "pid": "acb-pagarca-acb-rio-breogan",
@@ -9476,7 +9561,8 @@
    "dir": "under",
    "line": 4.5,
    "p": 0.932,
-   "mu": 1.99
+   "mu": 1.99,
+   "safe": false
   },
   {
    "pid": "acb-pagarca-acb-rio-breogan",
@@ -9486,7 +9572,8 @@
    "dir": "under",
    "line": 1.5,
    "p": 0.891,
-   "mu": 0.54
+   "mu": 0.54,
+   "safe": false
   },
   {
    "pid": "acb-pagarca-acb-rio-breogan",
@@ -9496,7 +9583,8 @@
    "dir": "under",
    "line": 22.5,
    "p": 0.875,
-   "mu": 14.56
+   "mu": 14.56,
+   "safe": false
   },
   {
    "pid": "acb-pagarca-acb-rio-breogan",
@@ -9506,7 +9594,8 @@
    "dir": "under",
    "line": 19.5,
    "p": 0.862,
-   "mu": 12.57
+   "mu": 12.57,
+   "safe": false
   },
   {
    "pid": "acb-pagarca-acb-rio-breogan",
@@ -9516,7 +9605,8 @@
    "dir": "under",
    "line": 15.5,
    "p": 0.866,
-   "mu": 9.77
+   "mu": 9.77,
+   "safe": false
   },
   {
    "pid": "acb-pagarca-acb-rio-breogan",
@@ -9526,7 +9616,8 @@
    "dir": "under",
    "line": 10.5,
    "p": 0.86,
-   "mu": 6.79
+   "mu": 6.79,
+   "safe": false
   },
   {
    "pid": "acb-paili-acb-rio-breogan",
@@ -9536,7 +9627,8 @@
    "dir": "under",
    "line": 8.5,
    "p": 0.873,
-   "mu": 4.87
+   "mu": 4.87,
+   "safe": false
   },
   {
    "pid": "acb-paili-acb-rio-breogan",
@@ -9546,7 +9638,8 @@
    "dir": "under",
    "line": 4.5,
    "p": 0.863,
-   "mu": 2.55
+   "mu": 2.55,
+   "safe": false
   },
   {
    "pid": "acb-paili-acb-rio-breogan",
@@ -9556,7 +9649,8 @@
    "dir": "under",
    "line": 2.5,
    "p": 0.953,
-   "mu": 0.75
+   "mu": 0.75,
+   "safe": false
   },
   {
    "pid": "acb-paili-acb-rio-breogan",
@@ -9566,7 +9660,8 @@
    "dir": "under",
    "line": 0.5,
    "p": 0.88,
-   "mu": 0.13
+   "mu": 0.13,
+   "safe": false
   },
   {
    "pid": "acb-paili-acb-rio-breogan",
@@ -9576,7 +9671,8 @@
    "dir": "under",
    "line": 13.5,
    "p": 0.888,
-   "mu": 8.17
+   "mu": 8.17,
+   "safe": false
   },
   {
    "pid": "acb-paili-acb-rio-breogan",
@@ -9586,7 +9682,8 @@
    "dir": "under",
    "line": 12.5,
    "p": 0.884,
-   "mu": 7.42
+   "mu": 7.42,
+   "safe": false
   },
   {
    "pid": "acb-paili-acb-rio-breogan",
@@ -9596,7 +9693,8 @@
    "dir": "under",
    "line": 9.5,
    "p": 0.874,
-   "mu": 5.62
+   "mu": 5.62,
+   "safe": false
   },
   {
    "pid": "acb-paili-acb-rio-breogan",
@@ -9606,7 +9704,8 @@
    "dir": "under",
    "line": 5.5,
    "p": 0.853,
-   "mu": 3.3
+   "mu": 3.3,
+   "safe": false
   },
   {
    "pid": "acb-paverge-acb-leyma-coruna",
@@ -9616,7 +9715,8 @@
    "dir": "over",
    "line": 11.5,
    "p": 0.86,
-   "mu": 23.95
+   "mu": 23.95,
+   "safe": false
   },
   {
    "pid": "acb-paverge-acb-leyma-coruna",
@@ -9626,7 +9726,8 @@
    "dir": "under",
    "line": 36.5,
    "p": 0.852,
-   "mu": 23.95
+   "mu": 23.95,
+   "safe": false
   },
   {
    "pid": "acb-paverge-acb-leyma-coruna",
@@ -9636,7 +9737,8 @@
    "dir": "under",
    "line": 5.5,
    "p": 0.871,
-   "mu": 3.17
+   "mu": 3.17,
+   "safe": false
   },
   {
    "pid": "acb-paverge-acb-leyma-coruna",
@@ -9646,7 +9748,8 @@
    "dir": "over",
    "line": 3.5,
    "p": 0.884,
-   "mu": 7.61
+   "mu": 7.61,
+   "safe": false
   },
   {
    "pid": "acb-paverge-acb-leyma-coruna",
@@ -9656,7 +9759,8 @@
    "dir": "under",
    "line": 11.5,
    "p": 0.857,
-   "mu": 7.61
+   "mu": 7.61,
+   "safe": false
   },
   {
    "pid": "acb-paverge-acb-leyma-coruna",
@@ -9666,7 +9770,8 @@
    "dir": "under",
    "line": 3.5,
    "p": 0.888,
-   "mu": 1.62
+   "mu": 1.62,
+   "safe": false
   },
   {
    "pid": "acb-paverge-acb-leyma-coruna",
@@ -9676,7 +9781,8 @@
    "dir": "over",
    "line": 19.5,
    "p": 0.862,
-   "mu": 34.73
+   "mu": 34.73,
+   "safe": false
   },
   {
    "pid": "acb-paverge-acb-leyma-coruna",
@@ -9686,7 +9792,8 @@
    "dir": "under",
    "line": 50.5,
    "p": 0.86,
-   "mu": 34.73
+   "mu": 34.73,
+   "safe": false
   },
   {
    "pid": "acb-paverge-acb-leyma-coruna",
@@ -9696,7 +9803,8 @@
    "dir": "over",
    "line": 14.5,
    "p": 0.852,
-   "mu": 27.12
+   "mu": 27.12,
+   "safe": false
   },
   {
    "pid": "acb-paverge-acb-leyma-coruna",
@@ -9706,7 +9814,8 @@
    "dir": "under",
    "line": 40.5,
    "p": 0.858,
-   "mu": 27.12
+   "mu": 27.12,
+   "safe": false
   },
   {
    "pid": "acb-paverge-acb-leyma-coruna",
@@ -9716,7 +9825,8 @@
    "dir": "over",
    "line": 16.5,
    "p": 0.864,
-   "mu": 31.56
+   "mu": 31.56,
+   "safe": false
   },
   {
    "pid": "acb-paverge-acb-leyma-coruna",
@@ -9726,7 +9836,8 @@
    "dir": "under",
    "line": 46.5,
    "p": 0.852,
-   "mu": 31.56
+   "mu": 31.56,
+   "safe": false
   },
   {
    "pid": "acb-paverge-acb-leyma-coruna",
@@ -9736,7 +9847,8 @@
    "dir": "over",
    "line": 5.5,
    "p": 0.874,
-   "mu": 10.79
+   "mu": 10.79,
+   "safe": false
   },
   {
    "pid": "acb-paverge-acb-leyma-coruna",
@@ -9746,7 +9858,8 @@
    "dir": "under",
    "line": 16.5,
    "p": 0.877,
-   "mu": 10.79
+   "mu": 10.79,
+   "safe": false
   },
   {
    "pid": "acb-pcpacheco-acb-leyma-coruna",
@@ -9756,7 +9869,8 @@
    "dir": "under",
    "line": 15.5,
    "p": 0.866,
-   "mu": 9.51
+   "mu": 9.51,
+   "safe": false
   },
   {
    "pid": "acb-pcpacheco-acb-leyma-coruna",
@@ -9766,7 +9880,8 @@
    "dir": "under",
    "line": 3.5,
    "p": 0.881,
-   "mu": 1.77
+   "mu": 1.77,
+   "safe": false
   },
   {
    "pid": "acb-pcpacheco-acb-leyma-coruna",
@@ -9776,7 +9891,8 @@
    "dir": "under",
    "line": 5.5,
    "p": 0.899,
-   "mu": 2.92
+   "mu": 2.92,
+   "safe": false
   },
   {
    "pid": "acb-pcpacheco-acb-leyma-coruna",
@@ -9786,7 +9902,8 @@
    "dir": "under",
    "line": 3.5,
    "p": 0.918,
-   "mu": 1.42
+   "mu": 1.42,
+   "safe": false
   },
   {
    "pid": "acb-pcpacheco-acb-leyma-coruna",
@@ -9796,7 +9913,8 @@
    "dir": "under",
    "line": 21.5,
    "p": 0.864,
-   "mu": 14.2
+   "mu": 14.2,
+   "safe": false
   },
   {
    "pid": "acb-pcpacheco-acb-leyma-coruna",
@@ -9806,7 +9924,8 @@
    "dir": "under",
    "line": 17.5,
    "p": 0.859,
-   "mu": 11.28
+   "mu": 11.28,
+   "safe": false
   },
   {
    "pid": "acb-pcpacheco-acb-leyma-coruna",
@@ -9816,7 +9935,8 @@
    "dir": "under",
    "line": 19.5,
    "p": 0.867,
-   "mu": 12.43
+   "mu": 12.43,
+   "safe": false
   },
   {
    "pid": "acb-pcpacheco-acb-leyma-coruna",
@@ -9826,7 +9946,8 @@
    "dir": "under",
    "line": 7.5,
    "p": 0.856,
-   "mu": 4.69
+   "mu": 4.69,
+   "safe": false
   },
   {
    "pid": "acb-pluleckas-acb-leyma-coruna",
@@ -9836,7 +9957,8 @@
    "dir": "under",
    "line": 15.5,
    "p": 0.855,
-   "mu": 9.75
+   "mu": 9.75,
+   "safe": false
   },
   {
    "pid": "acb-pluleckas-acb-leyma-coruna",
@@ -9846,7 +9968,8 @@
    "dir": "over",
    "line": 2.5,
    "p": 0.893,
-   "mu": 6.13
+   "mu": 6.13,
+   "safe": false
   },
   {
    "pid": "acb-pluleckas-acb-leyma-coruna",
@@ -9856,7 +9979,8 @@
    "dir": "under",
    "line": 9.5,
    "p": 0.859,
-   "mu": 6.13
+   "mu": 6.13,
+   "safe": false
   },
   {
    "pid": "acb-pluleckas-acb-leyma-coruna",
@@ -9866,7 +9990,8 @@
    "dir": "under",
    "line": 2.5,
    "p": 0.942,
-   "mu": 0.83
+   "mu": 0.83,
+   "safe": false
   },
   {
    "pid": "acb-pluleckas-acb-leyma-coruna",
@@ -9876,7 +10001,8 @@
    "dir": "under",
    "line": 2.5,
    "p": 0.909,
-   "mu": 0.96
+   "mu": 0.96,
+   "safe": false
   },
   {
    "pid": "acb-pluleckas-acb-leyma-coruna",
@@ -9886,7 +10012,8 @@
    "dir": "under",
    "line": 25.5,
    "p": 0.873,
-   "mu": 16.7
+   "mu": 16.7,
+   "safe": false
   },
   {
    "pid": "acb-pluleckas-acb-leyma-coruna",
@@ -9896,7 +10023,8 @@
    "dir": "over",
    "line": 7.5,
    "p": 0.875,
-   "mu": 15.87
+   "mu": 15.87,
+   "safe": false
   },
   {
    "pid": "acb-pluleckas-acb-leyma-coruna",
@@ -9906,7 +10034,8 @@
    "dir": "under",
    "line": 24.5,
    "p": 0.865,
-   "mu": 15.87
+   "mu": 15.87,
+   "safe": false
   },
   {
    "pid": "acb-pluleckas-acb-leyma-coruna",
@@ -9916,7 +10045,8 @@
    "dir": "under",
    "line": 16.5,
    "p": 0.86,
-   "mu": 10.57
+   "mu": 10.57,
+   "safe": false
   },
   {
    "pid": "acb-pluleckas-acb-leyma-coruna",
@@ -9926,7 +10056,8 @@
    "dir": "under",
    "line": 11.5,
    "p": 0.895,
-   "mu": 6.95
+   "mu": 6.95,
+   "safe": false
   },
   {
    "pid": "acb-pdradoncic-acb-leyma-coruna",
@@ -9936,7 +10067,8 @@
    "dir": "under",
    "line": 11.5,
    "p": 0.864,
-   "mu": 6.93
+   "mu": 6.93,
+   "safe": false
   },
   {
    "pid": "acb-pdradoncic-acb-leyma-coruna",
@@ -9946,7 +10078,8 @@
    "dir": "over",
    "line": 1.5,
    "p": 0.856,
-   "mu": 3.87
+   "mu": 3.87,
+   "safe": false
   },
   {
    "pid": "acb-pdradoncic-acb-leyma-coruna",
@@ -9956,7 +10089,8 @@
    "dir": "under",
    "line": 6.5,
    "p": 0.87,
-   "mu": 3.87
+   "mu": 3.87,
+   "safe": false
   },
   {
    "pid": "acb-pdradoncic-acb-leyma-coruna",
@@ -9966,7 +10100,8 @@
    "dir": "under",
    "line": 3.5,
    "p": 0.865,
-   "mu": 1.87
+   "mu": 1.87,
+   "safe": false
   },
   {
    "pid": "acb-pdradoncic-acb-leyma-coruna",
@@ -9976,7 +10111,8 @@
    "dir": "under",
    "line": 1.5,
    "p": 0.984,
-   "mu": 0.17
+   "mu": 0.17,
+   "safe": false
   },
   {
    "pid": "acb-pdradoncic-acb-leyma-coruna",
@@ -9986,7 +10122,8 @@
    "dir": "under",
    "line": 19.5,
    "p": 0.869,
-   "mu": 12.67
+   "mu": 12.67,
+   "safe": false
   },
   {
    "pid": "acb-pdradoncic-acb-leyma-coruna",
@@ -9996,7 +10133,8 @@
    "dir": "under",
    "line": 17.5,
    "p": 0.879,
-   "mu": 10.8
+   "mu": 10.8,
+   "safe": false
   },
   {
    "pid": "acb-pdradoncic-acb-leyma-coruna",
@@ -10006,7 +10144,8 @@
    "dir": "under",
    "line": 14.5,
    "p": 0.88,
-   "mu": 8.8
+   "mu": 8.8,
+   "safe": false
   },
   {
    "pid": "acb-pdradoncic-acb-leyma-coruna",
@@ -10016,7 +10155,8 @@
    "dir": "under",
    "line": 9.5,
    "p": 0.885,
-   "mu": 5.74
+   "mu": 5.74,
+   "safe": false
   },
   {
    "pid": "acb-ppjorgensen-acb-leyma-coruna",
@@ -10026,7 +10166,8 @@
    "dir": "under",
    "line": 15.5,
    "p": 0.859,
-   "mu": 9.66
+   "mu": 9.66,
+   "safe": false
   },
   {
    "pid": "acb-ppjorgensen-acb-leyma-coruna",
@@ -10036,7 +10177,8 @@
    "dir": "under",
    "line": 4.5,
    "p": 0.915,
-   "mu": 2.15
+   "mu": 2.15,
+   "safe": false
   },
   {
    "pid": "acb-ppjorgensen-acb-leyma-coruna",
@@ -10046,7 +10188,8 @@
    "dir": "under",
    "line": 2.5,
    "p": 0.875,
-   "mu": 1.18
+   "mu": 1.18,
+   "safe": false
   },
   {
    "pid": "acb-ppjorgensen-acb-leyma-coruna",
@@ -10056,7 +10199,8 @@
    "dir": "under",
    "line": 3.5,
    "p": 0.882,
-   "mu": 1.67
+   "mu": 1.67,
+   "safe": false
   },
   {
    "pid": "acb-ppjorgensen-acb-leyma-coruna",
@@ -10066,7 +10210,8 @@
    "dir": "under",
    "line": 19.5,
    "p": 0.856,
-   "mu": 12.99
+   "mu": 12.99,
+   "safe": false
   },
   {
    "pid": "acb-ppjorgensen-acb-leyma-coruna",
@@ -10076,7 +10221,8 @@
    "dir": "under",
    "line": 18.5,
    "p": 0.865,
-   "mu": 11.81
+   "mu": 11.81,
+   "safe": false
   },
   {
    "pid": "acb-ppjorgensen-acb-leyma-coruna",
@@ -10086,7 +10232,8 @@
    "dir": "under",
    "line": 17.5,
    "p": 0.877,
-   "mu": 10.84
+   "mu": 10.84,
+   "safe": false
   },
   {
    "pid": "acb-ppjorgensen-acb-leyma-coruna",
@@ -10096,7 +10243,8 @@
    "dir": "under",
    "line": 5.5,
    "p": 0.851,
-   "mu": 3.32
+   "mu": 3.32,
+   "safe": false
   },
   {
    "pid": "acb-ptdimsa-acb-leyma-coruna",
@@ -10106,7 +10254,8 @@
    "dir": "under",
    "line": 13.5,
    "p": 0.872,
-   "mu": 8.09
+   "mu": 8.09,
+   "safe": false
   },
   {
    "pid": "acb-ptdimsa-acb-leyma-coruna",
@@ -10116,7 +10265,8 @@
    "dir": "under",
    "line": 4.5,
    "p": 0.922,
-   "mu": 2.09
+   "mu": 2.09,
+   "safe": false
   },
   {
    "pid": "acb-ptdimsa-acb-leyma-coruna",
@@ -10126,7 +10276,8 @@
    "dir": "under",
    "line": 2.5,
    "p": 0.881,
-   "mu": 1.15
+   "mu": 1.15,
+   "safe": false
   },
   {
    "pid": "acb-ptdimsa-acb-leyma-coruna",
@@ -10136,7 +10287,8 @@
    "dir": "under",
    "line": 3.5,
    "p": 0.868,
-   "mu": 1.75
+   "mu": 1.75,
+   "safe": false
   },
   {
    "pid": "acb-ptdimsa-acb-leyma-coruna",
@@ -10146,7 +10298,8 @@
    "dir": "under",
    "line": 17.5,
    "p": 0.867,
-   "mu": 11.33
+   "mu": 11.33,
+   "safe": false
   },
   {
    "pid": "acb-ptdimsa-acb-leyma-coruna",
@@ -10156,7 +10309,8 @@
    "dir": "under",
    "line": 16.5,
    "p": 0.877,
-   "mu": 10.18
+   "mu": 10.18,
+   "safe": false
   },
   {
    "pid": "acb-ptdimsa-acb-leyma-coruna",
@@ -10166,7 +10320,8 @@
    "dir": "under",
    "line": 14.5,
    "p": 0.858,
-   "mu": 9.24
+   "mu": 9.24,
+   "safe": false
   },
   {
    "pid": "acb-ptdimsa-acb-leyma-coruna",
@@ -10176,7 +10331,8 @@
    "dir": "under",
    "line": 5.5,
    "p": 0.861,
-   "mu": 3.24
+   "mu": 3.24,
+   "safe": false
   },
   {
    "pid": "acb-pgconditt-acb-leyma-coruna",
@@ -10186,7 +10342,8 @@
    "dir": "over",
    "line": 4.5,
    "p": 0.874,
-   "mu": 10.94
+   "mu": 10.94,
+   "safe": false
   },
   {
    "pid": "acb-pgconditt-acb-leyma-coruna",
@@ -10196,7 +10353,8 @@
    "dir": "under",
    "line": 17.5,
    "p": 0.861,
-   "mu": 10.94
+   "mu": 10.94,
+   "safe": false
   },
   {
    "pid": "acb-pgconditt-acb-leyma-coruna",
@@ -10206,7 +10364,8 @@
    "dir": "over",
    "line": 1.5,
    "p": 0.902,
-   "mu": 4.53
+   "mu": 4.53,
+   "safe": false
   },
   {
    "pid": "acb-pgconditt-acb-leyma-coruna",
@@ -10216,7 +10375,8 @@
    "dir": "under",
    "line": 7.5,
    "p": 0.874,
-   "mu": 4.53
+   "mu": 4.53,
+   "safe": false
   },
   {
    "pid": "acb-pgconditt-acb-leyma-coruna",
@@ -10226,7 +10386,8 @@
    "dir": "under",
    "line": 2.5,
    "p": 0.929,
-   "mu": 0.9
+   "mu": 0.9,
+   "safe": false
   },
   {
    "pid": "acb-pgconditt-acb-leyma-coruna",
@@ -10236,7 +10397,8 @@
    "dir": "under",
    "line": 0.5,
    "p": 0.906,
-   "mu": 0.1
+   "mu": 0.1,
+   "safe": false
   },
   {
    "pid": "acb-pgconditt-acb-leyma-coruna",
@@ -10246,7 +10408,8 @@
    "dir": "under",
    "line": 24.5,
    "p": 0.861,
-   "mu": 16.37
+   "mu": 16.37,
+   "safe": false
   },
   {
    "pid": "acb-pgconditt-acb-leyma-coruna",
@@ -10256,7 +10419,8 @@
    "dir": "over",
    "line": 7.5,
    "p": 0.866,
-   "mu": 15.47
+   "mu": 15.47,
+   "safe": false
   },
   {
    "pid": "acb-pgconditt-acb-leyma-coruna",
@@ -10266,7 +10430,8 @@
    "dir": "under",
    "line": 23.5,
    "p": 0.856,
-   "mu": 15.47
+   "mu": 15.47,
+   "safe": false
   },
   {
    "pid": "acb-pgconditt-acb-leyma-coruna",
@@ -10276,7 +10441,8 @@
    "dir": "under",
    "line": 18.5,
    "p": 0.864,
-   "mu": 11.84
+   "mu": 11.84,
+   "safe": false
   },
   {
    "pid": "acb-pgconditt-acb-leyma-coruna",
@@ -10286,7 +10452,8 @@
    "dir": "under",
    "line": 8.5,
    "p": 0.854,
-   "mu": 5.43
+   "mu": 5.43,
+   "safe": false
   },
   {
    "pid": "acb-pjdiaz-acb-leyma-coruna",
@@ -10296,7 +10463,8 @@
    "dir": "under",
    "line": 10.5,
    "p": 0.855,
-   "mu": 6.42
+   "mu": 6.42,
+   "safe": false
   },
   {
    "pid": "acb-pjdiaz-acb-leyma-coruna",
@@ -10306,7 +10474,8 @@
    "dir": "under",
    "line": 5.5,
    "p": 0.915,
-   "mu": 2.77
+   "mu": 2.77,
+   "safe": false
   },
   {
    "pid": "acb-pjdiaz-acb-leyma-coruna",
@@ -10316,7 +10485,8 @@
    "dir": "under",
    "line": 1.5,
    "p": 0.868,
-   "mu": 0.62
+   "mu": 0.62,
+   "safe": false
   },
   {
    "pid": "acb-pjdiaz-acb-leyma-coruna",
@@ -10326,7 +10496,8 @@
    "dir": "under",
    "line": 2.5,
    "p": 0.85,
-   "mu": 1.24
+   "mu": 1.24,
+   "safe": false
   },
   {
    "pid": "acb-pjdiaz-acb-leyma-coruna",
@@ -10336,7 +10507,8 @@
    "dir": "under",
    "line": 15.5,
    "p": 0.874,
-   "mu": 9.81
+   "mu": 9.81,
+   "safe": false
   },
   {
    "pid": "acb-pjdiaz-acb-leyma-coruna",
@@ -10346,7 +10518,8 @@
    "dir": "under",
    "line": 14.5,
    "p": 0.861,
-   "mu": 9.19
+   "mu": 9.19,
+   "safe": false
   },
   {
    "pid": "acb-pjdiaz-acb-leyma-coruna",
@@ -10356,7 +10529,8 @@
    "dir": "under",
    "line": 11.5,
    "p": 0.868,
-   "mu": 7.04
+   "mu": 7.04,
+   "safe": false
   },
   {
    "pid": "acb-pjdiaz-acb-leyma-coruna",
@@ -10366,7 +10540,8 @@
    "dir": "under",
    "line": 6.5,
    "p": 0.913,
-   "mu": 3.39
+   "mu": 3.39,
+   "safe": false
   },
   {
    "pid": "acb-pksilins-acb-leyma-coruna",
@@ -10376,7 +10551,8 @@
    "dir": "under",
    "line": 13.5,
    "p": 0.877,
-   "mu": 7.99
+   "mu": 7.99,
+   "safe": false
   },
   {
    "pid": "acb-pksilins-acb-leyma-coruna",
@@ -10386,7 +10562,8 @@
    "dir": "under",
    "line": 3.5,
    "p": 0.908,
-   "mu": 1.59
+   "mu": 1.59,
+   "safe": false
   },
   {
    "pid": "acb-pksilins-acb-leyma-coruna",
@@ -10396,7 +10573,8 @@
    "dir": "under",
    "line": 1.5,
    "p": 0.914,
-   "mu": 0.48
+   "mu": 0.48,
+   "safe": false
   },
   {
    "pid": "acb-pksilins-acb-leyma-coruna",
@@ -10406,7 +10584,8 @@
    "dir": "under",
    "line": 1.5,
    "p": 0.886,
-   "mu": 0.55
+   "mu": 0.55,
+   "safe": false
   },
   {
    "pid": "acb-pksilins-acb-leyma-coruna",
@@ -10416,7 +10595,8 @@
    "dir": "under",
    "line": 15.5,
    "p": 0.861,
-   "mu": 10.06
+   "mu": 10.06,
+   "safe": false
   },
   {
    "pid": "acb-pksilins-acb-leyma-coruna",
@@ -10426,7 +10606,8 @@
    "dir": "under",
    "line": 15.5,
    "p": 0.874,
-   "mu": 9.59
+   "mu": 9.59,
+   "safe": false
   },
   {
    "pid": "acb-pksilins-acb-leyma-coruna",
@@ -10436,7 +10617,8 @@
    "dir": "under",
    "line": 13.5,
    "p": 0.863,
-   "mu": 8.47
+   "mu": 8.47,
+   "safe": false
   },
   {
    "pid": "acb-pksilins-acb-leyma-coruna",
@@ -10446,7 +10628,8 @@
    "dir": "under",
    "line": 4.5,
    "p": 0.922,
-   "mu": 2.07
+   "mu": 2.07,
+   "safe": false
   },
   {
    "pid": "acb-pdcuevas-acb-leyma-coruna",
@@ -10456,7 +10639,8 @@
    "dir": "under",
    "line": 6.5,
    "p": 0.881,
-   "mu": 3.51
+   "mu": 3.51,
+   "safe": false
   },
   {
    "pid": "acb-pdcuevas-acb-leyma-coruna",
@@ -10466,7 +10650,8 @@
    "dir": "under",
    "line": 4.5,
    "p": 0.897,
-   "mu": 2.3
+   "mu": 2.3,
+   "safe": false
   },
   {
    "pid": "acb-pdcuevas-acb-leyma-coruna",
@@ -10476,7 +10661,8 @@
    "dir": "under",
    "line": 3.5,
    "p": 0.855,
-   "mu": 1.92
+   "mu": 1.92,
+   "safe": false
   },
   {
    "pid": "acb-pdcuevas-acb-leyma-coruna",
@@ -10486,7 +10672,8 @@
    "dir": "under",
    "line": 1.5,
    "p": 0.936,
-   "mu": 0.38
+   "mu": 0.38,
+   "safe": false
   },
   {
    "pid": "acb-pdcuevas-acb-leyma-coruna",
@@ -10496,7 +10683,8 @@
    "dir": "under",
    "line": 12.5,
    "p": 0.875,
-   "mu": 7.73
+   "mu": 7.73,
+   "safe": false
   },
   {
    "pid": "acb-pdcuevas-acb-leyma-coruna",
@@ -10506,7 +10694,8 @@
    "dir": "under",
    "line": 9.5,
    "p": 0.86,
-   "mu": 5.81
+   "mu": 5.81,
+   "safe": false
   },
   {
    "pid": "acb-pdcuevas-acb-leyma-coruna",
@@ -10516,7 +10705,8 @@
    "dir": "under",
    "line": 9.5,
    "p": 0.887,
-   "mu": 5.43
+   "mu": 5.43,
+   "safe": false
   },
   {
    "pid": "acb-pdcuevas-acb-leyma-coruna",
@@ -10526,7 +10716,8 @@
    "dir": "under",
    "line": 7.5,
    "p": 0.898,
-   "mu": 4.22
+   "mu": 4.22,
+   "safe": false
   }
  ],
  "market": null,

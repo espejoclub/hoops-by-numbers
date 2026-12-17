@@ -2,8 +2,8 @@
  "id": "acb-105500",
  "league": "acb",
  "date": "2026-12-27T18:00:00Z",
- "made_at": "2026-12-17T00:42:51Z",
- "model": "1.6",
+ "made_at": "2026-12-17T00:49:41Z",
+ "model": "1.7",
  "home": "acb-barca",
  "away": "acb-real-madrid",
  "win": {
@@ -4665,441 +4665,6 @@
   ],
   "away": [
    {
-    "id": "acb-pjpradilla-acb-real-madrid",
-    "name": "J. Pradilla",
-    "min": 20.1,
-    "gp": 12,
-    "season": {
-     "pts": 9.3,
-     "reb": 6.2,
-     "ast": 1.2,
-     "fg3m": 0.9,
-     "min": 20.2
-    },
-    "last10": [
-     {
-      "date": "2026-10-11T17:00:00Z",
-      "min": 17.9,
-      "pts": 10,
-      "reb": 9,
-      "ast": 1,
-      "fg3m": 0
-     },
-     {
-      "date": "2026-10-18T17:00:00Z",
-      "min": 22.4,
-      "pts": 7,
-      "reb": 9,
-      "ast": 0,
-      "fg3m": 0
-     },
-     {
-      "date": "2026-10-25T18:00:00Z",
-      "min": 16.2,
-      "pts": 7,
-      "reb": 5,
-      "ast": 2,
-      "fg3m": 1
-     },
-     {
-      "date": "2026-11-01T18:00:00Z",
-      "min": 20.6,
-      "pts": 9,
-      "reb": 9,
-      "ast": 3,
-      "fg3m": 1
-     },
-     {
-      "date": "2026-11-08T18:00:00Z",
-      "min": 24.9,
-      "pts": 15,
-      "reb": 7,
-      "ast": 0,
-      "fg3m": 1
-     },
-     {
-      "date": "2026-11-15T18:00:00Z",
-      "min": 16.4,
-      "pts": 4,
-      "reb": 4,
-      "ast": 2,
-      "fg3m": 0
-     },
-     {
-      "date": "2026-11-22T18:00:00Z",
-      "min": 28.2,
-      "pts": 11,
-      "reb": 8,
-      "ast": 3,
-      "fg3m": 2
-     },
-     {
-      "date": "2026-12-06T18:00:00Z",
-      "min": 17.8,
-      "pts": 11,
-      "reb": 5,
-      "ast": 1,
-      "fg3m": 1
-     },
-     {
-      "date": "2026-12-08T18:00:00Z",
-      "min": 19.9,
-      "pts": 13,
-      "reb": 4,
-      "ast": 0,
-      "fg3m": 2
-     },
-     {
-      "date": "2026-12-12T18:00:00Z",
-      "min": 17.6,
-      "pts": 10,
-      "reb": 5,
-      "ast": 1,
-      "fg3m": 2
-     }
-    ],
-    "stats": {
-     "pts": {
-      "mu": 9.28,
-      "alpha": 0.22,
-      "call": null,
-      "call_hits": null,
-      "under": {
-       "line": 15.5,
-       "p": 0.877
-      },
-      "under_hits": 10,
-      "ms": [
-       {
-        "x": 5,
-        "p": 0.818
-       },
-       {
-        "x": 10,
-        "p": 0.42
-       },
-       {
-        "x": 15,
-        "p": 0.155
-       },
-       {
-        "x": 20,
-        "p": 0.046
-       },
-       {
-        "x": 25,
-        "p": 0.012
-       },
-       {
-        "x": 30,
-        "p": 0.003
-       },
-       {
-        "x": 35,
-        "p": 0.001
-       },
-       {
-        "x": 40,
-        "p": 0.0
-       }
-      ]
-     },
-     "reb": {
-      "mu": 5.7,
-      "alpha": 0.1,
-      "call": {
-       "line": 2.5,
-       "p": 0.869
-      },
-      "call_hits": 10,
-      "under": {
-       "line": 9.5,
-       "p": 0.892
-      },
-      "under_hits": 10,
-      "ms": [
-       {
-        "x": 2,
-        "p": 0.949
-       },
-       {
-        "x": 4,
-        "p": 0.753
-       },
-       {
-        "x": 6,
-        "p": 0.478
-       },
-       {
-        "x": 8,
-        "p": 0.247
-       },
-       {
-        "x": 10,
-        "p": 0.108
-       },
-       {
-        "x": 12,
-        "p": 0.041
-       },
-       {
-        "x": 14,
-        "p": 0.014
-       }
-      ]
-     },
-     "ast": {
-      "mu": 1.28,
-      "alpha": 0.1,
-      "call": null,
-      "call_hits": null,
-      "under": {
-       "line": 2.5,
-       "p": 0.852
-      },
-      "under_hits": 8,
-      "ms": [
-       {
-        "x": 2,
-        "p": 0.361
-       },
-       {
-        "x": 4,
-        "p": 0.052
-       },
-       {
-        "x": 6,
-        "p": 0.004
-       },
-       {
-        "x": 8,
-        "p": 0.0
-       },
-       {
-        "x": 10,
-        "p": 0.0
-       },
-       {
-        "x": 12,
-        "p": 0.0
-       }
-      ]
-     },
-     "fg3m": {
-      "mu": 0.98,
-      "alpha": 0.25,
-      "call": null,
-      "call_hits": null,
-      "under": {
-       "line": 2.5,
-       "p": 0.905
-      },
-      "under_hits": 10,
-      "ms": [
-       {
-        "x": 1,
-        "p": 0.584
-       },
-       {
-        "x": 2,
-        "p": 0.256
-       },
-       {
-        "x": 3,
-        "p": 0.095
-       },
-       {
-        "x": 4,
-        "p": 0.031
-       },
-       {
-        "x": 5,
-        "p": 0.01
-       },
-       {
-        "x": 6,
-        "p": 0.003
-       }
-      ]
-     },
-     "pra": {
-      "mu": 16.26,
-      "alpha": 0.15,
-      "call": null,
-      "call_hits": null,
-      "under": {
-       "line": 24.5,
-       "p": 0.865
-      },
-      "under_hits": 10,
-      "ms": [
-       {
-        "x": 10,
-        "p": 0.817
-       },
-       {
-        "x": 15,
-        "p": 0.544
-       },
-       {
-        "x": 20,
-        "p": 0.294
-       },
-       {
-        "x": 25,
-        "p": 0.135
-       },
-       {
-        "x": 30,
-        "p": 0.055
-       },
-       {
-        "x": 35,
-        "p": 0.02
-       },
-       {
-        "x": 40,
-        "p": 0.007
-       },
-       {
-        "x": 45,
-        "p": 0.002
-       },
-       {
-        "x": 50,
-        "p": 0.001
-       }
-      ]
-     },
-     "pr": {
-      "mu": 14.98,
-      "alpha": 0.18,
-      "call": {
-       "line": 7.5,
-       "p": 0.854
-      },
-      "call_hits": 10,
-      "under": {
-       "line": 23.5,
-       "p": 0.872
-      },
-      "under_hits": 10,
-      "ms": [
-       {
-        "x": 10,
-        "p": 0.753
-       },
-       {
-        "x": 15,
-        "p": 0.468
-       },
-       {
-        "x": 20,
-        "p": 0.241
-       },
-       {
-        "x": 25,
-        "p": 0.108
-       },
-       {
-        "x": 30,
-        "p": 0.043
-       },
-       {
-        "x": 35,
-        "p": 0.016
-       },
-       {
-        "x": 40,
-        "p": 0.006
-       }
-      ]
-     },
-     "pa": {
-      "mu": 10.56,
-      "alpha": 0.18,
-      "call": null,
-      "call_hits": null,
-      "under": {
-       "line": 16.5,
-       "p": 0.86
-      },
-      "under_hits": 10,
-      "ms": [
-       {
-        "x": 10,
-        "p": 0.52
-       },
-       {
-        "x": 15,
-        "p": 0.215
-       },
-       {
-        "x": 20,
-        "p": 0.069
-       },
-       {
-        "x": 25,
-        "p": 0.019
-       },
-       {
-        "x": 30,
-        "p": 0.005
-       },
-       {
-        "x": 35,
-        "p": 0.001
-       },
-       {
-        "x": 40,
-        "p": 0.0
-       }
-      ]
-     },
-     "ra": {
-      "mu": 6.98,
-      "alpha": 0.11,
-      "call": null,
-      "call_hits": null,
-      "under": {
-       "line": 11.5,
-       "p": 0.894
-      },
-      "under_hits": 9,
-      "ms": [
-       {
-        "x": 4,
-        "p": 0.845
-       },
-       {
-        "x": 6,
-        "p": 0.626
-       },
-       {
-        "x": 8,
-        "p": 0.395
-       },
-       {
-        "x": 10,
-        "p": 0.217
-       },
-       {
-        "x": 12,
-        "p": 0.106
-       },
-       {
-        "x": 14,
-        "p": 0.047
-       },
-       {
-        "x": 16,
-        "p": 0.019
-       }
-      ]
-     }
-    }
-   },
-   {
     "id": "acb-pluwawucabarrot-acb-real-madrid",
     "name": "Luwawu-Cabarrot",
     "min": 20.1,
@@ -5532,6 +5097,441 @@
        {
         "x": 16,
         "p": 0.001
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "acb-pjpradilla-acb-real-madrid",
+    "name": "J. Pradilla",
+    "min": 20.1,
+    "gp": 12,
+    "season": {
+     "pts": 9.3,
+     "reb": 6.2,
+     "ast": 1.2,
+     "fg3m": 0.9,
+     "min": 20.2
+    },
+    "last10": [
+     {
+      "date": "2026-10-11T17:00:00Z",
+      "min": 17.9,
+      "pts": 10,
+      "reb": 9,
+      "ast": 1,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-10-18T17:00:00Z",
+      "min": 22.4,
+      "pts": 7,
+      "reb": 9,
+      "ast": 0,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-10-25T18:00:00Z",
+      "min": 16.2,
+      "pts": 7,
+      "reb": 5,
+      "ast": 2,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-11-01T18:00:00Z",
+      "min": 20.6,
+      "pts": 9,
+      "reb": 9,
+      "ast": 3,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-11-08T18:00:00Z",
+      "min": 24.9,
+      "pts": 15,
+      "reb": 7,
+      "ast": 0,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-11-15T18:00:00Z",
+      "min": 16.4,
+      "pts": 4,
+      "reb": 4,
+      "ast": 2,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-22T18:00:00Z",
+      "min": 28.2,
+      "pts": 11,
+      "reb": 8,
+      "ast": 3,
+      "fg3m": 2
+     },
+     {
+      "date": "2026-12-06T18:00:00Z",
+      "min": 17.8,
+      "pts": 11,
+      "reb": 5,
+      "ast": 1,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-12-08T18:00:00Z",
+      "min": 19.9,
+      "pts": 13,
+      "reb": 4,
+      "ast": 0,
+      "fg3m": 2
+     },
+     {
+      "date": "2026-12-12T18:00:00Z",
+      "min": 17.6,
+      "pts": 10,
+      "reb": 5,
+      "ast": 1,
+      "fg3m": 2
+     }
+    ],
+    "stats": {
+     "pts": {
+      "mu": 9.28,
+      "alpha": 0.22,
+      "call": null,
+      "call_hits": null,
+      "under": {
+       "line": 15.5,
+       "p": 0.877
+      },
+      "under_hits": 10,
+      "ms": [
+       {
+        "x": 5,
+        "p": 0.818
+       },
+       {
+        "x": 10,
+        "p": 0.42
+       },
+       {
+        "x": 15,
+        "p": 0.155
+       },
+       {
+        "x": 20,
+        "p": 0.046
+       },
+       {
+        "x": 25,
+        "p": 0.012
+       },
+       {
+        "x": 30,
+        "p": 0.003
+       },
+       {
+        "x": 35,
+        "p": 0.001
+       },
+       {
+        "x": 40,
+        "p": 0.0
+       }
+      ]
+     },
+     "reb": {
+      "mu": 5.7,
+      "alpha": 0.1,
+      "call": {
+       "line": 2.5,
+       "p": 0.869
+      },
+      "call_hits": 10,
+      "under": {
+       "line": 9.5,
+       "p": 0.892
+      },
+      "under_hits": 10,
+      "ms": [
+       {
+        "x": 2,
+        "p": 0.949
+       },
+       {
+        "x": 4,
+        "p": 0.753
+       },
+       {
+        "x": 6,
+        "p": 0.478
+       },
+       {
+        "x": 8,
+        "p": 0.247
+       },
+       {
+        "x": 10,
+        "p": 0.108
+       },
+       {
+        "x": 12,
+        "p": 0.041
+       },
+       {
+        "x": 14,
+        "p": 0.014
+       }
+      ]
+     },
+     "ast": {
+      "mu": 1.28,
+      "alpha": 0.1,
+      "call": null,
+      "call_hits": null,
+      "under": {
+       "line": 2.5,
+       "p": 0.852
+      },
+      "under_hits": 8,
+      "ms": [
+       {
+        "x": 2,
+        "p": 0.361
+       },
+       {
+        "x": 4,
+        "p": 0.052
+       },
+       {
+        "x": 6,
+        "p": 0.004
+       },
+       {
+        "x": 8,
+        "p": 0.0
+       },
+       {
+        "x": 10,
+        "p": 0.0
+       },
+       {
+        "x": 12,
+        "p": 0.0
+       }
+      ]
+     },
+     "fg3m": {
+      "mu": 0.98,
+      "alpha": 0.25,
+      "call": null,
+      "call_hits": null,
+      "under": {
+       "line": 2.5,
+       "p": 0.905
+      },
+      "under_hits": 10,
+      "ms": [
+       {
+        "x": 1,
+        "p": 0.584
+       },
+       {
+        "x": 2,
+        "p": 0.256
+       },
+       {
+        "x": 3,
+        "p": 0.095
+       },
+       {
+        "x": 4,
+        "p": 0.031
+       },
+       {
+        "x": 5,
+        "p": 0.01
+       },
+       {
+        "x": 6,
+        "p": 0.003
+       }
+      ]
+     },
+     "pra": {
+      "mu": 16.26,
+      "alpha": 0.15,
+      "call": null,
+      "call_hits": null,
+      "under": {
+       "line": 24.5,
+       "p": 0.865
+      },
+      "under_hits": 10,
+      "ms": [
+       {
+        "x": 10,
+        "p": 0.817
+       },
+       {
+        "x": 15,
+        "p": 0.544
+       },
+       {
+        "x": 20,
+        "p": 0.294
+       },
+       {
+        "x": 25,
+        "p": 0.135
+       },
+       {
+        "x": 30,
+        "p": 0.055
+       },
+       {
+        "x": 35,
+        "p": 0.02
+       },
+       {
+        "x": 40,
+        "p": 0.007
+       },
+       {
+        "x": 45,
+        "p": 0.002
+       },
+       {
+        "x": 50,
+        "p": 0.001
+       }
+      ]
+     },
+     "pr": {
+      "mu": 14.98,
+      "alpha": 0.18,
+      "call": {
+       "line": 7.5,
+       "p": 0.854
+      },
+      "call_hits": 10,
+      "under": {
+       "line": 23.5,
+       "p": 0.872
+      },
+      "under_hits": 10,
+      "ms": [
+       {
+        "x": 10,
+        "p": 0.753
+       },
+       {
+        "x": 15,
+        "p": 0.468
+       },
+       {
+        "x": 20,
+        "p": 0.241
+       },
+       {
+        "x": 25,
+        "p": 0.108
+       },
+       {
+        "x": 30,
+        "p": 0.043
+       },
+       {
+        "x": 35,
+        "p": 0.016
+       },
+       {
+        "x": 40,
+        "p": 0.006
+       }
+      ]
+     },
+     "pa": {
+      "mu": 10.56,
+      "alpha": 0.18,
+      "call": null,
+      "call_hits": null,
+      "under": {
+       "line": 16.5,
+       "p": 0.86
+      },
+      "under_hits": 10,
+      "ms": [
+       {
+        "x": 10,
+        "p": 0.52
+       },
+       {
+        "x": 15,
+        "p": 0.215
+       },
+       {
+        "x": 20,
+        "p": 0.069
+       },
+       {
+        "x": 25,
+        "p": 0.019
+       },
+       {
+        "x": 30,
+        "p": 0.005
+       },
+       {
+        "x": 35,
+        "p": 0.001
+       },
+       {
+        "x": 40,
+        "p": 0.0
+       }
+      ]
+     },
+     "ra": {
+      "mu": 6.98,
+      "alpha": 0.11,
+      "call": null,
+      "call_hits": null,
+      "under": {
+       "line": 11.5,
+       "p": 0.894
+      },
+      "under_hits": 9,
+      "ms": [
+       {
+        "x": 4,
+        "p": 0.845
+       },
+       {
+        "x": 6,
+        "p": 0.626
+       },
+       {
+        "x": 8,
+        "p": 0.395
+       },
+       {
+        "x": 10,
+        "p": 0.217
+       },
+       {
+        "x": 12,
+        "p": 0.106
+       },
+       {
+        "x": 14,
+        "p": 0.047
+       },
+       {
+        "x": 16,
+        "p": 0.019
        }
       ]
      }
@@ -8929,7 +8929,8 @@
    "dir": "over",
    "line": 4.5,
    "p": 0.853,
-   "mu": 10.22
+   "mu": 10.22,
+   "safe": false
   },
   {
    "pid": "acb-pjparra-acb-barca",
@@ -8939,7 +8940,8 @@
    "dir": "under",
    "line": 16.5,
    "p": 0.864,
-   "mu": 10.22
+   "mu": 10.22,
+   "safe": false
   },
   {
    "pid": "acb-pjparra-acb-barca",
@@ -8949,7 +8951,8 @@
    "dir": "under",
    "line": 6.5,
    "p": 0.898,
-   "mu": 3.59
+   "mu": 3.59,
+   "safe": false
   },
   {
    "pid": "acb-pjparra-acb-barca",
@@ -8959,7 +8962,8 @@
    "dir": "under",
    "line": 3.5,
    "p": 0.936,
-   "mu": 1.39
+   "mu": 1.39,
+   "safe": false
   },
   {
    "pid": "acb-pjparra-acb-barca",
@@ -8969,7 +8973,8 @@
    "dir": "under",
    "line": 3.5,
    "p": 0.918,
-   "mu": 1.42
+   "mu": 1.42,
+   "safe": false
   },
   {
    "pid": "acb-pjparra-acb-barca",
@@ -8979,7 +8984,8 @@
    "dir": "under",
    "line": 22.5,
    "p": 0.853,
-   "mu": 15.2
+   "mu": 15.2,
+   "safe": false
   },
   {
    "pid": "acb-pjparra-acb-barca",
@@ -8989,7 +8995,8 @@
    "dir": "under",
    "line": 21.5,
    "p": 0.866,
-   "mu": 13.81
+   "mu": 13.81,
+   "safe": false
   },
   {
    "pid": "acb-pjparra-acb-barca",
@@ -8999,7 +9006,8 @@
    "dir": "under",
    "line": 18.5,
    "p": 0.873,
-   "mu": 11.61
+   "mu": 11.61,
+   "safe": false
   },
   {
    "pid": "acb-pjparra-acb-barca",
@@ -9009,7 +9017,8 @@
    "dir": "under",
    "line": 8.5,
    "p": 0.891,
-   "mu": 4.98
+   "mu": 4.98,
+   "safe": false
   },
   {
    "pid": "acb-ptmartin-acb-barca",
@@ -9019,7 +9028,8 @@
    "dir": "over",
    "line": 4.5,
    "p": 0.859,
-   "mu": 10.42
+   "mu": 10.42,
+   "safe": false
   },
   {
    "pid": "acb-ptmartin-acb-barca",
@@ -9029,7 +9039,8 @@
    "dir": "under",
    "line": 16.5,
    "p": 0.855,
-   "mu": 10.42
+   "mu": 10.42,
+   "safe": false
   },
   {
    "pid": "acb-ptmartin-acb-barca",
@@ -9039,7 +9050,8 @@
    "dir": "over",
    "line": 2.5,
    "p": 0.858,
-   "mu": 5.53
+   "mu": 5.53,
+   "safe": false
   },
   {
    "pid": "acb-ptmartin-acb-barca",
@@ -9049,7 +9061,8 @@
    "dir": "under",
    "line": 9.5,
    "p": 0.903,
-   "mu": 5.53
+   "mu": 5.53,
+   "safe": false
   },
   {
    "pid": "acb-ptmartin-acb-barca",
@@ -9059,7 +9072,8 @@
    "dir": "under",
    "line": 3.5,
    "p": 0.861,
-   "mu": 1.89
+   "mu": 1.89,
+   "safe": false
   },
   {
    "pid": "acb-ptmartin-acb-barca",
@@ -9069,7 +9083,8 @@
    "dir": "under",
    "line": 3.5,
    "p": 0.901,
-   "mu": 1.54
+   "mu": 1.54,
+   "safe": false
   },
   {
    "pid": "acb-ptmartin-acb-barca",
@@ -9079,7 +9094,8 @@
    "dir": "over",
    "line": 9.5,
    "p": 0.859,
-   "mu": 17.83
+   "mu": 17.83,
+   "safe": false
   },
   {
    "pid": "acb-ptmartin-acb-barca",
@@ -9089,7 +9105,8 @@
    "dir": "under",
    "line": 26.5,
    "p": 0.859,
-   "mu": 17.83
+   "mu": 17.83,
+   "safe": false
   },
   {
    "pid": "acb-ptmartin-acb-barca",
@@ -9099,7 +9116,8 @@
    "dir": "over",
    "line": 7.5,
    "p": 0.876,
-   "mu": 15.94
+   "mu": 15.94,
+   "safe": false
   },
   {
    "pid": "acb-ptmartin-acb-barca",
@@ -9109,7 +9127,8 @@
    "dir": "under",
    "line": 24.5,
    "p": 0.863,
-   "mu": 15.94
+   "mu": 15.94,
+   "safe": false
   },
   {
    "pid": "acb-ptmartin-acb-barca",
@@ -9119,7 +9138,8 @@
    "dir": "under",
    "line": 19.5,
    "p": 0.872,
-   "mu": 12.31
+   "mu": 12.31,
+   "safe": false
   },
   {
    "pid": "acb-ptmartin-acb-barca",
@@ -9129,7 +9149,8 @@
    "dir": "over",
    "line": 3.5,
    "p": 0.869,
-   "mu": 7.41
+   "mu": 7.41,
+   "safe": false
   },
   {
    "pid": "acb-ptmartin-acb-barca",
@@ -9139,7 +9160,8 @@
    "dir": "under",
    "line": 11.5,
    "p": 0.866,
-   "mu": 7.41
+   "mu": 7.41,
+   "safe": false
   },
   {
    "pid": "acb-pjrobinson-acb-barca",
@@ -9149,7 +9171,8 @@
    "dir": "over",
    "line": 5.5,
    "p": 0.855,
-   "mu": 12.21
+   "mu": 12.21,
+   "safe": false
   },
   {
    "pid": "acb-pjrobinson-acb-barca",
@@ -9159,7 +9182,8 @@
    "dir": "under",
    "line": 19.5,
    "p": 0.863,
-   "mu": 12.21
+   "mu": 12.21,
+   "safe": false
   },
   {
    "pid": "acb-pjrobinson-acb-barca",
@@ -9169,7 +9193,8 @@
    "dir": "under",
    "line": 2.5,
    "p": 0.862,
-   "mu": 1.24
+   "mu": 1.24,
+   "safe": false
   },
   {
    "pid": "acb-pjrobinson-acb-barca",
@@ -9179,7 +9204,8 @@
    "dir": "under",
    "line": 6.5,
    "p": 0.896,
-   "mu": 3.61
+   "mu": 3.61,
+   "safe": false
   },
   {
    "pid": "acb-pjrobinson-acb-barca",
@@ -9189,7 +9215,8 @@
    "dir": "under",
    "line": 3.5,
    "p": 0.89,
-   "mu": 1.61
+   "mu": 1.61,
+   "safe": false
   },
   {
    "pid": "acb-pjrobinson-acb-barca",
@@ -9199,7 +9226,8 @@
    "dir": "under",
    "line": 25.5,
    "p": 0.861,
-   "mu": 17.06
+   "mu": 17.06,
+   "safe": false
   },
   {
    "pid": "acb-pjrobinson-acb-barca",
@@ -9209,7 +9237,8 @@
    "dir": "under",
    "line": 20.5,
    "p": 0.854,
-   "mu": 13.45
+   "mu": 13.45,
+   "safe": false
   },
   {
    "pid": "acb-pjrobinson-acb-barca",
@@ -9219,7 +9248,8 @@
    "dir": "over",
    "line": 7.5,
    "p": 0.874,
-   "mu": 15.82
+   "mu": 15.82,
+   "safe": false
   },
   {
    "pid": "acb-pjrobinson-acb-barca",
@@ -9229,7 +9259,8 @@
    "dir": "under",
    "line": 24.5,
    "p": 0.867,
-   "mu": 15.82
+   "mu": 15.82,
+   "safe": false
   },
   {
    "pid": "acb-pjrobinson-acb-barca",
@@ -9239,7 +9270,8 @@
    "dir": "under",
    "line": 8.5,
    "p": 0.901,
-   "mu": 4.85
+   "mu": 4.85,
+   "safe": false
   },
   {
    "pid": "acb-pdbrizuela-acb-barca",
@@ -9249,7 +9281,8 @@
    "dir": "over",
    "line": 4.5,
    "p": 0.866,
-   "mu": 10.64
+   "mu": 10.64,
+   "safe": false
   },
   {
    "pid": "acb-pdbrizuela-acb-barca",
@@ -9259,7 +9292,8 @@
    "dir": "under",
    "line": 17.5,
    "p": 0.873,
-   "mu": 10.64
+   "mu": 10.64,
+   "safe": false
   },
   {
    "pid": "acb-pdbrizuela-acb-barca",
@@ -9269,7 +9303,8 @@
    "dir": "under",
    "line": 4.5,
    "p": 0.93,
-   "mu": 2.01
+   "mu": 2.01,
+   "safe": false
   },
   {
    "pid": "acb-pdbrizuela-acb-barca",
@@ -9279,7 +9314,8 @@
    "dir": "under",
    "line": 4.5,
    "p": 0.905,
-   "mu": 2.23
+   "mu": 2.23,
+   "safe": false
   },
   {
    "pid": "acb-pdbrizuela-acb-barca",
@@ -9289,7 +9325,8 @@
    "dir": "under",
    "line": 3.5,
    "p": 0.891,
-   "mu": 1.6
+   "mu": 1.6,
+   "safe": false
   },
   {
    "pid": "acb-pdbrizuela-acb-barca",
@@ -9299,7 +9336,8 @@
    "dir": "under",
    "line": 22.5,
    "p": 0.864,
-   "mu": 14.87
+   "mu": 14.87,
+   "safe": false
   },
   {
    "pid": "acb-pdbrizuela-acb-barca",
@@ -9309,7 +9347,8 @@
    "dir": "under",
    "line": 19.5,
    "p": 0.859,
-   "mu": 12.65
+   "mu": 12.65,
+   "safe": false
   },
   {
    "pid": "acb-pdbrizuela-acb-barca",
@@ -9319,7 +9358,8 @@
    "dir": "under",
    "line": 20.5,
    "p": 0.876,
-   "mu": 12.87
+   "mu": 12.87,
+   "safe": false
   },
   {
    "pid": "acb-pdbrizuela-acb-barca",
@@ -9329,7 +9369,8 @@
    "dir": "under",
    "line": 7.5,
    "p": 0.897,
-   "mu": 4.23
+   "mu": 4.23,
+   "safe": false
   },
   {
    "pid": "acb-pjminaya-acb-barca",
@@ -9339,7 +9380,8 @@
    "dir": "under",
    "line": 6.5,
    "p": 0.867,
-   "mu": 3.66
+   "mu": 3.66,
+   "safe": false
   },
   {
    "pid": "acb-pjminaya-acb-barca",
@@ -9349,7 +9391,8 @@
    "dir": "under",
    "line": 3.5,
    "p": 0.904,
-   "mu": 1.62
+   "mu": 1.62,
+   "safe": false
   },
   {
    "pid": "acb-pjminaya-acb-barca",
@@ -9359,7 +9402,8 @@
    "dir": "under",
    "line": 2.5,
    "p": 0.901,
-   "mu": 1.05
+   "mu": 1.05,
+   "safe": false
   },
   {
    "pid": "acb-pjminaya-acb-barca",
@@ -9369,7 +9413,8 @@
    "dir": "under",
    "line": 2.5,
    "p": 0.951,
-   "mu": 0.72
+   "mu": 0.72,
+   "safe": false
   },
   {
    "pid": "acb-pjminaya-acb-barca",
@@ -9379,7 +9424,8 @@
    "dir": "under",
    "line": 10.5,
    "p": 0.878,
-   "mu": 6.33
+   "mu": 6.33,
+   "safe": false
   },
   {
    "pid": "acb-pjminaya-acb-barca",
@@ -9389,7 +9435,8 @@
    "dir": "under",
    "line": 9.5,
    "p": 0.897,
-   "mu": 5.28
+   "mu": 5.28,
+   "safe": false
   },
   {
    "pid": "acb-pjminaya-acb-barca",
@@ -9399,7 +9446,8 @@
    "dir": "under",
    "line": 8.5,
    "p": 0.893,
-   "mu": 4.71
+   "mu": 4.71,
+   "safe": false
   },
   {
    "pid": "acb-pjminaya-acb-barca",
@@ -9409,7 +9457,8 @@
    "dir": "under",
    "line": 5.5,
    "p": 0.922,
-   "mu": 2.67
+   "mu": 2.67,
+   "safe": false
   },
   {
    "pid": "acb-ponkamhoua-acb-barca",
@@ -9419,7 +9468,8 @@
    "dir": "under",
    "line": 14.5,
    "p": 0.864,
-   "mu": 8.9
+   "mu": 8.9,
+   "safe": false
   },
   {
    "pid": "acb-ponkamhoua-acb-barca",
@@ -9429,7 +9479,8 @@
    "dir": "under",
    "line": 6.5,
    "p": 0.905,
-   "mu": 3.51
+   "mu": 3.51,
+   "safe": false
   },
   {
    "pid": "acb-ponkamhoua-acb-barca",
@@ -9439,7 +9490,8 @@
    "dir": "under",
    "line": 2.5,
    "p": 0.934,
-   "mu": 0.88
+   "mu": 0.88,
+   "safe": false
   },
   {
    "pid": "acb-ponkamhoua-acb-barca",
@@ -9449,7 +9501,8 @@
    "dir": "under",
    "line": 1.5,
    "p": 0.852,
-   "mu": 0.66
+   "mu": 0.66,
+   "safe": false
   },
   {
    "pid": "acb-ponkamhoua-acb-barca",
@@ -9459,7 +9512,8 @@
    "dir": "under",
    "line": 20.5,
    "p": 0.872,
-   "mu": 13.28
+   "mu": 13.28,
+   "safe": false
   },
   {
    "pid": "acb-ponkamhoua-acb-barca",
@@ -9469,7 +9523,8 @@
    "dir": "under",
    "line": 19.5,
    "p": 0.868,
-   "mu": 12.4
+   "mu": 12.4,
+   "safe": false
   },
   {
    "pid": "acb-ponkamhoua-acb-barca",
@@ -9479,7 +9534,8 @@
    "dir": "under",
    "line": 15.5,
    "p": 0.865,
-   "mu": 9.77
+   "mu": 9.77,
+   "safe": false
   },
   {
    "pid": "acb-ponkamhoua-acb-barca",
@@ -9489,7 +9545,8 @@
    "dir": "under",
    "line": 7.5,
    "p": 0.884,
-   "mu": 4.38
+   "mu": 4.38,
+   "safe": false
   },
   {
    "pid": "acb-ptevbuomwan-acb-barca",
@@ -9499,7 +9556,8 @@
    "dir": "under",
    "line": 11.5,
    "p": 0.866,
-   "mu": 6.91
+   "mu": 6.91,
+   "safe": false
   },
   {
    "pid": "acb-ptevbuomwan-acb-barca",
@@ -9509,7 +9567,8 @@
    "dir": "under",
    "line": 6.5,
    "p": 0.904,
-   "mu": 3.53
+   "mu": 3.53,
+   "safe": false
   },
   {
    "pid": "acb-ptevbuomwan-acb-barca",
@@ -9519,7 +9578,8 @@
    "dir": "under",
    "line": 2.5,
    "p": 0.855,
-   "mu": 1.27
+   "mu": 1.27,
+   "safe": false
   },
   {
    "pid": "acb-ptevbuomwan-acb-barca",
@@ -9529,7 +9589,8 @@
    "dir": "under",
    "line": 1.5,
    "p": 0.926,
-   "mu": 0.42
+   "mu": 0.42,
+   "safe": false
   },
   {
    "pid": "acb-ptevbuomwan-acb-barca",
@@ -9539,7 +9600,8 @@
    "dir": "under",
    "line": 17.5,
    "p": 0.85,
-   "mu": 11.71
+   "mu": 11.71,
+   "safe": false
   },
   {
    "pid": "acb-ptevbuomwan-acb-barca",
@@ -9549,7 +9611,8 @@
    "dir": "under",
    "line": 16.5,
    "p": 0.866,
-   "mu": 10.44
+   "mu": 10.44,
+   "safe": false
   },
   {
    "pid": "acb-ptevbuomwan-acb-barca",
@@ -9559,7 +9622,8 @@
    "dir": "under",
    "line": 13.5,
    "p": 0.878,
-   "mu": 8.18
+   "mu": 8.18,
+   "safe": false
   },
   {
    "pid": "acb-ptevbuomwan-acb-barca",
@@ -9569,7 +9633,8 @@
    "dir": "under",
    "line": 8.5,
    "p": 0.905,
-   "mu": 4.8
+   "mu": 4.8,
+   "safe": false
   },
   {
    "pid": "acb-psumude-acb-barca",
@@ -9579,7 +9644,8 @@
    "dir": "under",
    "line": 12.5,
    "p": 0.857,
-   "mu": 7.71
+   "mu": 7.71,
+   "safe": false
   },
   {
    "pid": "acb-psumude-acb-barca",
@@ -9589,7 +9655,8 @@
    "dir": "under",
    "line": 5.5,
    "p": 0.868,
-   "mu": 3.2
+   "mu": 3.2,
+   "safe": false
   },
   {
    "pid": "acb-psumude-acb-barca",
@@ -9599,7 +9666,8 @@
    "dir": "under",
    "line": 2.5,
    "p": 0.96,
-   "mu": 0.7
+   "mu": 0.7,
+   "safe": false
   },
   {
    "pid": "acb-psumude-acb-barca",
@@ -9609,7 +9677,8 @@
    "dir": "under",
    "line": 2.5,
    "p": 0.884,
-   "mu": 1.08
+   "mu": 1.08,
+   "safe": false
   },
   {
    "pid": "acb-psumude-acb-barca",
@@ -9619,7 +9688,8 @@
    "dir": "under",
    "line": 17.5,
    "p": 0.854,
-   "mu": 11.61
+   "mu": 11.61,
+   "safe": false
   },
   {
    "pid": "acb-psumude-acb-barca",
@@ -9629,7 +9699,8 @@
    "dir": "under",
    "line": 17.5,
    "p": 0.874,
-   "mu": 10.91
+   "mu": 10.91,
+   "safe": false
   },
   {
    "pid": "acb-psumude-acb-barca",
@@ -9639,7 +9710,8 @@
    "dir": "under",
    "line": 13.5,
    "p": 0.866,
-   "mu": 8.41
+   "mu": 8.41,
+   "safe": false
   },
   {
    "pid": "acb-psumude-acb-barca",
@@ -9649,7 +9721,8 @@
    "dir": "under",
    "line": 6.5,
    "p": 0.864,
-   "mu": 3.9
+   "mu": 3.9,
+   "safe": false
   },
   {
    "pid": "acb-pobalcerowski-acb-barca",
@@ -9659,7 +9732,8 @@
    "dir": "under",
    "line": 14.5,
    "p": 0.88,
-   "mu": 8.56
+   "mu": 8.56,
+   "safe": false
   },
   {
    "pid": "acb-pobalcerowski-acb-barca",
@@ -9669,7 +9743,8 @@
    "dir": "under",
    "line": 5.5,
    "p": 0.869,
-   "mu": 3.19
+   "mu": 3.19,
+   "safe": false
   },
   {
    "pid": "acb-pobalcerowski-acb-barca",
@@ -9679,7 +9754,8 @@
    "dir": "under",
    "line": 2.5,
    "p": 0.884,
-   "mu": 1.14
+   "mu": 1.14,
+   "safe": false
   },
   {
    "pid": "acb-pobalcerowski-acb-barca",
@@ -9689,7 +9765,8 @@
    "dir": "under",
    "line": 0.5,
    "p": 0.905,
-   "mu": 0.1
+   "mu": 0.1,
+   "safe": false
   },
   {
    "pid": "acb-pobalcerowski-acb-barca",
@@ -9699,7 +9776,8 @@
    "dir": "under",
    "line": 19.5,
    "p": 0.86,
-   "mu": 12.9
+   "mu": 12.9,
+   "safe": false
   },
   {
    "pid": "acb-pobalcerowski-acb-barca",
@@ -9709,7 +9787,8 @@
    "dir": "under",
    "line": 18.5,
    "p": 0.867,
-   "mu": 11.76
+   "mu": 11.76,
+   "safe": false
   },
   {
    "pid": "acb-pobalcerowski-acb-barca",
@@ -9719,7 +9798,8 @@
    "dir": "under",
    "line": 15.5,
    "p": 0.869,
-   "mu": 9.7
+   "mu": 9.7,
+   "safe": false
   },
   {
    "pid": "acb-pobalcerowski-acb-barca",
@@ -9729,7 +9809,8 @@
    "dir": "under",
    "line": 7.5,
    "p": 0.889,
-   "mu": 4.33
+   "mu": 4.33,
+   "safe": false
   },
   {
    "pid": "acb-pugibson-acb-barca",
@@ -9739,7 +9820,8 @@
    "dir": "under",
    "line": 12.5,
    "p": 0.858,
-   "mu": 7.7
+   "mu": 7.7,
+   "safe": false
   },
   {
    "pid": "acb-pugibson-acb-barca",
@@ -9749,7 +9831,8 @@
    "dir": "under",
    "line": 2.5,
    "p": 0.874,
-   "mu": 1.18
+   "mu": 1.18,
+   "safe": false
   },
   {
    "pid": "acb-pugibson-acb-barca",
@@ -9759,7 +9842,8 @@
    "dir": "under",
    "line": 3.5,
    "p": 0.917,
-   "mu": 1.53
+   "mu": 1.53,
+   "safe": false
   },
   {
    "pid": "acb-pugibson-acb-barca",
@@ -9769,7 +9853,8 @@
    "dir": "under",
    "line": 3.5,
    "p": 0.901,
-   "mu": 1.54
+   "mu": 1.54,
+   "safe": false
   },
   {
    "pid": "acb-pugibson-acb-barca",
@@ -9779,7 +9864,8 @@
    "dir": "under",
    "line": 16.5,
    "p": 0.877,
-   "mu": 10.41
+   "mu": 10.41,
+   "safe": false
   },
   {
    "pid": "acb-pugibson-acb-barca",
@@ -9789,7 +9875,8 @@
    "dir": "under",
    "line": 14.5,
    "p": 0.876,
-   "mu": 8.88
+   "mu": 8.88,
+   "safe": false
   },
   {
    "pid": "acb-pugibson-acb-barca",
@@ -9799,7 +9886,8 @@
    "dir": "under",
    "line": 14.5,
    "p": 0.859,
-   "mu": 9.23
+   "mu": 9.23,
+   "safe": false
   },
   {
    "pid": "acb-pugibson-acb-barca",
@@ -9809,7 +9897,129 @@
    "dir": "under",
    "line": 5.5,
    "p": 0.918,
-   "mu": 2.72
+   "mu": 2.72,
+   "safe": false
+  },
+  {
+   "pid": "acb-pluwawucabarrot-acb-real-madrid",
+   "name": "Luwawu-Cabarrot",
+   "side": "away",
+   "stat": "pts",
+   "dir": "over",
+   "line": 5.5,
+   "p": 0.872,
+   "mu": 12.86,
+   "safe": false
+  },
+  {
+   "pid": "acb-pluwawucabarrot-acb-real-madrid",
+   "name": "Luwawu-Cabarrot",
+   "side": "away",
+   "stat": "pts",
+   "dir": "under",
+   "line": 20.5,
+   "p": 0.863,
+   "mu": 12.86,
+   "safe": false
+  },
+  {
+   "pid": "acb-pluwawucabarrot-acb-real-madrid",
+   "name": "Luwawu-Cabarrot",
+   "side": "away",
+   "stat": "reb",
+   "dir": "under",
+   "line": 5.5,
+   "p": 0.878,
+   "mu": 3.11,
+   "safe": false
+  },
+  {
+   "pid": "acb-pluwawucabarrot-acb-real-madrid",
+   "name": "Luwawu-Cabarrot",
+   "side": "away",
+   "stat": "ast",
+   "dir": "under",
+   "line": 3.5,
+   "p": 0.902,
+   "mu": 1.64,
+   "safe": false
+  },
+  {
+   "pid": "acb-pluwawucabarrot-acb-real-madrid",
+   "name": "Luwawu-Cabarrot",
+   "side": "away",
+   "stat": "fg3m",
+   "dir": "under",
+   "line": 4.5,
+   "p": 0.884,
+   "mu": 2.24,
+   "safe": false
+  },
+  {
+   "pid": "acb-pluwawucabarrot-acb-real-madrid",
+   "name": "Luwawu-Cabarrot",
+   "side": "away",
+   "stat": "pra",
+   "dir": "over",
+   "line": 9.5,
+   "p": 0.854,
+   "mu": 17.61,
+   "safe": false
+  },
+  {
+   "pid": "acb-pluwawucabarrot-acb-real-madrid",
+   "name": "Luwawu-Cabarrot",
+   "side": "away",
+   "stat": "pra",
+   "dir": "under",
+   "line": 26.5,
+   "p": 0.866,
+   "mu": 17.61,
+   "safe": false
+  },
+  {
+   "pid": "acb-pluwawucabarrot-acb-real-madrid",
+   "name": "Luwawu-Cabarrot",
+   "side": "away",
+   "stat": "pr",
+   "dir": "over",
+   "line": 7.5,
+   "p": 0.877,
+   "mu": 15.98,
+   "safe": false
+  },
+  {
+   "pid": "acb-pluwawucabarrot-acb-real-madrid",
+   "name": "Luwawu-Cabarrot",
+   "side": "away",
+   "stat": "pr",
+   "dir": "under",
+   "line": 24.5,
+   "p": 0.862,
+   "mu": 15.98,
+   "safe": false
+  },
+  {
+   "pid": "acb-pluwawucabarrot-acb-real-madrid",
+   "name": "Luwawu-Cabarrot",
+   "side": "away",
+   "stat": "pa",
+   "dir": "under",
+   "line": 22.5,
+   "p": 0.866,
+   "mu": 14.5,
+   "safe": false
+  },
+  {
+   "pid": "acb-pluwawucabarrot-acb-real-madrid",
+   "name": "Luwawu-Cabarrot",
+   "side": "away",
+   "stat": "ra",
+   "dir": "under",
+   "line": 7.5,
+   "p": 0.85,
+   "mu": 4.75,
+   "safe": false
   },
   {
    "pid": "acb-pjpradilla-acb-real-madrid",
@@ -9819,7 +10029,8 @@
    "dir": "under",
    "line": 15.5,
    "p": 0.877,
-   "mu": 9.28
+   "mu": 9.28,
+   "safe": false
   },
   {
    "pid": "acb-pjpradilla-acb-real-madrid",
@@ -9829,7 +10040,8 @@
    "dir": "over",
    "line": 2.5,
    "p": 0.869,
-   "mu": 5.7
+   "mu": 5.7,
+   "safe": false
   },
   {
    "pid": "acb-pjpradilla-acb-real-madrid",
@@ -9839,7 +10051,8 @@
    "dir": "under",
    "line": 9.5,
    "p": 0.892,
-   "mu": 5.7
+   "mu": 5.7,
+   "safe": false
   },
   {
    "pid": "acb-pjpradilla-acb-real-madrid",
@@ -9849,7 +10062,8 @@
    "dir": "under",
    "line": 2.5,
    "p": 0.852,
-   "mu": 1.28
+   "mu": 1.28,
+   "safe": false
   },
   {
    "pid": "acb-pjpradilla-acb-real-madrid",
@@ -9859,7 +10073,8 @@
    "dir": "under",
    "line": 2.5,
    "p": 0.905,
-   "mu": 0.98
+   "mu": 0.98,
+   "safe": false
   },
   {
    "pid": "acb-pjpradilla-acb-real-madrid",
@@ -9869,7 +10084,8 @@
    "dir": "under",
    "line": 24.5,
    "p": 0.865,
-   "mu": 16.26
+   "mu": 16.26,
+   "safe": false
   },
   {
    "pid": "acb-pjpradilla-acb-real-madrid",
@@ -9879,7 +10095,8 @@
    "dir": "over",
    "line": 7.5,
    "p": 0.854,
-   "mu": 14.98
+   "mu": 14.98,
+   "safe": false
   },
   {
    "pid": "acb-pjpradilla-acb-real-madrid",
@@ -9889,7 +10106,8 @@
    "dir": "under",
    "line": 23.5,
    "p": 0.872,
-   "mu": 14.98
+   "mu": 14.98,
+   "safe": false
   },
   {
    "pid": "acb-pjpradilla-acb-real-madrid",
@@ -9899,7 +10117,8 @@
    "dir": "under",
    "line": 16.5,
    "p": 0.86,
-   "mu": 10.56
+   "mu": 10.56,
+   "safe": false
   },
   {
    "pid": "acb-pjpradilla-acb-real-madrid",
@@ -9909,117 +10128,8 @@
    "dir": "under",
    "line": 11.5,
    "p": 0.894,
-   "mu": 6.98
-  },
-  {
-   "pid": "acb-pluwawucabarrot-acb-real-madrid",
-   "name": "Luwawu-Cabarrot",
-   "side": "away",
-   "stat": "pts",
-   "dir": "over",
-   "line": 5.5,
-   "p": 0.872,
-   "mu": 12.86
-  },
-  {
-   "pid": "acb-pluwawucabarrot-acb-real-madrid",
-   "name": "Luwawu-Cabarrot",
-   "side": "away",
-   "stat": "pts",
-   "dir": "under",
-   "line": 20.5,
-   "p": 0.863,
-   "mu": 12.86
-  },
-  {
-   "pid": "acb-pluwawucabarrot-acb-real-madrid",
-   "name": "Luwawu-Cabarrot",
-   "side": "away",
-   "stat": "reb",
-   "dir": "under",
-   "line": 5.5,
-   "p": 0.878,
-   "mu": 3.11
-  },
-  {
-   "pid": "acb-pluwawucabarrot-acb-real-madrid",
-   "name": "Luwawu-Cabarrot",
-   "side": "away",
-   "stat": "ast",
-   "dir": "under",
-   "line": 3.5,
-   "p": 0.902,
-   "mu": 1.64
-  },
-  {
-   "pid": "acb-pluwawucabarrot-acb-real-madrid",
-   "name": "Luwawu-Cabarrot",
-   "side": "away",
-   "stat": "fg3m",
-   "dir": "under",
-   "line": 4.5,
-   "p": 0.884,
-   "mu": 2.24
-  },
-  {
-   "pid": "acb-pluwawucabarrot-acb-real-madrid",
-   "name": "Luwawu-Cabarrot",
-   "side": "away",
-   "stat": "pra",
-   "dir": "over",
-   "line": 9.5,
-   "p": 0.854,
-   "mu": 17.61
-  },
-  {
-   "pid": "acb-pluwawucabarrot-acb-real-madrid",
-   "name": "Luwawu-Cabarrot",
-   "side": "away",
-   "stat": "pra",
-   "dir": "under",
-   "line": 26.5,
-   "p": 0.866,
-   "mu": 17.61
-  },
-  {
-   "pid": "acb-pluwawucabarrot-acb-real-madrid",
-   "name": "Luwawu-Cabarrot",
-   "side": "away",
-   "stat": "pr",
-   "dir": "over",
-   "line": 7.5,
-   "p": 0.877,
-   "mu": 15.98
-  },
-  {
-   "pid": "acb-pluwawucabarrot-acb-real-madrid",
-   "name": "Luwawu-Cabarrot",
-   "side": "away",
-   "stat": "pr",
-   "dir": "under",
-   "line": 24.5,
-   "p": 0.862,
-   "mu": 15.98
-  },
-  {
-   "pid": "acb-pluwawucabarrot-acb-real-madrid",
-   "name": "Luwawu-Cabarrot",
-   "side": "away",
-   "stat": "pa",
-   "dir": "under",
-   "line": 22.5,
-   "p": 0.866,
-   "mu": 14.5
-  },
-  {
-   "pid": "acb-pluwawucabarrot-acb-real-madrid",
-   "name": "Luwawu-Cabarrot",
-   "side": "away",
-   "stat": "ra",
-   "dir": "under",
-   "line": 7.5,
-   "p": 0.85,
-   "mu": 4.75
+   "mu": 6.98,
+   "safe": false
   },
   {
    "pid": "acb-pafeliz-acb-real-madrid",
@@ -10029,7 +10139,8 @@
    "dir": "over",
    "line": 4.5,
    "p": 0.892,
-   "mu": 11.67
+   "mu": 11.67,
+   "safe": false
   },
   {
    "pid": "acb-pafeliz-acb-real-madrid",
@@ -10039,7 +10150,8 @@
    "dir": "under",
    "line": 18.5,
    "p": 0.859,
-   "mu": 11.67
+   "mu": 11.67,
+   "safe": false
   },
   {
    "pid": "acb-pafeliz-acb-real-madrid",
@@ -10049,7 +10161,8 @@
    "dir": "over",
    "line": 1.5,
    "p": 0.865,
-   "mu": 3.98
+   "mu": 3.98,
+   "safe": false
   },
   {
    "pid": "acb-pafeliz-acb-real-madrid",
@@ -10059,7 +10172,8 @@
    "dir": "under",
    "line": 6.5,
    "p": 0.858,
-   "mu": 3.98
+   "mu": 3.98,
+   "safe": false
   },
   {
    "pid": "acb-pafeliz-acb-real-madrid",
@@ -10069,7 +10183,8 @@
    "dir": "under",
    "line": 5.5,
    "p": 0.926,
-   "mu": 2.65
+   "mu": 2.65,
+   "safe": false
   },
   {
    "pid": "acb-pafeliz-acb-real-madrid",
@@ -10079,7 +10194,8 @@
    "dir": "under",
    "line": 2.5,
    "p": 0.878,
-   "mu": 1.11
+   "mu": 1.11,
+   "safe": false
   },
   {
    "pid": "acb-pafeliz-acb-real-madrid",
@@ -10089,7 +10205,8 @@
    "dir": "over",
    "line": 9.5,
    "p": 0.87,
-   "mu": 18.3
+   "mu": 18.3,
+   "safe": false
   },
   {
    "pid": "acb-pafeliz-acb-real-madrid",
@@ -10099,7 +10216,8 @@
    "dir": "under",
    "line": 27.5,
    "p": 0.866,
-   "mu": 18.3
+   "mu": 18.3,
+   "safe": false
   },
   {
    "pid": "acb-pafeliz-acb-real-madrid",
@@ -10109,7 +10227,8 @@
    "dir": "over",
    "line": 7.5,
    "p": 0.87,
-   "mu": 15.65
+   "mu": 15.65,
+   "safe": false
   },
   {
    "pid": "acb-pafeliz-acb-real-madrid",
@@ -10119,7 +10238,8 @@
    "dir": "under",
    "line": 24.5,
    "p": 0.872,
-   "mu": 15.65
+   "mu": 15.65,
+   "safe": false
   },
   {
    "pid": "acb-pafeliz-acb-real-madrid",
@@ -10129,7 +10249,8 @@
    "dir": "under",
    "line": 22.5,
    "p": 0.872,
-   "mu": 14.32
+   "mu": 14.32,
+   "safe": false
   },
   {
    "pid": "acb-pafeliz-acb-real-madrid",
@@ -10139,7 +10260,8 @@
    "dir": "under",
    "line": 10.5,
    "p": 0.871,
-   "mu": 6.63
+   "mu": 6.63,
+   "safe": false
   },
   {
    "pid": "acb-pgprocida-acb-real-madrid",
@@ -10149,7 +10271,8 @@
    "dir": "under",
    "line": 12.5,
    "p": 0.882,
-   "mu": 7.26
+   "mu": 7.26,
+   "safe": false
   },
   {
    "pid": "acb-pgprocida-acb-real-madrid",
@@ -10159,7 +10282,8 @@
    "dir": "under",
    "line": 3.5,
    "p": 0.862,
-   "mu": 1.89
+   "mu": 1.89,
+   "safe": false
   },
   {
    "pid": "acb-pgprocida-acb-real-madrid",
@@ -10169,7 +10293,8 @@
    "dir": "under",
    "line": 3.5,
    "p": 0.913,
-   "mu": 1.56
+   "mu": 1.56,
+   "safe": false
   },
   {
    "pid": "acb-pgprocida-acb-real-madrid",
@@ -10179,7 +10304,8 @@
    "dir": "under",
    "line": 2.5,
    "p": 0.917,
-   "mu": 0.92
+   "mu": 0.92,
+   "safe": false
   },
   {
    "pid": "acb-pgprocida-acb-real-madrid",
@@ -10189,7 +10315,8 @@
    "dir": "under",
    "line": 16.5,
    "p": 0.864,
-   "mu": 10.71
+   "mu": 10.71,
+   "safe": false
   },
   {
    "pid": "acb-pgprocida-acb-real-madrid",
@@ -10199,7 +10326,8 @@
    "dir": "under",
    "line": 14.5,
    "p": 0.863,
-   "mu": 9.15
+   "mu": 9.15,
+   "safe": false
   },
   {
    "pid": "acb-pgprocida-acb-real-madrid",
@@ -10209,7 +10337,8 @@
    "dir": "under",
    "line": 14.5,
    "p": 0.879,
-   "mu": 8.82
+   "mu": 8.82,
+   "safe": false
   },
   {
    "pid": "acb-pgprocida-acb-real-madrid",
@@ -10219,7 +10348,8 @@
    "dir": "under",
    "line": 6.5,
    "p": 0.909,
-   "mu": 3.45
+   "mu": 3.45,
+   "safe": false
   },
   {
    "pid": "acb-ptmaledon-acb-real-madrid",
@@ -10229,7 +10359,8 @@
    "dir": "over",
    "line": 6.5,
    "p": 0.854,
-   "mu": 14.05
+   "mu": 14.05,
+   "safe": false
   },
   {
    "pid": "acb-ptmaledon-acb-real-madrid",
@@ -10239,7 +10370,8 @@
    "dir": "under",
    "line": 22.5,
    "p": 0.868,
-   "mu": 14.05
+   "mu": 14.05,
+   "safe": false
   },
   {
    "pid": "acb-ptmaledon-acb-real-madrid",
@@ -10249,7 +10381,8 @@
    "dir": "under",
    "line": 5.5,
    "p": 0.874,
-   "mu": 3.15
+   "mu": 3.15,
+   "safe": false
   },
   {
    "pid": "acb-ptmaledon-acb-real-madrid",
@@ -10259,7 +10392,8 @@
    "dir": "over",
    "line": 1.5,
    "p": 0.919,
-   "mu": 4.87
+   "mu": 4.87,
+   "safe": false
   },
   {
    "pid": "acb-ptmaledon-acb-real-madrid",
@@ -10269,7 +10403,8 @@
    "dir": "under",
    "line": 8.5,
    "p": 0.902,
-   "mu": 4.87
+   "mu": 4.87,
+   "safe": false
   },
   {
    "pid": "acb-ptmaledon-acb-real-madrid",
@@ -10279,7 +10414,8 @@
    "dir": "under",
    "line": 3.5,
    "p": 0.881,
-   "mu": 1.67
+   "mu": 1.67,
+   "safe": false
   },
   {
    "pid": "acb-ptmaledon-acb-real-madrid",
@@ -10289,7 +10425,8 @@
    "dir": "over",
    "line": 11.5,
    "p": 0.876,
-   "mu": 22.07
+   "mu": 22.07,
+   "safe": false
   },
   {
    "pid": "acb-ptmaledon-acb-real-madrid",
@@ -10299,7 +10436,8 @@
    "dir": "under",
    "line": 32.5,
    "p": 0.859,
-   "mu": 22.07
+   "mu": 22.07,
+   "safe": false
   },
   {
    "pid": "acb-ptmaledon-acb-real-madrid",
@@ -10309,7 +10447,8 @@
    "dir": "over",
    "line": 8.5,
    "p": 0.864,
-   "mu": 17.2
+   "mu": 17.2,
+   "safe": false
   },
   {
    "pid": "acb-ptmaledon-acb-real-madrid",
@@ -10319,7 +10458,8 @@
    "dir": "under",
    "line": 26.5,
    "p": 0.866,
-   "mu": 17.2
+   "mu": 17.2,
+   "safe": false
   },
   {
    "pid": "acb-ptmaledon-acb-real-madrid",
@@ -10329,7 +10469,8 @@
    "dir": "over",
    "line": 9.5,
    "p": 0.862,
-   "mu": 18.92
+   "mu": 18.92,
+   "safe": false
   },
   {
    "pid": "acb-ptmaledon-acb-real-madrid",
@@ -10339,7 +10480,8 @@
    "dir": "under",
    "line": 28.5,
    "p": 0.856,
-   "mu": 18.92
+   "mu": 18.92,
+   "safe": false
   },
   {
    "pid": "acb-ptmaledon-acb-real-madrid",
@@ -10349,7 +10491,8 @@
    "dir": "over",
    "line": 3.5,
    "p": 0.895,
-   "mu": 8.02
+   "mu": 8.02,
+   "safe": false
   },
   {
    "pid": "acb-ptmaledon-acb-real-madrid",
@@ -10359,7 +10502,8 @@
    "dir": "under",
    "line": 12.5,
    "p": 0.873,
-   "mu": 8.02
+   "mu": 8.02,
+   "safe": false
   },
   {
    "pid": "acb-pnsmith-acb-real-madrid",
@@ -10369,7 +10513,8 @@
    "dir": "under",
    "line": 15.5,
    "p": 0.858,
-   "mu": 9.69
+   "mu": 9.69,
+   "safe": false
   },
   {
    "pid": "acb-pnsmith-acb-real-madrid",
@@ -10379,7 +10524,8 @@
    "dir": "under",
    "line": 4.5,
    "p": 0.887,
-   "mu": 2.38
+   "mu": 2.38,
+   "safe": false
   },
   {
    "pid": "acb-pnsmith-acb-real-madrid",
@@ -10389,7 +10535,8 @@
    "dir": "under",
    "line": 3.5,
    "p": 0.894,
-   "mu": 1.69
+   "mu": 1.69,
+   "safe": false
   },
   {
    "pid": "acb-pnsmith-acb-real-madrid",
@@ -10399,7 +10546,8 @@
    "dir": "under",
    "line": 3.5,
    "p": 0.936,
-   "mu": 1.28
+   "mu": 1.28,
+   "safe": false
   },
   {
    "pid": "acb-pnsmith-acb-real-madrid",
@@ -10409,7 +10557,8 @@
    "dir": "under",
    "line": 20.5,
    "p": 0.854,
-   "mu": 13.75
+   "mu": 13.75,
+   "safe": false
   },
   {
    "pid": "acb-pnsmith-acb-real-madrid",
@@ -10419,7 +10568,8 @@
    "dir": "under",
    "line": 18.5,
    "p": 0.855,
-   "mu": 12.06
+   "mu": 12.06,
+   "safe": false
   },
   {
    "pid": "acb-pnsmith-acb-real-madrid",
@@ -10429,7 +10579,8 @@
    "dir": "under",
    "line": 17.5,
    "p": 0.854,
-   "mu": 11.38
+   "mu": 11.38,
+   "safe": false
   },
   {
    "pid": "acb-pnsmith-acb-real-madrid",
@@ -10439,7 +10590,8 @@
    "dir": "under",
    "line": 7.5,
    "p": 0.91,
-   "mu": 4.07
+   "mu": 4.07,
+   "safe": false
   },
   {
    "pid": "acb-pfcampazzo-acb-real-madrid",
@@ -10449,7 +10601,8 @@
    "dir": "over",
    "line": 4.5,
    "p": 0.859,
-   "mu": 10.43
+   "mu": 10.43,
+   "safe": false
   },
   {
    "pid": "acb-pfcampazzo-acb-real-madrid",
@@ -10459,7 +10612,8 @@
    "dir": "under",
    "line": 16.5,
    "p": 0.854,
-   "mu": 10.43
+   "mu": 10.43,
+   "safe": false
   },
   {
    "pid": "acb-pfcampazzo-acb-real-madrid",
@@ -10469,7 +10623,8 @@
    "dir": "under",
    "line": 4.5,
    "p": 0.921,
-   "mu": 2.1
+   "mu": 2.1,
+   "safe": false
   },
   {
    "pid": "acb-pfcampazzo-acb-real-madrid",
@@ -10479,7 +10634,8 @@
    "dir": "over",
    "line": 2.5,
    "p": 0.857,
-   "mu": 5.5
+   "mu": 5.5,
+   "safe": false
   },
   {
    "pid": "acb-pfcampazzo-acb-real-madrid",
@@ -10489,7 +10645,8 @@
    "dir": "under",
    "line": 8.5,
    "p": 0.851,
-   "mu": 5.5
+   "mu": 5.5,
+   "safe": false
   },
   {
    "pid": "acb-pfcampazzo-acb-real-madrid",
@@ -10499,7 +10656,8 @@
    "dir": "under",
    "line": 4.5,
    "p": 0.919,
-   "mu": 1.94
+   "mu": 1.94,
+   "safe": false
   },
   {
    "pid": "acb-pfcampazzo-acb-real-madrid",
@@ -10509,7 +10667,8 @@
    "dir": "over",
    "line": 9.5,
    "p": 0.864,
-   "mu": 18.03
+   "mu": 18.03,
+   "safe": false
   },
   {
    "pid": "acb-pfcampazzo-acb-real-madrid",
@@ -10519,7 +10678,8 @@
    "dir": "under",
    "line": 26.5,
    "p": 0.853,
-   "mu": 18.03
+   "mu": 18.03,
+   "safe": false
   },
   {
    "pid": "acb-pfcampazzo-acb-real-madrid",
@@ -10529,7 +10689,8 @@
    "dir": "under",
    "line": 19.5,
    "p": 0.863,
-   "mu": 12.53
+   "mu": 12.53,
+   "safe": false
   },
   {
    "pid": "acb-pfcampazzo-acb-real-madrid",
@@ -10539,7 +10700,8 @@
    "dir": "over",
    "line": 7.5,
    "p": 0.876,
-   "mu": 15.93
+   "mu": 15.93,
+   "safe": false
   },
   {
    "pid": "acb-pfcampazzo-acb-real-madrid",
@@ -10549,7 +10711,8 @@
    "dir": "under",
    "line": 24.5,
    "p": 0.863,
-   "mu": 15.93
+   "mu": 15.93,
+   "safe": false
   },
   {
    "pid": "acb-pfcampazzo-acb-real-madrid",
@@ -10559,7 +10722,8 @@
    "dir": "over",
    "line": 3.5,
    "p": 0.877,
-   "mu": 7.6
+   "mu": 7.6,
+   "safe": false
   },
   {
    "pid": "acb-pfcampazzo-acb-real-madrid",
@@ -10569,7 +10733,8 @@
    "dir": "under",
    "line": 11.5,
    "p": 0.854,
-   "mu": 7.6
+   "mu": 7.6,
+   "safe": false
   },
   {
    "pid": "acb-pcokeke-acb-real-madrid",
@@ -10579,7 +10744,8 @@
    "dir": "under",
    "line": 9.5,
    "p": 0.89,
-   "mu": 5.25
+   "mu": 5.25,
+   "safe": false
   },
   {
    "pid": "acb-pcokeke-acb-real-madrid",
@@ -10589,7 +10755,8 @@
    "dir": "under",
    "line": 4.5,
    "p": 0.902,
-   "mu": 2.26
+   "mu": 2.26,
+   "safe": false
   },
   {
    "pid": "acb-pcokeke-acb-real-madrid",
@@ -10599,7 +10766,8 @@
    "dir": "under",
    "line": 3.5,
    "p": 0.921,
-   "mu": 1.51
+   "mu": 1.51,
+   "safe": false
   },
   {
    "pid": "acb-pcokeke-acb-real-madrid",
@@ -10609,7 +10777,8 @@
    "dir": "under",
    "line": 2.5,
    "p": 0.932,
-   "mu": 0.84
+   "mu": 0.84,
+   "safe": false
   },
   {
    "pid": "acb-pcokeke-acb-real-madrid",
@@ -10619,7 +10788,8 @@
    "dir": "under",
    "line": 14.5,
    "p": 0.879,
-   "mu": 9.02
+   "mu": 9.02,
+   "safe": false
   },
   {
    "pid": "acb-pcokeke-acb-real-madrid",
@@ -10629,7 +10799,8 @@
    "dir": "under",
    "line": 12.5,
    "p": 0.879,
-   "mu": 7.51
+   "mu": 7.51,
+   "safe": false
   },
   {
    "pid": "acb-pcokeke-acb-real-madrid",
@@ -10639,7 +10810,8 @@
    "dir": "under",
    "line": 11.5,
    "p": 0.884,
-   "mu": 6.76
+   "mu": 6.76,
+   "safe": false
   },
   {
    "pid": "acb-pcokeke-acb-real-madrid",
@@ -10649,7 +10821,8 @@
    "dir": "under",
    "line": 6.5,
    "p": 0.879,
-   "mu": 3.76
+   "mu": 3.76,
+   "safe": false
   },
   {
    "pid": "acb-pdjones-acb-real-madrid",
@@ -10659,7 +10832,8 @@
    "dir": "under",
    "line": 16.5,
    "p": 0.878,
-   "mu": 9.89
+   "mu": 9.89,
+   "safe": false
   },
   {
    "pid": "acb-pdjones-acb-real-madrid",
@@ -10669,7 +10843,8 @@
    "dir": "under",
    "line": 5.5,
    "p": 0.872,
-   "mu": 3.16
+   "mu": 3.16,
+   "safe": false
   },
   {
    "pid": "acb-pdjones-acb-real-madrid",
@@ -10679,7 +10854,8 @@
    "dir": "under",
    "line": 1.5,
    "p": 0.863,
-   "mu": 0.64
+   "mu": 0.64,
+   "safe": false
   },
   {
    "pid": "acb-pdjones-acb-real-madrid",
@@ -10689,7 +10865,8 @@
    "dir": "under",
    "line": 2.5,
    "p": 0.927,
-   "mu": 0.86
+   "mu": 0.86,
+   "safe": false
   },
   {
    "pid": "acb-pdjones-acb-real-madrid",
@@ -10699,7 +10876,8 @@
    "dir": "under",
    "line": 20.5,
    "p": 0.856,
-   "mu": 13.69
+   "mu": 13.69,
+   "safe": false
   },
   {
    "pid": "acb-pdjones-acb-real-madrid",
@@ -10709,7 +10887,8 @@
    "dir": "under",
    "line": 20.5,
    "p": 0.869,
-   "mu": 13.06
+   "mu": 13.06,
+   "safe": false
   },
   {
    "pid": "acb-pdjones-acb-real-madrid",
@@ -10719,7 +10898,8 @@
    "dir": "under",
    "line": 16.5,
    "p": 0.862,
-   "mu": 10.53
+   "mu": 10.53,
+   "safe": false
   },
   {
    "pid": "acb-pdjones-acb-real-madrid",
@@ -10729,7 +10909,8 @@
    "dir": "under",
    "line": 6.5,
    "p": 0.875,
-   "mu": 3.8
+   "mu": 3.8,
+   "safe": false
   },
   {
    "pid": "acb-psllull-acb-real-madrid",
@@ -10739,7 +10920,8 @@
    "dir": "under",
    "line": 13.5,
    "p": 0.867,
-   "mu": 8.18
+   "mu": 8.18,
+   "safe": false
   },
   {
    "pid": "acb-psllull-acb-real-madrid",
@@ -10749,7 +10931,8 @@
    "dir": "under",
    "line": 3.5,
    "p": 0.858,
-   "mu": 1.91
+   "mu": 1.91,
+   "safe": false
   },
   {
    "pid": "acb-psllull-acb-real-madrid",
@@ -10759,7 +10942,8 @@
    "dir": "under",
    "line": 4.5,
    "p": 0.888,
-   "mu": 2.36
+   "mu": 2.36,
+   "safe": false
   },
   {
    "pid": "acb-psllull-acb-real-madrid",
@@ -10769,7 +10953,8 @@
    "dir": "under",
    "line": 3.5,
    "p": 0.896,
-   "mu": 1.57
+   "mu": 1.57,
+   "safe": false
   },
   {
    "pid": "acb-psllull-acb-real-madrid",
@@ -10779,7 +10964,8 @@
    "dir": "under",
    "line": 19.5,
    "p": 0.877,
-   "mu": 12.45
+   "mu": 12.45,
+   "safe": false
   },
   {
    "pid": "acb-psllull-acb-real-madrid",
@@ -10789,7 +10975,8 @@
    "dir": "under",
    "line": 15.5,
    "p": 0.85,
-   "mu": 10.09
+   "mu": 10.09,
+   "safe": false
   },
   {
    "pid": "acb-psllull-acb-real-madrid",
@@ -10799,7 +10986,8 @@
    "dir": "under",
    "line": 16.5,
    "p": 0.861,
-   "mu": 10.55
+   "mu": 10.55,
+   "safe": false
   },
   {
    "pid": "acb-psllull-acb-real-madrid",
@@ -10809,7 +10997,8 @@
    "dir": "under",
    "line": 7.5,
    "p": 0.894,
-   "mu": 4.27
+   "mu": 4.27,
+   "safe": false
   }
  ],
  "market": null,
