@@ -18,8 +18,14 @@ from collections import defaultdict
 from pipeline.common import STATS
 
 CALL_MIN = 0.85
-MIN_LINE = {"pts": 4.5, "reb": 1.5, "ast": 1.5, "fg3m": 0.5}
-LINE_STEP = {"pts": 2, "reb": 1, "ast": 1, "fg3m": 1}
+COMBOS = {"pra": ["pts", "reb", "ast"], "pr": ["pts", "reb"], "pa": ["pts", "ast"], "ra": ["reb", "ast"]}
+ALL = STATS + list(COMBOS)
+MIN_LINE = {"pts": 4.5, "reb": 1.5, "ast": 1.5, "fg3m": 0.5, "pra": 9.5, "pr": 7.5, "pa": 7.5, "ra": 3.5}
+LINE_STEP = {"pts": 2, "reb": 1, "ast": 1, "fg3m": 1, "pra": 2, "pr": 2, "pa": 2, "ra": 1}
+# "X or more" thresholds shown for each player (the usual bookmaker milestones)
+MILESTONES = {"pts": [5, 10, 15, 20, 25, 30, 35, 40], "reb": [2, 4, 6, 8, 10, 12, 14], "ast": [2, 4, 6, 8, 10, 12],
+              "fg3m": [1, 2, 3, 4, 5, 6], "pra": [10, 15, 20, 25, 30, 35, 40, 45, 50],
+              "pr": [10, 15, 20, 25, 30, 35, 40], "pa": [10, 15, 20, 25, 30, 35, 40], "ra": [4, 6, 8, 10, 12, 14, 16]}
 RATE_HL = 15      # player games for the per-minute rate to lose half its weight
 MIN_HL = 4        # player games for minutes to lose half their weight
 PRIOR_MIN = 20    # pull towards league rate, in minutes
@@ -29,6 +35,16 @@ ALPHA = {  # chosen so that calls said to be ~87% landed ~87% of the time in the
     "euroliga": {"pts": 0.23, "reb": 0.10, "ast": 0.05, "fg3m": 0.15},   # 2025-26, 6,585 player-games
     "acb": {"pts": 0.22, "reb": 0.10, "ast": 0.10, "fg3m": 0.25},        # 2026-27 so far, 1,499 player-games
 }
+# combined stats (points+rebounds+assists etc.), measured the same way on the same games
+for _lg, _a in {"nba": {"pra": 0.15, "pr": 0.15, "pa": 0.15, "ra": 0.07},
+                "euroliga": {"pra": 0.21, "pr": 0.21, "pa": 0.21, "ra": 0.09},
+                "acb": {"pra": 0.15, "pr": 0.18, "pa": 0.18, "ra": 0.11}}.items():
+    ALPHA[_lg].update(_a)
+
+
+def value(row: dict, k: str) -> float:
+    """A stat or a combined stat from a box-score row."""
+    return sum(row.get(x, 0) for x in COMBOS[k]) if k in COMBOS else row.get(k, 0)
 
 
 # ---------- distribution ----------
@@ -232,20 +248,25 @@ def team_props(index: Index, league: str, fits: dict, tid: str, opp: str, date: 
         share = p["min"] / (240.0 if league == "nba" else 200.0)
         bf = blowout_factor(league, p["min"], exp_margin)
         p["min"] = round(p["min"] + bst["min"] * share * freed_min, 1)
-        stats = {}
+        mus = {}
         for k in STATS:
-            a = ALPHA[league][k]
             mu = (p["mu"][k] + bst[k] * share * freed_min * p["rate"][k]) * bf
             if k == "pts":
                 mu *= max(0.9, min(1.1, pts_scale))  # follow the team total when the betting line moves it
-            hits = None
+            mus[k] = mu
+        for k, parts in COMBOS.items():
+            mus[k] = sum(mus[x] for x in parts)
+        stats = {}
+        for k in ALL:
+            a = ALPHA[league][k]
+            mu = mus[k]
             c = call_line(mu, a, k)
-            if c:
-                hits = sum(1 for g in p["last10"] if g[k] > c["line"])
+            hits = sum(1 for g in p["last10"] if value(g, k) > c["line"]) if c else None
             u = under_line(mu, a, k)
-            u_hits = sum(1 for g in p["last10"] if g[k] < u["line"]) if u else None
-            stats[k] = {"mu": round(mu, 2), "alpha": a, "lines": lines_for(mu, a, k), "call": c,
-                        "call_hits": hits, "under": u, "under_hits": u_hits}
+            u_hits = sum(1 for g in p["last10"] if value(g, k) < u["line"]) if u else None
+            ms = [{"x": x, "p": round(p_over(x - 0.5, mu, a), 3)} for x in MILESTONES[k]]
+            stats[k] = {"mu": round(mu, 2), "alpha": a, "call": c, "call_hits": hits, "under": u,
+                        "under_hits": u_hits, "ms": ms}
         rows.append({"id": pid, "name": p["name"], "min": p["min"], "gp": p["gp"], "season": p["season_avg"],
                      "last10": p["last10"], "stats": stats})
     rows.sort(key=lambda r: -r["min"])

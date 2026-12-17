@@ -5,7 +5,7 @@ import math
 from datetime import datetime, timedelta
 
 from model.predict import predict_game
-from model.props import Index
+from model.props import ALL as PROP_STATS, Index, value as prop_value
 from model.ratings import LEAGUES, fit_margin, fit_stat, game_spread, rest_flags
 from pipeline.common import DATA, STATS, iso, log, now_utc, parse_iso, read_json, season_label, current_season_start, write_json
 
@@ -104,7 +104,7 @@ def score(pred: dict, g: dict, baseline: dict) -> dict | None:
         if row is None or row.get("min", 0) <= 0:
             pcs.append({**c, "ok": None})  # did not play: void, as bookmakers do
             continue
-        v = row[c["stat"]]
+        v = prop_value(row, c["stat"])
         pcs.append({**c, "actual": v, "ok": v < c["line"] if c.get("dir") == "under" else v > c["line"]})
     out["player_calls"] = pcs
     return out
@@ -184,7 +184,7 @@ def summarize(results: list[dict]) -> dict | None:
                              "p": sum(c["p"] for c in pcs) / len(pcs),
                              "void": sum(1 for r in results for c in r.get("player_calls", []) if c.get("ok") is None),
                              "by": {}}
-        for st in STATS:
+        for st in PROP_STATS:
             for d in ("over", "under"):
                 cc = [c for c in pcs if c["stat"] == st and c.get("dir", "over") == d]
                 if cc:

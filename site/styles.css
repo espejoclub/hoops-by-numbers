@@ -226,3 +226,9 @@ table.t tr.hi td { background: var(--ball-soft); }
 .mini { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-top: 10px; font-size: .9rem; }
 .mini label { font-weight: 600; }
 .mini input { width: 84px; font: inherit; font-size: 16px; padding: 5px 8px; border: 1px solid var(--line); border-radius: 8px; background: var(--paper); color: var(--ink); }
+table.mst td.ms { font-variant-numeric: tabular-nums; }
+table.mst td.hi85 { background: var(--good-soft); color: var(--good); font-weight: 700; }
+table.mst td.hi70 { background: color-mix(in srgb, var(--good-soft) 45%, transparent); }
+table.mst td.lo { color: var(--muted); }
+table.mst td.l { position: sticky; left: 0; background: var(--paper); z-index: 1; }
+table.mst th.l { position: sticky; left: 0; z-index: 2; }
