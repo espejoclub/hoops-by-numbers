@@ -1,1 +1,80 @@
-[]
+[
+ {
+  "id": "nba-401910118",
+  "date": "2026-12-17T00:00:00Z",
+  "league": "nba",
+  "home": "Charlotte Hornets",
+  "away": "LA Clippers",
+  "score": [
+   109,
+   86
+  ],
+  "win_ok": true,
+  "p_pick": 0.525,
+  "exp_margin": 0.8,
+  "sd_margin": 12.13,
+  "exp_total": 215.8,
+  "brier": 0.2256,
+  "base_brier": 0.2409,
+  "stats": {
+   "pts": {
+    "actual": 195,
+    "exp": 215.8,
+    "err": -20.8,
+    "base_err": -30.3
+   },
+   "reb": {
+    "actual": 98,
+    "exp": 83.7,
+    "err": 14.3,
+    "base_err": 10.9
+   },
+   "ast": {
+    "actual": 38,
+    "exp": 48.7,
+    "err": -10.7,
+    "base_err": -14.6
+   },
+   "fg3m": {
+    "actual": 27,
+    "exp": 27.9,
+    "err": -0.9,
+    "base_err": 0.3
+   }
+  },
+  "spread_ok": true,
+  "calls": [
+   {
+    "stat": "pts",
+    "side": "under",
+    "line": 235.5,
+    "p": 0.85,
+    "ok": true
+   },
+   {
+    "stat": "reb",
+    "side": "under",
+    "line": 93.5,
+    "p": 0.868,
+    "ok": false
+   },
+   {
+    "stat": "ast",
+    "side": "under",
+    "line": 56.5,
+    "p": 0.854,
+    "ok": true
+   },
+   {
+    "stat": "fg3m",
+    "side": "over",
+    "line": 22.5,
+    "p": 0.854,
+    "ok": true
+   }
+  ],
+  "calls_hit": 3,
+  "player_calls": [],
+  "parlays": []
+ }
+]
