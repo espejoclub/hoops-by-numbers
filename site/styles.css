@@ -32,7 +32,7 @@ body { margin: 0; background: var(--bg); color: var(--ink); font-family: "Barlow
   font-size: 16px; line-height: 1.5; font-variant-numeric: tabular-nums; }
 a { color: var(--ball); text-underline-offset: 2px; }
 :focus-visible { outline: 3px solid var(--ball); outline-offset: 2px; border-radius: 4px; }
-.wrap { max-width: 1120px; margin: 0 auto; padding: 0 16px; }
+.wrap { max-width: 1320px; margin: 0 auto; padding: 0 20px; }
 [hidden] { display: none !important; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
 
@@ -69,7 +69,7 @@ h1 { font-weight: 800; font-size: clamp(2.1rem, 6vw, 3.6rem); text-transform: up
 h2 { font-weight: 700; font-size: 1.55rem; margin-bottom: 14px; display: flex; align-items: center; gap: 10px; text-transform: uppercase; }
 h2::before { content: ""; width: 14px; height: 14px; border-radius: 50%; background: var(--ball); flex: none; }
 h3 { font-weight: 700; font-size: 1.2rem; margin-bottom: 6px; }
-p { margin: 0 0 12px; max-width: 74ch; }
+p { margin: 0 0 12px; }
 .num { font-family: "Barlow Condensed", sans-serif; font-weight: 700; }
 .sub { color: var(--muted); font-size: .92rem; }
 .small { font-size: .85rem; }
@@ -239,17 +239,17 @@ details.fold > summary::after { content: "▾"; color: var(--muted); margin-left
 details.fold[open] > summary::after { transform: rotate(180deg); }
 details.fold > summary b { flex: 1; font-size: 1.05rem; }
 details.fold[open] > summary { margin-bottom: 6px; }
-.tiles { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 16px auto 0; max-width: 900px; }
+.tiles { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 16px auto 0; }
 .tile { background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.16); border-radius: 10px; padding: 7px 12px; text-align: center; min-width: 150px; }
 .tile span { display: block; font-size: .72rem; text-transform: uppercase; letter-spacing: .05em; color: rgba(233,237,246,.7); }
 .tile b { display: block; font-size: .95rem; color: #fff; font-weight: 600; }
-.statcard { max-width: 760px; }
+.statcard { max-width: none; }
 .statcard .callbox { margin: 4px 0 6px; }
 .statcard .mini { margin: 4px 0 10px; }
 .statcard .lines { margin-top: 4px; }
 .vs .big { white-space: nowrap; }
 @media (max-width: 600px) { .vs .big { font-size: 2.2rem; } .vs { gap: 8px; } .vs .side a { font-size: 1.05rem; } .disc.lg { width: 48px; height: 48px; } }
-section .statcard + details.box, [data-sbody] details.box { max-width: 760px; }
+
 .legend { font-size: .85rem; color: var(--muted); display: flex; flex-wrap: wrap; align-items: center; gap: 2px 6px; margin-bottom: 10px; }
 .legend .pc { margin: 2px 0; font-size: .82rem; }
 .conflict { border-color: #e9b949; }

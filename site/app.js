@@ -199,7 +199,7 @@ async function renderTeam(id) {
       ${T.rating ? `<div class="kpi"><div class="v">${sgn(T.rating.att)} / ${sgn(-T.rating.def)}</div><div class="l">offence / defence vs an average team (positive = better)</div></div>` : ""}
       <div class="kpi"><div class="v"><span class="form">${[...(r.form || "")].map(x => `<i class="${x}">${x}</i>`).join("")}</span></div><div class="l">last 5</div></div></section>` : ""}
     ${next.length ? `<section class="section"><h2>Upcoming games</h2><div class="grid">${next.map(g => fixtureCard(g, false)).join("")}</div></section>` : ""}
-    <section class="section"><h2>Stats per game</h2><div class="tbl-wrap" style="max-width:520px"><table class="t"><thead><tr><th class="l"></th><th>For</th><th>Against</th><th>League avg</th></tr></thead><tbody>${statRows}</tbody></table></div></section>
+    <section class="section"><h2>Stats per game</h2><div class="tbl-wrap"><table class="t"><thead><tr><th class="l"></th><th>For</th><th>Against</th><th>League avg</th></tr></thead><tbody>${statRows}</tbody></table></div></section>
     <section class="section"><h2>Players</h2>${players}</section>
     <section class="section"><h2>Results</h2><div class="grid">${played.slice().reverse().map(g => fixtureCard(g, false)).join("") || '<p class="empty">No games played yet.</p>'}</div></section></div>`;
 }
@@ -443,7 +443,7 @@ async function renderMatch(id) {
   app.innerHTML = `<div class="mhero" style="background:${heroBg}"><div class="wrap">
       <div class="crumbs">${lgPill(g.league)} <a href="#/liga/${g.league}">${esc(M.league_name)}</a>${g.round ? ` · ${esc(g.round)}` : ""} · ${dFmt.format(when)}${g.league === "acb" && !g.time_known && !fin ? " · time TBC" : ` · ${tFmt.format(when)}`}${g.venue ? ` · ${esc(g.venue)}` : ""}</div>
       <div class="vs">${side("home")}<div class="mid">${mid}</div>${side("away")}</div>
-      ${P ? `<div style="max-width:560px;margin:0 auto">${strip(g.home, g.away, P.win, true)}<p style="text-align:center;margin:4px auto 0;font-size:.85rem;color:rgba(233,237,246,.8)">Win probability</p></div>${info}` : ""}
+      ${P ? `<div style="max-width:900px;margin:0 auto">${strip(g.home, g.away, P.win, true)}<p style="text-align:center;margin:4px auto 0;font-size:.85rem;color:rgba(233,237,246,.8)">Win probability</p></div>${info}` : ""}
     </div></div>
     <div class="wrap">
     ${P && P.live ? `<p class="note" style="margin-top:14px"><b>Live update</b> (${ago(P.live.at)}, ${fx(P.live.share_played * 100, 0)}% of the game played): chances below add what has already happened to the pre-game expectation for the time left. The track record will judge the estimate frozen before tip-off, not this one. Updates arrive once an hour, so check the live score before betting.</p>` : ""}
