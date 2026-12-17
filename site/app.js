@@ -610,7 +610,8 @@ async function renderBet() {
     </form><p data-bmsg class="sub small"></p></div></section>
     <section class="section"><h2>Your bet ${BET.length ? `<span class="sub small">${BET.length} legs</span>` : ""}</h2>
     ${BET.length ? `<div class="card"><ol class="legs">${BET.map((l, i) => { const x = infos[i];
-        return `<li>${x ? `${esc(x.label)} <span class="sub">· ${esc(ms[l.game].game.home.short)} – ${esc(ms[l.game].game.away.short)}</span> · <b class="${x.p >= 0.85 ? "pos" : x.p < 0.7 ? "neg" : ""}">${pct(x.p)}</b>${x.exp != null ? ` <span class="sub small">(expected ${fx(x.exp)})</span>` : ""}` : "leg no longer available"} <button class="lnk" data-rm="${i}">remove</button></li>`; }).join("")}</ol>
+        return `<li>${x ? `${esc(x.label)} <span class="sub">· ${esc(ms[l.game].game.home.short)} – ${esc(ms[l.game].game.away.short)}</span> · <b class="${x.p >= 0.85 ? "pos" : x.p < 0.7 ? "neg" : ""}">${pct(x.p)}</b>${x.exp != null ? ` <span class="sub small">(expected ${fx(x.exp)})</span>` : ""}` : "leg no longer available"} <button class="lnk edit" data-ed="${i}">edit</button> <button class="lnk" data-rm="${i}">remove</button>
+          <div class="calc legedit" data-edbox="${i}" hidden></div></li>`; }).join("")}</ol>
       <div class="kpis" style="margin-top:10px"><div class="kpi"><div class="v">${total != null ? pct(total) : "–"}</div><div class="l">chance the whole bet comes in${naive != null && Math.abs(naive - total) >= 0.01 ? ` (${pct(naive)} if the legs were unrelated)` : ""}</div></div>
         <div class="kpi"><div class="v">${total ? fx(1 / total, 2) : "–"}</div><div class="l">minimum odds for it to be worth it</div></div></div>
       <form class="mini" onsubmit="return false"><label for="bo">Your bookmaker's odds</label><input id="bo" data-bo type="text" inputmode="decimal" placeholder="e.g. 1.85" value="${esc(oddsIn)}"><span data-bov class="sub"></span></form>
@@ -655,6 +656,30 @@ async function renderBet() {
     bt.addEventListener("change", draw); draw();
   });
   app.querySelectorAll("[data-rm]").forEach(b => b.addEventListener("click", () => { BET.splice(+b.dataset.rm, 1); saveBet(); renderBet(); }));
+  // edit a leg in place
+  app.querySelectorAll("[data-ed]").forEach(b => b.addEventListener("click", () => {
+    const i = +b.dataset.ed, l = BET[i], M = ms[l.game], box = app.querySelector(`[data-edbox="${i}"]`);
+    if (!box.hidden) { box.hidden = true; return; }
+    const g = M.game, show = l.type === "player" ? (l.dir === "over" ? Math.ceil(l.line) : Math.floor(l.line)) : l.line;
+    const dirSel = (over, under) => `<select data-ed-d aria-label="Over or under"><option value="over" ${l.dir === "over" ? "selected" : ""}>${over}</option><option value="under" ${l.dir === "under" ? "selected" : ""}>${under}</option></select>`;
+    const teamSel = `<select data-ed-w aria-label="Team"><option value="home" ${l.side === "home" ? "selected" : ""}>${esc(g.home.short)}</option><option value="away" ${l.side === "away" ? "selected" : ""}>${esc(g.away.short)}</option></select>`;
+    const num = `<input data-ed-l type="text" inputmode="decimal" value="${show ?? ""}" aria-label="Number">`;
+    box.innerHTML = (l.type === "player" ? `<select data-ed-s aria-label="Stat">${PSTATS.map(k => `<option value="${k}" ${k === l.stat ? "selected" : ""}>${SN[k]}</option>`).join("")}</select>${dirSel("or more (X+)", "or fewer")}${num}`
+      : l.type === "total" ? `${dirSel("Over", "Under")}${num}`
+      : l.type === "spread" ? `${teamSel}${num}` : teamSel) + `<button class="btn" data-ed-save>Save</button>`;
+    box.hidden = false;
+    box.querySelector("[data-ed-save]").addEventListener("click", () => {
+      const q = sel => box.querySelector(sel);
+      const raw = q("[data-ed-l]") ? parseFloat(q("[data-ed-l]").value.replace(",", ".")) : null;
+      if (q("[data-ed-l]") && (raw == null || isNaN(raw))) { q("[data-ed-l]").focus(); return; }
+      if (l.type === "player") {
+        l.stat = q("[data-ed-s]").value; l.dir = q("[data-ed-d]").value;
+        l.line = Number.isInteger(raw) ? (l.dir === "over" ? raw - 0.5 : raw + 0.5) : raw;
+      } else if (l.type === "total") { l.dir = q("[data-ed-d]").value; l.line = raw; }
+      else { l.side = q("[data-ed-w]").value; if (l.type === "spread") l.line = raw; }
+      saveBet(); renderBet();
+    });
+  }));
   const cl = app.querySelector("[data-clear]"); if (cl) cl.addEventListener("click", () => { BET = []; saveBet(); renderBet(); });
   const bo = app.querySelector("[data-bo]");
   if (bo) { const upd = () => { const o = parseFloat(bo.value.replace(",", ".")); const out = app.querySelector("[data-bov]");

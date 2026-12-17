@@ -268,3 +268,6 @@ details.fold[open] > summary { margin-bottom: 6px; }
 #toast.on { transform: translate(-50%, 0); }
 #toast a { color: #ffb37a; }
 @media (prefers-reduced-motion: reduce) { #toast { transition: none; } }
+.legedit { margin: 6px 0 4px; }
+.lnk.edit { color: var(--court); }
+@media (prefers-color-scheme: dark) { .lnk.edit { color: var(--ink); } }
