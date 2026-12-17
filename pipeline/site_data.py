@@ -101,6 +101,7 @@ def build(stores: dict, league_state: dict, results: dict, backtests: dict) -> N
     for sub in ("match", "team"):
         shutil.rmtree(out_dir / sub, ignore_errors=True)
     home_up, home_res, search = [], [], {"teams": [], "matches": []}
+    props = []
     meta = {"updated": iso(now), "leagues": {}}
     acc_all = {"leagues": {}, "overall": None, "backtest": {}}
     all_results = []
@@ -147,6 +148,17 @@ def build(stores: dict, league_state: dict, results: dict, backtests: dict) -> N
             "leaders": leaders(games, season), "accuracy": summarize(results.get(lg, [])),
         }, compact=True)
         home_up += [card(g, preds.get(g["id"]), None) for g in upcoming if parse_iso(g["date"]) <= now + timedelta(days=3)]
+        for g in upcoming:
+            p = preds.get(g["id"])
+            if not p or g["status"] != "scheduled" or parse_iso(g["date"]) > now + timedelta(days=3):
+                continue
+            hits = {(pl["id"], k): st.get("call_hits") for sd in ("home", "away") for pl in p.get("players", {}).get(sd, [])
+                    for k, st in pl.get("stats", {}).items()}
+            for c in p.get("player_calls", []):
+                props.append({"game": g["id"], "date": g["date"], "league": lg, "time_tbc": lg == "acb" and not g.get("time_known"),
+                              "home": g["home"]["short"], "away": g["away"]["short"], "team": g[c["side"]]["short"],
+                              "player": c["name"], "stat": c["stat"], "line": c["line"], "p": c["p"], "mu": round(c["mu"], 1),
+                              "hits": hits.get((c["pid"], c["stat"]))})
         home_res += [card(g, preds.get(g["id"]), res_by.get(g["id"])) for g in recent if parse_iso(g["date"]) >= now - timedelta(days=3)]
 
         # teams
@@ -194,10 +206,15 @@ def build(stores: dict, league_state: dict, results: dict, backtests: dict) -> N
         if bt:
             acc_all["backtest"][lg] = {"season": bt["season"], **(summarize(bt["results"]) or {})}
     acc_all["overall"] = summarize(all_results)
-    acc_all["recent"] = sorted(all_results, key=lambda r: r["date"], reverse=True)[:40]
+    def slim(r):
+        pcs = [c for c in r.get("player_calls", []) if c.get("ok") is not None]
+        return {**{k: v for k, v in r.items() if k != "player_calls"}, "pc_hit": sum(c["ok"] for c in pcs), "pc_n": len(pcs)}
+    acc_all["recent"] = [slim(r) for r in sorted(all_results, key=lambda r: r["date"], reverse=True)[:40]]
     home_up.sort(key=lambda c: c["date"])
     home_res.sort(key=lambda c: c["date"], reverse=True)
     write_json(out_dir / "home.json", {"upcoming": home_up, "results": home_res[:40]}, compact=True)
+    props.sort(key=lambda c: (c["date"], c["game"], -c["p"]))
+    write_json(out_dir / "props.json", {"calls": props}, compact=True)
     write_json(out_dir / "search.json", search, compact=True)
     write_json(out_dir / "accuracy.json", acc_all, compact=True)
     write_json(out_dir / "meta.json", meta)

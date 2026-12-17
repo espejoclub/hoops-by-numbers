@@ -5,6 +5,7 @@ import math
 from datetime import datetime, timedelta
 
 from model.predict import predict_game
+from model.props import Index
 from model.ratings import LEAGUES, fit_margin, fit_stat, game_spread, rest_flags
 from pipeline.common import DATA, STATS, iso, log, now_utc, parse_iso, read_json, season_label, current_season_start, write_json
 
@@ -29,6 +30,7 @@ def predict_upcoming(league: str, store: dict, ref: datetime | None = None) -> d
     games = list(store.values())
     season = season_label(current_season_start(ref))
     fits, spreads, rest = fit_league(games, league, ref, season)
+    index = Index(games)
     made = frozen = 0
     for g in games:
         if not g.get("date"):
@@ -48,7 +50,7 @@ def predict_upcoming(league: str, store: dict, ref: datetime | None = None) -> d
             continue
         if league == "acb" and not g.get("time_known"):
             pass  # still estimated; the page notes that the tip-off time is not confirmed
-        pred = predict_game(g, games, fits, spreads, rest, season, out=g.get("out"), ref=ref)
+        pred = predict_game(g, games, fits, spreads, rest, season, out=g.get("out"), ref=ref, index=index)
         if pred:
             write_json(p, pred)
             made += 1
@@ -93,6 +95,14 @@ def score(pred: dict, g: dict, baseline: dict) -> dict | None:
         calls.append({**c, "ok": ok})
     out["calls"] = calls
     out["calls_hit"] = sum(1 for c in calls if c["ok"])
+    pcs = []
+    for c in pred.get("player_calls", []):
+        row = next((p for p in (g.get("players") or {}).get(c["side"], []) if p["id"] == c["pid"]), None)
+        if row is None or row.get("min", 0) <= 0:
+            pcs.append({**c, "ok": None})  # did not play: void, as bookmakers do
+            continue
+        pcs.append({**c, "actual": row[c["stat"]], "ok": row[c["stat"]] > c["line"]})
+    out["player_calls"] = pcs
     return out
 
 
@@ -164,6 +174,17 @@ def summarize(results: list[dict]) -> dict | None:
             bins.append({"lo": lo, "n": len(rr), "p": sum(r["p_pick"] for r in rr) / len(rr),
                          "hit": sum(r["win_ok"] for r in rr) / len(rr)})
     s["calib"] = bins
+    pcs = [c for r in results for c in r.get("player_calls", []) if c.get("ok") is not None]
+    if pcs:
+        s["player_calls"] = {"n": len(pcs), "hit": sum(c["ok"] for c in pcs) / len(pcs),
+                             "p": sum(c["p"] for c in pcs) / len(pcs),
+                             "void": sum(1 for r in results for c in r.get("player_calls", []) if c.get("ok") is None),
+                             "by": {}}
+        for st in STATS:
+            cc = [c for c in pcs if c["stat"] == st]
+            if cc:
+                s["player_calls"]["by"][st] = {"n": len(cc), "hit": sum(c["ok"] for c in cc) / len(cc),
+                                               "p": sum(c["p"] for c in cc) / len(cc)}
     return s
 
 
@@ -178,13 +199,14 @@ def backtest(league: str, store: dict, step_days: int = 7) -> list[dict] | None:
         return None
     start = parse_iso(sg[0]["date"]) + timedelta(days=21)
     end = parse_iso(sg[-1]["date"])
+    index = Index(games)
     out, t = [], start
     while t <= end:
         fits, spreads, rest = fit_league(games, league, t, season)
         if fits.get("pts"):
             week = [g for g in sg if t <= parse_iso(g["date"]) < t + timedelta(days=step_days)]
             for g in week:
-                pred = predict_game(g, games, fits, spreads, rest, season, ref=t)
+                pred = predict_game(g, games, fits, spreads, rest, season, ref=t, index=index)
                 if pred:
                     r = score(pred, g, baseline_at(games, g["date"], season))
                     if r:

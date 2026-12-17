@@ -210,3 +210,10 @@ table.t tr.hi td { background: var(--ball-soft); }
 
 @media (min-width: 900px) { .top-inner { flex-wrap: nowrap; } .brand, .nav a { white-space: nowrap; } .nav { flex-wrap: nowrap; } .hsearch { min-width: 160px; flex: 0 1 240px; } }
 .stack { display: grid; gap: 16px; }
+.calc { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 8px; }
+.calc select, .calc input { max-width: 100%; font: inherit; font-size: 16px; padding: 9px 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--paper); color: var(--ink); min-height: 44px; }
+.calc input { width: 170px; }
+.calc label { flex-basis: 100%; }
+.calc-out { margin-top: 10px; }
+.calc select[data-cp] { flex: 1 1 100%; }
+@media (max-width: 600px) { table.t th, table.t td { padding: 7px 7px; } table.t td.l { white-space: normal; min-width: 7.5em; } }

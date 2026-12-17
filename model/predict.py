@@ -4,11 +4,12 @@ from __future__ import annotations
 import math
 from datetime import datetime
 
-from model.players import player_table, project, team_logs
+from model.players import player_table, team_logs
+from model.props import team_props
 from model.ratings import LEAGUES, Fit
 from pipeline.common import STAT_NAMES, STATS, iso, now_utc
 
-MODEL_VERSION = "1.1"
+MODEL_VERSION = "1.2"
 LINE_STEP = {"pts": 5, "reb": 3, "ast": 3, "fg3m": 2}
 CALL_MIN = 0.85  # a call is only shown when its chance is at least 85%
 # rule of thumb for a missing player (part of his production is replaced by team-mates)
@@ -140,7 +141,7 @@ def why(stat: str, side_name: dict, exp: dict, avg_total: float | None, adj: dic
 
 
 def predict_game(g: dict, games: list[dict], fits: dict, spreads: dict, rest: dict, current_season: str,
-                 out: dict | None = None, ref: datetime | None = None) -> dict | None:
+                 out: dict | None = None, ref: datetime | None = None, index=None) -> dict | None:
     lg = g["league"]
     if not fits.get("pts"):
         return None
@@ -205,15 +206,16 @@ def predict_game(g: dict, games: list[dict], fits: dict, spreads: dict, rest: di
     fav = "home" if margin >= 0 else "away"
     p_cover = p_over(spread_line, abs(margin), sd_m)
 
-    # team factor for players: expected number for this game vs the team's season average
-    factors = {}
-    for s in ("home", "away"):
-        factors[s] = {}
-        for k in STATS:
-            sa = team_avg[s][k]
-            factors[s][k] = max(0.8, min(1.2, stats[k][s] / sa)) if sa and k in stats else 1.0
-    out_ids = {s: {o["id"] for o in out_used[s]} for s in ("home", "away")}
-    players = {s: project(tables[s], factors[s], out_ids[s]) for s in ("home", "away")}
+    out_ids = {sd: {o["id"] for o in out_used[sd]} for sd in ("home", "away")}
+    players, player_calls = {"home": [], "away": []}, []
+    if index is not None:
+        for sd, op in (("home", "away"), ("away", "home")):
+            players[sd] = team_props(index, lg, fits, g[sd]["id"], g[op]["id"], g["date"], current_season, out_ids[sd])
+            for p in players[sd]:
+                for k, st in p["stats"].items():
+                    if st["call"]:
+                        player_calls.append({"pid": p["id"], "name": p["name"], "side": sd, "stat": k,
+                                             "line": st["call"]["line"], "p": st["call"]["p"], "mu": st["mu"]})
 
     calls = []
     if max(p_home, 1 - p_home) >= CALL_MIN:  # the winner is a call only when the favourite reaches the same bar
@@ -236,5 +238,6 @@ def predict_game(g: dict, games: list[dict], fits: dict, spreads: dict, rest: di
         "fit": {"home_adv": round((M or fits["pts"]).home, 2), "b2b": round((M or fits["pts"]).rest, 2),
                 "n_games": fits["pts"].n_games},
         "players": players,
+        "player_calls": player_calls,
         "calls": calls,
     }
