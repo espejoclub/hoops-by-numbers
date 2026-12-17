@@ -2,8 +2,8 @@
  "id": "el-2026-198",
  "league": "euroliga",
  "date": "2026-12-30T19:00:00Z",
- "made_at": "2026-12-17T00:11:31Z",
- "model": "1.3",
+ "made_at": "2026-12-17T00:27:59Z",
+ "model": "1.5",
  "home": "el-MUN",
  "away": "el-BES",
  "win": {
@@ -3919,223 +3919,6 @@
     }
    },
    {
-    "id": "el-pP014786",
-    "name": "Jaylen Nowell",
-    "min": 18.8,
-    "gp": 13,
-    "season": {
-     "pts": 10.5,
-     "reb": 2.4,
-     "ast": 1.8,
-     "fg3m": 0.9,
-     "min": 20.3
-    },
-    "last10": [
-     {
-      "date": "2026-10-09T18:30:00Z",
-      "min": 26.0,
-      "pts": 12,
-      "reb": 5,
-      "ast": 2,
-      "fg3m": 1
-     },
-     {
-      "date": "2026-10-14T16:00:00Z",
-      "min": 17.6,
-      "pts": 7,
-      "reb": 1,
-      "ast": 1,
-      "fg3m": 1
-     },
-     {
-      "date": "2026-10-16T17:00:00Z",
-      "min": 24.9,
-      "pts": 21,
-      "reb": 3,
-      "ast": 4,
-      "fg3m": 2
-     },
-     {
-      "date": "2026-10-22T17:30:00Z",
-      "min": 22.4,
-      "pts": 14,
-      "reb": 1,
-      "ast": 1,
-      "fg3m": 0
-     },
-     {
-      "date": "2026-10-28T17:30:00Z",
-      "min": 25.2,
-      "pts": 15,
-      "reb": 2,
-      "ast": 3,
-      "fg3m": 3
-     },
-     {
-      "date": "2026-10-30T19:30:00Z",
-      "min": 18.8,
-      "pts": 7,
-      "reb": 4,
-      "ast": 2,
-      "fg3m": 0
-     },
-     {
-      "date": "2026-11-06T17:00:00Z",
-      "min": 19.4,
-      "pts": 4,
-      "reb": 2,
-      "ast": 2,
-      "fg3m": 0
-     },
-     {
-      "date": "2026-12-04T17:00:00Z",
-      "min": 13.7,
-      "pts": 8,
-      "reb": 1,
-      "ast": 0,
-      "fg3m": 1
-     },
-     {
-      "date": "2026-12-11T16:00:00Z",
-      "min": 17.3,
-      "pts": 8,
-      "reb": 1,
-      "ast": 1,
-      "fg3m": 2
-     },
-     {
-      "date": "2026-12-16T17:00:00Z",
-      "min": 16.5,
-      "pts": 7,
-      "reb": 2,
-      "ast": 0,
-      "fg3m": 0
-     }
-    ],
-    "stats": {
-     "pts": {
-      "mu": 9.9,
-      "alpha": 0.23,
-      "lines": [
-       {
-        "line": 5.5,
-        "over": 0.767
-       },
-       {
-        "line": 7.5,
-        "over": 0.613
-       },
-       {
-        "line": 9.5,
-        "over": 0.462
-       },
-       {
-        "line": 11.5,
-        "over": 0.333
-       },
-       {
-        "line": 13.5,
-        "over": 0.23
-       }
-      ],
-      "call": null,
-      "call_hits": null,
-      "under": {
-       "line": 16.5,
-       "p": 0.875
-      },
-      "under_hits": 9
-     },
-     "reb": {
-      "mu": 2.21,
-      "alpha": 0.1,
-      "lines": [
-       {
-        "line": 0.5,
-        "over": 0.865
-       },
-       {
-        "line": 1.5,
-        "over": 0.619
-       },
-       {
-        "line": 2.5,
-        "over": 0.374
-       },
-       {
-        "line": 3.5,
-        "over": 0.197
-       },
-       {
-        "line": 4.5,
-        "over": 0.093
-       }
-      ],
-      "call": null,
-      "call_hits": null,
-      "under": {
-       "line": 4.5,
-       "p": 0.907
-      },
-      "under_hits": 9
-     },
-     "ast": {
-      "mu": 1.67,
-      "alpha": 0.05,
-      "lines": [
-       {
-        "line": 0.5,
-        "over": 0.799
-       },
-       {
-        "line": 1.5,
-        "over": 0.488
-       },
-       {
-        "line": 2.5,
-        "over": 0.238
-       },
-       {
-        "line": 3.5,
-        "over": 0.096
-       }
-      ],
-      "call": null,
-      "call_hits": null,
-      "under": {
-       "line": 3.5,
-       "p": 0.904
-      },
-      "under_hits": 9
-     },
-     "fg3m": {
-      "mu": 0.89,
-      "alpha": 0.15,
-      "lines": [
-       {
-        "line": 0.5,
-        "over": 0.567
-       },
-       {
-        "line": 1.5,
-        "over": 0.226
-       },
-       {
-        "line": 2.5,
-        "over": 0.072
-       }
-      ],
-      "call": null,
-      "call_hits": null,
-      "under": {
-       "line": 2.5,
-       "p": 0.928
-      },
-      "under_hits": 9
-     }
-    }
-   },
-   {
     "id": "el-pP009025",
     "name": "Anthony Brown",
     "min": 18.8,
@@ -4353,6 +4136,223 @@
        "p": 0.933
       },
       "under_hits": 10
+     }
+    }
+   },
+   {
+    "id": "el-pP014786",
+    "name": "Jaylen Nowell",
+    "min": 18.8,
+    "gp": 13,
+    "season": {
+     "pts": 10.5,
+     "reb": 2.4,
+     "ast": 1.8,
+     "fg3m": 0.9,
+     "min": 20.3
+    },
+    "last10": [
+     {
+      "date": "2026-10-09T18:30:00Z",
+      "min": 26.0,
+      "pts": 12,
+      "reb": 5,
+      "ast": 2,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-10-14T16:00:00Z",
+      "min": 17.6,
+      "pts": 7,
+      "reb": 1,
+      "ast": 1,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-10-16T17:00:00Z",
+      "min": 24.9,
+      "pts": 21,
+      "reb": 3,
+      "ast": 4,
+      "fg3m": 2
+     },
+     {
+      "date": "2026-10-22T17:30:00Z",
+      "min": 22.4,
+      "pts": 14,
+      "reb": 1,
+      "ast": 1,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-10-28T17:30:00Z",
+      "min": 25.2,
+      "pts": 15,
+      "reb": 2,
+      "ast": 3,
+      "fg3m": 3
+     },
+     {
+      "date": "2026-10-30T19:30:00Z",
+      "min": 18.8,
+      "pts": 7,
+      "reb": 4,
+      "ast": 2,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-06T17:00:00Z",
+      "min": 19.4,
+      "pts": 4,
+      "reb": 2,
+      "ast": 2,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-04T17:00:00Z",
+      "min": 13.7,
+      "pts": 8,
+      "reb": 1,
+      "ast": 0,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-12-11T16:00:00Z",
+      "min": 17.3,
+      "pts": 8,
+      "reb": 1,
+      "ast": 1,
+      "fg3m": 2
+     },
+     {
+      "date": "2026-12-16T17:00:00Z",
+      "min": 16.5,
+      "pts": 7,
+      "reb": 2,
+      "ast": 0,
+      "fg3m": 0
+     }
+    ],
+    "stats": {
+     "pts": {
+      "mu": 9.9,
+      "alpha": 0.23,
+      "lines": [
+       {
+        "line": 5.5,
+        "over": 0.767
+       },
+       {
+        "line": 7.5,
+        "over": 0.613
+       },
+       {
+        "line": 9.5,
+        "over": 0.462
+       },
+       {
+        "line": 11.5,
+        "over": 0.333
+       },
+       {
+        "line": 13.5,
+        "over": 0.23
+       }
+      ],
+      "call": null,
+      "call_hits": null,
+      "under": {
+       "line": 16.5,
+       "p": 0.875
+      },
+      "under_hits": 9
+     },
+     "reb": {
+      "mu": 2.21,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.865
+       },
+       {
+        "line": 1.5,
+        "over": 0.619
+       },
+       {
+        "line": 2.5,
+        "over": 0.374
+       },
+       {
+        "line": 3.5,
+        "over": 0.197
+       },
+       {
+        "line": 4.5,
+        "over": 0.093
+       }
+      ],
+      "call": null,
+      "call_hits": null,
+      "under": {
+       "line": 4.5,
+       "p": 0.907
+      },
+      "under_hits": 9
+     },
+     "ast": {
+      "mu": 1.67,
+      "alpha": 0.05,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.799
+       },
+       {
+        "line": 1.5,
+        "over": 0.488
+       },
+       {
+        "line": 2.5,
+        "over": 0.238
+       },
+       {
+        "line": 3.5,
+        "over": 0.096
+       }
+      ],
+      "call": null,
+      "call_hits": null,
+      "under": {
+       "line": 3.5,
+       "p": 0.904
+      },
+      "under_hits": 9
+     },
+     "fg3m": {
+      "mu": 0.89,
+      "alpha": 0.15,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.567
+       },
+       {
+        "line": 1.5,
+        "over": 0.226
+       },
+       {
+        "line": 2.5,
+        "over": 0.072
+       }
+      ],
+      "call": null,
+      "call_hits": null,
+      "under": {
+       "line": 2.5,
+       "p": 0.928
+      },
+      "under_hits": 9
      }
     }
    },
@@ -5507,46 +5507,6 @@
    "mu": 1.34
   },
   {
-   "pid": "el-pP014786",
-   "name": "Jaylen Nowell",
-   "side": "away",
-   "stat": "pts",
-   "dir": "under",
-   "line": 16.5,
-   "p": 0.875,
-   "mu": 9.9
-  },
-  {
-   "pid": "el-pP014786",
-   "name": "Jaylen Nowell",
-   "side": "away",
-   "stat": "reb",
-   "dir": "under",
-   "line": 4.5,
-   "p": 0.907,
-   "mu": 2.21
-  },
-  {
-   "pid": "el-pP014786",
-   "name": "Jaylen Nowell",
-   "side": "away",
-   "stat": "ast",
-   "dir": "under",
-   "line": 3.5,
-   "p": 0.904,
-   "mu": 1.67
-  },
-  {
-   "pid": "el-pP014786",
-   "name": "Jaylen Nowell",
-   "side": "away",
-   "stat": "fg3m",
-   "dir": "under",
-   "line": 2.5,
-   "p": 0.928,
-   "mu": 0.89
-  },
-  {
    "pid": "el-pP009025",
    "name": "Anthony Brown",
    "side": "away",
@@ -5585,6 +5545,46 @@
    "line": 3.5,
    "p": 0.933,
    "mu": 1.37
+  },
+  {
+   "pid": "el-pP014786",
+   "name": "Jaylen Nowell",
+   "side": "away",
+   "stat": "pts",
+   "dir": "under",
+   "line": 16.5,
+   "p": 0.875,
+   "mu": 9.9
+  },
+  {
+   "pid": "el-pP014786",
+   "name": "Jaylen Nowell",
+   "side": "away",
+   "stat": "reb",
+   "dir": "under",
+   "line": 4.5,
+   "p": 0.907,
+   "mu": 2.21
+  },
+  {
+   "pid": "el-pP014786",
+   "name": "Jaylen Nowell",
+   "side": "away",
+   "stat": "ast",
+   "dir": "under",
+   "line": 3.5,
+   "p": 0.904,
+   "mu": 1.67
+  },
+  {
+   "pid": "el-pP014786",
+   "name": "Jaylen Nowell",
+   "side": "away",
+   "stat": "fg3m",
+   "dir": "under",
+   "line": 2.5,
+   "p": 0.928,
+   "mu": 0.89
   },
   {
    "pid": "el-pP013285",
@@ -5677,6 +5677,7 @@
    "mu": 0.24
   }
  ],
+ "market": null,
  "calls": [
   {
    "stat": "pts",

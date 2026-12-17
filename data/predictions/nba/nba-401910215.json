@@ -2,8 +2,8 @@
  "id": "nba-401910215",
  "league": "nba",
  "date": "2026-12-30T01:00:00Z",
- "made_at": "2026-12-17T00:11:18Z",
- "model": "1.3",
+ "made_at": "2026-12-17T00:27:51Z",
+ "model": "1.5",
  "home": "nba-29",
  "away": "nba-24",
  "win": {
@@ -1313,226 +1313,6 @@
     }
    },
    {
-    "id": "nba-p4600663",
-    "name": "Zach Edey",
-    "min": 20.9,
-    "gp": 21,
-    "season": {
-     "pts": 9.0,
-     "reb": 7.1,
-     "ast": 1.0,
-     "fg3m": 0.0,
-     "min": 20.4
-    },
-    "last10": [
-     {
-      "date": "2026-11-19T00:00:00Z",
-      "min": 21.0,
-      "pts": 11,
-      "reb": 2,
-      "ast": 1,
-      "fg3m": 0
-     },
-     {
-      "date": "2026-11-22T01:00:00Z",
-      "min": 23.0,
-      "pts": 8,
-      "reb": 2,
-      "ast": 0,
-      "fg3m": 0
-     },
-     {
-      "date": "2026-11-24T00:00:00Z",
-      "min": 23.0,
-      "pts": 8,
-      "reb": 11,
-      "ast": 1,
-      "fg3m": 0
-     },
-     {
-      "date": "2026-11-26T01:00:00Z",
-      "min": 9.0,
-      "pts": 7,
-      "reb": 4,
-      "ast": 2,
-      "fg3m": 0
-     },
-     {
-      "date": "2026-11-28T01:30:00Z",
-      "min": 12.0,
-      "pts": 5,
-      "reb": 6,
-      "ast": 0,
-      "fg3m": 0
-     },
-     {
-      "date": "2026-12-03T00:00:00Z",
-      "min": 22.0,
-      "pts": 8,
-      "reb": 5,
-      "ast": 0,
-      "fg3m": 0
-     },
-     {
-      "date": "2026-12-06T03:00:00Z",
-      "min": 22.0,
-      "pts": 9,
-      "reb": 7,
-      "ast": 1,
-      "fg3m": 0
-     },
-     {
-      "date": "2026-12-09T02:30:00Z",
-      "min": 19.0,
-      "pts": 5,
-      "reb": 11,
-      "ast": 1,
-      "fg3m": 0
-     },
-     {
-      "date": "2026-12-12T22:00:00Z",
-      "min": 23.0,
-      "pts": 19,
-      "reb": 8,
-      "ast": 2,
-      "fg3m": 0
-     },
-     {
-      "date": "2026-12-15T01:00:00Z",
-      "min": 26.0,
-      "pts": 10,
-      "reb": 6,
-      "ast": 2,
-      "fg3m": 0
-     }
-    ],
-    "stats": {
-     "pts": {
-      "mu": 9.3,
-      "alpha": 0.19,
-      "lines": [
-       {
-        "line": 5.5,
-        "over": 0.758
-       },
-       {
-        "line": 7.5,
-        "over": 0.588
-       },
-       {
-        "line": 9.5,
-        "over": 0.425
-       },
-       {
-        "line": 11.5,
-        "over": 0.289
-       },
-       {
-        "line": 13.5,
-        "over": 0.187
-       }
-      ],
-      "call": null,
-      "call_hits": null,
-      "under": {
-       "line": 14.5,
-       "p": 0.852
-      },
-      "under_hits": 9
-     },
-     "reb": {
-      "mu": 7.2,
-      "alpha": 0.1,
-      "lines": [
-       {
-        "line": 5.5,
-        "over": 0.653
-       },
-       {
-        "line": 6.5,
-        "over": 0.534
-       },
-       {
-        "line": 7.5,
-        "over": 0.42
-       },
-       {
-        "line": 8.5,
-        "over": 0.319
-       },
-       {
-        "line": 9.5,
-        "over": 0.234
-       }
-      ],
-      "call": {
-       "line": 3.5,
-       "p": 0.863
-      },
-      "call_hits": 8,
-      "under": {
-       "line": 11.5,
-       "p": 0.884
-      },
-      "under_hits": 10
-     },
-     "ast": {
-      "mu": 1.03,
-      "alpha": 0.07,
-      "lines": [
-       {
-        "line": 0.5,
-        "over": 0.631
-       },
-       {
-        "line": 1.5,
-        "over": 0.276
-       },
-       {
-        "line": 2.5,
-        "over": 0.093
-       },
-       {
-        "line": 3.5,
-        "over": 0.026
-       }
-      ],
-      "call": null,
-      "call_hits": null,
-      "under": {
-       "line": 2.5,
-       "p": 0.907
-      },
-      "under_hits": 10
-     },
-     "fg3m": {
-      "mu": 0.1,
-      "alpha": 0.12,
-      "lines": [
-       {
-        "line": 0.5,
-        "over": 0.094
-       },
-       {
-        "line": 1.5,
-        "over": 0.005
-       },
-       {
-        "line": 2.5,
-        "over": 0.0
-       }
-      ],
-      "call": null,
-      "call_hits": null,
-      "under": {
-       "line": 0.5,
-       "p": 0.906
-      },
-      "under_hits": 10
-     }
-    }
-   },
-   {
     "id": "nba-p4684806",
     "name": "Taylor Hendricks",
     "min": 20.9,
@@ -1749,6 +1529,226 @@
        "p": 0.894
       },
       "under_hits": 8
+     }
+    }
+   },
+   {
+    "id": "nba-p4600663",
+    "name": "Zach Edey",
+    "min": 20.9,
+    "gp": 21,
+    "season": {
+     "pts": 9.0,
+     "reb": 7.1,
+     "ast": 1.0,
+     "fg3m": 0.0,
+     "min": 20.4
+    },
+    "last10": [
+     {
+      "date": "2026-11-19T00:00:00Z",
+      "min": 21.0,
+      "pts": 11,
+      "reb": 2,
+      "ast": 1,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-22T01:00:00Z",
+      "min": 23.0,
+      "pts": 8,
+      "reb": 2,
+      "ast": 0,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-24T00:00:00Z",
+      "min": 23.0,
+      "pts": 8,
+      "reb": 11,
+      "ast": 1,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-26T01:00:00Z",
+      "min": 9.0,
+      "pts": 7,
+      "reb": 4,
+      "ast": 2,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-28T01:30:00Z",
+      "min": 12.0,
+      "pts": 5,
+      "reb": 6,
+      "ast": 0,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-03T00:00:00Z",
+      "min": 22.0,
+      "pts": 8,
+      "reb": 5,
+      "ast": 0,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-06T03:00:00Z",
+      "min": 22.0,
+      "pts": 9,
+      "reb": 7,
+      "ast": 1,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-09T02:30:00Z",
+      "min": 19.0,
+      "pts": 5,
+      "reb": 11,
+      "ast": 1,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-12T22:00:00Z",
+      "min": 23.0,
+      "pts": 19,
+      "reb": 8,
+      "ast": 2,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-15T01:00:00Z",
+      "min": 26.0,
+      "pts": 10,
+      "reb": 6,
+      "ast": 2,
+      "fg3m": 0
+     }
+    ],
+    "stats": {
+     "pts": {
+      "mu": 9.3,
+      "alpha": 0.19,
+      "lines": [
+       {
+        "line": 5.5,
+        "over": 0.758
+       },
+       {
+        "line": 7.5,
+        "over": 0.588
+       },
+       {
+        "line": 9.5,
+        "over": 0.425
+       },
+       {
+        "line": 11.5,
+        "over": 0.289
+       },
+       {
+        "line": 13.5,
+        "over": 0.187
+       }
+      ],
+      "call": null,
+      "call_hits": null,
+      "under": {
+       "line": 14.5,
+       "p": 0.852
+      },
+      "under_hits": 9
+     },
+     "reb": {
+      "mu": 7.2,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 5.5,
+        "over": 0.653
+       },
+       {
+        "line": 6.5,
+        "over": 0.534
+       },
+       {
+        "line": 7.5,
+        "over": 0.42
+       },
+       {
+        "line": 8.5,
+        "over": 0.319
+       },
+       {
+        "line": 9.5,
+        "over": 0.234
+       }
+      ],
+      "call": {
+       "line": 3.5,
+       "p": 0.863
+      },
+      "call_hits": 8,
+      "under": {
+       "line": 11.5,
+       "p": 0.884
+      },
+      "under_hits": 10
+     },
+     "ast": {
+      "mu": 1.03,
+      "alpha": 0.07,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.631
+       },
+       {
+        "line": 1.5,
+        "over": 0.276
+       },
+       {
+        "line": 2.5,
+        "over": 0.093
+       },
+       {
+        "line": 3.5,
+        "over": 0.026
+       }
+      ],
+      "call": null,
+      "call_hits": null,
+      "under": {
+       "line": 2.5,
+       "p": 0.907
+      },
+      "under_hits": 10
+     },
+     "fg3m": {
+      "mu": 0.1,
+      "alpha": 0.12,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.094
+       },
+       {
+        "line": 1.5,
+        "over": 0.005
+       },
+       {
+        "line": 2.5,
+        "over": 0.0
+       }
+      ],
+      "call": null,
+      "call_hits": null,
+      "under": {
+       "line": 0.5,
+       "p": 0.906
+      },
+      "under_hits": 10
      }
     }
    },
@@ -5125,56 +5125,6 @@
    "mu": 1.72
   },
   {
-   "pid": "nba-p4600663",
-   "name": "Zach Edey",
-   "side": "home",
-   "stat": "pts",
-   "dir": "under",
-   "line": 14.5,
-   "p": 0.852,
-   "mu": 9.3
-  },
-  {
-   "pid": "nba-p4600663",
-   "name": "Zach Edey",
-   "side": "home",
-   "stat": "reb",
-   "dir": "over",
-   "line": 3.5,
-   "p": 0.863,
-   "mu": 7.2
-  },
-  {
-   "pid": "nba-p4600663",
-   "name": "Zach Edey",
-   "side": "home",
-   "stat": "reb",
-   "dir": "under",
-   "line": 11.5,
-   "p": 0.884,
-   "mu": 7.2
-  },
-  {
-   "pid": "nba-p4600663",
-   "name": "Zach Edey",
-   "side": "home",
-   "stat": "ast",
-   "dir": "under",
-   "line": 2.5,
-   "p": 0.907,
-   "mu": 1.03
-  },
-  {
-   "pid": "nba-p4600663",
-   "name": "Zach Edey",
-   "side": "home",
-   "stat": "fg3m",
-   "dir": "under",
-   "line": 0.5,
-   "p": 0.906,
-   "mu": 0.1
-  },
-  {
    "pid": "nba-p4684806",
    "name": "Taylor Hendricks",
    "side": "home",
@@ -5223,6 +5173,56 @@
    "line": 2.5,
    "p": 0.894,
    "mu": 1.08
+  },
+  {
+   "pid": "nba-p4600663",
+   "name": "Zach Edey",
+   "side": "home",
+   "stat": "pts",
+   "dir": "under",
+   "line": 14.5,
+   "p": 0.852,
+   "mu": 9.3
+  },
+  {
+   "pid": "nba-p4600663",
+   "name": "Zach Edey",
+   "side": "home",
+   "stat": "reb",
+   "dir": "over",
+   "line": 3.5,
+   "p": 0.863,
+   "mu": 7.2
+  },
+  {
+   "pid": "nba-p4600663",
+   "name": "Zach Edey",
+   "side": "home",
+   "stat": "reb",
+   "dir": "under",
+   "line": 11.5,
+   "p": 0.884,
+   "mu": 7.2
+  },
+  {
+   "pid": "nba-p4600663",
+   "name": "Zach Edey",
+   "side": "home",
+   "stat": "ast",
+   "dir": "under",
+   "line": 2.5,
+   "p": 0.907,
+   "mu": 1.03
+  },
+  {
+   "pid": "nba-p4600663",
+   "name": "Zach Edey",
+   "side": "home",
+   "stat": "fg3m",
+   "dir": "under",
+   "line": 0.5,
+   "p": 0.906,
+   "mu": 0.1
   },
   {
    "pid": "nba-p4432810",
@@ -6015,6 +6015,7 @@
    "mu": 0.43
   }
  ],
+ "market": null,
  "calls": [
   {
    "stat": "pts",

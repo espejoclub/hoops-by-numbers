@@ -2,8 +2,8 @@
  "id": "el-2026-175",
  "league": "euroliga",
  "date": "2026-12-18T19:30:00Z",
- "made_at": "2026-12-17T00:11:31Z",
- "model": "1.3",
+ "made_at": "2026-12-17T00:27:59Z",
+ "model": "1.5",
  "home": "el-RED",
  "away": "el-BES",
  "win": {
@@ -827,14 +827,14 @@
        },
        {
         "line": 3.5,
-        "over": 0.14
+        "over": 0.141
        }
       ],
       "call": null,
       "call_hits": null,
       "under": {
        "line": 3.5,
-       "p": 0.86
+       "p": 0.859
       },
       "under_hits": 7
      }
@@ -3911,223 +3911,6 @@
     }
    },
    {
-    "id": "el-pP014786",
-    "name": "Jaylen Nowell",
-    "min": 18.8,
-    "gp": 13,
-    "season": {
-     "pts": 10.5,
-     "reb": 2.4,
-     "ast": 1.8,
-     "fg3m": 0.9,
-     "min": 20.3
-    },
-    "last10": [
-     {
-      "date": "2026-10-09T18:30:00Z",
-      "min": 26.0,
-      "pts": 12,
-      "reb": 5,
-      "ast": 2,
-      "fg3m": 1
-     },
-     {
-      "date": "2026-10-14T16:00:00Z",
-      "min": 17.6,
-      "pts": 7,
-      "reb": 1,
-      "ast": 1,
-      "fg3m": 1
-     },
-     {
-      "date": "2026-10-16T17:00:00Z",
-      "min": 24.9,
-      "pts": 21,
-      "reb": 3,
-      "ast": 4,
-      "fg3m": 2
-     },
-     {
-      "date": "2026-10-22T17:30:00Z",
-      "min": 22.4,
-      "pts": 14,
-      "reb": 1,
-      "ast": 1,
-      "fg3m": 0
-     },
-     {
-      "date": "2026-10-28T17:30:00Z",
-      "min": 25.2,
-      "pts": 15,
-      "reb": 2,
-      "ast": 3,
-      "fg3m": 3
-     },
-     {
-      "date": "2026-10-30T19:30:00Z",
-      "min": 18.8,
-      "pts": 7,
-      "reb": 4,
-      "ast": 2,
-      "fg3m": 0
-     },
-     {
-      "date": "2026-11-06T17:00:00Z",
-      "min": 19.4,
-      "pts": 4,
-      "reb": 2,
-      "ast": 2,
-      "fg3m": 0
-     },
-     {
-      "date": "2026-12-04T17:00:00Z",
-      "min": 13.7,
-      "pts": 8,
-      "reb": 1,
-      "ast": 0,
-      "fg3m": 1
-     },
-     {
-      "date": "2026-12-11T16:00:00Z",
-      "min": 17.3,
-      "pts": 8,
-      "reb": 1,
-      "ast": 1,
-      "fg3m": 2
-     },
-     {
-      "date": "2026-12-16T17:00:00Z",
-      "min": 16.5,
-      "pts": 7,
-      "reb": 2,
-      "ast": 0,
-      "fg3m": 0
-     }
-    ],
-    "stats": {
-     "pts": {
-      "mu": 9.39,
-      "alpha": 0.23,
-      "lines": [
-       {
-        "line": 5.5,
-        "over": 0.742
-       },
-       {
-        "line": 7.5,
-        "over": 0.58
-       },
-       {
-        "line": 9.5,
-        "over": 0.427
-       },
-       {
-        "line": 11.5,
-        "over": 0.299
-       },
-       {
-        "line": 13.5,
-        "over": 0.201
-       }
-      ],
-      "call": null,
-      "call_hits": null,
-      "under": {
-       "line": 15.5,
-       "p": 0.869
-      },
-      "under_hits": 9
-     },
-     "reb": {
-      "mu": 2.28,
-      "alpha": 0.1,
-      "lines": [
-       {
-        "line": 0.5,
-        "over": 0.872
-       },
-       {
-        "line": 1.5,
-        "over": 0.634
-       },
-       {
-        "line": 2.5,
-        "over": 0.391
-       },
-       {
-        "line": 3.5,
-        "over": 0.21
-       },
-       {
-        "line": 4.5,
-        "over": 0.101
-       }
-      ],
-      "call": null,
-      "call_hits": null,
-      "under": {
-       "line": 4.5,
-       "p": 0.899
-      },
-      "under_hits": 9
-     },
-     "ast": {
-      "mu": 1.47,
-      "alpha": 0.05,
-      "lines": [
-       {
-        "line": 0.5,
-        "over": 0.759
-       },
-       {
-        "line": 1.5,
-        "over": 0.428
-       },
-       {
-        "line": 2.5,
-        "over": 0.189
-       },
-       {
-        "line": 3.5,
-        "over": 0.069
-       }
-      ],
-      "call": null,
-      "call_hits": null,
-      "under": {
-       "line": 3.5,
-       "p": 0.931
-      },
-      "under_hits": 9
-     },
-     "fg3m": {
-      "mu": 0.89,
-      "alpha": 0.15,
-      "lines": [
-       {
-        "line": 0.5,
-        "over": 0.568
-       },
-       {
-        "line": 1.5,
-        "over": 0.227
-       },
-       {
-        "line": 2.5,
-        "over": 0.073
-       }
-      ],
-      "call": null,
-      "call_hits": null,
-      "under": {
-       "line": 2.5,
-       "p": 0.927
-      },
-      "under_hits": 9
-     }
-    }
-   },
-   {
     "id": "el-pP009025",
     "name": "Anthony Brown",
     "min": 18.8,
@@ -4345,6 +4128,223 @@
        "p": 0.933
       },
       "under_hits": 10
+     }
+    }
+   },
+   {
+    "id": "el-pP014786",
+    "name": "Jaylen Nowell",
+    "min": 18.8,
+    "gp": 13,
+    "season": {
+     "pts": 10.5,
+     "reb": 2.4,
+     "ast": 1.8,
+     "fg3m": 0.9,
+     "min": 20.3
+    },
+    "last10": [
+     {
+      "date": "2026-10-09T18:30:00Z",
+      "min": 26.0,
+      "pts": 12,
+      "reb": 5,
+      "ast": 2,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-10-14T16:00:00Z",
+      "min": 17.6,
+      "pts": 7,
+      "reb": 1,
+      "ast": 1,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-10-16T17:00:00Z",
+      "min": 24.9,
+      "pts": 21,
+      "reb": 3,
+      "ast": 4,
+      "fg3m": 2
+     },
+     {
+      "date": "2026-10-22T17:30:00Z",
+      "min": 22.4,
+      "pts": 14,
+      "reb": 1,
+      "ast": 1,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-10-28T17:30:00Z",
+      "min": 25.2,
+      "pts": 15,
+      "reb": 2,
+      "ast": 3,
+      "fg3m": 3
+     },
+     {
+      "date": "2026-10-30T19:30:00Z",
+      "min": 18.8,
+      "pts": 7,
+      "reb": 4,
+      "ast": 2,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-06T17:00:00Z",
+      "min": 19.4,
+      "pts": 4,
+      "reb": 2,
+      "ast": 2,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-04T17:00:00Z",
+      "min": 13.7,
+      "pts": 8,
+      "reb": 1,
+      "ast": 0,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-12-11T16:00:00Z",
+      "min": 17.3,
+      "pts": 8,
+      "reb": 1,
+      "ast": 1,
+      "fg3m": 2
+     },
+     {
+      "date": "2026-12-16T17:00:00Z",
+      "min": 16.5,
+      "pts": 7,
+      "reb": 2,
+      "ast": 0,
+      "fg3m": 0
+     }
+    ],
+    "stats": {
+     "pts": {
+      "mu": 9.39,
+      "alpha": 0.23,
+      "lines": [
+       {
+        "line": 5.5,
+        "over": 0.742
+       },
+       {
+        "line": 7.5,
+        "over": 0.58
+       },
+       {
+        "line": 9.5,
+        "over": 0.427
+       },
+       {
+        "line": 11.5,
+        "over": 0.299
+       },
+       {
+        "line": 13.5,
+        "over": 0.201
+       }
+      ],
+      "call": null,
+      "call_hits": null,
+      "under": {
+       "line": 15.5,
+       "p": 0.869
+      },
+      "under_hits": 9
+     },
+     "reb": {
+      "mu": 2.28,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.872
+       },
+       {
+        "line": 1.5,
+        "over": 0.634
+       },
+       {
+        "line": 2.5,
+        "over": 0.391
+       },
+       {
+        "line": 3.5,
+        "over": 0.21
+       },
+       {
+        "line": 4.5,
+        "over": 0.101
+       }
+      ],
+      "call": null,
+      "call_hits": null,
+      "under": {
+       "line": 4.5,
+       "p": 0.899
+      },
+      "under_hits": 9
+     },
+     "ast": {
+      "mu": 1.47,
+      "alpha": 0.05,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.759
+       },
+       {
+        "line": 1.5,
+        "over": 0.428
+       },
+       {
+        "line": 2.5,
+        "over": 0.189
+       },
+       {
+        "line": 3.5,
+        "over": 0.069
+       }
+      ],
+      "call": null,
+      "call_hits": null,
+      "under": {
+       "line": 3.5,
+       "p": 0.931
+      },
+      "under_hits": 9
+     },
+     "fg3m": {
+      "mu": 0.89,
+      "alpha": 0.15,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.568
+       },
+       {
+        "line": 1.5,
+        "over": 0.227
+       },
+       {
+        "line": 2.5,
+        "over": 0.073
+       }
+      ],
+      "call": null,
+      "call_hits": null,
+      "under": {
+       "line": 2.5,
+       "p": 0.927
+      },
+      "under_hits": 9
      }
     }
    },
@@ -4835,7 +4835,7 @@
    "stat": "fg3m",
    "dir": "under",
    "line": 3.5,
-   "p": 0.86,
+   "p": 0.859,
    "mu": 1.86
   },
   {
@@ -5499,46 +5499,6 @@
    "mu": 1.34
   },
   {
-   "pid": "el-pP014786",
-   "name": "Jaylen Nowell",
-   "side": "away",
-   "stat": "pts",
-   "dir": "under",
-   "line": 15.5,
-   "p": 0.869,
-   "mu": 9.39
-  },
-  {
-   "pid": "el-pP014786",
-   "name": "Jaylen Nowell",
-   "side": "away",
-   "stat": "reb",
-   "dir": "under",
-   "line": 4.5,
-   "p": 0.899,
-   "mu": 2.28
-  },
-  {
-   "pid": "el-pP014786",
-   "name": "Jaylen Nowell",
-   "side": "away",
-   "stat": "ast",
-   "dir": "under",
-   "line": 3.5,
-   "p": 0.931,
-   "mu": 1.47
-  },
-  {
-   "pid": "el-pP014786",
-   "name": "Jaylen Nowell",
-   "side": "away",
-   "stat": "fg3m",
-   "dir": "under",
-   "line": 2.5,
-   "p": 0.927,
-   "mu": 0.89
-  },
-  {
    "pid": "el-pP009025",
    "name": "Anthony Brown",
    "side": "away",
@@ -5577,6 +5537,46 @@
    "line": 3.5,
    "p": 0.933,
    "mu": 1.38
+  },
+  {
+   "pid": "el-pP014786",
+   "name": "Jaylen Nowell",
+   "side": "away",
+   "stat": "pts",
+   "dir": "under",
+   "line": 15.5,
+   "p": 0.869,
+   "mu": 9.39
+  },
+  {
+   "pid": "el-pP014786",
+   "name": "Jaylen Nowell",
+   "side": "away",
+   "stat": "reb",
+   "dir": "under",
+   "line": 4.5,
+   "p": 0.899,
+   "mu": 2.28
+  },
+  {
+   "pid": "el-pP014786",
+   "name": "Jaylen Nowell",
+   "side": "away",
+   "stat": "ast",
+   "dir": "under",
+   "line": 3.5,
+   "p": 0.931,
+   "mu": 1.47
+  },
+  {
+   "pid": "el-pP014786",
+   "name": "Jaylen Nowell",
+   "side": "away",
+   "stat": "fg3m",
+   "dir": "under",
+   "line": 2.5,
+   "p": 0.927,
+   "mu": 0.89
   },
   {
    "pid": "el-pP013285",
@@ -5669,6 +5669,7 @@
    "mu": 0.24
   }
  ],
+ "market": null,
  "calls": [
   {
    "stat": "pts",

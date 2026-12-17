@@ -2,8 +2,8 @@
  "id": "el-2026-193",
  "league": "euroliga",
  "date": "2026-12-29T17:45:00Z",
- "made_at": "2026-12-17T00:11:31Z",
- "model": "1.3",
+ "made_at": "2026-12-17T00:27:59Z",
+ "model": "1.5",
  "home": "el-ULK",
  "away": "el-PAN",
  "win": {
@@ -613,233 +613,6 @@
     }
    },
    {
-    "id": "el-pP009863",
-    "name": "Wade Baldwin Iv",
-    "min": 24.9,
-    "gp": 17,
-    "season": {
-     "pts": 11.9,
-     "reb": 3.2,
-     "ast": 4.4,
-     "fg3m": 0.8,
-     "min": 24.0
-    },
-    "last10": [
-     {
-      "date": "2026-10-27T19:30:00Z",
-      "min": 26.6,
-      "pts": 19,
-      "reb": 3,
-      "ast": 3,
-      "fg3m": 0
-     },
-     {
-      "date": "2026-10-29T19:45:00Z",
-      "min": 27.2,
-      "pts": 7,
-      "reb": 4,
-      "ast": 3,
-      "fg3m": 0
-     },
-     {
-      "date": "2026-11-05T18:00:00Z",
-      "min": 15.6,
-      "pts": 8,
-      "reb": 3,
-      "ast": 1,
-      "fg3m": 0
-     },
-     {
-      "date": "2026-11-11T19:45:00Z",
-      "min": 29.4,
-      "pts": 22,
-      "reb": 1,
-      "ast": 4,
-      "fg3m": 3
-     },
-     {
-      "date": "2026-11-17T18:00:00Z",
-      "min": 14.8,
-      "pts": 7,
-      "reb": 3,
-      "ast": 4,
-      "fg3m": 1
-     },
-     {
-      "date": "2026-11-19T19:30:00Z",
-      "min": 29.4,
-      "pts": 13,
-      "reb": 4,
-      "ast": 4,
-      "fg3m": 1
-     },
-     {
-      "date": "2026-11-24T20:00:00Z",
-      "min": 28.1,
-      "pts": 5,
-      "reb": 6,
-      "ast": 5,
-      "fg3m": 0
-     },
-     {
-      "date": "2026-12-03T17:45:00Z",
-      "min": 24.6,
-      "pts": 17,
-      "reb": 4,
-      "ast": 3,
-      "fg3m": 0
-     },
-     {
-      "date": "2026-12-10T17:45:00Z",
-      "min": 27.7,
-      "pts": 14,
-      "reb": 2,
-      "ast": 5,
-      "fg3m": 1
-     },
-     {
-      "date": "2026-12-15T19:15:00Z",
-      "min": 23.0,
-      "pts": 12,
-      "reb": 3,
-      "ast": 5,
-      "fg3m": 0
-     }
-    ],
-    "stats": {
-     "pts": {
-      "mu": 11.84,
-      "alpha": 0.23,
-      "lines": [
-       {
-        "line": 7.5,
-        "over": 0.716
-       },
-       {
-        "line": 9.5,
-        "over": 0.583
-       },
-       {
-        "line": 11.5,
-        "over": 0.456
-       },
-       {
-        "line": 13.5,
-        "over": 0.344
-       },
-       {
-        "line": 15.5,
-        "over": 0.252
-       }
-      ],
-      "call": {
-       "line": 4.5,
-       "p": 0.891
-      },
-      "call_hits": 10,
-      "under": {
-       "line": 19.5,
-       "p": 0.874
-      },
-      "under_hits": 9
-     },
-     "reb": {
-      "mu": 3.13,
-      "alpha": 0.1,
-      "lines": [
-       {
-        "line": 1.5,
-        "over": 0.777
-       },
-       {
-        "line": 2.5,
-        "over": 0.572
-       },
-       {
-        "line": 3.5,
-        "over": 0.376
-       },
-       {
-        "line": 4.5,
-        "over": 0.224
-       },
-       {
-        "line": 5.5,
-        "over": 0.123
-       }
-      ],
-      "call": null,
-      "call_hits": null,
-      "under": {
-       "line": 5.5,
-       "p": 0.877
-      },
-      "under_hits": 9
-     },
-     "ast": {
-      "mu": 4.55,
-      "alpha": 0.05,
-      "lines": [
-       {
-        "line": 2.5,
-        "over": 0.802
-       },
-       {
-        "line": 3.5,
-        "over": 0.639
-       },
-       {
-        "line": 4.5,
-        "over": 0.466
-       },
-       {
-        "line": 5.5,
-        "over": 0.312
-       },
-       {
-        "line": 6.5,
-        "over": 0.193
-       }
-      ],
-      "call": {
-       "line": 1.5,
-       "p": 0.922
-      },
-      "call_hits": 9,
-      "under": {
-       "line": 7.5,
-       "p": 0.889
-      },
-      "under_hits": 10
-     },
-     "fg3m": {
-      "mu": 0.78,
-      "alpha": 0.15,
-      "lines": [
-       {
-        "line": 0.5,
-        "over": 0.522
-       },
-       {
-        "line": 1.5,
-        "over": 0.188
-       },
-       {
-        "line": 2.5,
-        "over": 0.054
-       }
-      ],
-      "call": null,
-      "call_hits": null,
-      "under": {
-       "line": 2.5,
-       "p": 0.946
-      },
-      "under_hits": 9
-     }
-    }
-   },
-   {
     "id": "el-pP004888",
     "name": "Will Clyburn",
     "min": 24.9,
@@ -1063,6 +836,233 @@
        "p": 0.851
       },
       "under_hits": 7
+     }
+    }
+   },
+   {
+    "id": "el-pP009863",
+    "name": "Wade Baldwin Iv",
+    "min": 24.9,
+    "gp": 17,
+    "season": {
+     "pts": 11.9,
+     "reb": 3.2,
+     "ast": 4.4,
+     "fg3m": 0.8,
+     "min": 24.0
+    },
+    "last10": [
+     {
+      "date": "2026-10-27T19:30:00Z",
+      "min": 26.6,
+      "pts": 19,
+      "reb": 3,
+      "ast": 3,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-10-29T19:45:00Z",
+      "min": 27.2,
+      "pts": 7,
+      "reb": 4,
+      "ast": 3,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-05T18:00:00Z",
+      "min": 15.6,
+      "pts": 8,
+      "reb": 3,
+      "ast": 1,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-11T19:45:00Z",
+      "min": 29.4,
+      "pts": 22,
+      "reb": 1,
+      "ast": 4,
+      "fg3m": 3
+     },
+     {
+      "date": "2026-11-17T18:00:00Z",
+      "min": 14.8,
+      "pts": 7,
+      "reb": 3,
+      "ast": 4,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-11-19T19:30:00Z",
+      "min": 29.4,
+      "pts": 13,
+      "reb": 4,
+      "ast": 4,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-11-24T20:00:00Z",
+      "min": 28.1,
+      "pts": 5,
+      "reb": 6,
+      "ast": 5,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-03T17:45:00Z",
+      "min": 24.6,
+      "pts": 17,
+      "reb": 4,
+      "ast": 3,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-10T17:45:00Z",
+      "min": 27.7,
+      "pts": 14,
+      "reb": 2,
+      "ast": 5,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-12-15T19:15:00Z",
+      "min": 23.0,
+      "pts": 12,
+      "reb": 3,
+      "ast": 5,
+      "fg3m": 0
+     }
+    ],
+    "stats": {
+     "pts": {
+      "mu": 11.84,
+      "alpha": 0.23,
+      "lines": [
+       {
+        "line": 7.5,
+        "over": 0.716
+       },
+       {
+        "line": 9.5,
+        "over": 0.583
+       },
+       {
+        "line": 11.5,
+        "over": 0.456
+       },
+       {
+        "line": 13.5,
+        "over": 0.344
+       },
+       {
+        "line": 15.5,
+        "over": 0.252
+       }
+      ],
+      "call": {
+       "line": 4.5,
+       "p": 0.891
+      },
+      "call_hits": 10,
+      "under": {
+       "line": 19.5,
+       "p": 0.874
+      },
+      "under_hits": 9
+     },
+     "reb": {
+      "mu": 3.13,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 1.5,
+        "over": 0.777
+       },
+       {
+        "line": 2.5,
+        "over": 0.572
+       },
+       {
+        "line": 3.5,
+        "over": 0.376
+       },
+       {
+        "line": 4.5,
+        "over": 0.224
+       },
+       {
+        "line": 5.5,
+        "over": 0.123
+       }
+      ],
+      "call": null,
+      "call_hits": null,
+      "under": {
+       "line": 5.5,
+       "p": 0.877
+      },
+      "under_hits": 9
+     },
+     "ast": {
+      "mu": 4.55,
+      "alpha": 0.05,
+      "lines": [
+       {
+        "line": 2.5,
+        "over": 0.802
+       },
+       {
+        "line": 3.5,
+        "over": 0.639
+       },
+       {
+        "line": 4.5,
+        "over": 0.466
+       },
+       {
+        "line": 5.5,
+        "over": 0.312
+       },
+       {
+        "line": 6.5,
+        "over": 0.193
+       }
+      ],
+      "call": {
+       "line": 1.5,
+       "p": 0.922
+      },
+      "call_hits": 9,
+      "under": {
+       "line": 7.5,
+       "p": 0.889
+      },
+      "under_hits": 10
+     },
+     "fg3m": {
+      "mu": 0.78,
+      "alpha": 0.15,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.522
+       },
+       {
+        "line": 1.5,
+        "over": 0.188
+       },
+       {
+        "line": 2.5,
+        "over": 0.054
+       }
+      ],
+      "call": null,
+      "call_hits": null,
+      "under": {
+       "line": 2.5,
+       "p": 0.946
+      },
+      "under_hits": 9
      }
     }
    },
@@ -4800,66 +4800,6 @@
    "mu": 1.75
   },
   {
-   "pid": "el-pP009863",
-   "name": "Wade Baldwin Iv",
-   "side": "home",
-   "stat": "pts",
-   "dir": "over",
-   "line": 4.5,
-   "p": 0.891,
-   "mu": 11.84
-  },
-  {
-   "pid": "el-pP009863",
-   "name": "Wade Baldwin Iv",
-   "side": "home",
-   "stat": "pts",
-   "dir": "under",
-   "line": 19.5,
-   "p": 0.874,
-   "mu": 11.84
-  },
-  {
-   "pid": "el-pP009863",
-   "name": "Wade Baldwin Iv",
-   "side": "home",
-   "stat": "reb",
-   "dir": "under",
-   "line": 5.5,
-   "p": 0.877,
-   "mu": 3.13
-  },
-  {
-   "pid": "el-pP009863",
-   "name": "Wade Baldwin Iv",
-   "side": "home",
-   "stat": "ast",
-   "dir": "over",
-   "line": 1.5,
-   "p": 0.922,
-   "mu": 4.55
-  },
-  {
-   "pid": "el-pP009863",
-   "name": "Wade Baldwin Iv",
-   "side": "home",
-   "stat": "ast",
-   "dir": "under",
-   "line": 7.5,
-   "p": 0.889,
-   "mu": 4.55
-  },
-  {
-   "pid": "el-pP009863",
-   "name": "Wade Baldwin Iv",
-   "side": "home",
-   "stat": "fg3m",
-   "dir": "under",
-   "line": 2.5,
-   "p": 0.946,
-   "mu": 0.78
-  },
-  {
    "pid": "el-pP004888",
    "name": "Will Clyburn",
    "side": "home",
@@ -4918,6 +4858,66 @@
    "line": 3.5,
    "p": 0.851,
    "mu": 1.91
+  },
+  {
+   "pid": "el-pP009863",
+   "name": "Wade Baldwin Iv",
+   "side": "home",
+   "stat": "pts",
+   "dir": "over",
+   "line": 4.5,
+   "p": 0.891,
+   "mu": 11.84
+  },
+  {
+   "pid": "el-pP009863",
+   "name": "Wade Baldwin Iv",
+   "side": "home",
+   "stat": "pts",
+   "dir": "under",
+   "line": 19.5,
+   "p": 0.874,
+   "mu": 11.84
+  },
+  {
+   "pid": "el-pP009863",
+   "name": "Wade Baldwin Iv",
+   "side": "home",
+   "stat": "reb",
+   "dir": "under",
+   "line": 5.5,
+   "p": 0.877,
+   "mu": 3.13
+  },
+  {
+   "pid": "el-pP009863",
+   "name": "Wade Baldwin Iv",
+   "side": "home",
+   "stat": "ast",
+   "dir": "over",
+   "line": 1.5,
+   "p": 0.922,
+   "mu": 4.55
+  },
+  {
+   "pid": "el-pP009863",
+   "name": "Wade Baldwin Iv",
+   "side": "home",
+   "stat": "ast",
+   "dir": "under",
+   "line": 7.5,
+   "p": 0.889,
+   "mu": 4.55
+  },
+  {
+   "pid": "el-pP009863",
+   "name": "Wade Baldwin Iv",
+   "side": "home",
+   "stat": "fg3m",
+   "dir": "under",
+   "line": 2.5,
+   "p": 0.946,
+   "mu": 0.78
   },
   {
    "pid": "el-pP007200",
@@ -5690,6 +5690,7 @@
    "mu": 0.7
   }
  ],
+ "market": null,
  "calls": [
   {
    "stat": "pts",

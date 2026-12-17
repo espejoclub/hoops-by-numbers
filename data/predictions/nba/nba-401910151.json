@@ -2,8 +2,8 @@
  "id": "nba-401910151",
  "league": "nba",
  "date": "2026-12-20T21:00:00Z",
- "made_at": "2026-12-17T00:11:18Z",
- "model": "1.3",
+ "made_at": "2026-12-17T00:27:51Z",
+ "model": "1.5",
  "home": "nba-29",
  "away": "nba-21",
  "win": {
@@ -1316,6 +1316,226 @@
     }
    },
    {
+    "id": "nba-p4684806",
+    "name": "Taylor Hendricks",
+    "min": 20.9,
+    "gp": 22,
+    "season": {
+     "pts": 8.4,
+     "reb": 3.6,
+     "ast": 0.8,
+     "fg3m": 1.0,
+     "min": 18.1
+    },
+    "last10": [
+     {
+      "date": "2026-11-24T00:00:00Z",
+      "min": 24.0,
+      "pts": 3,
+      "reb": 4,
+      "ast": 1,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-11-26T01:00:00Z",
+      "min": 25.0,
+      "pts": 5,
+      "reb": 0,
+      "ast": 1,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-28T01:30:00Z",
+      "min": 20.0,
+      "pts": 7,
+      "reb": 3,
+      "ast": 0,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-11-29T21:00:00Z",
+      "min": 23.0,
+      "pts": 14,
+      "reb": 3,
+      "ast": 0,
+      "fg3m": 3
+     },
+     {
+      "date": "2026-12-02T00:00:00Z",
+      "min": 23.0,
+      "pts": 13,
+      "reb": 6,
+      "ast": 2,
+      "fg3m": 3
+     },
+     {
+      "date": "2026-12-03T00:00:00Z",
+      "min": 22.0,
+      "pts": 12,
+      "reb": 4,
+      "ast": 0,
+      "fg3m": 2
+     },
+     {
+      "date": "2026-12-06T03:00:00Z",
+      "min": 18.0,
+      "pts": 8,
+      "reb": 5,
+      "ast": 0,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-12-09T02:30:00Z",
+      "min": 28.0,
+      "pts": 10,
+      "reb": 7,
+      "ast": 2,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-12T22:00:00Z",
+      "min": 21.0,
+      "pts": 6,
+      "reb": 2,
+      "ast": 0,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-15T01:00:00Z",
+      "min": 14.0,
+      "pts": 6,
+      "reb": 2,
+      "ast": 0,
+      "fg3m": 1
+     }
+    ],
+    "stats": {
+     "pts": {
+      "mu": 9.35,
+      "alpha": 0.19,
+      "lines": [
+       {
+        "line": 5.5,
+        "over": 0.76
+       },
+       {
+        "line": 7.5,
+        "over": 0.592
+       },
+       {
+        "line": 9.5,
+        "over": 0.429
+       },
+       {
+        "line": 11.5,
+        "over": 0.293
+       },
+       {
+        "line": 13.5,
+        "over": 0.19
+       }
+      ],
+      "call": null,
+      "call_hits": null,
+      "under": {
+       "line": 15.5,
+       "p": 0.882
+      },
+      "under_hits": 10
+     },
+     "reb": {
+      "mu": 4.05,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 2.5,
+        "over": 0.718
+       },
+       {
+        "line": 3.5,
+        "over": 0.542
+       },
+       {
+        "line": 4.5,
+        "over": 0.377
+       },
+       {
+        "line": 5.5,
+        "over": 0.245
+       },
+       {
+        "line": 6.5,
+        "over": 0.149
+       }
+      ],
+      "call": {
+       "line": 1.5,
+       "p": 0.87
+      },
+      "call_hits": 9,
+      "under": {
+       "line": 6.5,
+       "p": 0.851
+      },
+      "under_hits": 9
+     },
+     "ast": {
+      "mu": 0.96,
+      "alpha": 0.07,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.606
+       },
+       {
+        "line": 1.5,
+        "over": 0.25
+       },
+       {
+        "line": 2.5,
+        "over": 0.079
+       }
+      ],
+      "call": null,
+      "call_hits": null,
+      "under": {
+       "line": 2.5,
+       "p": 0.921
+      },
+      "under_hits": 10
+     },
+     "fg3m": {
+      "mu": 1.1,
+      "alpha": 0.12,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.644
+       },
+       {
+        "line": 1.5,
+        "over": 0.299
+       },
+       {
+        "line": 2.5,
+        "over": 0.11
+       },
+       {
+        "line": 3.5,
+        "over": 0.035
+       }
+      ],
+      "call": null,
+      "call_hits": null,
+      "under": {
+       "line": 2.5,
+       "p": 0.89
+      },
+      "under_hits": 8
+     }
+    }
+   },
+   {
     "id": "nba-p4600663",
     "name": "Zach Edey",
     "min": 20.9,
@@ -1535,226 +1755,6 @@
        "p": 0.904
       },
       "under_hits": 10
-     }
-    }
-   },
-   {
-    "id": "nba-p4684806",
-    "name": "Taylor Hendricks",
-    "min": 20.9,
-    "gp": 22,
-    "season": {
-     "pts": 8.4,
-     "reb": 3.6,
-     "ast": 0.8,
-     "fg3m": 1.0,
-     "min": 18.1
-    },
-    "last10": [
-     {
-      "date": "2026-11-24T00:00:00Z",
-      "min": 24.0,
-      "pts": 3,
-      "reb": 4,
-      "ast": 1,
-      "fg3m": 1
-     },
-     {
-      "date": "2026-11-26T01:00:00Z",
-      "min": 25.0,
-      "pts": 5,
-      "reb": 0,
-      "ast": 1,
-      "fg3m": 0
-     },
-     {
-      "date": "2026-11-28T01:30:00Z",
-      "min": 20.0,
-      "pts": 7,
-      "reb": 3,
-      "ast": 0,
-      "fg3m": 1
-     },
-     {
-      "date": "2026-11-29T21:00:00Z",
-      "min": 23.0,
-      "pts": 14,
-      "reb": 3,
-      "ast": 0,
-      "fg3m": 3
-     },
-     {
-      "date": "2026-12-02T00:00:00Z",
-      "min": 23.0,
-      "pts": 13,
-      "reb": 6,
-      "ast": 2,
-      "fg3m": 3
-     },
-     {
-      "date": "2026-12-03T00:00:00Z",
-      "min": 22.0,
-      "pts": 12,
-      "reb": 4,
-      "ast": 0,
-      "fg3m": 2
-     },
-     {
-      "date": "2026-12-06T03:00:00Z",
-      "min": 18.0,
-      "pts": 8,
-      "reb": 5,
-      "ast": 0,
-      "fg3m": 1
-     },
-     {
-      "date": "2026-12-09T02:30:00Z",
-      "min": 28.0,
-      "pts": 10,
-      "reb": 7,
-      "ast": 2,
-      "fg3m": 0
-     },
-     {
-      "date": "2026-12-12T22:00:00Z",
-      "min": 21.0,
-      "pts": 6,
-      "reb": 2,
-      "ast": 0,
-      "fg3m": 0
-     },
-     {
-      "date": "2026-12-15T01:00:00Z",
-      "min": 14.0,
-      "pts": 6,
-      "reb": 2,
-      "ast": 0,
-      "fg3m": 1
-     }
-    ],
-    "stats": {
-     "pts": {
-      "mu": 9.35,
-      "alpha": 0.19,
-      "lines": [
-       {
-        "line": 5.5,
-        "over": 0.76
-       },
-       {
-        "line": 7.5,
-        "over": 0.592
-       },
-       {
-        "line": 9.5,
-        "over": 0.429
-       },
-       {
-        "line": 11.5,
-        "over": 0.293
-       },
-       {
-        "line": 13.5,
-        "over": 0.19
-       }
-      ],
-      "call": null,
-      "call_hits": null,
-      "under": {
-       "line": 15.5,
-       "p": 0.882
-      },
-      "under_hits": 10
-     },
-     "reb": {
-      "mu": 4.05,
-      "alpha": 0.1,
-      "lines": [
-       {
-        "line": 2.5,
-        "over": 0.718
-       },
-       {
-        "line": 3.5,
-        "over": 0.542
-       },
-       {
-        "line": 4.5,
-        "over": 0.377
-       },
-       {
-        "line": 5.5,
-        "over": 0.245
-       },
-       {
-        "line": 6.5,
-        "over": 0.149
-       }
-      ],
-      "call": {
-       "line": 1.5,
-       "p": 0.87
-      },
-      "call_hits": 9,
-      "under": {
-       "line": 6.5,
-       "p": 0.851
-      },
-      "under_hits": 9
-     },
-     "ast": {
-      "mu": 0.96,
-      "alpha": 0.07,
-      "lines": [
-       {
-        "line": 0.5,
-        "over": 0.606
-       },
-       {
-        "line": 1.5,
-        "over": 0.25
-       },
-       {
-        "line": 2.5,
-        "over": 0.079
-       }
-      ],
-      "call": null,
-      "call_hits": null,
-      "under": {
-       "line": 2.5,
-       "p": 0.921
-      },
-      "under_hits": 10
-     },
-     "fg3m": {
-      "mu": 1.1,
-      "alpha": 0.12,
-      "lines": [
-       {
-        "line": 0.5,
-        "over": 0.644
-       },
-       {
-        "line": 1.5,
-        "over": 0.299
-       },
-       {
-        "line": 2.5,
-        "over": 0.11
-       },
-       {
-        "line": 3.5,
-        "over": 0.035
-       }
-      ],
-      "call": null,
-      "call_hits": null,
-      "under": {
-       "line": 2.5,
-       "p": 0.89
-      },
-      "under_hits": 8
      }
     }
    },
@@ -4935,6 +4935,56 @@
    "mu": 1.75
   },
   {
+   "pid": "nba-p4684806",
+   "name": "Taylor Hendricks",
+   "side": "home",
+   "stat": "pts",
+   "dir": "under",
+   "line": 15.5,
+   "p": 0.882,
+   "mu": 9.35
+  },
+  {
+   "pid": "nba-p4684806",
+   "name": "Taylor Hendricks",
+   "side": "home",
+   "stat": "reb",
+   "dir": "over",
+   "line": 1.5,
+   "p": 0.87,
+   "mu": 4.05
+  },
+  {
+   "pid": "nba-p4684806",
+   "name": "Taylor Hendricks",
+   "side": "home",
+   "stat": "reb",
+   "dir": "under",
+   "line": 6.5,
+   "p": 0.851,
+   "mu": 4.05
+  },
+  {
+   "pid": "nba-p4684806",
+   "name": "Taylor Hendricks",
+   "side": "home",
+   "stat": "ast",
+   "dir": "under",
+   "line": 2.5,
+   "p": 0.921,
+   "mu": 0.96
+  },
+  {
+   "pid": "nba-p4684806",
+   "name": "Taylor Hendricks",
+   "side": "home",
+   "stat": "fg3m",
+   "dir": "under",
+   "line": 2.5,
+   "p": 0.89,
+   "mu": 1.1
+  },
+  {
    "pid": "nba-p4600663",
    "name": "Zach Edey",
    "side": "home",
@@ -4993,56 +5043,6 @@
    "line": 0.5,
    "p": 0.904,
    "mu": 0.1
-  },
-  {
-   "pid": "nba-p4684806",
-   "name": "Taylor Hendricks",
-   "side": "home",
-   "stat": "pts",
-   "dir": "under",
-   "line": 15.5,
-   "p": 0.882,
-   "mu": 9.35
-  },
-  {
-   "pid": "nba-p4684806",
-   "name": "Taylor Hendricks",
-   "side": "home",
-   "stat": "reb",
-   "dir": "over",
-   "line": 1.5,
-   "p": 0.87,
-   "mu": 4.05
-  },
-  {
-   "pid": "nba-p4684806",
-   "name": "Taylor Hendricks",
-   "side": "home",
-   "stat": "reb",
-   "dir": "under",
-   "line": 6.5,
-   "p": 0.851,
-   "mu": 4.05
-  },
-  {
-   "pid": "nba-p4684806",
-   "name": "Taylor Hendricks",
-   "side": "home",
-   "stat": "ast",
-   "dir": "under",
-   "line": 2.5,
-   "p": 0.921,
-   "mu": 0.96
-  },
-  {
-   "pid": "nba-p4684806",
-   "name": "Taylor Hendricks",
-   "side": "home",
-   "stat": "fg3m",
-   "dir": "under",
-   "line": 2.5,
-   "p": 0.89,
-   "mu": 1.1
   },
   {
    "pid": "nba-p4432810",
@@ -5765,6 +5765,7 @@
    "mu": 0.69
   }
  ],
+ "market": null,
  "calls": [
   {
    "stat": "pts",

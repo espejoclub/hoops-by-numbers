@@ -2,8 +2,8 @@
  "id": "nba-401910208",
  "league": "nba",
  "date": "2026-12-29T01:00:00Z",
- "made_at": "2026-12-17T00:11:18Z",
- "model": "1.3",
+ "made_at": "2026-12-17T00:27:51Z",
+ "model": "1.5",
  "home": "nba-2",
  "away": "nba-5",
  "win": {
@@ -1442,132 +1442,132 @@
     ],
     "stats": {
      "pts": {
-      "mu": 11.36,
+      "mu": 12.16,
       "alpha": 0.19,
       "lines": [
        {
-        "line": 7.5,
-        "over": 0.714
+        "line": 8.5,
+        "over": 0.685
        },
        {
-        "line": 9.5,
-        "over": 0.57
+        "line": 10.5,
+        "over": 0.548
        },
        {
-        "line": 11.5,
-        "over": 0.432
+        "line": 12.5,
+        "over": 0.42
        },
        {
-        "line": 13.5,
-        "over": 0.313
+        "line": 14.5,
+        "over": 0.309
        },
        {
-        "line": 15.5,
-        "over": 0.219
+        "line": 16.5,
+        "over": 0.221
        }
       ],
       "call": {
-       "line": 4.5,
-       "p": 0.899
+       "line": 5.5,
+       "p": 0.869
       },
       "call_hits": 10,
       "under": {
-       "line": 17.5,
-       "p": 0.852
+       "line": 19.5,
+       "p": 0.874
       },
       "under_hits": 9
      },
      "reb": {
-      "mu": 7.4,
+      "mu": 7.91,
       "alpha": 0.1,
       "lines": [
        {
         "line": 5.5,
-        "over": 0.672
+        "over": 0.718
        },
        {
         "line": 6.5,
-        "over": 0.555
+        "over": 0.609
        },
        {
         "line": 7.5,
-        "over": 0.442
+        "over": 0.498
        },
        {
         "line": 8.5,
-        "over": 0.34
+        "over": 0.395
        },
        {
         "line": 9.5,
-        "over": 0.253
+        "over": 0.303
        }
       ],
       "call": {
        "line": 3.5,
-       "p": 0.874
+       "p": 0.897
       },
       "call_hits": 10,
       "under": {
-       "line": 11.5,
-       "p": 0.871
+       "line": 12.5,
+       "p": 0.883
       },
       "under_hits": 9
      },
      "ast": {
-      "mu": 2.19,
+      "mu": 2.35,
       "alpha": 0.07,
       "lines": [
        {
         "line": 0.5,
-        "over": 0.87
+        "over": 0.886
        },
        {
         "line": 1.5,
-        "over": 0.623
+        "over": 0.656
        },
        {
         "line": 2.5,
-        "over": 0.371
+        "over": 0.409
        },
        {
         "line": 3.5,
-        "over": 0.19
+        "over": 0.219
        },
        {
         "line": 4.5,
-        "over": 0.085
+        "over": 0.104
        }
       ],
       "call": null,
       "call_hits": null,
       "under": {
        "line": 4.5,
-       "p": 0.915
+       "p": 0.896
       },
       "under_hits": 10
      },
      "fg3m": {
-      "mu": 0.41,
+      "mu": 0.44,
       "alpha": 0.12,
       "lines": [
        {
         "line": 0.5,
-        "over": 0.331
+        "over": 0.35
        },
        {
         "line": 1.5,
-        "over": 0.069
+        "over": 0.077
        },
        {
         "line": 2.5,
-        "over": 0.011
+        "over": 0.013
        }
       ],
       "call": null,
       "call_hits": null,
       "under": {
        "line": 1.5,
-       "p": 0.931
+       "p": 0.923
       },
       "under_hits": 10
      }
@@ -1669,133 +1669,140 @@
     ],
     "stats": {
      "pts": {
-      "mu": 9.11,
+      "mu": 9.75,
       "alpha": 0.19,
       "lines": [
        {
         "line": 5.5,
-        "over": 0.747
+        "over": 0.78
        },
        {
         "line": 7.5,
-        "over": 0.574
+        "over": 0.619
        },
        {
         "line": 9.5,
-        "over": 0.41
+        "over": 0.459
        },
        {
         "line": 11.5,
-        "over": 0.276
+        "over": 0.321
        },
        {
         "line": 13.5,
-        "over": 0.176
+        "over": 0.214
        }
       ],
-      "call": null,
-      "call_hits": null,
+      "call": {
+       "line": 4.5,
+       "p": 0.851
+      },
+      "call_hits": 6,
       "under": {
-       "line": 14.5,
-       "p": 0.862
+       "line": 15.5,
+       "p": 0.863
       },
       "under_hits": 8
      },
      "reb": {
-      "mu": 5.06,
+      "mu": 5.42,
       "alpha": 0.1,
       "lines": [
        {
         "line": 3.5,
-        "over": 0.685
+        "over": 0.725
        },
        {
         "line": 4.5,
-        "over": 0.533
+        "over": 0.581
        },
        {
         "line": 5.5,
-        "over": 0.39
+        "over": 0.44
        },
        {
         "line": 6.5,
-        "over": 0.27
+        "over": 0.316
        },
        {
         "line": 7.5,
-        "over": 0.178
+        "over": 0.216
        }
       ],
       "call": {
-       "line": 1.5,
-       "p": 0.927
+       "line": 2.5,
+       "p": 0.851
       },
-      "call_hits": 10,
+      "call_hits": 8,
       "under": {
        "line": 8.5,
-       "p": 0.888
+       "p": 0.858
       },
       "under_hits": 8
      },
      "ast": {
-      "mu": 2.12,
+      "mu": 2.27,
       "alpha": 0.07,
       "lines": [
        {
         "line": 0.5,
-        "over": 0.862
+        "over": 0.879
        },
        {
         "line": 1.5,
-        "over": 0.606
+        "over": 0.64
        },
        {
         "line": 2.5,
-        "over": 0.354
+        "over": 0.391
        },
        {
         "line": 3.5,
-        "over": 0.177
+        "over": 0.205
        },
        {
         "line": 4.5,
-        "over": 0.077
+        "over": 0.095
        }
       ],
       "call": null,
       "call_hits": null,
       "under": {
        "line": 4.5,
-       "p": 0.923
+       "p": 0.905
       },
       "under_hits": 9
      },
      "fg3m": {
-      "mu": 1.96,
+      "mu": 2.1,
       "alpha": 0.12,
       "lines": [
        {
         "line": 0.5,
-        "over": 0.828
+        "over": 0.846
        },
        {
         "line": 1.5,
-        "over": 0.555
+        "over": 0.588
        },
        {
         "line": 2.5,
-        "over": 0.312
+        "over": 0.345
        },
        {
         "line": 3.5,
-        "over": 0.153
+        "over": 0.178
+       },
+       {
+        "line": 4.5,
+        "over": 0.082
        }
       ],
       "call": null,
       "call_hits": null,
       "under": {
        "line": 4.5,
-       "p": 0.932
+       "p": 0.918
       },
       "under_hits": 9
      }
@@ -1897,106 +1904,106 @@
     ],
     "stats": {
      "pts": {
-      "mu": 6.45,
+      "mu": 6.91,
       "alpha": 0.19,
       "lines": [
        {
         "line": 2.5,
-        "over": 0.868
+        "over": 0.887
        },
        {
         "line": 4.5,
-        "over": 0.657
+        "over": 0.695
        },
        {
         "line": 6.5,
-        "over": 0.434
+        "over": 0.48
        },
        {
         "line": 8.5,
-        "over": 0.258
+        "over": 0.299
        },
        {
         "line": 10.5,
-        "over": 0.14
+        "over": 0.172
        }
       ],
       "call": null,
       "call_hits": null,
       "under": {
-       "line": 10.5,
-       "p": 0.86
+       "line": 11.5,
+       "p": 0.873
       },
       "under_hits": 10
      },
      "reb": {
-      "mu": 7.2,
+      "mu": 7.7,
       "alpha": 0.1,
       "lines": [
        {
         "line": 5.5,
-        "over": 0.653
+        "over": 0.7
        },
        {
         "line": 6.5,
-        "over": 0.534
+        "over": 0.587
        },
        {
         "line": 7.5,
-        "over": 0.42
+        "over": 0.475
        },
        {
         "line": 8.5,
-        "over": 0.319
+        "over": 0.372
        },
        {
         "line": 9.5,
-        "over": 0.234
+        "over": 0.282
        }
       ],
       "call": {
        "line": 3.5,
-       "p": 0.863
+       "p": 0.888
       },
       "call_hits": 9,
       "under": {
        "line": 11.5,
-       "p": 0.884
+       "p": 0.851
       },
       "under_hits": 9
      },
      "ast": {
-      "mu": 0.81,
+      "mu": 0.86,
       "alpha": 0.07,
       "lines": [
        {
         "line": 0.5,
-        "over": 0.543
+        "over": 0.567
        },
        {
         "line": 1.5,
-        "over": 0.195
+        "over": 0.215
        },
        {
         "line": 2.5,
-        "over": 0.053
+        "over": 0.062
        }
       ],
       "call": null,
       "call_hits": null,
       "under": {
        "line": 2.5,
-       "p": 0.947
+       "p": 0.938
       },
       "under_hits": 10
      },
      "fg3m": {
-      "mu": 0.07,
+      "mu": 0.08,
       "alpha": 0.12,
       "lines": [
        {
         "line": 0.5,
-        "over": 0.069
+        "over": 0.074
        },
        {
         "line": 1.5,
@@ -2011,7 +2018,7 @@
       "call_hits": null,
       "under": {
        "line": 0.5,
-       "p": 0.931
+       "p": 0.926
       },
       "under_hits": 10
      }
@@ -2113,133 +2120,133 @@
     ],
     "stats": {
      "pts": {
-      "mu": 7.98,
+      "mu": 8.53,
       "alpha": 0.19,
       "lines": [
        {
-        "line": 3.5,
-        "over": 0.853
+        "line": 4.5,
+        "over": 0.799
        },
        {
-        "line": 5.5,
-        "over": 0.674
+        "line": 6.5,
+        "over": 0.621
        },
        {
-        "line": 7.5,
-        "over": 0.482
+        "line": 8.5,
+        "over": 0.443
        },
        {
-        "line": 9.5,
-        "over": 0.318
+        "line": 10.5,
+        "over": 0.294
        },
        {
-        "line": 11.5,
-        "over": 0.196
+        "line": 12.5,
+        "over": 0.185
        }
       ],
       "call": null,
       "call_hits": null,
       "under": {
        "line": 13.5,
-       "p": 0.886
+       "p": 0.856
       },
       "under_hits": 8
      },
      "reb": {
-      "mu": 2.79,
+      "mu": 2.99,
       "alpha": 0.1,
       "lines": [
        {
         "line": 0.5,
-        "over": 0.915
+        "over": 0.927
        },
        {
         "line": 1.5,
-        "over": 0.729
+        "over": 0.758
        },
        {
         "line": 2.5,
-        "over": 0.506
+        "over": 0.545
        },
        {
         "line": 3.5,
-        "over": 0.311
+        "over": 0.349
        },
        {
         "line": 4.5,
-        "over": 0.172
+        "over": 0.203
        }
       ],
       "call": null,
       "call_hits": null,
       "under": {
        "line": 5.5,
-       "p": 0.912
+       "p": 0.892
       },
       "under_hits": 10
      },
      "ast": {
-      "mu": 1.36,
+      "mu": 1.45,
       "alpha": 0.07,
       "lines": [
        {
         "line": 0.5,
-        "over": 0.727
+        "over": 0.749
        },
        {
         "line": 1.5,
-        "over": 0.388
+        "over": 0.419
        },
        {
         "line": 2.5,
-        "over": 0.163
+        "over": 0.186
        },
        {
         "line": 3.5,
-        "over": 0.057
+        "over": 0.069
        }
       ],
       "call": null,
       "call_hits": null,
       "under": {
        "line": 3.5,
-       "p": 0.943
+       "p": 0.931
       },
       "under_hits": 9
      },
      "fg3m": {
-      "mu": 2.15,
+      "mu": 2.3,
       "alpha": 0.12,
       "lines": [
        {
         "line": 0.5,
-        "over": 0.853
+        "over": 0.869
        },
        {
         "line": 1.5,
-        "over": 0.6
+        "over": 0.633
        },
        {
         "line": 2.5,
-        "over": 0.359
+        "over": 0.394
        },
        {
         "line": 3.5,
-        "over": 0.188
+        "over": 0.216
        },
        {
         "line": 4.5,
-        "over": 0.089
+        "over": 0.107
        }
       ],
       "call": {
        "line": 0.5,
-       "p": 0.853
+       "p": 0.869
       },
       "call_hits": 8,
       "under": {
        "line": 4.5,
-       "p": 0.911
+       "p": 0.893
       },
       "under_hits": 10
      }
@@ -2341,122 +2348,125 @@
     ],
     "stats": {
      "pts": {
-      "mu": 5.21,
+      "mu": 5.94,
       "alpha": 0.19,
       "lines": [
        {
         "line": 1.5,
-        "over": 0.903
+        "over": 0.929
        },
        {
         "line": 3.5,
-        "over": 0.663
+        "over": 0.73
        },
        {
         "line": 5.5,
-        "over": 0.403
+        "over": 0.488
        },
        {
         "line": 7.5,
-        "over": 0.212
+        "over": 0.286
        },
        {
         "line": 9.5,
-        "over": 0.101
+        "over": 0.152
        }
       ],
       "call": null,
       "call_hits": null,
       "under": {
-       "line": 8.5,
-       "p": 0.852
+       "line": 10.5,
+       "p": 0.893
       },
-      "under_hits": 8
+      "under_hits": 9
      },
      "reb": {
-      "mu": 3.57,
+      "mu": 4.07,
       "alpha": 0.1,
       "lines": [
        {
-        "line": 1.5,
-        "over": 0.829
-       },
-       {
         "line": 2.5,
-        "over": 0.649
+        "over": 0.721
        },
        {
         "line": 3.5,
-        "over": 0.46
+        "over": 0.546
        },
        {
         "line": 4.5,
-        "over": 0.298
+        "over": 0.381
        },
        {
         "line": 5.5,
-        "over": 0.179
+        "over": 0.248
+       },
+       {
+        "line": 6.5,
+        "over": 0.151
        }
       ],
-      "call": null,
-      "call_hits": null,
-      "under": {
-       "line": 6.5,
-       "p": 0.9
+      "call": {
+       "line": 1.5,
+       "p": 0.872
       },
-      "under_hits": 8
+      "call_hits": 6,
+      "under": {
+       "line": 7.5,
+       "p": 0.913
+      },
+      "under_hits": 9
      },
      "ast": {
-      "mu": 1.02,
+      "mu": 1.17,
       "alpha": 0.07,
       "lines": [
        {
         "line": 0.5,
-        "over": 0.628
+        "over": 0.674
        },
        {
         "line": 1.5,
-        "over": 0.272
+        "over": 0.323
        },
        {
         "line": 2.5,
-        "over": 0.091
+        "over": 0.12
        },
        {
         "line": 3.5,
-        "over": 0.025
+        "over": 0.037
        }
       ],
       "call": null,
       "call_hits": null,
       "under": {
        "line": 2.5,
-       "p": 0.909
+       "p": 0.88
       },
       "under_hits": 9
      },
      "fg3m": {
-      "mu": 0.75,
+      "mu": 0.86,
       "alpha": 0.12,
       "lines": [
        {
         "line": 0.5,
-        "over": 0.514
+        "over": 0.559
        },
        {
         "line": 1.5,
-        "over": 0.178
+        "over": 0.215
        },
        {
         "line": 2.5,
-        "over": 0.048
+        "over": 0.065
        }
       ],
       "call": null,
       "call_hits": null,
       "under": {
        "line": 2.5,
-       "p": 0.952
+       "p": 0.935
       },
       "under_hits": 10
      }
@@ -2558,118 +2568,122 @@
     ],
     "stats": {
      "pts": {
-      "mu": 5.28,
+      "mu": 6.02,
       "alpha": 0.19,
       "lines": [
        {
-        "line": 1.5,
-        "over": 0.906
+        "line": 2.5,
+        "over": 0.847
        },
        {
-        "line": 3.5,
-        "over": 0.67
+        "line": 4.5,
+        "over": 0.616
        },
        {
-        "line": 5.5,
-        "over": 0.412
+        "line": 6.5,
+        "over": 0.388
        },
        {
-        "line": 7.5,
-        "over": 0.22
+        "line": 8.5,
+        "over": 0.218
        },
        {
-        "line": 9.5,
-        "over": 0.105
+        "line": 10.5,
+        "over": 0.112
        }
       ],
       "call": null,
       "call_hits": null,
       "under": {
-       "line": 9.5,
-       "p": 0.895
+       "line": 10.5,
+       "p": 0.888
       },
       "under_hits": 7
      },
      "reb": {
-      "mu": 2.64,
+      "mu": 3.01,
       "alpha": 0.1,
       "lines": [
        {
-        "line": 0.5,
-        "over": 0.904
-       },
-       {
         "line": 1.5,
-        "over": 0.703
+        "over": 0.761
        },
        {
         "line": 2.5,
-        "over": 0.473
+        "over": 0.549
        },
        {
         "line": 3.5,
-        "over": 0.28
+        "over": 0.353
        },
        {
         "line": 4.5,
-        "over": 0.15
+        "over": 0.206
+       },
+       {
+        "line": 5.5,
+        "over": 0.11
        }
       ],
       "call": null,
       "call_hits": null,
       "under": {
-       "line": 4.5,
-       "p": 0.85
+       "line": 5.5,
+       "p": 0.89
       },
-      "under_hits": 7
+      "under_hits": 10
      },
      "ast": {
-      "mu": 0.54,
+      "mu": 0.62,
       "alpha": 0.07,
       "lines": [
        {
         "line": 0.5,
-        "over": 0.412
+        "over": 0.453
        },
        {
         "line": 1.5,
-        "over": 0.105
+        "over": 0.13
        },
        {
         "line": 2.5,
-        "over": 0.02
+        "over": 0.028
        }
       ],
       "call": null,
       "call_hits": null,
       "under": {
        "line": 1.5,
-       "p": 0.895
+       "p": 0.87
       },
       "under_hits": 10
      },
      "fg3m": {
-      "mu": 0.89,
+      "mu": 1.01,
       "alpha": 0.12,
       "lines": [
        {
         "line": 0.5,
-        "over": 0.57
+        "over": 0.615
        },
        {
         "line": 1.5,
-        "over": 0.225
+        "over": 0.268
        },
        {
         "line": 2.5,
-        "over": 0.07
+        "over": 0.093
+       },
+       {
+        "line": 3.5,
+        "over": 0.027
        }
       ],
       "call": null,
       "call_hits": null,
       "under": {
        "line": 2.5,
-       "p": 0.93
+       "p": 0.907
       },
       "under_hits": 8
      }
@@ -3709,134 +3723,138 @@
     ],
     "stats": {
      "pts": {
-      "mu": 10.84,
+      "mu": 11.59,
       "alpha": 0.19,
       "lines": [
        {
-        "line": 6.5,
-        "over": 0.759
+        "line": 7.5,
+        "over": 0.726
        },
        {
-        "line": 8.5,
-        "over": 0.611
+        "line": 9.5,
+        "over": 0.584
        },
        {
-        "line": 10.5,
-        "over": 0.464
+        "line": 11.5,
+        "over": 0.447
        },
        {
-        "line": 12.5,
-        "over": 0.335
+        "line": 13.5,
+        "over": 0.328
        },
        {
-        "line": 14.5,
-        "over": 0.233
+        "line": 15.5,
+        "over": 0.231
        }
       ],
       "call": {
-       "line": 4.5,
-       "p": 0.886
+       "line": 5.5,
+       "p": 0.853
       },
       "call_hits": 9,
       "under": {
-       "line": 17.5,
-       "p": 0.874
+       "line": 18.5,
+       "p": 0.87
       },
-      "under_hits": 8
+      "under_hits": 10
      },
      "reb": {
-      "mu": 4.09,
+      "mu": 4.38,
       "alpha": 0.1,
       "lines": [
        {
         "line": 2.5,
-        "over": 0.723
+        "over": 0.758
        },
        {
         "line": 3.5,
-        "over": 0.549
+        "over": 0.593
        },
        {
         "line": 4.5,
-        "over": 0.384
+        "over": 0.431
        },
        {
         "line": 5.5,
-        "over": 0.251
+        "over": 0.292
        },
        {
         "line": 6.5,
-        "over": 0.153
+        "over": 0.186
        }
       ],
       "call": {
        "line": 1.5,
-       "p": 0.874
+       "p": 0.893
       },
       "call_hits": 10,
       "under": {
        "line": 7.5,
-       "p": 0.911
+       "p": 0.887
       },
       "under_hits": 9
      },
      "ast": {
-      "mu": 1.94,
+      "mu": 2.08,
       "alpha": 0.07,
       "lines": [
        {
         "line": 0.5,
-        "over": 0.838
+        "over": 0.857
        },
        {
         "line": 1.5,
-        "over": 0.562
+        "over": 0.596
        },
        {
         "line": 2.5,
-        "over": 0.309
+        "over": 0.343
        },
        {
         "line": 3.5,
-        "over": 0.144
+        "over": 0.169
+       },
+       {
+        "line": 4.5,
+        "over": 0.073
+       }
+      ],
+      "call": null,
+      "call_hits": null,
+      "under": {
+       "line": 4.5,
+       "p": 0.927
+      },
+      "under_hits": 10
+     },
+     "fg3m": {
+      "mu": 1.37,
+      "alpha": 0.12,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.72
+       },
+       {
+        "line": 1.5,
+        "over": 0.389
+       },
+       {
+        "line": 2.5,
+        "over": 0.171
+       },
+       {
+        "line": 3.5,
+        "over": 0.064
        }
       ],
       "call": null,
       "call_hits": null,
       "under": {
        "line": 3.5,
-       "p": 0.856
+       "p": 0.936
       },
       "under_hits": 9
-     },
-     "fg3m": {
-      "mu": 1.28,
-      "alpha": 0.12,
-      "lines": [
-       {
-        "line": 0.5,
-        "over": 0.697
-       },
-       {
-        "line": 1.5,
-        "over": 0.36
-       },
-       {
-        "line": 2.5,
-        "over": 0.15
-       },
-       {
-        "line": 3.5,
-        "over": 0.053
-       }
-      ],
-      "call": null,
-      "call_hits": null,
-      "under": {
-       "line": 2.5,
-       "p": 0.85
-      },
-      "under_hits": 8
      }
     }
    },
@@ -3936,126 +3954,134 @@
     ],
     "stats": {
      "pts": {
-      "mu": 8.63,
+      "mu": 9.23,
       "alpha": 0.19,
       "lines": [
        {
-        "line": 4.5,
-        "over": 0.804
+        "line": 5.5,
+        "over": 0.754
        },
        {
-        "line": 6.5,
-        "over": 0.628
+        "line": 7.5,
+        "over": 0.583
        },
        {
-        "line": 8.5,
-        "over": 0.451
+        "line": 9.5,
+        "over": 0.42
        },
        {
-        "line": 10.5,
-        "over": 0.302
+        "line": 11.5,
+        "over": 0.284
        },
        {
-        "line": 12.5,
-        "over": 0.191
+        "line": 13.5,
+        "over": 0.183
        }
       ],
       "call": null,
       "call_hits": null,
       "under": {
-       "line": 13.5,
-       "p": 0.851
-      },
-      "under_hits": 8
-     },
-     "reb": {
-      "mu": 2.58,
-      "alpha": 0.1,
-      "lines": [
-       {
-        "line": 0.5,
-        "over": 0.899
-       },
-       {
-        "line": 1.5,
-        "over": 0.693
-       },
-       {
-        "line": 2.5,
-        "over": 0.46
-       },
-       {
-        "line": 3.5,
-        "over": 0.269
-       },
-       {
-        "line": 4.5,
-        "over": 0.141
-       }
-      ],
-      "call": null,
-      "call_hits": null,
-      "under": {
-       "line": 4.5,
-       "p": 0.859
-      },
-      "under_hits": 9
-     },
-     "ast": {
-      "mu": 1.94,
-      "alpha": 0.07,
-      "lines": [
-       {
-        "line": 0.5,
-        "over": 0.838
-       },
-       {
-        "line": 1.5,
-        "over": 0.561
-       },
-       {
-        "line": 2.5,
-        "over": 0.308
-       },
-       {
-        "line": 3.5,
-        "over": 0.144
-       }
-      ],
-      "call": null,
-      "call_hits": null,
-      "under": {
-       "line": 3.5,
+       "line": 14.5,
        "p": 0.856
       },
       "under_hits": 9
      },
-     "fg3m": {
-      "mu": 1.94,
-      "alpha": 0.12,
+     "reb": {
+      "mu": 2.76,
+      "alpha": 0.1,
       "lines": [
        {
         "line": 0.5,
-        "over": 0.826
+        "over": 0.913
        },
        {
         "line": 1.5,
-        "over": 0.551
+        "over": 0.724
        },
        {
         "line": 2.5,
-        "over": 0.309
+        "over": 0.499
        },
        {
         "line": 3.5,
-        "over": 0.151
+        "over": 0.304
+       },
+       {
+        "line": 4.5,
+        "over": 0.168
+       }
+      ],
+      "call": null,
+      "call_hits": null,
+      "under": {
+       "line": 5.5,
+       "p": 0.915
+      },
+      "under_hits": 10
+     },
+     "ast": {
+      "mu": 2.08,
+      "alpha": 0.07,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.856
+       },
+       {
+        "line": 1.5,
+        "over": 0.595
+       },
+       {
+        "line": 2.5,
+        "over": 0.342
+       },
+       {
+        "line": 3.5,
+        "over": 0.168
+       },
+       {
+        "line": 4.5,
+        "over": 0.072
        }
       ],
       "call": null,
       "call_hits": null,
       "under": {
        "line": 4.5,
-       "p": 0.934
+       "p": 0.928
+      },
+      "under_hits": 9
+     },
+     "fg3m": {
+      "mu": 2.08,
+      "alpha": 0.12,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.844
+       },
+       {
+        "line": 1.5,
+        "over": 0.584
+       },
+       {
+        "line": 2.5,
+        "over": 0.342
+       },
+       {
+        "line": 3.5,
+        "over": 0.175
+       },
+       {
+        "line": 4.5,
+        "over": 0.081
+       }
+      ],
+      "call": null,
+      "call_hits": null,
+      "under": {
+       "line": 4.5,
+       "p": 0.919
       },
       "under_hits": 9
      }
@@ -4157,126 +4183,133 @@
     ],
     "stats": {
      "pts": {
-      "mu": 7.33,
+      "mu": 7.85,
       "alpha": 0.19,
       "lines": [
        {
         "line": 3.5,
-        "over": 0.823
+        "over": 0.847
        },
        {
         "line": 5.5,
-        "over": 0.623
+        "over": 0.664
        },
        {
         "line": 7.5,
-        "over": 0.424
+        "over": 0.471
        },
        {
         "line": 9.5,
-        "over": 0.264
+        "over": 0.307
        },
        {
         "line": 11.5,
-        "over": 0.153
+        "over": 0.187
        }
       ],
       "call": null,
       "call_hits": null,
       "under": {
        "line": 12.5,
-       "p": 0.886
+       "p": 0.857
       },
       "under_hits": 8
      },
      "reb": {
-      "mu": 3.57,
+      "mu": 3.82,
       "alpha": 0.1,
       "lines": [
        {
         "line": 1.5,
-        "over": 0.829
+        "over": 0.852
        },
        {
         "line": 2.5,
-        "over": 0.649
+        "over": 0.687
        },
        {
         "line": 3.5,
-        "over": 0.46
+        "over": 0.504
        },
        {
         "line": 4.5,
-        "over": 0.298
+        "over": 0.34
        },
        {
         "line": 5.5,
-        "over": 0.179
+        "over": 0.212
        }
       ],
-      "call": null,
-      "call_hits": null,
+      "call": {
+       "line": 1.5,
+       "p": 0.852
+      },
+      "call_hits": 8,
       "under": {
        "line": 6.5,
-       "p": 0.9
+       "p": 0.875
       },
       "under_hits": 10
      },
      "ast": {
-      "mu": 1.96,
+      "mu": 2.1,
       "alpha": 0.07,
       "lines": [
        {
         "line": 0.5,
-        "over": 0.841
+        "over": 0.859
        },
        {
         "line": 1.5,
-        "over": 0.567
+        "over": 0.601
        },
        {
         "line": 2.5,
-        "over": 0.313
+        "over": 0.348
        },
        {
         "line": 3.5,
-        "over": 0.147
+        "over": 0.172
+       },
+       {
+        "line": 4.5,
+        "over": 0.075
        }
       ],
       "call": null,
       "call_hits": null,
       "under": {
-       "line": 3.5,
-       "p": 0.853
+       "line": 4.5,
+       "p": 0.925
       },
-      "under_hits": 8
+      "under_hits": 10
      },
      "fg3m": {
-      "mu": 1.31,
+      "mu": 1.4,
       "alpha": 0.12,
       "lines": [
        {
         "line": 0.5,
-        "over": 0.704
+        "over": 0.727
        },
        {
         "line": 1.5,
-        "over": 0.369
+        "over": 0.398
        },
        {
         "line": 2.5,
-        "over": 0.156
+        "over": 0.178
        },
        {
         "line": 3.5,
-        "over": 0.057
+        "over": 0.068
        }
       ],
       "call": null,
       "call_hits": null,
       "under": {
        "line": 3.5,
-       "p": 0.943
+       "p": 0.932
       },
       "under_hits": 9
      }
@@ -4378,131 +4411,135 @@
     ],
     "stats": {
      "pts": {
-      "mu": 9.93,
+      "mu": 10.63,
       "alpha": 0.19,
       "lines": [
        {
-        "line": 5.5,
-        "over": 0.789
+        "line": 6.5,
+        "over": 0.749
        },
        {
-        "line": 7.5,
-        "over": 0.632
+        "line": 8.5,
+        "over": 0.597
        },
        {
-        "line": 9.5,
-        "over": 0.473
+        "line": 10.5,
+        "over": 0.449
        },
        {
-        "line": 11.5,
-        "over": 0.334
+        "line": 12.5,
+        "over": 0.322
        },
        {
-        "line": 13.5,
-        "over": 0.225
+        "line": 14.5,
+        "over": 0.221
        }
       ],
       "call": {
        "line": 4.5,
-       "p": 0.858
+       "p": 0.88
       },
       "call_hits": 9,
       "under": {
-       "line": 15.5,
-       "p": 0.855
+       "line": 16.5,
+       "p": 0.854
       },
       "under_hits": 9
      },
      "reb": {
-      "mu": 2.34,
+      "mu": 2.51,
       "alpha": 0.1,
       "lines": [
        {
         "line": 0.5,
-        "over": 0.878
+        "over": 0.893
        },
        {
         "line": 1.5,
-        "over": 0.647
+        "over": 0.68
        },
        {
         "line": 2.5,
-        "over": 0.406
+        "over": 0.444
        },
        {
         "line": 3.5,
-        "over": 0.222
+        "over": 0.254
        },
        {
         "line": 4.5,
-        "over": 0.109
+        "over": 0.131
        }
       ],
       "call": null,
       "call_hits": null,
       "under": {
        "line": 4.5,
-       "p": 0.891
+       "p": 0.869
       },
       "under_hits": 9
      },
      "ast": {
-      "mu": 1.59,
+      "mu": 1.7,
       "alpha": 0.07,
       "lines": [
        {
         "line": 0.5,
-        "over": 0.778
+        "over": 0.799
        },
        {
         "line": 1.5,
-        "over": 0.461
+        "over": 0.495
        },
        {
         "line": 2.5,
-        "over": 0.219
+        "over": 0.247
        },
        {
         "line": 3.5,
-        "over": 0.087
+        "over": 0.104
        }
       ],
       "call": null,
       "call_hits": null,
       "under": {
        "line": 3.5,
-       "p": 0.913
+       "p": 0.896
       },
       "under_hits": 8
      },
      "fg3m": {
-      "mu": 1.89,
+      "mu": 2.02,
       "alpha": 0.12,
       "lines": [
        {
         "line": 0.5,
-        "over": 0.818
+        "over": 0.836
        },
        {
         "line": 1.5,
-        "over": 0.537
+        "over": 0.57
        },
        {
         "line": 2.5,
-        "over": 0.296
+        "over": 0.328
        },
        {
         "line": 3.5,
-        "over": 0.141
+        "over": 0.165
+       },
+       {
+        "line": 4.5,
+        "over": 0.074
        }
       ],
       "call": null,
       "call_hits": null,
       "under": {
-       "line": 3.5,
-       "p": 0.859
+       "line": 4.5,
+       "p": 0.926
       },
-      "under_hits": 9
+      "under_hits": 10
      }
     }
    },
@@ -4602,118 +4639,126 @@
     ],
     "stats": {
      "pts": {
-      "mu": 5.57,
+      "mu": 6.35,
       "alpha": 0.19,
       "lines": [
        {
-        "line": 1.5,
-        "over": 0.917
+        "line": 2.5,
+        "over": 0.863
        },
        {
-        "line": 3.5,
-        "over": 0.698
+        "line": 4.5,
+        "over": 0.648
        },
        {
-        "line": 5.5,
-        "over": 0.446
+        "line": 6.5,
+        "over": 0.424
        },
        {
-        "line": 7.5,
-        "over": 0.249
+        "line": 8.5,
+        "over": 0.248
        },
        {
-        "line": 9.5,
-        "over": 0.125
+        "line": 10.5,
+        "over": 0.134
        }
       ],
       "call": null,
       "call_hits": null,
       "under": {
-       "line": 9.5,
-       "p": 0.875
+       "line": 10.5,
+       "p": 0.866
       },
-      "under_hits": 9
+      "under_hits": 10
      },
      "reb": {
-      "mu": 1.95,
+      "mu": 2.23,
       "alpha": 0.1,
       "lines": [
        {
         "line": 0.5,
-        "over": 0.832
+        "over": 0.866
        },
        {
         "line": 1.5,
-        "over": 0.558
+        "over": 0.623
        },
        {
         "line": 2.5,
-        "over": 0.311
+        "over": 0.378
        },
        {
         "line": 3.5,
-        "over": 0.15
+        "over": 0.2
+       },
+       {
+        "line": 4.5,
+        "over": 0.095
        }
       ],
       "call": null,
       "call_hits": null,
       "under": {
        "line": 4.5,
-       "p": 0.936
+       "p": 0.905
       },
       "under_hits": 10
      },
      "ast": {
-      "mu": 1.54,
+      "mu": 1.76,
       "alpha": 0.07,
       "lines": [
        {
         "line": 0.5,
-        "over": 0.768
+        "over": 0.809
        },
        {
         "line": 1.5,
-        "over": 0.446
+        "over": 0.511
        },
        {
         "line": 2.5,
-        "over": 0.207
+        "over": 0.261
        },
        {
         "line": 3.5,
-        "over": 0.08
+        "over": 0.113
        }
       ],
       "call": null,
       "call_hits": null,
       "under": {
        "line": 3.5,
-       "p": 0.92
+       "p": 0.887
       },
       "under_hits": 10
      },
      "fg3m": {
-      "mu": 0.91,
+      "mu": 1.03,
       "alpha": 0.12,
       "lines": [
        {
         "line": 0.5,
-        "over": 0.577
+        "over": 0.622
        },
        {
         "line": 1.5,
-        "over": 0.231
+        "over": 0.275
        },
        {
         "line": 2.5,
-        "over": 0.073
+        "over": 0.097
+       },
+       {
+        "line": 3.5,
+        "over": 0.029
        }
       ],
       "call": null,
       "call_hits": null,
       "under": {
        "line": 2.5,
-       "p": 0.927
+       "p": 0.903
       },
       "under_hits": 10
      }
@@ -4815,125 +4860,125 @@
     ],
     "stats": {
      "pts": {
-      "mu": 6.21,
+      "mu": 7.08,
       "alpha": 0.19,
       "lines": [
        {
-        "line": 2.5,
-        "over": 0.857
+        "line": 3.5,
+        "over": 0.809
        },
        {
-        "line": 4.5,
-        "over": 0.635
+        "line": 5.5,
+        "over": 0.602
        },
        {
-        "line": 6.5,
-        "over": 0.409
+        "line": 7.5,
+        "over": 0.4
        },
        {
-        "line": 8.5,
-        "over": 0.236
+        "line": 9.5,
+        "over": 0.243
        },
        {
-        "line": 10.5,
-        "over": 0.124
+        "line": 11.5,
+        "over": 0.138
        }
       ],
       "call": null,
       "call_hits": null,
       "under": {
-       "line": 10.5,
-       "p": 0.876
+       "line": 11.5,
+       "p": 0.862
       },
       "under_hits": 8
      },
      "reb": {
-      "mu": 4.14,
+      "mu": 4.72,
       "alpha": 0.1,
       "lines": [
        {
         "line": 2.5,
-        "over": 0.729
+        "over": 0.793
        },
        {
         "line": 3.5,
-        "over": 0.556
+        "over": 0.641
        },
        {
         "line": 4.5,
-        "over": 0.392
+        "over": 0.483
        },
        {
         "line": 5.5,
-        "over": 0.257
+        "over": 0.341
        },
        {
         "line": 6.5,
-        "over": 0.158
+        "over": 0.227
        }
       ],
       "call": {
        "line": 1.5,
-       "p": 0.877
+       "p": 0.912
       },
       "call_hits": 10,
       "under": {
        "line": 7.5,
-       "p": 0.907
+       "p": 0.856
       },
       "under_hits": 9
      },
      "ast": {
-      "mu": 1.24,
+      "mu": 1.41,
       "alpha": 0.07,
       "lines": [
        {
         "line": 0.5,
-        "over": 0.695
+        "over": 0.74
        },
        {
         "line": 1.5,
-        "over": 0.348
+        "over": 0.406
        },
        {
         "line": 2.5,
-        "over": 0.136
+        "over": 0.176
        },
        {
         "line": 3.5,
-        "over": 0.044
+        "over": 0.064
        }
       ],
       "call": null,
       "call_hits": null,
       "under": {
-       "line": 2.5,
-       "p": 0.864
+       "line": 3.5,
+       "p": 0.936
       },
-      "under_hits": 7
+      "under_hits": 8
      },
      "fg3m": {
-      "mu": 0.81,
+      "mu": 0.93,
       "alpha": 0.12,
       "lines": [
        {
         "line": 0.5,
-        "over": 0.54
+        "over": 0.585
        },
        {
         "line": 1.5,
-        "over": 0.199
+        "over": 0.239
        },
        {
         "line": 2.5,
-        "over": 0.057
+        "over": 0.077
        }
       ],
       "call": null,
       "call_hits": null,
       "under": {
        "line": 2.5,
-       "p": 0.943
+       "p": 0.923
       },
       "under_hits": 10
      }
@@ -5248,9 +5293,9 @@
    "side": "home",
    "stat": "pts",
    "dir": "over",
-   "line": 4.5,
-   "p": 0.899,
-   "mu": 11.36
+   "line": 5.5,
+   "p": 0.869,
+   "mu": 12.16
   },
   {
    "pid": "nba-p4397424",
@@ -5258,9 +5303,9 @@
    "side": "home",
    "stat": "pts",
    "dir": "under",
-   "line": 17.5,
-   "p": 0.852,
-   "mu": 11.36
+   "line": 19.5,
+   "p": 0.874,
+   "mu": 12.16
   },
   {
    "pid": "nba-p4397424",
@@ -5269,8 +5314,8 @@
    "stat": "reb",
    "dir": "over",
    "line": 3.5,
-   "p": 0.874,
-   "mu": 7.4
+   "p": 0.897,
+   "mu": 7.91
   },
   {
    "pid": "nba-p4397424",
@@ -5278,9 +5323,9 @@
    "side": "home",
    "stat": "reb",
    "dir": "under",
-   "line": 11.5,
-   "p": 0.871,
-   "mu": 7.4
+   "line": 12.5,
+   "p": 0.883,
+   "mu": 7.91
   },
   {
    "pid": "nba-p4397424",
@@ -5289,8 +5334,8 @@
    "stat": "ast",
    "dir": "under",
    "line": 4.5,
-   "p": 0.915,
-   "mu": 2.19
+   "p": 0.896,
+   "mu": 2.35
   },
   {
    "pid": "nba-p4397424",
@@ -5299,8 +5344,18 @@
    "stat": "fg3m",
    "dir": "under",
    "line": 1.5,
-   "p": 0.931,
-   "mu": 0.41
+   "p": 0.923,
+   "mu": 0.44
+  },
+  {
+   "pid": "nba-p4593841",
+   "name": "Baylor Scheierman",
+   "side": "home",
+   "stat": "pts",
+   "dir": "over",
+   "line": 4.5,
+   "p": 0.851,
+   "mu": 9.75
   },
   {
    "pid": "nba-p4593841",
@@ -5308,9 +5363,9 @@
    "side": "home",
    "stat": "pts",
    "dir": "under",
-   "line": 14.5,
-   "p": 0.862,
-   "mu": 9.11
+   "line": 15.5,
+   "p": 0.863,
+   "mu": 9.75
   },
   {
    "pid": "nba-p4593841",
@@ -5318,9 +5373,9 @@
    "side": "home",
    "stat": "reb",
    "dir": "over",
-   "line": 1.5,
-   "p": 0.927,
-   "mu": 5.06
+   "line": 2.5,
+   "p": 0.851,
+   "mu": 5.42
   },
   {
    "pid": "nba-p4593841",
@@ -5329,8 +5384,8 @@
    "stat": "reb",
    "dir": "under",
    "line": 8.5,
-   "p": 0.888,
-   "mu": 5.06
+   "p": 0.858,
+   "mu": 5.42
   },
   {
    "pid": "nba-p4593841",
@@ -5339,8 +5394,8 @@
    "stat": "ast",
    "dir": "under",
    "line": 4.5,
-   "p": 0.923,
-   "mu": 2.12
+   "p": 0.905,
+   "mu": 2.27
   },
   {
    "pid": "nba-p4593841",
@@ -5349,8 +5404,8 @@
    "stat": "fg3m",
    "dir": "under",
    "line": 4.5,
-   "p": 0.932,
-   "mu": 1.96
+   "p": 0.918,
+   "mu": 2.1
   },
   {
    "pid": "nba-p4351852",
@@ -5358,9 +5413,9 @@
    "side": "home",
    "stat": "pts",
    "dir": "under",
-   "line": 10.5,
-   "p": 0.86,
-   "mu": 6.45
+   "line": 11.5,
+   "p": 0.873,
+   "mu": 6.91
   },
   {
    "pid": "nba-p4351852",
@@ -5369,8 +5424,8 @@
    "stat": "reb",
    "dir": "over",
    "line": 3.5,
-   "p": 0.863,
-   "mu": 7.2
+   "p": 0.888,
+   "mu": 7.7
   },
   {
    "pid": "nba-p4351852",
@@ -5379,8 +5434,8 @@
    "stat": "reb",
    "dir": "under",
    "line": 11.5,
-   "p": 0.884,
-   "mu": 7.2
+   "p": 0.851,
+   "mu": 7.7
   },
   {
    "pid": "nba-p4351852",
@@ -5389,8 +5444,8 @@
    "stat": "ast",
    "dir": "under",
    "line": 2.5,
-   "p": 0.947,
-   "mu": 0.81
+   "p": 0.938,
+   "mu": 0.86
   },
   {
    "pid": "nba-p4351852",
@@ -5399,8 +5454,8 @@
    "stat": "fg3m",
    "dir": "under",
    "line": 0.5,
-   "p": 0.931,
-   "mu": 0.07
+   "p": 0.926,
+   "mu": 0.08
   },
   {
    "pid": "nba-p4065804",
@@ -5409,8 +5464,8 @@
    "stat": "pts",
    "dir": "under",
    "line": 13.5,
-   "p": 0.886,
-   "mu": 7.98
+   "p": 0.856,
+   "mu": 8.53
   },
   {
    "pid": "nba-p4065804",
@@ -5419,8 +5474,8 @@
    "stat": "reb",
    "dir": "under",
    "line": 5.5,
-   "p": 0.912,
-   "mu": 2.79
+   "p": 0.892,
+   "mu": 2.99
   },
   {
    "pid": "nba-p4065804",
@@ -5429,8 +5484,8 @@
    "stat": "ast",
    "dir": "under",
    "line": 3.5,
-   "p": 0.943,
-   "mu": 1.36
+   "p": 0.931,
+   "mu": 1.45
   },
   {
    "pid": "nba-p4065804",
@@ -5439,8 +5494,8 @@
    "stat": "fg3m",
    "dir": "over",
    "line": 0.5,
-   "p": 0.853,
-   "mu": 2.15
+   "p": 0.869,
+   "mu": 2.3
   },
   {
    "pid": "nba-p4065804",
@@ -5449,8 +5504,8 @@
    "stat": "fg3m",
    "dir": "under",
    "line": 4.5,
-   "p": 0.911,
-   "mu": 2.15
+   "p": 0.893,
+   "mu": 2.3
   },
   {
    "pid": "nba-p5175647",
@@ -5458,9 +5513,19 @@
    "side": "home",
    "stat": "pts",
    "dir": "under",
-   "line": 8.5,
-   "p": 0.852,
-   "mu": 5.21
+   "line": 10.5,
+   "p": 0.893,
+   "mu": 5.94
+  },
+  {
+   "pid": "nba-p5175647",
+   "name": "Hugo Gonzalez",
+   "side": "home",
+   "stat": "reb",
+   "dir": "over",
+   "line": 1.5,
+   "p": 0.872,
+   "mu": 4.07
   },
   {
    "pid": "nba-p5175647",
@@ -5468,9 +5533,9 @@
    "side": "home",
    "stat": "reb",
    "dir": "under",
-   "line": 6.5,
-   "p": 0.9,
-   "mu": 3.57
+   "line": 7.5,
+   "p": 0.913,
+   "mu": 4.07
   },
   {
    "pid": "nba-p5175647",
@@ -5479,8 +5544,8 @@
    "stat": "ast",
    "dir": "under",
    "line": 2.5,
-   "p": 0.909,
-   "mu": 1.02
+   "p": 0.88,
+   "mu": 1.17
   },
   {
    "pid": "nba-p5175647",
@@ -5489,8 +5554,8 @@
    "stat": "fg3m",
    "dir": "under",
    "line": 2.5,
-   "p": 0.952,
-   "mu": 0.75
+   "p": 0.935,
+   "mu": 0.86
   },
   {
    "pid": "nba-p4683689",
@@ -5498,9 +5563,9 @@
    "side": "home",
    "stat": "pts",
    "dir": "under",
-   "line": 9.5,
-   "p": 0.895,
-   "mu": 5.28
+   "line": 10.5,
+   "p": 0.888,
+   "mu": 6.02
   },
   {
    "pid": "nba-p4683689",
@@ -5508,9 +5573,9 @@
    "side": "home",
    "stat": "reb",
    "dir": "under",
-   "line": 4.5,
-   "p": 0.85,
-   "mu": 2.64
+   "line": 5.5,
+   "p": 0.89,
+   "mu": 3.01
   },
   {
    "pid": "nba-p4683689",
@@ -5519,8 +5584,8 @@
    "stat": "ast",
    "dir": "under",
    "line": 1.5,
-   "p": 0.895,
-   "mu": 0.54
+   "p": 0.87,
+   "mu": 0.62
   },
   {
    "pid": "nba-p4683689",
@@ -5529,8 +5594,8 @@
    "stat": "fg3m",
    "dir": "under",
    "line": 2.5,
-   "p": 0.93,
-   "mu": 0.89
+   "p": 0.907,
+   "mu": 1.01
   },
   {
    "pid": "nba-p3908809",
@@ -5818,9 +5883,9 @@
    "side": "away",
    "stat": "pts",
    "dir": "over",
-   "line": 4.5,
-   "p": 0.886,
-   "mu": 10.84
+   "line": 5.5,
+   "p": 0.853,
+   "mu": 11.59
   },
   {
    "pid": "nba-p4576087",
@@ -5828,9 +5893,9 @@
    "side": "away",
    "stat": "pts",
    "dir": "under",
-   "line": 17.5,
-   "p": 0.874,
-   "mu": 10.84
+   "line": 18.5,
+   "p": 0.87,
+   "mu": 11.59
   },
   {
    "pid": "nba-p4576087",
@@ -5839,8 +5904,8 @@
    "stat": "reb",
    "dir": "over",
    "line": 1.5,
-   "p": 0.874,
-   "mu": 4.09
+   "p": 0.893,
+   "mu": 4.38
   },
   {
    "pid": "nba-p4576087",
@@ -5849,8 +5914,8 @@
    "stat": "reb",
    "dir": "under",
    "line": 7.5,
-   "p": 0.911,
-   "mu": 4.09
+   "p": 0.887,
+   "mu": 4.38
   },
   {
    "pid": "nba-p4576087",
@@ -5858,9 +5923,9 @@
    "side": "away",
    "stat": "ast",
    "dir": "under",
-   "line": 3.5,
-   "p": 0.856,
-   "mu": 1.94
+   "line": 4.5,
+   "p": 0.927,
+   "mu": 2.08
   },
   {
    "pid": "nba-p4576087",
@@ -5868,9 +5933,9 @@
    "side": "away",
    "stat": "fg3m",
    "dir": "under",
-   "line": 2.5,
-   "p": 0.85,
-   "mu": 1.28
+   "line": 3.5,
+   "p": 0.936,
+   "mu": 1.37
   },
   {
    "pid": "nba-p4066757",
@@ -5878,9 +5943,9 @@
    "side": "away",
    "stat": "pts",
    "dir": "under",
-   "line": 13.5,
-   "p": 0.851,
-   "mu": 8.63
+   "line": 14.5,
+   "p": 0.856,
+   "mu": 9.23
   },
   {
    "pid": "nba-p4066757",
@@ -5888,9 +5953,9 @@
    "side": "away",
    "stat": "reb",
    "dir": "under",
-   "line": 4.5,
-   "p": 0.859,
-   "mu": 2.58
+   "line": 5.5,
+   "p": 0.915,
+   "mu": 2.76
   },
   {
    "pid": "nba-p4066757",
@@ -5898,9 +5963,9 @@
    "side": "away",
    "stat": "ast",
    "dir": "under",
-   "line": 3.5,
-   "p": 0.856,
-   "mu": 1.94
+   "line": 4.5,
+   "p": 0.928,
+   "mu": 2.08
   },
   {
    "pid": "nba-p4066757",
@@ -5909,8 +5974,8 @@
    "stat": "fg3m",
    "dir": "under",
    "line": 4.5,
-   "p": 0.934,
-   "mu": 1.94
+   "p": 0.919,
+   "mu": 2.08
   },
   {
    "pid": "nba-p4683747",
@@ -5919,8 +5984,18 @@
    "stat": "pts",
    "dir": "under",
    "line": 12.5,
-   "p": 0.886,
-   "mu": 7.33
+   "p": 0.857,
+   "mu": 7.85
+  },
+  {
+   "pid": "nba-p4683747",
+   "name": "Jaylon Tyson",
+   "side": "away",
+   "stat": "reb",
+   "dir": "over",
+   "line": 1.5,
+   "p": 0.852,
+   "mu": 3.82
   },
   {
    "pid": "nba-p4683747",
@@ -5929,8 +6004,8 @@
    "stat": "reb",
    "dir": "under",
    "line": 6.5,
-   "p": 0.9,
-   "mu": 3.57
+   "p": 0.875,
+   "mu": 3.82
   },
   {
    "pid": "nba-p4683747",
@@ -5938,9 +6013,9 @@
    "side": "away",
    "stat": "ast",
    "dir": "under",
-   "line": 3.5,
-   "p": 0.853,
-   "mu": 1.96
+   "line": 4.5,
+   "p": 0.925,
+   "mu": 2.1
   },
   {
    "pid": "nba-p4683747",
@@ -5949,8 +6024,8 @@
    "stat": "fg3m",
    "dir": "under",
    "line": 3.5,
-   "p": 0.943,
-   "mu": 1.31
+   "p": 0.932,
+   "mu": 1.4
   },
   {
    "pid": "nba-p5041951",
@@ -5959,8 +6034,8 @@
    "stat": "pts",
    "dir": "over",
    "line": 4.5,
-   "p": 0.858,
-   "mu": 9.93
+   "p": 0.88,
+   "mu": 10.63
   },
   {
    "pid": "nba-p5041951",
@@ -5968,9 +6043,9 @@
    "side": "away",
    "stat": "pts",
    "dir": "under",
-   "line": 15.5,
-   "p": 0.855,
-   "mu": 9.93
+   "line": 16.5,
+   "p": 0.854,
+   "mu": 10.63
   },
   {
    "pid": "nba-p5041951",
@@ -5979,8 +6054,8 @@
    "stat": "reb",
    "dir": "under",
    "line": 4.5,
-   "p": 0.891,
-   "mu": 2.34
+   "p": 0.869,
+   "mu": 2.51
   },
   {
    "pid": "nba-p5041951",
@@ -5989,8 +6064,8 @@
    "stat": "ast",
    "dir": "under",
    "line": 3.5,
-   "p": 0.913,
-   "mu": 1.59
+   "p": 0.896,
+   "mu": 1.7
   },
   {
    "pid": "nba-p5041951",
@@ -5998,9 +6073,9 @@
    "side": "away",
    "stat": "fg3m",
    "dir": "under",
-   "line": 3.5,
-   "p": 0.859,
-   "mu": 1.89
+   "line": 4.5,
+   "p": 0.926,
+   "mu": 2.02
   },
   {
    "pid": "nba-p5023693",
@@ -6008,9 +6083,9 @@
    "side": "away",
    "stat": "pts",
    "dir": "under",
-   "line": 9.5,
-   "p": 0.875,
-   "mu": 5.57
+   "line": 10.5,
+   "p": 0.866,
+   "mu": 6.35
   },
   {
    "pid": "nba-p5023693",
@@ -6019,8 +6094,8 @@
    "stat": "reb",
    "dir": "under",
    "line": 4.5,
-   "p": 0.936,
-   "mu": 1.95
+   "p": 0.905,
+   "mu": 2.23
   },
   {
    "pid": "nba-p5023693",
@@ -6029,8 +6104,8 @@
    "stat": "ast",
    "dir": "under",
    "line": 3.5,
-   "p": 0.92,
-   "mu": 1.54
+   "p": 0.887,
+   "mu": 1.76
   },
   {
    "pid": "nba-p5023693",
@@ -6039,8 +6114,8 @@
    "stat": "fg3m",
    "dir": "under",
    "line": 2.5,
-   "p": 0.927,
-   "mu": 0.91
+   "p": 0.903,
+   "mu": 1.03
   },
   {
    "pid": "nba-p2995706",
@@ -6048,9 +6123,9 @@
    "side": "away",
    "stat": "pts",
    "dir": "under",
-   "line": 10.5,
-   "p": 0.876,
-   "mu": 6.21
+   "line": 11.5,
+   "p": 0.862,
+   "mu": 7.08
   },
   {
    "pid": "nba-p2995706",
@@ -6059,8 +6134,8 @@
    "stat": "reb",
    "dir": "over",
    "line": 1.5,
-   "p": 0.877,
-   "mu": 4.14
+   "p": 0.912,
+   "mu": 4.72
   },
   {
    "pid": "nba-p2995706",
@@ -6069,8 +6144,8 @@
    "stat": "reb",
    "dir": "under",
    "line": 7.5,
-   "p": 0.907,
-   "mu": 4.14
+   "p": 0.856,
+   "mu": 4.72
   },
   {
    "pid": "nba-p2995706",
@@ -6078,9 +6153,9 @@
    "side": "away",
    "stat": "ast",
    "dir": "under",
-   "line": 2.5,
-   "p": 0.864,
-   "mu": 1.24
+   "line": 3.5,
+   "p": 0.936,
+   "mu": 1.41
   },
   {
    "pid": "nba-p2995706",
@@ -6089,10 +6164,11 @@
    "stat": "fg3m",
    "dir": "under",
    "line": 2.5,
-   "p": 0.943,
-   "mu": 0.81
+   "p": 0.923,
+   "mu": 0.93
   }
  ],
+ "market": null,
  "calls": [
   {
    "stat": "win",
