@@ -274,15 +274,15 @@ function cleanLine(v) { const x = parseFloat(String(v).replace(",", ".")); if (i
 function playersSection(P, g, R) {
   const sides = ["home", "away"].filter(s => P.players && P.players[s] && P.players[s].length && P.players[s][0].stats);
   if (!sides.length) return "";
-  const cell = p => { const cls = p >= 0.85 ? "hi85" : p >= 0.7 ? "hi70" : p < 0.15 ? "lo" : "";
-    return `<td class="ms ${cls}">${p >= 0.995 ? "99%" : p < 0.01 ? "<1%" : pct(p)}</td>`; };
+  const cell = (p, leg) => { const cls = p >= 0.85 ? "hi85" : p >= 0.7 ? "hi70" : p < 0.15 ? "lo" : "";
+    return `<td class="ms ${cls}"${leg && !R && g.status !== "final" ? ` ${addAttr(leg)} title="Tap to add to my bet" style="cursor:pointer"` : ""}>${p >= 0.995 ? "99%" : p < 0.01 ? "<1%" : pct(p)}</td>`; };
   const tab = (s, k) => { const ps = P.players[s].filter(p => p.stats[k] && p.stats[k].ms); if (!ps.length) return "";
     const xs = ps[0].stats[k].ms.map(m => m.x);
     return `<div class="tbl-wrap"><table class="t mst"><thead><tr><th class="l">${esc(g[s].short)}</th><th>Exp.</th>${xs.map(x => `<th>${x}+</th>`).join("")}</tr></thead><tbody>
-    ${ps.map(p => `<tr><td class="l">${esc(p.name)}<span class="sub small"> · ${p.now ? `now ${p.now[k]} in ${fx(p.now.min, 0)} min` : `${fx(p.min, 0)} min`}</span></td><td class="num">${fx(p.stats[k].mu)}</td>${p.stats[k].ms.map(m => cell(m.p)).join("")}</tr>`).join("")}</tbody></table></div>`; };
+    ${ps.map(p => `<tr><td class="l">${esc(p.name)}<span class="sub small"> · ${p.now ? `now ${p.now[k]} in ${fx(p.now.min, 0)} min` : `${fx(p.min, 0)} min`}</span></td><td class="num">${fx(p.stats[k].mu)}</td>${p.stats[k].ms.map(m => cell(m.p, { game: g.id, league: g.league, type: "player", side: s, pid: p.id, stat: k, dir: "over", line: m.x - 0.5 })).join("")}</tr>`).join("")}</tbody></table></div>`; };
   const opts = sides.flatMap(s => P.players[s].map((p, i) => `<option value="${s}|${i}">${esc(p.name)} (${esc(g[s].short)})</option>`)).join("");
   return `<section class="section"><h2>Player chances</h2>
-    <p class="sub">Chance of each player reaching each figure: e.g. "20+" under Points = 20 or more points. Green = 85% or more.</p>
+    <p class="sub">Chance of each player reaching each figure: e.g. "20+" under Points = 20 or more points. Green = 85% or more. Tap a percentage to add it to My bet.</p>
     <div class="tabs" role="tablist" data-ptabs>${PSTATS.map((k, i) => `<button role="tab" aria-selected="${i === 0}" data-k="${k}">${SN[k]}</button>`).join("")}</div>
     <div data-pbody>${PSTATS.map((k, i) => `<div data-k="${k}" ${i ? "hidden" : ""} class="stack">${sides.map(s => tab(s, k)).join("")}</div>`).join("")}</div>
     <div class="card" style="margin-top:14px"><h3>Check any other line</h3>
@@ -323,10 +323,31 @@ function parlaySection(P, g, R) {
   const one = x => { const r = res[x.n];
     return `<details class="card fold parlay" ${x.n === 4 ? "open" : ""}><summary><b>${x.n}-leg combo</b><span class="num" style="font-size:1.1rem">${pct(x.p)}${r ? ` <span class="${r.ok ? "pos" : "neg"}">${r.ok ? "✓" : "✗"}</span>` : ""}</span></summary>
       <ol class="legs">${x.legs.map(l => `<li><b>${esc(l.name)}</b> <span class="sub">(${esc(g[l.side].short)})</span> · ${Math.ceil(l.line)}+ ${SN1[l.stat]} · ${pct(l.p)}${l.safe ? " ⭐" : ""}</li>`).join("")}</ol>
-      <p class="sub small">Whole combo comes in ${pct(x.p)} of the time. Only worth it if your bookmaker pays more than <b>${fx(x.fair_odds, 2)}</b> for it.</p></details>`; };
+      <p class="sub small">Whole combo comes in ${pct(x.p)} of the time. Only worth it if your bookmaker pays more than <b>${fx(x.fair_odds, 2)}</b> for it.</p>
+      ${R ? "" : addBtn(x.legs.map(l => ({ game: g.id, league: g.league, type: "player", side: l.side, pid: l.pid, stat: l.stat, dir: "over", line: l.line })), `+ Add these ${x.n} to my bet`)}</details>`; };
   return `<section class="section"><h2>Suggested combo</h2>
     <div class="stack">${ps.map(one).join("")}</div>
     <p class="sub small">Usual bookmaker milestones (NBA: points 10+, rebounds 4+, assists 4+, threes 2+, combined 15+; one lower in Europe) with an 85%+ chance, one per player, ⭐ first, at most 3 per team, so no two legs work against each other. On last season's games these combos came in at least as often as stated: NBA 84% (4 legs) and 79% (5 legs), EuroLeague 80% and 77%. A leg whose player doesn't play is usually void at bookmakers.</p></section>`;
+}
+const addAttr = leg => `data-addleg="${esc(JSON.stringify(leg))}"`;
+const addBtn = (leg, label = "+") => `<button class="addb" type="button" ${addAttr(leg)} aria-label="Add to my bet">${label}</button>`;
+function toast(msg) {
+  let t = document.getElementById("toast");
+  if (!t) { t = document.createElement("div"); t.id = "toast"; t.setAttribute("role", "status"); document.body.appendChild(t); }
+  t.innerHTML = msg; t.classList.add("on"); clearTimeout(t._h); t._h = setTimeout(() => t.classList.remove("on"), 3500);
+}
+function bindAddLegs(root) {
+  root.querySelectorAll("[data-addleg]").forEach(b => b.addEventListener("click", e => {
+    e.preventDefault(); e.stopPropagation();
+    let legs = JSON.parse(b.dataset.addleg); if (!Array.isArray(legs)) legs = [legs];
+    let added = 0;
+    for (const leg of legs) {
+      const same = BET.some(x => JSON.stringify(x) === JSON.stringify(leg));
+      if (!same) { BET.push(leg); added++; }
+    }
+    saveBet();
+    toast(added ? `Added to <a href="#/bet">My bet</a> · ${BET.length} leg${BET.length === 1 ? "" : "s"}` : `Already in <a href="#/bet">My bet</a>`);
+  }));
 }
 function playerCallsSection(P, g, R) {
   const list = P.player_calls || [];
@@ -344,7 +365,8 @@ function playerCallsSection(P, g, R) {
       return `<div class="pc-row"><b>${esc(cs[0].name)}</b><div>${cs.map(c => {
         const r = res[`${c.pid}|${c.stat}|${c.dir || "over"}`], h = hitsOf(c);
         const mark = r ? (r.ok == null ? ' <span class="sub">void</span>' : ` <span class="${r.ok ? "pos" : "neg"}">${r.ok ? "✓" : "✗"}&nbsp;${r.actual}</span>`) : "";
-        return `<span class="pc ${(c.dir || "over")}${c.safe ? " safe" : ""}">${c.safe ? "⭐ " : ""}${(c.dir || "over") === "under" ? `${Math.floor(c.line)} or fewer` : `${Math.ceil(c.line)}+`} ${SN1[c.stat]} · <b>${pct(c.p)}</b>${h != null ? ` <span class="sub">(${h}/10)</span>` : ""}${mark}</span>`;
+        const leg = { game: g.id, league: g.league, type: "player", side: c.side, pid: c.pid, stat: c.stat, dir: c.dir || "over", line: c.line };
+        return `<span class="pc ${(c.dir || "over")}${c.safe ? " safe" : ""}">${c.safe ? "⭐ " : ""}${(c.dir || "over") === "under" ? `${Math.floor(c.line)} or fewer` : `${Math.ceil(c.line)}+`} ${SN1[c.stat]} · <b>${pct(c.p)}</b>${h != null ? ` <span class="sub">(${h}/10)</span>` : ""}${mark}${R ? "" : addBtn(leg)}</span>`;
       }).join("")}</div></div>`;
     }).join("");
     const mine = list.filter(c => c.side === side), nsafe = mine.filter(c => c.safe).length;
@@ -421,7 +443,9 @@ async function renderMatch(id) {
     calls = `<section class="section"><h2>Calls ${R ? callScore(R.calls_hit, R.calls.length) : ""}</h2><div class="grid">${P.calls.map(c => {
       const r = resC[c.stat];
       const txt = c.stat === "win" ? `${esc(g[c.pick].short)} win` : `${c.side === "over" ? "Over" : "Under"} ${fx(c.line)} ${SN1[c.stat]}`;
-      return `<div class="card"><span class="sub small">${SN[c.stat]}</span><div class="num" style="font-size:1.35rem">${txt}</div><span class="sub">${pct(c.p)} chance</span>${r ? `<div class="${r.ok ? "pos" : "neg"}" style="font-weight:700;margin-top:4px">${r.ok ? "✓ Hit" : "✗ Miss"}</div>` : ""}</div>`;
+      const tleg = c.stat === "win" ? { game: g.id, league: g.league, type: "winner", side: c.pick }
+        : c.stat === "pts" ? { game: g.id, league: g.league, type: "total", dir: c.side, line: c.line } : null;
+      return `<div class="card"><span class="sub small">${SN[c.stat]}</span><div class="num" style="font-size:1.35rem">${txt}${tleg && !R && g.status !== "final" ? addBtn(tleg) : ""}</div><span class="sub">${pct(c.p)} chance</span>${r ? `<div class="${r.ok ? "pos" : "neg"}" style="font-weight:700;margin-top:4px">${r.ok ? "✓ Hit" : "✗ Miss"}</div>` : ""}</div>`;
     }).join("")}</div><p class="sub small">A call is the tightest line with at least an 85% chance, on the side where this game differs from a typical game in the league. Calls are frozen at tip-off.</p></section>`;
   }
   const form = P && P.form ? `<section class="section"><h2>Form</h2><div class="grid2">${["home", "away"].map(s => `<div class="card"><h3>${esc(g[s].short)}</h3><span class="form">${[...P.form[s].str].map(x => `<i class="${x}">${x}</i>`).join("")}</span>
@@ -470,7 +494,7 @@ async function renderMatch(id) {
       body.querySelectorAll(":scope > [data-k]").forEach(x => x.hidden = x.dataset.k !== b.dataset.k);
     });
   }
-  if (P) { bindCalc(P); bindTotalCalc(P); }
+  if (P) { bindCalc(P); bindTotalCalc(P); bindAddLegs(app); }
 }
 
 /* ---------- my bet: build a bet, get its chance and what to remove ---------- */

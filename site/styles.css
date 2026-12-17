@@ -262,3 +262,9 @@ details.fold[open] > summary { margin-bottom: 6px; }
 .betform select[data-bg] { flex: 1 1 100%; }
 .btn { font: inherit; font-weight: 700; padding: 9px 16px; min-height: 44px; border-radius: 10px; border: 0; background: var(--ball); color: #fff; cursor: pointer; }
 .lnk { font: inherit; font-size: .85rem; background: none; border: 0; color: var(--bad); text-decoration: underline; cursor: pointer; padding: 4px; }
+.addb { font: inherit; font-weight: 800; font-size: .85rem; line-height: 1; margin-left: 6px; padding: 5px 9px; min-width: 30px; min-height: 28px; border-radius: 999px; border: 0; background: var(--court); color: #fff; cursor: pointer; vertical-align: middle; }
+.parlay .addb { display: block; margin: 8px 0 2px; padding: 10px 14px; font-size: .95rem; background: var(--ball); }
+#toast { position: fixed; left: 50%; bottom: 18px; transform: translate(-50%, 140%); background: var(--court); color: #fff; padding: 12px 18px; border-radius: 12px; box-shadow: 0 8px 24px rgba(0,0,0,.25); transition: transform .25s; z-index: 50; font-weight: 600; }
+#toast.on { transform: translate(-50%, 0); }
+#toast a { color: #ffb37a; }
+@media (prefers-reduced-motion: reduce) { #toast { transition: none; } }
