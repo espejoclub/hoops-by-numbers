@@ -329,6 +329,7 @@ function playerCallsSection(P, g, R) {
   };
   const hit = R && R.player_calls ? R.player_calls.filter(c => c.ok != null) : [];
   return `<section class="section"><h2>Player calls ${hit.length ? callScore(hit.filter(c => c.ok).length, hit.length) : ""}</h2>
+    <p class="legend"><span class="pc safe">⭐ 20+ pts</span> safest (≈93% hit) <span class="pc over">20+ pts</span> he reaches it <span class="pc under">30 or fewer</span> he stays at or below</p>
     <div class="stack">${team("home")}${team("away")}</div>
     <p class="sub small">Everything each player reaches with at least an 85% chance: "20+ pts" is the highest figure he should reach, "30 or fewer" the lowest he should stay at or below. In brackets, how many of his last 10 games met it. ⭐ Safest: chance 90%+, 25+ expected minutes and met it in all of his last 10 games — on last season's real games these hit 92.7% in the NBA and 93.8% in the EuroLeague. If he doesn't play, it's void. Check line-ups first, especially in Europe, where there is no injury report.</p></section>`;
 }
