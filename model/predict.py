@@ -6,10 +6,11 @@ from datetime import datetime
 
 from model.players import player_table, team_logs
 from model.props import team_props
+from model.conflicts import find as find_conflicts
 from model.ratings import LEAGUES, Fit
 from pipeline.common import STAT_NAMES, STATS, iso, now_utc
 
-MODEL_VERSION = "1.9"
+MODEL_VERSION = "2.0"
 LINE_STEP = {"pts": 5, "reb": 3, "ast": 3, "fg3m": 2}
 CALL_MIN = 0.85  # a call is only shown when its chance is at least 85%
 # rule of thumb for a missing player (part of his production is replaced by team-mates)
@@ -271,7 +272,7 @@ def predict_game(g: dict, games: list[dict], fits: dict, spreads: dict, rest: di
         if k in stats and stats[k]["call"]:
             calls.append({"stat": k, **stats[k]["call"]})
 
-    return {
+    result = {
         "id": g["id"], "league": lg, "date": g["date"], "made_at": iso(ref), "model": MODEL_VERSION,
         "home": g["home"]["id"], "away": g["away"]["id"],
         "win": {"home": round(p_home, 3), "away": round(1 - p_home, 3)},
@@ -287,5 +288,8 @@ def predict_game(g: dict, games: list[dict], fits: dict, spreads: dict, rest: di
         "players": players,
         "player_calls": player_calls,
         "market": market,
+        "conflicts": [],
         "calls": calls,
     }
+    result["conflicts"] = find_conflicts(result, lg) if index is not None else []
+    return result

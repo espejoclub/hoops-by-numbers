@@ -298,12 +298,23 @@ function playerStatsSection(P, g) {
   if (!sides.length) return "";
   const avg = (rows, k) => rows.length ? rows.reduce((a, x) => a + (PSTATS.indexOf(k) > 3 ? ({ pra: x.pts + x.reb + x.ast, pr: x.pts + x.reb, pa: x.pts + x.ast, ra: x.reb + x.ast })[k] : x[k]), 0) / rows.length : null;
   const seasonOf = (p, k) => PSTATS.indexOf(k) > 3 ? ({ pra: ["pts", "reb", "ast"], pr: ["pts", "reb"], pa: ["pts", "ast"], ra: ["reb", "ast"] })[k].reduce((a, x) => a + (p.season[x] || 0), 0) : p.season[k];
-  const tab = (s, k) => `<div class="tbl-wrap"><table class="t"><thead><tr><th class="l">${esc(g[s].short)}</th>${P.live ? "<th>Now</th>" : ""}<th>Exp.</th><th>Season</th><th>Last 10</th><th>Min</th><th>GP</th></tr></thead><tbody>
-    ${P.players[s].map(p => `<tr><td class="l">${esc(p.name)}</td>${P.live ? `<td class="num">${p.now ? p.now[k] : 0}</td>` : ""}<td class="num">${fx(p.stats[k].mu)}</td><td>${fx(seasonOf(p, k))}</td><td>${fx(avg(p.last10 || [], k))}</td><td>${fx(p.min)}</td><td>${p.gp}</td></tr>`).join("")}</tbody></table></div>`;
+  const tab = (s, k) => `<details class="card fold"><summary><b>${esc(g[s].short)}</b><span class="sub small">${P.players[s].length} players</span></summary><div class="tbl-wrap"><table class="t"><thead><tr><th class="l">Player</th>${P.live ? "<th>Now</th>" : ""}<th>Exp.</th><th>Season</th><th>Last 10</th><th>Min</th><th>GP</th></tr></thead><tbody>
+    ${P.players[s].map(p => `<tr><td class="l">${esc(p.name)}</td>${P.live ? `<td class="num">${p.now ? p.now[k] : 0}</td>` : ""}<td class="num">${fx(p.stats[k].mu)}</td><td>${fx(seasonOf(p, k))}</td><td>${fx(avg(p.last10 || [], k))}</td><td>${fx(p.min)}</td><td>${p.gp}</td></tr>`).join("")}</tbody></table></div></details>`;
   return `<section class="section"><h2>Player stats</h2>
     <div class="tabs" role="tablist" data-qtabs>${PSTATS.map((k, i) => `<button role="tab" aria-selected="${i === 0}" data-k="${k}">${SN[k]}</button>`).join("")}</div>
     <div data-qbody>${PSTATS.map((k, i) => `<div data-k="${k}" ${i ? "hidden" : ""} class="stack">${sides.map(s => tab(s, k)).join("")}</div>`).join("")}</div>
     <p class="sub small">Exp. = expected in this game · Season and Last 10 = his averages per game · Min = expected minutes · GP = games played this season.</p></section>`;
+}
+function conflictsBox(P, g) {
+  const cs = P.conflicts || [];
+  if (!cs.length) return "";
+  const nice = c => c.stat_team ? `game total ${c.dir === "over" ? "over" : "under"} ${fx(c.line)} pts` : `${(c.dir || "over") === "under" ? `${Math.floor(c.line)} or fewer` : `${Math.ceil(c.line)}+`} ${SN1[c.stat]}`;
+  const item = x => { const pick = x[x.pick];
+    const left = x.kind === "same_player" ? `<b>${esc(x.who)}</b>: ${nice(x.a)} + ${nice(x.b)}` : `<b>${esc(x.who)}</b> ${nice(x.a)} + ${nice(x.b)}`;
+    return `<li>${left}<br><span class="sub">together ${pct(x.together)} (${pct(x.unrelated)} if unrelated)</span> → <span class="pos">bet ${pick.stat_team ? nice(pick) : nice(pick)}${pick.safe ? " ⭐" : ""} (${pct(pick.p)})</span></li>`; };
+  return `<details class="card fold conflict"><summary><b>⚠️ Bets that work against each other</b><span class="sub small">${cs.length}</span></summary>
+    <ul class="cl">${cs.map(item).join("")}</ul>
+    <p class="sub small">Pairs that pull in opposite directions: the same player's numbers rise and fall together (points–threes +0.66, points–rebounds +0.30), and a player's points go with the game total (+0.15), as measured on last season's games. Betting both wins less often than it seems; the green one is the better bet on its own. Team-mates barely affect each other, so they aren't listed.</p></details>`;
 }
 function playerCallsSection(P, g, R) {
   const list = P.player_calls || [];
@@ -330,7 +341,7 @@ function playerCallsSection(P, g, R) {
   const hit = R && R.player_calls ? R.player_calls.filter(c => c.ok != null) : [];
   return `<section class="section"><h2>Player calls ${hit.length ? callScore(hit.filter(c => c.ok).length, hit.length) : ""}</h2>
     <p class="legend"><span class="pc safe">⭐ 20+ pts</span> safest (≈93% hit) <span class="pc over">20+ pts</span> he reaches it <span class="pc under">30 or fewer</span> he stays at or below</p>
-    <div class="stack">${team("home")}${team("away")}</div>
+    <div class="stack">${team("home")}${team("away")}${conflictsBox(P, g)}</div>
     <p class="sub small">Everything each player reaches with at least an 85% chance: "20+ pts" is the highest figure he should reach, "30 or fewer" the lowest he should stay at or below. In brackets, how many of his last 10 games met it. ⭐ Safest: chance 90%+, 25+ expected minutes and met it in all of his last 10 games — on last season's real games these hit 92.7% in the NBA and 93.8% in the EuroLeague. If he doesn't play, it's void. Check line-ups first, especially in Europe, where there is no injury report.</p></section>`;
 }
 function bindCalc(P) {

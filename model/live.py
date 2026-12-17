@@ -135,5 +135,6 @@ def apply_live(pre: dict, g: dict, now: datetime) -> dict:
                         pcs.append({"pid": p["id"], "name": p["name"], "side": side, "stat": k, "dir": d,
                                     "line": cc["line"], "p": cc["p"], "mu": st["mu"], "safe": False})
     out["player_calls"] = pcs
+    out["conflicts"] = []  # not worked out during the game
     out["frozen"] = False
     return out
