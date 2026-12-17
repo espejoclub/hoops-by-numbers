@@ -2,8 +2,8 @@
  "id": "nba-401910154",
  "league": "nba",
  "date": "2026-12-21T00:00:00Z",
- "made_at": "2026-12-17T00:05:05Z",
- "model": "1.2",
+ "made_at": "2026-12-17T00:11:18Z",
+ "model": "1.3",
  "home": "nba-1",
  "away": "nba-25",
  "win": {
@@ -512,7 +512,12 @@
        "line": 4.5,
        "p": 0.853
       },
-      "call_hits": 8
+      "call_hits": 8,
+      "under": {
+       "line": 15.5,
+       "p": 0.861
+      },
+      "under_hits": 7
      },
      "reb": {
       "mu": 8.67,
@@ -543,7 +548,12 @@
        "line": 4.5,
        "p": 0.858
       },
-      "call_hits": 9
+      "call_hits": 9,
+      "under": {
+       "line": 13.5,
+       "p": 0.881
+      },
+      "under_hits": 8
      },
      "ast": {
       "mu": 5.71,
@@ -574,7 +584,12 @@
        "line": 2.5,
        "p": 0.885
       },
-      "call_hits": 10
+      "call_hits": 10,
+      "under": {
+       "line": 9.5,
+       "p": 0.902
+      },
+      "under_hits": 8
      },
      "fg3m": {
       "mu": 0.53,
@@ -594,7 +609,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 1.5,
+       "p": 0.896
+      },
+      "under_hits": 9
      }
     }
    },
@@ -722,7 +742,12 @@
        "line": 9.5,
        "p": 0.862
       },
-      "call_hits": 9
+      "call_hits": 9,
+      "under": {
+       "line": 29.5,
+       "p": 0.862
+      },
+      "under_hits": 10
      },
      "reb": {
       "mu": 3.33,
@@ -750,7 +775,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 5.5,
+       "p": 0.852
+      },
+      "under_hits": 9
      },
      "ast": {
       "mu": 2.87,
@@ -778,7 +808,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 5.5,
+       "p": 0.911
+      },
+      "under_hits": 10
      },
      "fg3m": {
       "mu": 3.19,
@@ -809,7 +844,12 @@
        "line": 0.5,
        "p": 0.933
       },
-      "call_hits": 9
+      "call_hits": 9,
+      "under": {
+       "line": 5.5,
+       "p": 0.865
+      },
+      "under_hits": 9
      }
     }
    },
@@ -937,7 +977,12 @@
        "line": 6.5,
        "p": 0.863
       },
-      "call_hits": 8
+      "call_hits": 8,
+      "under": {
+       "line": 21.5,
+       "p": 0.864
+      },
+      "under_hits": 9
      },
      "reb": {
       "mu": 7.54,
@@ -968,7 +1013,12 @@
        "line": 3.5,
        "p": 0.881
       },
-      "call_hits": 9
+      "call_hits": 9,
+      "under": {
+       "line": 11.5,
+       "p": 0.862
+      },
+      "under_hits": 9
      },
      "ast": {
       "mu": 2.56,
@@ -996,7 +1046,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 4.5,
+       "p": 0.868
+      },
+      "under_hits": 8
      },
      "fg3m": {
       "mu": 2.03,
@@ -1024,7 +1079,236 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 4.5,
+       "p": 0.925
+      },
+      "under_hits": 9
+     }
+    }
+   },
+   {
+    "id": "nba-p5149077",
+    "name": "Kingston Flemings",
+    "min": 29.5,
+    "gp": 21,
+    "season": {
+     "pts": 7.9,
+     "reb": 2.9,
+     "ast": 5.0,
+     "fg3m": 0.5,
+     "min": 24.5
+    },
+    "last10": [
+     {
+      "date": "2026-11-14T01:00:00Z",
+      "min": 17.0,
+      "pts": 0,
+      "reb": 1,
+      "ast": 1,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-22T20:30:00Z",
+      "min": 27.0,
+      "pts": 10,
+      "reb": 5,
+      "ast": 6,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-11-28T01:00:00Z",
+      "min": 25.0,
+      "pts": 2,
+      "reb": 3,
+      "ast": 2,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-11-29T23:00:00Z",
+      "min": 30.0,
+      "pts": 4,
+      "reb": 2,
+      "ast": 7,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-02T00:30:00Z",
+      "min": 21.0,
+      "pts": 2,
+      "reb": 4,
+      "ast": 3,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-03T01:00:00Z",
+      "min": 25.0,
+      "pts": 11,
+      "reb": 5,
+      "ast": 4,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-05T00:00:00Z",
+      "min": 31.0,
+      "pts": 4,
+      "reb": 6,
+      "ast": 9,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-09T00:00:00Z",
+      "min": 25.0,
+      "pts": 5,
+      "reb": 0,
+      "ast": 3,
+      "fg3m": 1
+     },
+     {
+      "date": "2026-12-13T03:00:00Z",
+      "min": 39.0,
+      "pts": 16,
+      "reb": 4,
+      "ast": 17,
+      "fg3m": 0
+     },
+     {
+      "date": "2026-12-15T02:00:00Z",
+      "min": 34.0,
+      "pts": 18,
+      "reb": 2,
+      "ast": 6,
+      "fg3m": 0
+     }
+    ],
+    "stats": {
+     "pts": {
+      "mu": 9.49,
+      "alpha": 0.19,
+      "lines": [
+       {
+        "line": 5.5,
+        "over": 0.767
+       },
+       {
+        "line": 7.5,
+        "over": 0.601
+       },
+       {
+        "line": 9.5,
+        "over": 0.439
+       },
+       {
+        "line": 11.5,
+        "over": 0.302
+       },
+       {
+        "line": 13.5,
+        "over": 0.198
+       }
+      ],
+      "call": null,
+      "call_hits": null,
+      "under": {
+       "line": 15.5,
+       "p": 0.876
+      },
+      "under_hits": 8
+     },
+     "reb": {
+      "mu": 3.55,
+      "alpha": 0.1,
+      "lines": [
+       {
+        "line": 1.5,
+        "over": 0.827
+       },
+       {
+        "line": 2.5,
+        "over": 0.646
+       },
+       {
+        "line": 3.5,
+        "over": 0.457
+       },
+       {
+        "line": 4.5,
+        "over": 0.295
+       },
+       {
+        "line": 5.5,
+        "over": 0.176
+       }
+      ],
+      "call": null,
+      "call_hits": null,
+      "under": {
+       "line": 6.5,
+       "p": 0.901
+      },
+      "under_hits": 10
+     },
+     "ast": {
+      "mu": 5.91,
+      "alpha": 0.07,
+      "lines": [
+       {
+        "line": 3.5,
+        "over": 0.791
+       },
+       {
+        "line": 4.5,
+        "over": 0.657
+       },
+       {
+        "line": 5.5,
+        "over": 0.514
+       },
+       {
+        "line": 6.5,
+        "over": 0.379
+       },
+       {
+        "line": 7.5,
+        "over": 0.265
+       }
+      ],
+      "call": {
+       "line": 2.5,
+       "p": 0.896
+      },
+      "call_hits": 8,
+      "under": {
+       "line": 9.5,
+       "p": 0.888
+      },
+      "under_hits": 9
+     },
+     "fg3m": {
+      "mu": 0.63,
+      "alpha": 0.12,
+      "lines": [
+       {
+        "line": 0.5,
+        "over": 0.457
+       },
+       {
+        "line": 1.5,
+        "over": 0.137
+       },
+       {
+        "line": 2.5,
+        "over": 0.032
+       }
+      ],
+      "call": null,
+      "call_hits": null,
+      "under": {
+       "line": 1.5,
+       "p": 0.863
+      },
+      "under_hits": 10
      }
     }
    },
@@ -1152,7 +1436,12 @@
        "line": 8.5,
        "p": 0.86
       },
-      "call_hits": 9
+      "call_hits": 9,
+      "under": {
+       "line": 26.5,
+       "p": 0.86
+      },
+      "under_hits": 9
      },
      "reb": {
       "mu": 7.96,
@@ -1183,7 +1472,12 @@
        "line": 3.5,
        "p": 0.899
       },
-      "call_hits": 9
+      "call_hits": 9,
+      "under": {
+       "line": 12.5,
+       "p": 0.881
+      },
+      "under_hits": 10
      },
      "ast": {
       "mu": 5.2,
@@ -1214,7 +1508,12 @@
        "line": 2.5,
        "p": 0.85
       },
-      "call_hits": 8
+      "call_hits": 8,
+      "under": {
+       "line": 8.5,
+       "p": 0.887
+      },
+      "under_hits": 9
      },
      "fg3m": {
       "mu": 1.07,
@@ -1238,211 +1537,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
-     }
-    }
-   },
-   {
-    "id": "nba-p5149077",
-    "name": "Kingston Flemings",
-    "min": 29.5,
-    "gp": 21,
-    "season": {
-     "pts": 7.9,
-     "reb": 2.9,
-     "ast": 5.0,
-     "fg3m": 0.5,
-     "min": 24.5
-    },
-    "last10": [
-     {
-      "date": "2026-11-14T01:00:00Z",
-      "min": 17.0,
-      "pts": 0,
-      "reb": 1,
-      "ast": 1,
-      "fg3m": 0
-     },
-     {
-      "date": "2026-11-22T20:30:00Z",
-      "min": 27.0,
-      "pts": 10,
-      "reb": 5,
-      "ast": 6,
-      "fg3m": 1
-     },
-     {
-      "date": "2026-11-28T01:00:00Z",
-      "min": 25.0,
-      "pts": 2,
-      "reb": 3,
-      "ast": 2,
-      "fg3m": 0
-     },
-     {
-      "date": "2026-11-29T23:00:00Z",
-      "min": 30.0,
-      "pts": 4,
-      "reb": 2,
-      "ast": 7,
-      "fg3m": 0
-     },
-     {
-      "date": "2026-12-02T00:30:00Z",
-      "min": 21.0,
-      "pts": 2,
-      "reb": 4,
-      "ast": 3,
-      "fg3m": 0
-     },
-     {
-      "date": "2026-12-03T01:00:00Z",
-      "min": 25.0,
-      "pts": 11,
-      "reb": 5,
-      "ast": 4,
-      "fg3m": 0
-     },
-     {
-      "date": "2026-12-05T00:00:00Z",
-      "min": 31.0,
-      "pts": 4,
-      "reb": 6,
-      "ast": 9,
-      "fg3m": 0
-     },
-     {
-      "date": "2026-12-09T00:00:00Z",
-      "min": 25.0,
-      "pts": 5,
-      "reb": 0,
-      "ast": 3,
-      "fg3m": 1
-     },
-     {
-      "date": "2026-12-13T03:00:00Z",
-      "min": 39.0,
-      "pts": 16,
-      "reb": 4,
-      "ast": 17,
-      "fg3m": 0
-     },
-     {
-      "date": "2026-12-15T02:00:00Z",
-      "min": 34.0,
-      "pts": 18,
-      "reb": 2,
-      "ast": 6,
-      "fg3m": 0
-     }
-    ],
-    "stats": {
-     "pts": {
-      "mu": 9.49,
-      "alpha": 0.19,
-      "lines": [
-       {
-        "line": 5.5,
-        "over": 0.767
-       },
-       {
-        "line": 7.5,
-        "over": 0.601
-       },
-       {
-        "line": 9.5,
-        "over": 0.439
-       },
-       {
-        "line": 11.5,
-        "over": 0.302
-       },
-       {
-        "line": 13.5,
-        "over": 0.198
-       }
-      ],
-      "call": null,
-      "call_hits": null
-     },
-     "reb": {
-      "mu": 3.55,
-      "alpha": 0.1,
-      "lines": [
-       {
-        "line": 1.5,
-        "over": 0.827
-       },
-       {
-        "line": 2.5,
-        "over": 0.646
-       },
-       {
-        "line": 3.5,
-        "over": 0.457
-       },
-       {
-        "line": 4.5,
-        "over": 0.295
-       },
-       {
-        "line": 5.5,
-        "over": 0.176
-       }
-      ],
-      "call": null,
-      "call_hits": null
-     },
-     "ast": {
-      "mu": 5.91,
-      "alpha": 0.07,
-      "lines": [
-       {
-        "line": 3.5,
-        "over": 0.791
-       },
-       {
-        "line": 4.5,
-        "over": 0.657
-       },
-       {
-        "line": 5.5,
-        "over": 0.514
-       },
-       {
-        "line": 6.5,
-        "over": 0.379
-       },
-       {
-        "line": 7.5,
-        "over": 0.265
-       }
-      ],
-      "call": {
+      "call_hits": null,
+      "under": {
        "line": 2.5,
-       "p": 0.896
+       "p": 0.897
       },
-      "call_hits": 8
-     },
-     "fg3m": {
-      "mu": 0.63,
-      "alpha": 0.12,
-      "lines": [
-       {
-        "line": 0.5,
-        "over": 0.457
-       },
-       {
-        "line": 1.5,
-        "over": 0.137
-       },
-       {
-        "line": 2.5,
-        "over": 0.032
-       }
-      ],
-      "call": null,
-      "call_hits": null
+      "under_hits": 9
      }
     }
    },
@@ -1570,7 +1670,12 @@
        "line": 6.5,
        "p": 0.879
       },
-      "call_hits": 10
+      "call_hits": 10,
+      "under": {
+       "line": 22.5,
+       "p": 0.864
+      },
+      "under_hits": 10
      },
      "reb": {
       "mu": 3.71,
@@ -1598,7 +1703,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 6.5,
+       "p": 0.886
+      },
+      "under_hits": 8
      },
      "ast": {
       "mu": 2.32,
@@ -1626,7 +1736,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 4.5,
+       "p": 0.899
+      },
+      "under_hits": 10
      },
      "fg3m": {
       "mu": 3.03,
@@ -1657,7 +1772,12 @@
        "line": 0.5,
        "p": 0.924
       },
-      "call_hits": 10
+      "call_hits": 10,
+      "under": {
+       "line": 5.5,
+       "p": 0.883
+      },
+      "under_hits": 10
      }
     }
    },
@@ -1782,7 +1902,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 14.5,
+       "p": 0.875
+      },
+      "under_hits": 6
      },
      "reb": {
       "mu": 3.02,
@@ -1810,7 +1935,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 5.5,
+       "p": 0.888
+      },
+      "under_hits": 8
      },
      "ast": {
       "mu": 1.19,
@@ -1834,7 +1964,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 2.5,
+       "p": 0.876
+      },
+      "under_hits": 10
      },
      "fg3m": {
       "mu": 1.68,
@@ -1858,7 +1993,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 3.5,
+       "p": 0.893
+      },
+      "under_hits": 10
      }
     }
    },
@@ -1986,7 +2126,12 @@
        "line": 4.5,
        "p": 0.858
       },
-      "call_hits": 8
+      "call_hits": 8,
+      "under": {
+       "line": 15.5,
+       "p": 0.855
+      },
+      "under_hits": 8
      },
      "reb": {
       "mu": 3.48,
@@ -2014,7 +2159,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 6.5,
+       "p": 0.908
+      },
+      "under_hits": 7
      },
      "ast": {
       "mu": 1.33,
@@ -2038,7 +2188,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 3.5,
+       "p": 0.947
+      },
+      "under_hits": 10
      },
      "fg3m": {
       "mu": 1.98,
@@ -2062,7 +2217,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 4.5,
+       "p": 0.93
+      },
+      "under_hits": 10
      }
     }
    },
@@ -2187,7 +2347,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 10.5,
+       "p": 0.855
+      },
+      "under_hits": 9
      },
      "reb": {
       "mu": 4.32,
@@ -2218,7 +2383,12 @@
        "line": 1.5,
        "p": 0.889
       },
-      "call_hits": 8
+      "call_hits": 8,
+      "under": {
+       "line": 7.5,
+       "p": 0.892
+      },
+      "under_hits": 9
      },
      "ast": {
       "mu": 1.45,
@@ -2242,7 +2412,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 3.5,
+       "p": 0.932
+      },
+      "under_hits": 9
      },
      "fg3m": {
       "mu": 0.7,
@@ -2262,7 +2437,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 2.5,
+       "p": 0.96
+      },
+      "under_hits": 10
      }
     }
    },
@@ -2387,7 +2567,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 10.5,
+       "p": 0.855
+      },
+      "under_hits": 8
      },
      "reb": {
       "mu": 3.74,
@@ -2415,7 +2600,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 6.5,
+       "p": 0.883
+      },
+      "under_hits": 8
      },
      "ast": {
       "mu": 1.16,
@@ -2439,7 +2629,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 2.5,
+       "p": 0.881
+      },
+      "under_hits": 9
      },
      "fg3m": {
       "mu": 0.87,
@@ -2459,7 +2654,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 2.5,
+       "p": 0.933
+      },
+      "under_hits": 9
      }
     }
    }
@@ -2589,7 +2789,12 @@
        "line": 16.5,
        "p": 0.856
       },
-      "call_hits": 10
+      "call_hits": 10,
+      "under": {
+       "line": 46.5,
+       "p": 0.85
+      },
+      "under_hits": 10
      },
      "reb": {
       "mu": 4.36,
@@ -2620,7 +2825,12 @@
        "line": 1.5,
        "p": 0.892
       },
-      "call_hits": 8
+      "call_hits": 8,
+      "under": {
+       "line": 7.5,
+       "p": 0.889
+      },
+      "under_hits": 9
      },
      "ast": {
       "mu": 6.09,
@@ -2651,7 +2861,12 @@
        "line": 2.5,
        "p": 0.906
       },
-      "call_hits": 9
+      "call_hits": 9,
+      "under": {
+       "line": 9.5,
+       "p": 0.873
+      },
+      "under_hits": 9
      },
      "fg3m": {
       "mu": 2.03,
@@ -2679,7 +2894,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 4.5,
+       "p": 0.925
+      },
+      "under_hits": 10
      }
     }
    },
@@ -2807,7 +3027,12 @@
        "line": 8.5,
        "p": 0.88
       },
-      "call_hits": 9
+      "call_hits": 9,
+      "under": {
+       "line": 28.5,
+       "p": 0.868
+      },
+      "under_hits": 10
      },
      "reb": {
       "mu": 4.06,
@@ -2838,7 +3063,12 @@
        "line": 1.5,
        "p": 0.872
       },
-      "call_hits": 10
+      "call_hits": 10,
+      "under": {
+       "line": 7.5,
+       "p": 0.913
+      },
+      "under_hits": 10
      },
      "ast": {
       "mu": 4.49,
@@ -2869,7 +3099,12 @@
        "line": 1.5,
        "p": 0.911
       },
-      "call_hits": 10
+      "call_hits": 10,
+      "under": {
+       "line": 7.5,
+       "p": 0.887
+      },
+      "under_hits": 10
      },
      "fg3m": {
       "mu": 1.18,
@@ -2893,7 +3128,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 2.5,
+       "p": 0.873
+      },
+      "under_hits": 10
      }
     }
    },
@@ -3021,7 +3261,12 @@
        "line": 7.5,
        "p": 0.87
       },
-      "call_hits": 10
+      "call_hits": 10,
+      "under": {
+       "line": 24.5,
+       "p": 0.861
+      },
+      "under_hits": 10
      },
      "reb": {
       "mu": 3.2,
@@ -3049,7 +3294,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 5.5,
+       "p": 0.868
+      },
+      "under_hits": 10
      },
      "ast": {
       "mu": 1.79,
@@ -3073,7 +3323,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 3.5,
+       "p": 0.881
+      },
+      "under_hits": 10
      },
      "fg3m": {
       "mu": 2.37,
@@ -3104,7 +3359,12 @@
        "line": 0.5,
        "p": 0.876
       },
-      "call_hits": 10
+      "call_hits": 10,
+      "under": {
+       "line": 4.5,
+       "p": 0.884
+      },
+      "under_hits": 10
      }
     }
    },
@@ -3229,7 +3489,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 14.5,
+       "p": 0.876
+      },
+      "under_hits": 9
      },
      "reb": {
       "mu": 12.01,
@@ -3260,7 +3525,12 @@
        "line": 6.5,
        "p": 0.868
       },
-      "call_hits": 10
+      "call_hits": 10,
+      "under": {
+       "line": 17.5,
+       "p": 0.858
+      },
+      "under_hits": 10
      },
      "ast": {
       "mu": 3.81,
@@ -3291,7 +3561,12 @@
        "line": 1.5,
        "p": 0.863
       },
-      "call_hits": 8
+      "call_hits": 8,
+      "under": {
+       "line": 6.5,
+       "p": 0.884
+      },
+      "under_hits": 10
      },
      "fg3m": {
       "mu": 0.06,
@@ -3311,7 +3586,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 0.5,
+       "p": 0.94
+      },
+      "under_hits": 10
      }
     }
    },
@@ -3439,7 +3719,12 @@
        "line": 5.5,
        "p": 0.885
       },
-      "call_hits": 10
+      "call_hits": 10,
+      "under": {
+       "line": 19.5,
+       "p": 0.851
+      },
+      "under_hits": 9
      },
      "reb": {
       "mu": 9.5,
@@ -3470,7 +3755,12 @@
        "line": 4.5,
        "p": 0.894
       },
-      "call_hits": 9
+      "call_hits": 9,
+      "under": {
+       "line": 14.5,
+       "p": 0.874
+      },
+      "under_hits": 9
      },
      "ast": {
       "mu": 2.45,
@@ -3498,7 +3788,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 4.5,
+       "p": 0.882
+      },
+      "under_hits": 9
      },
      "fg3m": {
       "mu": 0.13,
@@ -3518,7 +3813,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 0.5,
+       "p": 0.879
+      },
+      "under_hits": 10
      }
     }
    },
@@ -3646,7 +3946,12 @@
        "line": 4.5,
        "p": 0.887
       },
-      "call_hits": 10
+      "call_hits": 10,
+      "under": {
+       "line": 17.5,
+       "p": 0.872
+      },
+      "under_hits": 9
      },
      "reb": {
       "mu": 4.04,
@@ -3677,7 +3982,12 @@
        "line": 1.5,
        "p": 0.87
       },
-      "call_hits": 8
+      "call_hits": 8,
+      "under": {
+       "line": 6.5,
+       "p": 0.852
+      },
+      "under_hits": 9
      },
      "ast": {
       "mu": 3.14,
@@ -3705,7 +4015,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 5.5,
+       "p": 0.881
+      },
+      "under_hits": 10
      },
      "fg3m": {
       "mu": 1.78,
@@ -3729,7 +4044,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 3.5,
+       "p": 0.877
+      },
+      "under_hits": 10
      }
     }
    },
@@ -3854,7 +4174,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 15.5,
+       "p": 0.87
+      },
+      "under_hits": 9
      },
      "reb": {
       "mu": 4.82,
@@ -3885,7 +4210,12 @@
        "line": 1.5,
        "p": 0.917
       },
-      "call_hits": 9
+      "call_hits": 9,
+      "under": {
+       "line": 8.5,
+       "p": 0.906
+      },
+      "under_hits": 9
      },
      "ast": {
       "mu": 1.7,
@@ -3909,7 +4239,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 3.5,
+       "p": 0.896
+      },
+      "under_hits": 9
      },
      "fg3m": {
       "mu": 1.73,
@@ -3933,7 +4268,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 3.5,
+       "p": 0.885
+      },
+      "under_hits": 9
      }
     }
    },
@@ -4061,7 +4401,12 @@
        "line": 4.5,
        "p": 0.857
       },
-      "call_hits": 10
+      "call_hits": 10,
+      "under": {
+       "line": 15.5,
+       "p": 0.855
+      },
+      "under_hits": 7
      },
      "reb": {
       "mu": 2.18,
@@ -4089,7 +4434,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 4.5,
+       "p": 0.911
+      },
+      "under_hits": 9
      },
      "ast": {
       "mu": 1.64,
@@ -4113,7 +4463,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 3.5,
+       "p": 0.906
+      },
+      "under_hits": 9
      },
      "fg3m": {
       "mu": 2.08,
@@ -4141,7 +4496,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 4.5,
+       "p": 0.92
+      },
+      "under_hits": 9
      }
     }
    },
@@ -4266,7 +4626,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 7.5,
+       "p": 0.854
+      },
+      "under_hits": 10
      },
      "reb": {
       "mu": 3.96,
@@ -4297,7 +4662,12 @@
        "line": 1.5,
        "p": 0.864
       },
-      "call_hits": 7
+      "call_hits": 7,
+      "under": {
+       "line": 6.5,
+       "p": 0.861
+      },
+      "under_hits": 10
      },
      "ast": {
       "mu": 1.57,
@@ -4321,7 +4691,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 3.5,
+       "p": 0.916
+      },
+      "under_hits": 10
      },
      "fg3m": {
       "mu": 0.92,
@@ -4341,7 +4716,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 2.5,
+       "p": 0.925
+      },
+      "under_hits": 10
      }
     }
    },
@@ -4462,7 +4842,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 6.5,
+       "p": 0.911
+      },
+      "under_hits": 8
      },
      "reb": {
       "mu": 2.8,
@@ -4490,7 +4875,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 5.5,
+       "p": 0.911
+      },
+      "under_hits": 7
      },
      "ast": {
       "mu": 0.68,
@@ -4510,7 +4900,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 2.5,
+       "p": 0.964
+      },
+      "under_hits": 10
      },
      "fg3m": {
       "mu": 0.44,
@@ -4530,7 +4925,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 1.5,
+       "p": 0.924
+      },
+      "under_hits": 9
      }
     }
    }
@@ -4542,6 +4942,7 @@
    "name": "Dyson Daniels",
    "side": "home",
    "stat": "pts",
+   "dir": "over",
    "line": 4.5,
    "p": 0.853,
    "mu": 9.8
@@ -4550,7 +4951,18 @@
    "pid": "nba-p4869342",
    "name": "Dyson Daniels",
    "side": "home",
+   "stat": "pts",
+   "dir": "under",
+   "line": 15.5,
+   "p": 0.861,
+   "mu": 9.8
+  },
+  {
+   "pid": "nba-p4869342",
+   "name": "Dyson Daniels",
+   "side": "home",
    "stat": "reb",
+   "dir": "over",
    "line": 4.5,
    "p": 0.858,
    "mu": 8.67
@@ -4559,16 +4971,48 @@
    "pid": "nba-p4869342",
    "name": "Dyson Daniels",
    "side": "home",
+   "stat": "reb",
+   "dir": "under",
+   "line": 13.5,
+   "p": 0.881,
+   "mu": 8.67
+  },
+  {
+   "pid": "nba-p4869342",
+   "name": "Dyson Daniels",
+   "side": "home",
    "stat": "ast",
+   "dir": "over",
    "line": 2.5,
    "p": 0.885,
    "mu": 5.71
+  },
+  {
+   "pid": "nba-p4869342",
+   "name": "Dyson Daniels",
+   "side": "home",
+   "stat": "ast",
+   "dir": "under",
+   "line": 9.5,
+   "p": 0.902,
+   "mu": 5.71
+  },
+  {
+   "pid": "nba-p4869342",
+   "name": "Dyson Daniels",
+   "side": "home",
+   "stat": "fg3m",
+   "dir": "under",
+   "line": 1.5,
+   "p": 0.896,
+   "mu": 0.53
   },
   {
    "pid": "nba-p4278039",
    "name": "Nickeil Alexander-Walker",
    "side": "home",
    "stat": "pts",
+   "dir": "over",
    "line": 9.5,
    "p": 0.862,
    "mu": 19.24
@@ -4577,9 +5021,50 @@
    "pid": "nba-p4278039",
    "name": "Nickeil Alexander-Walker",
    "side": "home",
+   "stat": "pts",
+   "dir": "under",
+   "line": 29.5,
+   "p": 0.862,
+   "mu": 19.24
+  },
+  {
+   "pid": "nba-p4278039",
+   "name": "Nickeil Alexander-Walker",
+   "side": "home",
+   "stat": "reb",
+   "dir": "under",
+   "line": 5.5,
+   "p": 0.852,
+   "mu": 3.33
+  },
+  {
+   "pid": "nba-p4278039",
+   "name": "Nickeil Alexander-Walker",
+   "side": "home",
+   "stat": "ast",
+   "dir": "under",
+   "line": 5.5,
+   "p": 0.911,
+   "mu": 2.87
+  },
+  {
+   "pid": "nba-p4278039",
+   "name": "Nickeil Alexander-Walker",
+   "side": "home",
    "stat": "fg3m",
+   "dir": "over",
    "line": 0.5,
    "p": 0.933,
+   "mu": 3.19
+  },
+  {
+   "pid": "nba-p4278039",
+   "name": "Nickeil Alexander-Walker",
+   "side": "home",
+   "stat": "fg3m",
+   "dir": "under",
+   "line": 5.5,
+   "p": 0.865,
    "mu": 3.19
   },
   {
@@ -4587,6 +5072,7 @@
    "name": "Onyeka Okongwu",
    "side": "home",
    "stat": "pts",
+   "dir": "over",
    "line": 6.5,
    "p": 0.863,
    "mu": 13.79
@@ -4595,16 +5081,108 @@
    "pid": "nba-p4431680",
    "name": "Onyeka Okongwu",
    "side": "home",
+   "stat": "pts",
+   "dir": "under",
+   "line": 21.5,
+   "p": 0.864,
+   "mu": 13.79
+  },
+  {
+   "pid": "nba-p4431680",
+   "name": "Onyeka Okongwu",
+   "side": "home",
    "stat": "reb",
+   "dir": "over",
    "line": 3.5,
    "p": 0.881,
    "mu": 7.54
+  },
+  {
+   "pid": "nba-p4431680",
+   "name": "Onyeka Okongwu",
+   "side": "home",
+   "stat": "reb",
+   "dir": "under",
+   "line": 11.5,
+   "p": 0.862,
+   "mu": 7.54
+  },
+  {
+   "pid": "nba-p4431680",
+   "name": "Onyeka Okongwu",
+   "side": "home",
+   "stat": "ast",
+   "dir": "under",
+   "line": 4.5,
+   "p": 0.868,
+   "mu": 2.56
+  },
+  {
+   "pid": "nba-p4431680",
+   "name": "Onyeka Okongwu",
+   "side": "home",
+   "stat": "fg3m",
+   "dir": "under",
+   "line": 4.5,
+   "p": 0.925,
+   "mu": 2.03
+  },
+  {
+   "pid": "nba-p5149077",
+   "name": "Kingston Flemings",
+   "side": "home",
+   "stat": "pts",
+   "dir": "under",
+   "line": 15.5,
+   "p": 0.876,
+   "mu": 9.49
+  },
+  {
+   "pid": "nba-p5149077",
+   "name": "Kingston Flemings",
+   "side": "home",
+   "stat": "reb",
+   "dir": "under",
+   "line": 6.5,
+   "p": 0.901,
+   "mu": 3.55
+  },
+  {
+   "pid": "nba-p5149077",
+   "name": "Kingston Flemings",
+   "side": "home",
+   "stat": "ast",
+   "dir": "over",
+   "line": 2.5,
+   "p": 0.896,
+   "mu": 5.91
+  },
+  {
+   "pid": "nba-p5149077",
+   "name": "Kingston Flemings",
+   "side": "home",
+   "stat": "ast",
+   "dir": "under",
+   "line": 9.5,
+   "p": 0.888,
+   "mu": 5.91
+  },
+  {
+   "pid": "nba-p5149077",
+   "name": "Kingston Flemings",
+   "side": "home",
+   "stat": "fg3m",
+   "dir": "under",
+   "line": 1.5,
+   "p": 0.863,
+   "mu": 0.63
   },
   {
    "pid": "nba-p4701230",
    "name": "Jalen Johnson",
    "side": "home",
    "stat": "pts",
+   "dir": "over",
    "line": 8.5,
    "p": 0.86,
    "mu": 17.29
@@ -4613,7 +5191,18 @@
    "pid": "nba-p4701230",
    "name": "Jalen Johnson",
    "side": "home",
+   "stat": "pts",
+   "dir": "under",
+   "line": 26.5,
+   "p": 0.86,
+   "mu": 17.29
+  },
+  {
+   "pid": "nba-p4701230",
+   "name": "Jalen Johnson",
+   "side": "home",
    "stat": "reb",
+   "dir": "over",
    "line": 3.5,
    "p": 0.899,
    "mu": 7.96
@@ -4622,25 +5211,48 @@
    "pid": "nba-p4701230",
    "name": "Jalen Johnson",
    "side": "home",
+   "stat": "reb",
+   "dir": "under",
+   "line": 12.5,
+   "p": 0.881,
+   "mu": 7.96
+  },
+  {
+   "pid": "nba-p4701230",
+   "name": "Jalen Johnson",
+   "side": "home",
    "stat": "ast",
+   "dir": "over",
    "line": 2.5,
    "p": 0.85,
    "mu": 5.2
   },
   {
-   "pid": "nba-p5149077",
-   "name": "Kingston Flemings",
+   "pid": "nba-p4701230",
+   "name": "Jalen Johnson",
    "side": "home",
    "stat": "ast",
+   "dir": "under",
+   "line": 8.5,
+   "p": 0.887,
+   "mu": 5.2
+  },
+  {
+   "pid": "nba-p4701230",
+   "name": "Jalen Johnson",
+   "side": "home",
+   "stat": "fg3m",
+   "dir": "under",
    "line": 2.5,
-   "p": 0.896,
-   "mu": 5.91
+   "p": 0.897,
+   "mu": 1.07
   },
   {
    "pid": "nba-p4397183",
    "name": "Aaron Wiggins",
    "side": "home",
    "stat": "pts",
+   "dir": "over",
    "line": 6.5,
    "p": 0.879,
    "mu": 14.46
@@ -4649,34 +5261,238 @@
    "pid": "nba-p4397183",
    "name": "Aaron Wiggins",
    "side": "home",
+   "stat": "pts",
+   "dir": "under",
+   "line": 22.5,
+   "p": 0.864,
+   "mu": 14.46
+  },
+  {
+   "pid": "nba-p4397183",
+   "name": "Aaron Wiggins",
+   "side": "home",
+   "stat": "reb",
+   "dir": "under",
+   "line": 6.5,
+   "p": 0.886,
+   "mu": 3.71
+  },
+  {
+   "pid": "nba-p4397183",
+   "name": "Aaron Wiggins",
+   "side": "home",
+   "stat": "ast",
+   "dir": "under",
+   "line": 4.5,
+   "p": 0.899,
+   "mu": 2.32
+  },
+  {
+   "pid": "nba-p4397183",
+   "name": "Aaron Wiggins",
+   "side": "home",
    "stat": "fg3m",
+   "dir": "over",
    "line": 0.5,
    "p": 0.924,
    "mu": 3.03
+  },
+  {
+   "pid": "nba-p4397183",
+   "name": "Aaron Wiggins",
+   "side": "home",
+   "stat": "fg3m",
+   "dir": "under",
+   "line": 5.5,
+   "p": 0.883,
+   "mu": 3.03
+  },
+  {
+   "pid": "nba-p4397020",
+   "name": "Luguentz Dort",
+   "side": "home",
+   "stat": "pts",
+   "dir": "under",
+   "line": 14.5,
+   "p": 0.875,
+   "mu": 8.84
+  },
+  {
+   "pid": "nba-p4397020",
+   "name": "Luguentz Dort",
+   "side": "home",
+   "stat": "reb",
+   "dir": "under",
+   "line": 5.5,
+   "p": 0.888,
+   "mu": 3.02
+  },
+  {
+   "pid": "nba-p4397020",
+   "name": "Luguentz Dort",
+   "side": "home",
+   "stat": "ast",
+   "dir": "under",
+   "line": 2.5,
+   "p": 0.876,
+   "mu": 1.19
+  },
+  {
+   "pid": "nba-p4397020",
+   "name": "Luguentz Dort",
+   "side": "home",
+   "stat": "fg3m",
+   "dir": "under",
+   "line": 3.5,
+   "p": 0.893,
+   "mu": 1.68
   },
   {
    "pid": "nba-p4280151",
    "name": "Corey Kispert",
    "side": "home",
    "stat": "pts",
+   "dir": "over",
    "line": 4.5,
    "p": 0.858,
    "mu": 9.93
+  },
+  {
+   "pid": "nba-p4280151",
+   "name": "Corey Kispert",
+   "side": "home",
+   "stat": "pts",
+   "dir": "under",
+   "line": 15.5,
+   "p": 0.855,
+   "mu": 9.93
+  },
+  {
+   "pid": "nba-p4280151",
+   "name": "Corey Kispert",
+   "side": "home",
+   "stat": "reb",
+   "dir": "under",
+   "line": 6.5,
+   "p": 0.908,
+   "mu": 3.48
+  },
+  {
+   "pid": "nba-p4280151",
+   "name": "Corey Kispert",
+   "side": "home",
+   "stat": "ast",
+   "dir": "under",
+   "line": 3.5,
+   "p": 0.947,
+   "mu": 1.33
+  },
+  {
+   "pid": "nba-p4280151",
+   "name": "Corey Kispert",
+   "side": "home",
+   "stat": "fg3m",
+   "dir": "under",
+   "line": 4.5,
+   "p": 0.93,
+   "mu": 1.98
+  },
+  {
+   "pid": "nba-p5106262",
+   "name": "Zuby Ejiofor",
+   "side": "home",
+   "stat": "pts",
+   "dir": "under",
+   "line": 10.5,
+   "p": 0.855,
+   "mu": 6.52
   },
   {
    "pid": "nba-p5106262",
    "name": "Zuby Ejiofor",
    "side": "home",
    "stat": "reb",
+   "dir": "over",
    "line": 1.5,
    "p": 0.889,
    "mu": 4.32
+  },
+  {
+   "pid": "nba-p5106262",
+   "name": "Zuby Ejiofor",
+   "side": "home",
+   "stat": "reb",
+   "dir": "under",
+   "line": 7.5,
+   "p": 0.892,
+   "mu": 4.32
+  },
+  {
+   "pid": "nba-p5106262",
+   "name": "Zuby Ejiofor",
+   "side": "home",
+   "stat": "ast",
+   "dir": "under",
+   "line": 3.5,
+   "p": 0.932,
+   "mu": 1.45
+  },
+  {
+   "pid": "nba-p5106262",
+   "name": "Zuby Ejiofor",
+   "side": "home",
+   "stat": "fg3m",
+   "dir": "under",
+   "line": 2.5,
+   "p": 0.96,
+   "mu": 0.7
+  },
+  {
+   "pid": "nba-p3146557",
+   "name": "Jock Landale",
+   "side": "home",
+   "stat": "pts",
+   "dir": "under",
+   "line": 10.5,
+   "p": 0.855,
+   "mu": 6.53
+  },
+  {
+   "pid": "nba-p3146557",
+   "name": "Jock Landale",
+   "side": "home",
+   "stat": "reb",
+   "dir": "under",
+   "line": 6.5,
+   "p": 0.883,
+   "mu": 3.74
+  },
+  {
+   "pid": "nba-p3146557",
+   "name": "Jock Landale",
+   "side": "home",
+   "stat": "ast",
+   "dir": "under",
+   "line": 2.5,
+   "p": 0.881,
+   "mu": 1.16
+  },
+  {
+   "pid": "nba-p3146557",
+   "name": "Jock Landale",
+   "side": "home",
+   "stat": "fg3m",
+   "dir": "under",
+   "line": 2.5,
+   "p": 0.933,
+   "mu": 0.87
   },
   {
    "pid": "nba-p4278073",
    "name": "Shai Gilgeous-Alexander",
    "side": "away",
    "stat": "pts",
+   "dir": "over",
    "line": 16.5,
    "p": 0.856,
    "mu": 31.43
@@ -4685,7 +5501,18 @@
    "pid": "nba-p4278073",
    "name": "Shai Gilgeous-Alexander",
    "side": "away",
+   "stat": "pts",
+   "dir": "under",
+   "line": 46.5,
+   "p": 0.85,
+   "mu": 31.43
+  },
+  {
+   "pid": "nba-p4278073",
+   "name": "Shai Gilgeous-Alexander",
+   "side": "away",
    "stat": "reb",
+   "dir": "over",
    "line": 1.5,
    "p": 0.892,
    "mu": 4.36
@@ -4694,16 +5521,48 @@
    "pid": "nba-p4278073",
    "name": "Shai Gilgeous-Alexander",
    "side": "away",
+   "stat": "reb",
+   "dir": "under",
+   "line": 7.5,
+   "p": 0.889,
+   "mu": 4.36
+  },
+  {
+   "pid": "nba-p4278073",
+   "name": "Shai Gilgeous-Alexander",
+   "side": "away",
    "stat": "ast",
+   "dir": "over",
    "line": 2.5,
    "p": 0.906,
    "mu": 6.09
+  },
+  {
+   "pid": "nba-p4278073",
+   "name": "Shai Gilgeous-Alexander",
+   "side": "away",
+   "stat": "ast",
+   "dir": "under",
+   "line": 9.5,
+   "p": 0.873,
+   "mu": 6.09
+  },
+  {
+   "pid": "nba-p4278073",
+   "name": "Shai Gilgeous-Alexander",
+   "side": "away",
+   "stat": "fg3m",
+   "dir": "under",
+   "line": 4.5,
+   "p": 0.925,
+   "mu": 2.03
   },
   {
    "pid": "nba-p4900671",
    "name": "Ajay Mitchell",
    "side": "away",
    "stat": "pts",
+   "dir": "over",
    "line": 8.5,
    "p": 0.88,
    "mu": 18.33
@@ -4712,7 +5571,18 @@
    "pid": "nba-p4900671",
    "name": "Ajay Mitchell",
    "side": "away",
+   "stat": "pts",
+   "dir": "under",
+   "line": 28.5,
+   "p": 0.868,
+   "mu": 18.33
+  },
+  {
+   "pid": "nba-p4900671",
+   "name": "Ajay Mitchell",
+   "side": "away",
    "stat": "reb",
+   "dir": "over",
    "line": 1.5,
    "p": 0.872,
    "mu": 4.06
@@ -4721,16 +5591,48 @@
    "pid": "nba-p4900671",
    "name": "Ajay Mitchell",
    "side": "away",
+   "stat": "reb",
+   "dir": "under",
+   "line": 7.5,
+   "p": 0.913,
+   "mu": 4.06
+  },
+  {
+   "pid": "nba-p4900671",
+   "name": "Ajay Mitchell",
+   "side": "away",
    "stat": "ast",
+   "dir": "over",
    "line": 1.5,
    "p": 0.911,
    "mu": 4.49
+  },
+  {
+   "pid": "nba-p4900671",
+   "name": "Ajay Mitchell",
+   "side": "away",
+   "stat": "ast",
+   "dir": "under",
+   "line": 7.5,
+   "p": 0.887,
+   "mu": 4.49
+  },
+  {
+   "pid": "nba-p4900671",
+   "name": "Ajay Mitchell",
+   "side": "away",
+   "stat": "fg3m",
+   "dir": "under",
+   "line": 2.5,
+   "p": 0.873,
+   "mu": 1.18
   },
   {
    "pid": "nba-p4683778",
    "name": "Jared McCain",
    "side": "away",
    "stat": "pts",
+   "dir": "over",
    "line": 7.5,
    "p": 0.87,
    "mu": 15.91
@@ -4739,16 +5641,68 @@
    "pid": "nba-p4683778",
    "name": "Jared McCain",
    "side": "away",
+   "stat": "pts",
+   "dir": "under",
+   "line": 24.5,
+   "p": 0.861,
+   "mu": 15.91
+  },
+  {
+   "pid": "nba-p4683778",
+   "name": "Jared McCain",
+   "side": "away",
+   "stat": "reb",
+   "dir": "under",
+   "line": 5.5,
+   "p": 0.868,
+   "mu": 3.2
+  },
+  {
+   "pid": "nba-p4683778",
+   "name": "Jared McCain",
+   "side": "away",
+   "stat": "ast",
+   "dir": "under",
+   "line": 3.5,
+   "p": 0.881,
+   "mu": 1.79
+  },
+  {
+   "pid": "nba-p4683778",
+   "name": "Jared McCain",
+   "side": "away",
    "stat": "fg3m",
+   "dir": "over",
    "line": 0.5,
    "p": 0.876,
+   "mu": 2.37
+  },
+  {
+   "pid": "nba-p4683778",
+   "name": "Jared McCain",
+   "side": "away",
+   "stat": "fg3m",
+   "dir": "under",
+   "line": 4.5,
+   "p": 0.884,
    "mu": 2.37
   },
   {
    "pid": "nba-p4222252",
    "name": "Isaiah Hartenstein",
    "side": "away",
+   "stat": "pts",
+   "dir": "under",
+   "line": 14.5,
+   "p": 0.876,
+   "mu": 8.83
+  },
+  {
+   "pid": "nba-p4222252",
+   "name": "Isaiah Hartenstein",
+   "side": "away",
    "stat": "reb",
+   "dir": "over",
    "line": 6.5,
    "p": 0.868,
    "mu": 12.01
@@ -4757,16 +5711,48 @@
    "pid": "nba-p4222252",
    "name": "Isaiah Hartenstein",
    "side": "away",
+   "stat": "reb",
+   "dir": "under",
+   "line": 17.5,
+   "p": 0.858,
+   "mu": 12.01
+  },
+  {
+   "pid": "nba-p4222252",
+   "name": "Isaiah Hartenstein",
+   "side": "away",
    "stat": "ast",
+   "dir": "over",
    "line": 1.5,
    "p": 0.863,
    "mu": 3.81
+  },
+  {
+   "pid": "nba-p4222252",
+   "name": "Isaiah Hartenstein",
+   "side": "away",
+   "stat": "ast",
+   "dir": "under",
+   "line": 6.5,
+   "p": 0.884,
+   "mu": 3.81
+  },
+  {
+   "pid": "nba-p4222252",
+   "name": "Isaiah Hartenstein",
+   "side": "away",
+   "stat": "fg3m",
+   "dir": "under",
+   "line": 0.5,
+   "p": 0.94,
+   "mu": 0.06
   },
   {
    "pid": "nba-p5174983",
    "name": "Aday Mara",
    "side": "away",
    "stat": "pts",
+   "dir": "over",
    "line": 5.5,
    "p": 0.885,
    "mu": 12.77
@@ -4775,16 +5761,58 @@
    "pid": "nba-p5174983",
    "name": "Aday Mara",
    "side": "away",
+   "stat": "pts",
+   "dir": "under",
+   "line": 19.5,
+   "p": 0.851,
+   "mu": 12.77
+  },
+  {
+   "pid": "nba-p5174983",
+   "name": "Aday Mara",
+   "side": "away",
    "stat": "reb",
+   "dir": "over",
    "line": 4.5,
    "p": 0.894,
    "mu": 9.5
+  },
+  {
+   "pid": "nba-p5174983",
+   "name": "Aday Mara",
+   "side": "away",
+   "stat": "reb",
+   "dir": "under",
+   "line": 14.5,
+   "p": 0.874,
+   "mu": 9.5
+  },
+  {
+   "pid": "nba-p5174983",
+   "name": "Aday Mara",
+   "side": "away",
+   "stat": "ast",
+   "dir": "under",
+   "line": 4.5,
+   "p": 0.882,
+   "mu": 2.45
+  },
+  {
+   "pid": "nba-p5174983",
+   "name": "Aday Mara",
+   "side": "away",
+   "stat": "fg3m",
+   "dir": "under",
+   "line": 0.5,
+   "p": 0.879,
+   "mu": 0.13
   },
   {
    "pid": "nba-p2991350",
    "name": "Alex Caruso",
    "side": "away",
    "stat": "pts",
+   "dir": "over",
    "line": 4.5,
    "p": 0.887,
    "mu": 10.89
@@ -4793,37 +5821,241 @@
    "pid": "nba-p2991350",
    "name": "Alex Caruso",
    "side": "away",
+   "stat": "pts",
+   "dir": "under",
+   "line": 17.5,
+   "p": 0.872,
+   "mu": 10.89
+  },
+  {
+   "pid": "nba-p2991350",
+   "name": "Alex Caruso",
+   "side": "away",
    "stat": "reb",
+   "dir": "over",
    "line": 1.5,
    "p": 0.87,
    "mu": 4.04
+  },
+  {
+   "pid": "nba-p2991350",
+   "name": "Alex Caruso",
+   "side": "away",
+   "stat": "reb",
+   "dir": "under",
+   "line": 6.5,
+   "p": 0.852,
+   "mu": 4.04
+  },
+  {
+   "pid": "nba-p2991350",
+   "name": "Alex Caruso",
+   "side": "away",
+   "stat": "ast",
+   "dir": "under",
+   "line": 5.5,
+   "p": 0.881,
+   "mu": 3.14
+  },
+  {
+   "pid": "nba-p2991350",
+   "name": "Alex Caruso",
+   "side": "away",
+   "stat": "fg3m",
+   "dir": "under",
+   "line": 3.5,
+   "p": 0.877,
+   "mu": 1.78
+  },
+  {
+   "pid": "nba-p3133626",
+   "name": "Kenrich Williams",
+   "side": "away",
+   "stat": "pts",
+   "dir": "under",
+   "line": 15.5,
+   "p": 0.87,
+   "mu": 9.61
   },
   {
    "pid": "nba-p3133626",
    "name": "Kenrich Williams",
    "side": "away",
    "stat": "reb",
+   "dir": "over",
    "line": 1.5,
    "p": 0.917,
    "mu": 4.82
+  },
+  {
+   "pid": "nba-p3133626",
+   "name": "Kenrich Williams",
+   "side": "away",
+   "stat": "reb",
+   "dir": "under",
+   "line": 8.5,
+   "p": 0.906,
+   "mu": 4.82
+  },
+  {
+   "pid": "nba-p3133626",
+   "name": "Kenrich Williams",
+   "side": "away",
+   "stat": "ast",
+   "dir": "under",
+   "line": 3.5,
+   "p": 0.896,
+   "mu": 1.7
+  },
+  {
+   "pid": "nba-p3133626",
+   "name": "Kenrich Williams",
+   "side": "away",
+   "stat": "fg3m",
+   "dir": "under",
+   "line": 3.5,
+   "p": 0.885,
+   "mu": 1.73
   },
   {
    "pid": "nba-p5241364",
    "name": "Bennett Stirtz",
    "side": "away",
    "stat": "pts",
+   "dir": "over",
    "line": 4.5,
    "p": 0.857,
    "mu": 9.92
+  },
+  {
+   "pid": "nba-p5241364",
+   "name": "Bennett Stirtz",
+   "side": "away",
+   "stat": "pts",
+   "dir": "under",
+   "line": 15.5,
+   "p": 0.855,
+   "mu": 9.92
+  },
+  {
+   "pid": "nba-p5241364",
+   "name": "Bennett Stirtz",
+   "side": "away",
+   "stat": "reb",
+   "dir": "under",
+   "line": 4.5,
+   "p": 0.911,
+   "mu": 2.18
+  },
+  {
+   "pid": "nba-p5241364",
+   "name": "Bennett Stirtz",
+   "side": "away",
+   "stat": "ast",
+   "dir": "under",
+   "line": 3.5,
+   "p": 0.906,
+   "mu": 1.64
+  },
+  {
+   "pid": "nba-p5241364",
+   "name": "Bennett Stirtz",
+   "side": "away",
+   "stat": "fg3m",
+   "dir": "under",
+   "line": 4.5,
+   "p": 0.92,
+   "mu": 2.08
+  },
+  {
+   "pid": "nba-p4432823",
+   "name": "Jaylin Williams",
+   "side": "away",
+   "stat": "pts",
+   "dir": "under",
+   "line": 7.5,
+   "p": 0.854,
+   "mu": 4.51
   },
   {
    "pid": "nba-p4432823",
    "name": "Jaylin Williams",
    "side": "away",
    "stat": "reb",
+   "dir": "over",
    "line": 1.5,
    "p": 0.864,
    "mu": 3.96
+  },
+  {
+   "pid": "nba-p4432823",
+   "name": "Jaylin Williams",
+   "side": "away",
+   "stat": "reb",
+   "dir": "under",
+   "line": 6.5,
+   "p": 0.861,
+   "mu": 3.96
+  },
+  {
+   "pid": "nba-p4432823",
+   "name": "Jaylin Williams",
+   "side": "away",
+   "stat": "ast",
+   "dir": "under",
+   "line": 3.5,
+   "p": 0.916,
+   "mu": 1.57
+  },
+  {
+   "pid": "nba-p4432823",
+   "name": "Jaylin Williams",
+   "side": "away",
+   "stat": "fg3m",
+   "dir": "under",
+   "line": 2.5,
+   "p": 0.925,
+   "mu": 0.92
+  },
+  {
+   "pid": "nba-p4432185",
+   "name": "Micah Peavy",
+   "side": "away",
+   "stat": "pts",
+   "dir": "under",
+   "line": 6.5,
+   "p": 0.911,
+   "mu": 3.24
+  },
+  {
+   "pid": "nba-p4432185",
+   "name": "Micah Peavy",
+   "side": "away",
+   "stat": "reb",
+   "dir": "under",
+   "line": 5.5,
+   "p": 0.911,
+   "mu": 2.8
+  },
+  {
+   "pid": "nba-p4432185",
+   "name": "Micah Peavy",
+   "side": "away",
+   "stat": "ast",
+   "dir": "under",
+   "line": 2.5,
+   "p": 0.964,
+   "mu": 0.68
+  },
+  {
+   "pid": "nba-p4432185",
+   "name": "Micah Peavy",
+   "side": "away",
+   "stat": "fg3m",
+   "dir": "under",
+   "line": 1.5,
+   "p": 0.924,
+   "mu": 0.44
   }
  ],
  "calls": [

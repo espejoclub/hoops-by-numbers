@@ -2,8 +2,8 @@
  "id": "acb-105499",
  "league": "acb",
  "date": "2026-12-27T18:00:00Z",
- "made_at": "2026-12-17T00:05:09Z",
- "model": "1.2",
+ "made_at": "2026-12-17T00:11:37Z",
+ "model": "1.3",
  "home": "acb-monbus-obradoiro",
  "away": "acb-ucam-murcia",
  "win": {
@@ -509,7 +509,12 @@
        "line": 4.5,
        "p": 0.892
       },
-      "call_hits": 10
+      "call_hits": 10,
+      "under": {
+       "line": 18.5,
+       "p": 0.858
+      },
+      "under_hits": 10
      },
      "reb": {
       "mu": 3.75,
@@ -537,7 +542,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 6.5,
+       "p": 0.883
+      },
+      "under_hits": 9
      },
      "ast": {
       "mu": 1.73,
@@ -561,7 +571,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 3.5,
+       "p": 0.887
+      },
+      "under_hits": 9
      },
      "fg3m": {
       "mu": 1.52,
@@ -585,7 +600,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 3.5,
+       "p": 0.903
+      },
+      "under_hits": 8
      }
     }
    },
@@ -713,7 +733,12 @@
        "line": 5.5,
        "p": 0.87
       },
-      "call_hits": 8
+      "call_hits": 8,
+      "under": {
+       "line": 20.5,
+       "p": 0.866
+      },
+      "under_hits": 7
      },
      "reb": {
       "mu": 2.13,
@@ -741,7 +766,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 4.5,
+       "p": 0.917
+      },
+      "under_hits": 10
      },
      "ast": {
       "mu": 3.86,
@@ -772,7 +802,12 @@
        "line": 1.5,
        "p": 0.855
       },
-      "call_hits": 10
+      "call_hits": 10,
+      "under": {
+       "line": 6.5,
+       "p": 0.872
+      },
+      "under_hits": 8
      },
      "fg3m": {
       "mu": 1.65,
@@ -796,7 +831,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 3.5,
+       "p": 0.883
+      },
+      "under_hits": 9
      }
     }
    },
@@ -865,7 +905,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 13.5,
+       "p": 0.874
+      },
+      "under_hits": 3
      },
      "reb": {
       "mu": 5.65,
@@ -896,7 +941,12 @@
        "line": 2.5,
        "p": 0.866
       },
-      "call_hits": 3
+      "call_hits": 3,
+      "under": {
+       "line": 9.5,
+       "p": 0.895
+      },
+      "under_hits": 3
      },
      "ast": {
       "mu": 1.6,
@@ -920,7 +970,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 3.5,
+       "p": 0.908
+      },
+      "under_hits": 3
      },
      "fg3m": {
       "mu": 0.92,
@@ -940,7 +995,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 2.5,
+       "p": 0.916
+      },
+      "under_hits": 3
      }
     }
    },
@@ -1068,7 +1128,12 @@
        "line": 5.5,
        "p": 0.874
       },
-      "call_hits": 9
+      "call_hits": 9,
+      "under": {
+       "line": 20.5,
+       "p": 0.86
+      },
+      "under_hits": 7
      },
      "reb": {
       "mu": 6.74,
@@ -1099,7 +1164,12 @@
        "line": 2.5,
        "p": 0.919
       },
-      "call_hits": 10
+      "call_hits": 10,
+      "under": {
+       "line": 10.5,
+       "p": 0.867
+      },
+      "under_hits": 9
      },
      "ast": {
       "mu": 0.66,
@@ -1119,7 +1189,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 1.5,
+       "p": 0.854
+      },
+      "under_hits": 9
      },
      "fg3m": {
       "mu": 0.09,
@@ -1139,7 +1214,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 0.5,
+       "p": 0.918
+      },
+      "under_hits": 10
      }
     }
    },
@@ -1264,7 +1344,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 15.5,
+       "p": 0.859
+      },
+      "under_hits": 9
      },
      "reb": {
       "mu": 5.64,
@@ -1295,7 +1380,12 @@
        "line": 2.5,
        "p": 0.866
       },
-      "call_hits": 8
+      "call_hits": 8,
+      "under": {
+       "line": 9.5,
+       "p": 0.895
+      },
+      "under_hits": 9
      },
      "ast": {
       "mu": 2.47,
@@ -1323,7 +1413,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 4.5,
+       "p": 0.874
+      },
+      "under_hits": 8
      },
      "fg3m": {
       "mu": 1.07,
@@ -1347,7 +1442,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 2.5,
+       "p": 0.887
+      },
+      "under_hits": 9
      }
     }
    },
@@ -1472,7 +1572,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 15.5,
+       "p": 0.872
+      },
+      "under_hits": 8
      },
      "reb": {
       "mu": 2.72,
@@ -1500,7 +1605,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 5.5,
+       "p": 0.919
+      },
+      "under_hits": 10
      },
      "ast": {
       "mu": 0.95,
@@ -1520,7 +1630,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 2.5,
+       "p": 0.921
+      },
+      "under_hits": 10
      },
      "fg3m": {
       "mu": 1.49,
@@ -1544,7 +1659,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 3.5,
+       "p": 0.908
+      },
+      "under_hits": 9
      }
     }
    },
@@ -1669,7 +1789,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 8.5,
+       "p": 0.853
+      },
+      "under_hits": 8
      },
      "reb": {
       "mu": 2.22,
@@ -1697,7 +1822,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 4.5,
+       "p": 0.906
+      },
+      "under_hits": 10
      },
      "ast": {
       "mu": 0.7,
@@ -1717,7 +1847,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 2.5,
+       "p": 0.961
+      },
+      "under_hits": 9
      },
      "fg3m": {
       "mu": 0.55,
@@ -1737,7 +1872,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 1.5,
+       "p": 0.887
+      },
+      "under_hits": 9
      }
     }
    },
@@ -1862,7 +2002,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 13.5,
+       "p": 0.859
+      },
+      "under_hits": 10
      },
      "reb": {
       "mu": 2.72,
@@ -1890,7 +2035,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 5.5,
+       "p": 0.919
+      },
+      "under_hits": 10
      },
      "ast": {
       "mu": 2.65,
@@ -1918,7 +2068,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 5.5,
+       "p": 0.926
+      },
+      "under_hits": 10
      },
      "fg3m": {
       "mu": 0.71,
@@ -1938,7 +2093,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 2.5,
+       "p": 0.952
+      },
+      "under_hits": 10
      }
     }
    },
@@ -2063,7 +2223,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 11.5,
+       "p": 0.86
+      },
+      "under_hits": 9
      },
      "reb": {
       "mu": 3.83,
@@ -2094,7 +2259,12 @@
        "line": 1.5,
        "p": 0.853
       },
-      "call_hits": 9
+      "call_hits": 9,
+      "under": {
+       "line": 6.5,
+       "p": 0.874
+      },
+      "under_hits": 10
      },
      "ast": {
       "mu": 0.33,
@@ -2114,7 +2284,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 1.5,
+       "p": 0.955
+      },
+      "under_hits": 10
      },
      "fg3m": {
       "mu": 0.09,
@@ -2134,7 +2309,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 0.5,
+       "p": 0.918
+      },
+      "under_hits": 10
      }
     }
    },
@@ -2259,7 +2439,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 8.5,
+       "p": 0.893
+      },
+      "under_hits": 9
      },
      "reb": {
       "mu": 1.75,
@@ -2283,7 +2468,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 3.5,
+       "p": 0.884
+      },
+      "under_hits": 9
      },
      "ast": {
       "mu": 1.84,
@@ -2307,7 +2497,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 3.5,
+       "p": 0.87
+      },
+      "under_hits": 7
      },
      "fg3m": {
       "mu": 0.2,
@@ -2327,7 +2522,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 1.5,
+       "p": 0.98
+      },
+      "under_hits": 10
      }
     }
    }
@@ -2457,7 +2657,12 @@
        "line": 8.5,
        "p": 0.865
       },
-      "call_hits": 8
+      "call_hits": 8,
+      "under": {
+       "line": 28.5,
+       "p": 0.856
+      },
+      "under_hits": 9
      },
      "reb": {
       "mu": 2.21,
@@ -2485,7 +2690,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 4.5,
+       "p": 0.908
+      },
+      "under_hits": 9
      },
      "ast": {
       "mu": 2.56,
@@ -2513,7 +2723,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 4.5,
+       "p": 0.861
+      },
+      "under_hits": 9
      },
      "fg3m": {
       "mu": 4.05,
@@ -2544,7 +2759,12 @@
        "line": 0.5,
        "p": 0.939
       },
-      "call_hits": 10
+      "call_hits": 10,
+      "under": {
+       "line": 7.5,
+       "p": 0.883
+      },
+      "under_hits": 10
      }
     }
    },
@@ -2661,7 +2881,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 15.5,
+       "p": 0.877
+      },
+      "under_hits": 8
      },
      "reb": {
       "mu": 5.2,
@@ -2692,7 +2917,12 @@
        "line": 1.5,
        "p": 0.933
       },
-      "call_hits": 8
+      "call_hits": 8,
+      "under": {
+       "line": 8.5,
+       "p": 0.876
+      },
+      "under_hits": 8
      },
      "ast": {
       "mu": 1.71,
@@ -2716,7 +2946,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 3.5,
+       "p": 0.891
+      },
+      "under_hits": 8
      },
      "fg3m": {
       "mu": 1.53,
@@ -2740,7 +2975,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 3.5,
+       "p": 0.901
+      },
+      "under_hits": 8
      }
     }
    },
@@ -2868,7 +3108,12 @@
        "line": 5.5,
        "p": 0.884
       },
-      "call_hits": 9
+      "call_hits": 9,
+      "under": {
+       "line": 21.5,
+       "p": 0.868
+      },
+      "under_hits": 8
      },
      "reb": {
       "mu": 2.97,
@@ -2896,7 +3141,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 5.5,
+       "p": 0.894
+      },
+      "under_hits": 10
      },
      "ast": {
       "mu": 2.39,
@@ -2924,7 +3174,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 4.5,
+       "p": 0.885
+      },
+      "under_hits": 9
      },
      "fg3m": {
       "mu": 1.54,
@@ -2948,7 +3203,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 3.5,
+       "p": 0.901
+      },
+      "under_hits": 9
      }
     }
    },
@@ -3073,7 +3333,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 14.5,
+       "p": 0.867
+      },
+      "under_hits": 10
      },
      "reb": {
       "mu": 4.98,
@@ -3104,7 +3369,12 @@
        "line": 1.5,
        "p": 0.924
       },
-      "call_hits": 9
+      "call_hits": 9,
+      "under": {
+       "line": 8.5,
+       "p": 0.894
+      },
+      "under_hits": 9
      },
      "ast": {
       "mu": 1.77,
@@ -3128,7 +3398,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 3.5,
+       "p": 0.88
+      },
+      "under_hits": 9
      },
      "fg3m": {
       "mu": 0.2,
@@ -3148,7 +3423,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 1.5,
+       "p": 0.979
+      },
+      "under_hits": 10
      }
     }
    },
@@ -3217,7 +3497,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 11.5,
+       "p": 0.871
+      },
+      "under_hits": 3
      },
      "reb": {
       "mu": 3.72,
@@ -3245,7 +3530,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 6.5,
+       "p": 0.886
+      },
+      "under_hits": 3
      },
      "ast": {
       "mu": 2.35,
@@ -3273,7 +3563,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 4.5,
+       "p": 0.89
+      },
+      "under_hits": 3
      },
      "fg3m": {
       "mu": 0.83,
@@ -3293,7 +3588,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 2.5,
+       "p": 0.933
+      },
+      "under_hits": 3
      }
     }
    },
@@ -3418,7 +3718,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 11.5,
+       "p": 0.879
+      },
+      "under_hits": 10
      },
      "reb": {
       "mu": 2.4,
@@ -3446,7 +3751,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 4.5,
+       "p": 0.883
+      },
+      "under_hits": 9
      },
      "ast": {
       "mu": 1.92,
@@ -3470,7 +3780,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 3.5,
+       "p": 0.855
+      },
+      "under_hits": 9
      },
      "fg3m": {
       "mu": 1.57,
@@ -3494,7 +3809,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 3.5,
+       "p": 0.896
+      },
+      "under_hits": 10
      }
     }
    },
@@ -3619,7 +3939,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 15.5,
+       "p": 0.872
+      },
+      "under_hits": 9
      },
      "reb": {
       "mu": 4.7,
@@ -3650,7 +3975,12 @@
        "line": 1.5,
        "p": 0.911
       },
-      "call_hits": 9
+      "call_hits": 9,
+      "under": {
+       "line": 7.5,
+       "p": 0.858
+      },
+      "under_hits": 8
      },
      "ast": {
       "mu": 0.99,
@@ -3670,7 +4000,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 2.5,
+       "p": 0.912
+      },
+      "under_hits": 9
      },
      "fg3m": {
       "mu": 0.11,
@@ -3690,7 +4025,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 0.5,
+       "p": 0.898
+      },
+      "under_hits": 10
      }
     }
    },
@@ -3815,7 +4155,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 10.5,
+       "p": 0.889
+      },
+      "under_hits": 8
      },
      "reb": {
       "mu": 3.41,
@@ -3843,7 +4188,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 6.5,
+       "p": 0.914
+      },
+      "under_hits": 9
      },
      "ast": {
       "mu": 0.77,
@@ -3863,7 +4213,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 2.5,
+       "p": 0.95
+      },
+      "under_hits": 9
      },
      "fg3m": {
       "mu": 0.69,
@@ -3883,7 +4238,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 2.5,
+       "p": 0.955
+      },
+      "under_hits": 10
      }
     }
    },
@@ -3992,7 +4352,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 9.5,
+       "p": 0.869
+      },
+      "under_hits": 7
      },
      "reb": {
       "mu": 2.8,
@@ -4020,7 +4385,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 5.5,
+       "p": 0.911
+      },
+      "under_hits": 7
      },
      "ast": {
       "mu": 0.98,
@@ -4040,7 +4410,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 2.5,
+       "p": 0.915
+      },
+      "under_hits": 7
      },
      "fg3m": {
       "mu": 1.46,
@@ -4064,7 +4439,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 3.5,
+       "p": 0.912
+      },
+      "under_hits": 7
      }
     }
    },
@@ -4177,7 +4557,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 7.5,
+       "p": 0.898
+      },
+      "under_hits": 7
      },
      "reb": {
       "mu": 2.19,
@@ -4205,7 +4590,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 4.5,
+       "p": 0.91
+      },
+      "under_hits": 9
      },
      "ast": {
       "mu": 2.35,
@@ -4233,7 +4623,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 4.5,
+       "p": 0.891
+      },
+      "under_hits": 8
      },
      "fg3m": {
       "mu": 0.66,
@@ -4253,7 +4648,12 @@
        }
       ],
       "call": null,
-      "call_hits": null
+      "call_hits": null,
+      "under": {
+       "line": 2.5,
+       "p": 0.959
+      },
+      "under_hits": 8
      }
     }
    }
@@ -4265,15 +4665,57 @@
    "name": "A. Barcello",
    "side": "home",
    "stat": "pts",
+   "dir": "over",
    "line": 4.5,
    "p": 0.892,
    "mu": 11.68
+  },
+  {
+   "pid": "acb-pabarcello-acb-monbus-obradoiro",
+   "name": "A. Barcello",
+   "side": "home",
+   "stat": "pts",
+   "dir": "under",
+   "line": 18.5,
+   "p": 0.858,
+   "mu": 11.68
+  },
+  {
+   "pid": "acb-pabarcello-acb-monbus-obradoiro",
+   "name": "A. Barcello",
+   "side": "home",
+   "stat": "reb",
+   "dir": "under",
+   "line": 6.5,
+   "p": 0.883,
+   "mu": 3.75
+  },
+  {
+   "pid": "acb-pabarcello-acb-monbus-obradoiro",
+   "name": "A. Barcello",
+   "side": "home",
+   "stat": "ast",
+   "dir": "under",
+   "line": 3.5,
+   "p": 0.887,
+   "mu": 1.73
+  },
+  {
+   "pid": "acb-pabarcello-acb-monbus-obradoiro",
+   "name": "A. Barcello",
+   "side": "home",
+   "stat": "fg3m",
+   "dir": "under",
+   "line": 3.5,
+   "p": 0.903,
+   "mu": 1.52
   },
   {
    "pid": "acb-pbchildress-acb-monbus-obradoiro",
    "name": "B. Childress",
    "side": "home",
    "stat": "pts",
+   "dir": "over",
    "line": 5.5,
    "p": 0.87,
    "mu": 12.8
@@ -4282,25 +4724,108 @@
    "pid": "acb-pbchildress-acb-monbus-obradoiro",
    "name": "B. Childress",
    "side": "home",
+   "stat": "pts",
+   "dir": "under",
+   "line": 20.5,
+   "p": 0.866,
+   "mu": 12.8
+  },
+  {
+   "pid": "acb-pbchildress-acb-monbus-obradoiro",
+   "name": "B. Childress",
+   "side": "home",
+   "stat": "reb",
+   "dir": "under",
+   "line": 4.5,
+   "p": 0.917,
+   "mu": 2.13
+  },
+  {
+   "pid": "acb-pbchildress-acb-monbus-obradoiro",
+   "name": "B. Childress",
+   "side": "home",
    "stat": "ast",
+   "dir": "over",
    "line": 1.5,
    "p": 0.855,
    "mu": 3.86
+  },
+  {
+   "pid": "acb-pbchildress-acb-monbus-obradoiro",
+   "name": "B. Childress",
+   "side": "home",
+   "stat": "ast",
+   "dir": "under",
+   "line": 6.5,
+   "p": 0.872,
+   "mu": 3.86
+  },
+  {
+   "pid": "acb-pbchildress-acb-monbus-obradoiro",
+   "name": "B. Childress",
+   "side": "home",
+   "stat": "fg3m",
+   "dir": "under",
+   "line": 3.5,
+   "p": 0.883,
+   "mu": 1.65
+  },
+  {
+   "pid": "acb-pmsalash-acb-monbus-obradoiro",
+   "name": "M. Salash",
+   "side": "home",
+   "stat": "pts",
+   "dir": "under",
+   "line": 13.5,
+   "p": 0.874,
+   "mu": 8.06
   },
   {
    "pid": "acb-pmsalash-acb-monbus-obradoiro",
    "name": "M. Salash",
    "side": "home",
    "stat": "reb",
+   "dir": "over",
    "line": 2.5,
    "p": 0.866,
    "mu": 5.65
+  },
+  {
+   "pid": "acb-pmsalash-acb-monbus-obradoiro",
+   "name": "M. Salash",
+   "side": "home",
+   "stat": "reb",
+   "dir": "under",
+   "line": 9.5,
+   "p": 0.895,
+   "mu": 5.65
+  },
+  {
+   "pid": "acb-pmsalash-acb-monbus-obradoiro",
+   "name": "M. Salash",
+   "side": "home",
+   "stat": "ast",
+   "dir": "under",
+   "line": 3.5,
+   "p": 0.908,
+   "mu": 1.6
+  },
+  {
+   "pid": "acb-pmsalash-acb-monbus-obradoiro",
+   "name": "M. Salash",
+   "side": "home",
+   "stat": "fg3m",
+   "dir": "under",
+   "line": 2.5,
+   "p": 0.916,
+   "mu": 0.92
   },
   {
    "pid": "acb-pjsoriano-acb-monbus-obradoiro",
    "name": "J. Soriano",
    "side": "home",
    "stat": "pts",
+   "dir": "over",
    "line": 5.5,
    "p": 0.874,
    "mu": 12.95
@@ -4309,34 +4834,318 @@
    "pid": "acb-pjsoriano-acb-monbus-obradoiro",
    "name": "J. Soriano",
    "side": "home",
+   "stat": "pts",
+   "dir": "under",
+   "line": 20.5,
+   "p": 0.86,
+   "mu": 12.95
+  },
+  {
+   "pid": "acb-pjsoriano-acb-monbus-obradoiro",
+   "name": "J. Soriano",
+   "side": "home",
    "stat": "reb",
+   "dir": "over",
    "line": 2.5,
    "p": 0.919,
    "mu": 6.74
+  },
+  {
+   "pid": "acb-pjsoriano-acb-monbus-obradoiro",
+   "name": "J. Soriano",
+   "side": "home",
+   "stat": "reb",
+   "dir": "under",
+   "line": 10.5,
+   "p": 0.867,
+   "mu": 6.74
+  },
+  {
+   "pid": "acb-pjsoriano-acb-monbus-obradoiro",
+   "name": "J. Soriano",
+   "side": "home",
+   "stat": "ast",
+   "dir": "under",
+   "line": 1.5,
+   "p": 0.854,
+   "mu": 0.66
+  },
+  {
+   "pid": "acb-pjsoriano-acb-monbus-obradoiro",
+   "name": "J. Soriano",
+   "side": "home",
+   "stat": "fg3m",
+   "dir": "under",
+   "line": 0.5,
+   "p": 0.918,
+   "mu": 0.09
+  },
+  {
+   "pid": "acb-plmeindl-acb-monbus-obradoiro",
+   "name": "L. Meindl",
+   "side": "home",
+   "stat": "pts",
+   "dir": "under",
+   "line": 15.5,
+   "p": 0.859,
+   "mu": 9.66
   },
   {
    "pid": "acb-plmeindl-acb-monbus-obradoiro",
    "name": "L. Meindl",
    "side": "home",
    "stat": "reb",
+   "dir": "over",
    "line": 2.5,
    "p": 0.866,
    "mu": 5.64
+  },
+  {
+   "pid": "acb-plmeindl-acb-monbus-obradoiro",
+   "name": "L. Meindl",
+   "side": "home",
+   "stat": "reb",
+   "dir": "under",
+   "line": 9.5,
+   "p": 0.895,
+   "mu": 5.64
+  },
+  {
+   "pid": "acb-plmeindl-acb-monbus-obradoiro",
+   "name": "L. Meindl",
+   "side": "home",
+   "stat": "ast",
+   "dir": "under",
+   "line": 4.5,
+   "p": 0.874,
+   "mu": 2.47
+  },
+  {
+   "pid": "acb-plmeindl-acb-monbus-obradoiro",
+   "name": "L. Meindl",
+   "side": "home",
+   "stat": "fg3m",
+   "dir": "under",
+   "line": 2.5,
+   "p": 0.887,
+   "mu": 1.07
+  },
+  {
+   "pid": "acb-pybarrueta-acb-monbus-obradoiro",
+   "name": "Y. Barrueta",
+   "side": "home",
+   "stat": "pts",
+   "dir": "under",
+   "line": 15.5,
+   "p": 0.872,
+   "mu": 9.38
+  },
+  {
+   "pid": "acb-pybarrueta-acb-monbus-obradoiro",
+   "name": "Y. Barrueta",
+   "side": "home",
+   "stat": "reb",
+   "dir": "under",
+   "line": 5.5,
+   "p": 0.919,
+   "mu": 2.72
+  },
+  {
+   "pid": "acb-pybarrueta-acb-monbus-obradoiro",
+   "name": "Y. Barrueta",
+   "side": "home",
+   "stat": "ast",
+   "dir": "under",
+   "line": 2.5,
+   "p": 0.921,
+   "mu": 0.95
+  },
+  {
+   "pid": "acb-pybarrueta-acb-monbus-obradoiro",
+   "name": "Y. Barrueta",
+   "side": "home",
+   "stat": "fg3m",
+   "dir": "under",
+   "line": 3.5,
+   "p": 0.908,
+   "mu": 1.49
+  },
+  {
+   "pid": "acb-pagaln-acb-monbus-obradoiro",
+   "name": "A. Galán",
+   "side": "home",
+   "stat": "pts",
+   "dir": "under",
+   "line": 8.5,
+   "p": 0.853,
+   "mu": 5.12
+  },
+  {
+   "pid": "acb-pagaln-acb-monbus-obradoiro",
+   "name": "A. Galán",
+   "side": "home",
+   "stat": "reb",
+   "dir": "under",
+   "line": 4.5,
+   "p": 0.906,
+   "mu": 2.22
+  },
+  {
+   "pid": "acb-pagaln-acb-monbus-obradoiro",
+   "name": "A. Galán",
+   "side": "home",
+   "stat": "ast",
+   "dir": "under",
+   "line": 2.5,
+   "p": 0.961,
+   "mu": 0.7
+  },
+  {
+   "pid": "acb-pagaln-acb-monbus-obradoiro",
+   "name": "A. Galán",
+   "side": "home",
+   "stat": "fg3m",
+   "dir": "under",
+   "line": 1.5,
+   "p": 0.887,
+   "mu": 0.55
+  },
+  {
+   "pid": "acb-pcagada-acb-monbus-obradoiro",
+   "name": "C. Agada",
+   "side": "home",
+   "stat": "pts",
+   "dir": "under",
+   "line": 13.5,
+   "p": 0.859,
+   "mu": 8.34
+  },
+  {
+   "pid": "acb-pcagada-acb-monbus-obradoiro",
+   "name": "C. Agada",
+   "side": "home",
+   "stat": "reb",
+   "dir": "under",
+   "line": 5.5,
+   "p": 0.919,
+   "mu": 2.72
+  },
+  {
+   "pid": "acb-pcagada-acb-monbus-obradoiro",
+   "name": "C. Agada",
+   "side": "home",
+   "stat": "ast",
+   "dir": "under",
+   "line": 5.5,
+   "p": 0.926,
+   "mu": 2.65
+  },
+  {
+   "pid": "acb-pcagada-acb-monbus-obradoiro",
+   "name": "C. Agada",
+   "side": "home",
+   "stat": "fg3m",
+   "dir": "under",
+   "line": 2.5,
+   "p": 0.952,
+   "mu": 0.71
+  },
+  {
+   "pid": "acb-pfdosanjos-acb-monbus-obradoiro",
+   "name": "F. Dos Anjos",
+   "side": "home",
+   "stat": "pts",
+   "dir": "under",
+   "line": 11.5,
+   "p": 0.86,
+   "mu": 7.0
   },
   {
    "pid": "acb-pfdosanjos-acb-monbus-obradoiro",
    "name": "F. Dos Anjos",
    "side": "home",
    "stat": "reb",
+   "dir": "over",
    "line": 1.5,
    "p": 0.853,
    "mu": 3.83
+  },
+  {
+   "pid": "acb-pfdosanjos-acb-monbus-obradoiro",
+   "name": "F. Dos Anjos",
+   "side": "home",
+   "stat": "reb",
+   "dir": "under",
+   "line": 6.5,
+   "p": 0.874,
+   "mu": 3.83
+  },
+  {
+   "pid": "acb-pfdosanjos-acb-monbus-obradoiro",
+   "name": "F. Dos Anjos",
+   "side": "home",
+   "stat": "ast",
+   "dir": "under",
+   "line": 1.5,
+   "p": 0.955,
+   "mu": 0.33
+  },
+  {
+   "pid": "acb-pfdosanjos-acb-monbus-obradoiro",
+   "name": "F. Dos Anjos",
+   "side": "home",
+   "stat": "fg3m",
+   "dir": "under",
+   "line": 0.5,
+   "p": 0.918,
+   "mu": 0.09
+  },
+  {
+   "pid": "acb-psquintela-acb-monbus-obradoiro",
+   "name": "S. Quintela",
+   "side": "home",
+   "stat": "pts",
+   "dir": "under",
+   "line": 8.5,
+   "p": 0.893,
+   "mu": 4.59
+  },
+  {
+   "pid": "acb-psquintela-acb-monbus-obradoiro",
+   "name": "S. Quintela",
+   "side": "home",
+   "stat": "reb",
+   "dir": "under",
+   "line": 3.5,
+   "p": 0.884,
+   "mu": 1.75
+  },
+  {
+   "pid": "acb-psquintela-acb-monbus-obradoiro",
+   "name": "S. Quintela",
+   "side": "home",
+   "stat": "ast",
+   "dir": "under",
+   "line": 3.5,
+   "p": 0.87,
+   "mu": 1.84
+  },
+  {
+   "pid": "acb-psquintela-acb-monbus-obradoiro",
+   "name": "S. Quintela",
+   "side": "home",
+   "stat": "fg3m",
+   "dir": "under",
+   "line": 1.5,
+   "p": 0.98,
+   "mu": 0.2
   },
   {
    "pid": "acb-pmforrest-acb-ucam-murcia",
    "name": "M. Forrest",
    "side": "away",
    "stat": "pts",
+   "dir": "over",
    "line": 8.5,
    "p": 0.865,
    "mu": 18.42
@@ -4345,46 +5154,451 @@
    "pid": "acb-pmforrest-acb-ucam-murcia",
    "name": "M. Forrest",
    "side": "away",
+   "stat": "pts",
+   "dir": "under",
+   "line": 28.5,
+   "p": 0.856,
+   "mu": 18.42
+  },
+  {
+   "pid": "acb-pmforrest-acb-ucam-murcia",
+   "name": "M. Forrest",
+   "side": "away",
+   "stat": "reb",
+   "dir": "under",
+   "line": 4.5,
+   "p": 0.908,
+   "mu": 2.21
+  },
+  {
+   "pid": "acb-pmforrest-acb-ucam-murcia",
+   "name": "M. Forrest",
+   "side": "away",
+   "stat": "ast",
+   "dir": "under",
+   "line": 4.5,
+   "p": 0.861,
+   "mu": 2.56
+  },
+  {
+   "pid": "acb-pmforrest-acb-ucam-murcia",
+   "name": "M. Forrest",
+   "side": "away",
    "stat": "fg3m",
+   "dir": "over",
    "line": 0.5,
    "p": 0.939,
+   "mu": 4.05
+  },
+  {
+   "pid": "acb-pmforrest-acb-ucam-murcia",
+   "name": "M. Forrest",
+   "side": "away",
+   "stat": "fg3m",
+   "dir": "under",
+   "line": 7.5,
+   "p": 0.883,
    "mu": 4.05
   },
   {
    "pid": "acb-phsantroos-acb-ucam-murcia",
    "name": "H. Sant-Roos",
    "side": "away",
+   "stat": "pts",
+   "dir": "under",
+   "line": 15.5,
+   "p": 0.877,
+   "mu": 9.27
+  },
+  {
+   "pid": "acb-phsantroos-acb-ucam-murcia",
+   "name": "H. Sant-Roos",
+   "side": "away",
    "stat": "reb",
+   "dir": "over",
    "line": 1.5,
    "p": 0.933,
    "mu": 5.2
+  },
+  {
+   "pid": "acb-phsantroos-acb-ucam-murcia",
+   "name": "H. Sant-Roos",
+   "side": "away",
+   "stat": "reb",
+   "dir": "under",
+   "line": 8.5,
+   "p": 0.876,
+   "mu": 5.2
+  },
+  {
+   "pid": "acb-phsantroos-acb-ucam-murcia",
+   "name": "H. Sant-Roos",
+   "side": "away",
+   "stat": "ast",
+   "dir": "under",
+   "line": 3.5,
+   "p": 0.891,
+   "mu": 1.71
+  },
+  {
+   "pid": "acb-phsantroos-acb-ucam-murcia",
+   "name": "H. Sant-Roos",
+   "side": "away",
+   "stat": "fg3m",
+   "dir": "under",
+   "line": 3.5,
+   "p": 0.901,
+   "mu": 1.53
   },
   {
    "pid": "acb-pdennis-acb-ucam-murcia",
    "name": "D. Ennis",
    "side": "away",
    "stat": "pts",
+   "dir": "over",
    "line": 5.5,
    "p": 0.884,
    "mu": 13.39
+  },
+  {
+   "pid": "acb-pdennis-acb-ucam-murcia",
+   "name": "D. Ennis",
+   "side": "away",
+   "stat": "pts",
+   "dir": "under",
+   "line": 21.5,
+   "p": 0.868,
+   "mu": 13.39
+  },
+  {
+   "pid": "acb-pdennis-acb-ucam-murcia",
+   "name": "D. Ennis",
+   "side": "away",
+   "stat": "reb",
+   "dir": "under",
+   "line": 5.5,
+   "p": 0.894,
+   "mu": 2.97
+  },
+  {
+   "pid": "acb-pdennis-acb-ucam-murcia",
+   "name": "D. Ennis",
+   "side": "away",
+   "stat": "ast",
+   "dir": "under",
+   "line": 4.5,
+   "p": 0.885,
+   "mu": 2.39
+  },
+  {
+   "pid": "acb-pdennis-acb-ucam-murcia",
+   "name": "D. Ennis",
+   "side": "away",
+   "stat": "fg3m",
+   "dir": "under",
+   "line": 3.5,
+   "p": 0.901,
+   "mu": 1.54
+  },
+  {
+   "pid": "acb-pecate-acb-ucam-murcia",
+   "name": "E. Cate",
+   "side": "away",
+   "stat": "pts",
+   "dir": "under",
+   "line": 14.5,
+   "p": 0.867,
+   "mu": 8.84
   },
   {
    "pid": "acb-pecate-acb-ucam-murcia",
    "name": "E. Cate",
    "side": "away",
    "stat": "reb",
+   "dir": "over",
    "line": 1.5,
    "p": 0.924,
    "mu": 4.98
+  },
+  {
+   "pid": "acb-pecate-acb-ucam-murcia",
+   "name": "E. Cate",
+   "side": "away",
+   "stat": "reb",
+   "dir": "under",
+   "line": 8.5,
+   "p": 0.894,
+   "mu": 4.98
+  },
+  {
+   "pid": "acb-pecate-acb-ucam-murcia",
+   "name": "E. Cate",
+   "side": "away",
+   "stat": "ast",
+   "dir": "under",
+   "line": 3.5,
+   "p": 0.88,
+   "mu": 1.77
+  },
+  {
+   "pid": "acb-pecate-acb-ucam-murcia",
+   "name": "E. Cate",
+   "side": "away",
+   "stat": "fg3m",
+   "dir": "under",
+   "line": 1.5,
+   "p": 0.979,
+   "mu": 0.2
+  },
+  {
+   "pid": "acb-pjthomasson-acb-ucam-murcia",
+   "name": "J. Thomasson",
+   "side": "away",
+   "stat": "pts",
+   "dir": "under",
+   "line": 11.5,
+   "p": 0.871,
+   "mu": 6.82
+  },
+  {
+   "pid": "acb-pjthomasson-acb-ucam-murcia",
+   "name": "J. Thomasson",
+   "side": "away",
+   "stat": "reb",
+   "dir": "under",
+   "line": 6.5,
+   "p": 0.886,
+   "mu": 3.72
+  },
+  {
+   "pid": "acb-pjthomasson-acb-ucam-murcia",
+   "name": "J. Thomasson",
+   "side": "away",
+   "stat": "ast",
+   "dir": "under",
+   "line": 4.5,
+   "p": 0.89,
+   "mu": 2.35
+  },
+  {
+   "pid": "acb-pjthomasson-acb-ucam-murcia",
+   "name": "J. Thomasson",
+   "side": "away",
+   "stat": "fg3m",
+   "dir": "under",
+   "line": 2.5,
+   "p": 0.933,
+   "mu": 0.83
+  },
+  {
+   "pid": "acb-pjradebaugh-acb-ucam-murcia",
+   "name": "J. Radebaugh",
+   "side": "away",
+   "stat": "pts",
+   "dir": "under",
+   "line": 11.5,
+   "p": 0.879,
+   "mu": 6.68
+  },
+  {
+   "pid": "acb-pjradebaugh-acb-ucam-murcia",
+   "name": "J. Radebaugh",
+   "side": "away",
+   "stat": "reb",
+   "dir": "under",
+   "line": 4.5,
+   "p": 0.883,
+   "mu": 2.4
+  },
+  {
+   "pid": "acb-pjradebaugh-acb-ucam-murcia",
+   "name": "J. Radebaugh",
+   "side": "away",
+   "stat": "ast",
+   "dir": "under",
+   "line": 3.5,
+   "p": 0.855,
+   "mu": 1.92
+  },
+  {
+   "pid": "acb-pjradebaugh-acb-ucam-murcia",
+   "name": "J. Radebaugh",
+   "side": "away",
+   "stat": "fg3m",
+   "dir": "under",
+   "line": 3.5,
+   "p": 0.896,
+   "mu": 1.57
+  },
+  {
+   "pid": "acb-pjpansa-acb-ucam-murcia",
+   "name": "J. Pansa",
+   "side": "away",
+   "stat": "pts",
+   "dir": "under",
+   "line": 15.5,
+   "p": 0.872,
+   "mu": 9.39
   },
   {
    "pid": "acb-pjpansa-acb-ucam-murcia",
    "name": "J. Pansa",
    "side": "away",
    "stat": "reb",
+   "dir": "over",
    "line": 1.5,
    "p": 0.911,
    "mu": 4.7
+  },
+  {
+   "pid": "acb-pjpansa-acb-ucam-murcia",
+   "name": "J. Pansa",
+   "side": "away",
+   "stat": "reb",
+   "dir": "under",
+   "line": 7.5,
+   "p": 0.858,
+   "mu": 4.7
+  },
+  {
+   "pid": "acb-pjpansa-acb-ucam-murcia",
+   "name": "J. Pansa",
+   "side": "away",
+   "stat": "ast",
+   "dir": "under",
+   "line": 2.5,
+   "p": 0.912,
+   "mu": 0.99
+  },
+  {
+   "pid": "acb-pjpansa-acb-ucam-murcia",
+   "name": "J. Pansa",
+   "side": "away",
+   "stat": "fg3m",
+   "dir": "under",
+   "line": 0.5,
+   "p": 0.898,
+   "mu": 0.11
+  },
+  {
+   "pid": "acb-psraieste-acb-ucam-murcia",
+   "name": "S. Raieste",
+   "side": "away",
+   "stat": "pts",
+   "dir": "under",
+   "line": 10.5,
+   "p": 0.889,
+   "mu": 5.89
+  },
+  {
+   "pid": "acb-psraieste-acb-ucam-murcia",
+   "name": "S. Raieste",
+   "side": "away",
+   "stat": "reb",
+   "dir": "under",
+   "line": 6.5,
+   "p": 0.914,
+   "mu": 3.41
+  },
+  {
+   "pid": "acb-psraieste-acb-ucam-murcia",
+   "name": "S. Raieste",
+   "side": "away",
+   "stat": "ast",
+   "dir": "under",
+   "line": 2.5,
+   "p": 0.95,
+   "mu": 0.77
+  },
+  {
+   "pid": "acb-psraieste-acb-ucam-murcia",
+   "name": "S. Raieste",
+   "side": "away",
+   "stat": "fg3m",
+   "dir": "under",
+   "line": 2.5,
+   "p": 0.955,
+   "mu": 0.69
+  },
+  {
+   "pid": "acb-pkgates-acb-ucam-murcia",
+   "name": "K. Gates",
+   "side": "away",
+   "stat": "pts",
+   "dir": "under",
+   "line": 9.5,
+   "p": 0.869,
+   "mu": 5.56
+  },
+  {
+   "pid": "acb-pkgates-acb-ucam-murcia",
+   "name": "K. Gates",
+   "side": "away",
+   "stat": "reb",
+   "dir": "under",
+   "line": 5.5,
+   "p": 0.911,
+   "mu": 2.8
+  },
+  {
+   "pid": "acb-pkgates-acb-ucam-murcia",
+   "name": "K. Gates",
+   "side": "away",
+   "stat": "ast",
+   "dir": "under",
+   "line": 2.5,
+   "p": 0.915,
+   "mu": 0.98
+  },
+  {
+   "pid": "acb-pkgates-acb-ucam-murcia",
+   "name": "K. Gates",
+   "side": "away",
+   "stat": "fg3m",
+   "dir": "under",
+   "line": 3.5,
+   "p": 0.912,
+   "mu": 1.46
+  },
+  {
+   "pid": "acb-pjmarcos-acb-ucam-murcia",
+   "name": "J. Marcos",
+   "side": "away",
+   "stat": "pts",
+   "dir": "under",
+   "line": 7.5,
+   "p": 0.898,
+   "mu": 3.93
+  },
+  {
+   "pid": "acb-pjmarcos-acb-ucam-murcia",
+   "name": "J. Marcos",
+   "side": "away",
+   "stat": "reb",
+   "dir": "under",
+   "line": 4.5,
+   "p": 0.91,
+   "mu": 2.19
+  },
+  {
+   "pid": "acb-pjmarcos-acb-ucam-murcia",
+   "name": "J. Marcos",
+   "side": "away",
+   "stat": "ast",
+   "dir": "under",
+   "line": 4.5,
+   "p": 0.891,
+   "mu": 2.35
+  },
+  {
+   "pid": "acb-pjmarcos-acb-ucam-murcia",
+   "name": "J. Marcos",
+   "side": "away",
+   "stat": "fg3m",
+   "dir": "under",
+   "line": 2.5,
+   "p": 0.959,
+   "mu": 0.66
   }
  ],
  "calls": [
