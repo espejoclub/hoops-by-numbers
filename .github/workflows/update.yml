@@ -41,6 +41,11 @@ jobs:
           git add data
           git diff --cached --quiet || git commit -m "Data $(date -u +'%Y-%m-%d %H:%M') UTC"
           git push
+      - name: Make browsers load the new page code (not a cached copy)
+        run: |
+          V=$(date -u +%Y%m%d%H%M)
+          sed -i "s#src=\"app.js\"#src=\"app.js?v=$V\"#; s#href=\"styles.css\"#href=\"styles.css?v=$V\"#" site/index.html
+          grep -o 'app.js?v=[0-9]*' site/index.html
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
         with:
