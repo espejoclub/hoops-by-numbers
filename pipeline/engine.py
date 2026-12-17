@@ -184,6 +184,10 @@ def summarize(results: list[dict]) -> dict | None:
                              "p": sum(c["p"] for c in pcs) / len(pcs),
                              "void": sum(1 for r in results for c in r.get("player_calls", []) if c.get("ok") is None),
                              "by": {}}
+        safe = [c for c in pcs if c.get("safe")]
+        if safe:
+            s["player_calls"]["safe"] = {"n": len(safe), "hit": sum(c["ok"] for c in safe) / len(safe),
+                                         "p": sum(c["p"] for c in safe) / len(safe)}
         for st in PROP_STATS:
             for d in ("over", "under"):
                 cc = [c for c in pcs if c["stat"] == st and c.get("dir", "over") == d]

@@ -9,7 +9,7 @@ from model.props import team_props
 from model.ratings import LEAGUES, Fit
 from pipeline.common import STAT_NAMES, STATS, iso, now_utc
 
-MODEL_VERSION = "1.6"
+MODEL_VERSION = "1.7"
 LINE_STEP = {"pts": 5, "reb": 3, "ast": 3, "fg3m": 2}
 CALL_MIN = 0.85  # a call is only shown when its chance is at least 85%
 # rule of thumb for a missing player (part of his production is replaced by team-mates)
@@ -257,8 +257,12 @@ def predict_game(g: dict, games: list[dict], fits: dict, spreads: dict, rest: di
                 for k, st in p["stats"].items():
                     for d, c in (("over", st["call"]), ("under", st.get("under"))):
                         if c:
+                            # "safest": measured on 2025-26 walk-forward, these X+ calls hit 92.7% (NBA, 4,506)
+                            # and 93.8% (EuroLeague, 306): chance 90%+, 25+ expected minutes, met it 10/10 lately
+                            safe = (d == "over" and c["p"] >= 0.90 and p["min"] >= 25
+                                    and st.get("call_hits") == 10 and len(p["last10"]) == 10)
                             player_calls.append({"pid": p["id"], "name": p["name"], "side": sd, "stat": k, "dir": d,
-                                                 "line": c["line"], "p": c["p"], "mu": st["mu"]})
+                                                 "line": c["line"], "p": c["p"], "mu": st["mu"], "safe": safe})
 
     calls = []
     if max(p_home, 1 - p_home) >= CALL_MIN:  # the winner is a call only when the favourite reaches the same bar

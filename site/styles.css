@@ -232,3 +232,4 @@ table.mst td.hi70 { background: color-mix(in srgb, var(--good-soft) 45%, transpa
 table.mst td.lo { color: var(--muted); }
 table.mst td.l { position: sticky; left: 0; background: var(--paper); z-index: 1; }
 table.mst th.l { position: sticky; left: 0; z-index: 2; }
+.pc.safe { background: var(--good-soft); color: var(--good); font-weight: 600; }

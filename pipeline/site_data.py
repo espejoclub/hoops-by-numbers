@@ -158,7 +158,8 @@ def build(stores: dict, league_state: dict, results: dict, backtests: dict) -> N
                 props.append({"game": g["id"], "date": g["date"], "league": lg, "time_tbc": lg == "acb" and not g.get("time_known"),
                               "home": g["home"]["short"], "away": g["away"]["short"], "team": g[c["side"]]["short"],
                               "player": c["name"], "stat": c["stat"], "dir": c.get("dir", "over"), "line": c["line"], "p": c["p"],
-                              "mu": round(c["mu"], 1), "hits": hits.get((c["pid"], c["stat"], c.get("dir", "over")))})
+                              "mu": round(c["mu"], 1), "hits": hits.get((c["pid"], c["stat"], c.get("dir", "over"))),
+                              "safe": bool(c.get("safe"))})
         home_res += [card(g, preds.get(g["id"]), res_by.get(g["id"])) for g in recent if parse_iso(g["date"]) >= now - timedelta(days=3)]
 
         # teams
@@ -213,7 +214,7 @@ def build(stores: dict, league_state: dict, results: dict, backtests: dict) -> N
     home_up.sort(key=lambda c: c["date"])
     home_res.sort(key=lambda c: c["date"], reverse=True)
     write_json(out_dir / "home.json", {"upcoming": home_up, "results": home_res[:40]}, compact=True)
-    props.sort(key=lambda c: (c["date"], c["game"], -c["p"]))
+    props.sort(key=lambda c: (c["date"], c["game"], not c["safe"], -c["p"]))
     write_json(out_dir / "props.json", {"calls": props}, compact=True)
     write_json(out_dir / "search.json", search, compact=True)
     write_json(out_dir / "accuracy.json", acc_all, compact=True)

@@ -298,11 +298,11 @@ function playerCallsSection(P, g, R) {
     for (const c of list.filter(c => c.side === side)) { if (!by.has(c.pid)) by.set(c.pid, []); by.get(c.pid).push(c); }
     if (!by.size) return "";
     const rows = [...by.values()].map(cs => {
-      cs.sort((a, b) => order.indexOf(a.stat) - order.indexOf(b.stat) || (a.dir === "under") - (b.dir === "under"));
+      cs.sort((a, b) => (b.safe ? 1 : 0) - (a.safe ? 1 : 0) || order.indexOf(a.stat) - order.indexOf(b.stat) || (a.dir === "under") - (b.dir === "under"));
       return `<div class="pc-row"><b>${esc(cs[0].name)}</b><div>${cs.map(c => {
         const r = res[`${c.pid}|${c.stat}|${c.dir || "over"}`], h = hitsOf(c);
         const mark = r ? (r.ok == null ? ' <span class="sub">void</span>' : ` <span class="${r.ok ? "pos" : "neg"}">${r.ok ? "✓" : "✗"}&nbsp;${r.actual}</span>`) : "";
-        return `<span class="pc ${(c.dir || "over")}">${(c.dir || "over") === "under" ? `${Math.floor(c.line)} or fewer` : `${Math.ceil(c.line)}+`} ${SN1[c.stat]} · <b>${pct(c.p)}</b>${h != null ? ` <span class="sub">(${h}/10)</span>` : ""}${mark}</span>`;
+        return `<span class="pc ${(c.dir || "over")}${c.safe ? " safe" : ""}">${c.safe ? "⭐ " : ""}${(c.dir || "over") === "under" ? `${Math.floor(c.line)} or fewer` : `${Math.ceil(c.line)}+`} ${SN1[c.stat]} · <b>${pct(c.p)}</b>${h != null ? ` <span class="sub">(${h}/10)</span>` : ""}${mark}</span>`;
       }).join("")}</div></div>`;
     }).join("");
     return `<div class="card pct-t"><h3>${esc(g[side].short)}</h3>${rows}</div>`;
@@ -310,7 +310,7 @@ function playerCallsSection(P, g, R) {
   const hit = R && R.player_calls ? R.player_calls.filter(c => c.ok != null) : [];
   return `<section class="section"><h2>Player calls ${hit.length ? callScore(hit.filter(c => c.ok).length, hit.length) : ""}</h2>
     <div class="stack">${team("home")}${team("away")}</div>
-    <p class="sub small">Everything each player reaches with at least an 85% chance: "20+ pts" is the highest figure he should reach, "30 or fewer" the lowest he should stay at or below. In brackets, how many of his last 10 games met it. If he doesn't play, it's void. Check line-ups first, especially in Europe, where there is no injury report.</p></section>`;
+    <p class="sub small">Everything each player reaches with at least an 85% chance: "20+ pts" is the highest figure he should reach, "30 or fewer" the lowest he should stay at or below. In brackets, how many of his last 10 games met it. ⭐ Safest: chance 90%+, 25+ expected minutes and met it in all of his last 10 games — on last season's real games these hit 92.7% in the NBA and 93.8% in the EuroLeague. If he doesn't play, it's void. Check line-ups first, especially in Europe, where there is no injury report.</p></section>`;
 }
 function bindCalc(P) {
   const f = app.querySelector("[data-calc]"); if (!f) return;
@@ -418,20 +418,22 @@ async function renderMatch(id) {
 async function renderProps(q) {
   setNav("props"); title("Player calls");
   const D = await get("props.json");
-  const [flg, fst] = (q || "all|all").split("|");
-  const list = D.calls.filter(c => (flg === "all" || c.league === flg) && (fst === "all" || c.stat === fst));
-  const chip = (val, cur, label, other, first) => `<a href="#/props/${first ? `${val}|${other}` : `${other}|${val}`}" ${val === cur ? 'aria-current="page"' : ""}>${label}</a>`;
+  const [flg, fst, fsf] = ((q || "all|all|all") + "|all").split("|");
+  const list = D.calls.filter(c => (flg === "all" || c.league === flg) && (fst === "all" || c.stat === fst) && (fsf !== "safe" || c.safe));
+  const chip = (val, cur, label, other, first) => `<a href="#/props/${first ? `${val}|${other}` : `${other}|${val}`}|${fsf}" ${val === cur ? 'aria-current="page"' : ""}>${label}</a>`;
+  const sfChip = (val, label) => `<a href="#/props/${flg}|${fst}|${val}" ${val === fsf ? 'aria-current="page"' : ""}>${label}</a>`;
   const groups = new Map();
   for (const c of list) { if (!groups.has(c.game)) groups.set(c.game, []); groups.get(c.game).push(c); }
   const body = [...groups.values()].map(cs => { const c0 = cs[0];
     return `<div class="card" style="margin-bottom:12px"><div class="fx-top"><a href="#/partido/${encodeURIComponent(c0.game)}" style="color:inherit;font-weight:700;text-decoration:none">${esc(c0.home)} – ${esc(c0.away)}</a><span class="sub small">${lgPill(c0.league)} ${dFmt.format(new Date(c0.date))}${c0.time_tbc ? "" : ` · ${tFmt.format(new Date(c0.date))}`}</span></div>
       <div class="tbl-wrap"><table class="t"><thead><tr><th class="l">Player</th><th class="l">Call</th><th>Chance</th><th>Expected</th><th title="Games in his last 10 over the line">Last 10</th></tr></thead><tbody>
-      ${cs.map(c => `<tr><td class="l">${esc(c.player)} <span class="sub small">· ${esc(c.team)}</span></td><td class="l">${(c.dir || "over") === "under" ? `${Math.floor(c.line)} or fewer` : `${Math.ceil(c.line)}+`} ${SN1[c.stat]}</td><td class="num">${pct(c.p)}</td><td>${fx(c.mu)}</td><td>${c.hits != null ? `${c.hits}/10` : ""}</td></tr>`).join("")}</tbody></table></div></div>`; }).join("");
+      ${cs.map(c => `<tr><td class="l">${esc(c.player)} <span class="sub small">· ${esc(c.team)}</span></td><td class="l">${c.safe ? "⭐ " : ""}${(c.dir || "over") === "under" ? `${Math.floor(c.line)} or fewer` : `${Math.ceil(c.line)}+`} ${SN1[c.stat]}</td><td class="num">${pct(c.p)}</td><td>${fx(c.mu)}</td><td>${c.hits != null ? `${c.hits}/10` : ""}</td></tr>`).join("")}</tbody></table></div></div>`; }).join("");
   app.innerHTML = `<div class="wrap"><section class="hero"><h1>Player calls</h1>
     <p>Every player line with at least an 85% chance (over and under), for games in the next 3 days. Open a game to check any other line from your bookmaker.</p>
     <div class="chips">${chip("all", flg, "All leagues", fst, true)}${Object.entries(LEAGUES).map(([k, v]) => chip(k, flg, v, fst, true)).join("")}</div>
-    <div class="chips">${chip("all", fst, "All stats", flg, false)}${PSTATS.map(k => chip(k, fst, SN[k], flg, false)).join("")}</div></section>
-    <p class="note">An 85% line is usually far from what the player is expected to do (well below for overs, well above for unders), so bookmakers pay little for it. These are statistical chances, not certainties: about 1 in 7 such calls still misses.</p>
+    <div class="chips">${chip("all", fst, "All stats", flg, false)}${PSTATS.map(k => chip(k, fst, SN[k], flg, false)).join("")}</div>
+    <div class="chips">${sfChip("all", "All 85%+ calls")}${sfChip("safe", "⭐ Safest only")}</div></section>
+    <p class="note">An 85% line is usually far from what the player is expected to do (well below for overs, well above for unders), so bookmakers pay little for it. These are statistical chances, not certainties: about 1 in 9 such calls still misses. ⭐ Safest (chance 90%+, 25+ expected minutes, met it in all of his last 10) hit 92.7% in the NBA and 93.8% in the EuroLeague on last season's games — about 1 in 14 still misses.</p>
     <section class="section">${body || '<p class="empty">No player calls for these filters right now.</p>'}</section></div>`;
 }
 
@@ -455,6 +457,7 @@ function summaryBlock(S, label) {
       ${S.calls ? `<div class="kpi"><div class="v">${pct(S.calls.hit)}</div><div class="l">of ${S.calls.n} calls came true (average chance: ${pct(S.calls.p)})</div></div>` : ""}
       <div class="kpi"><div class="v">${pct(S.spread_acc)}</div><div class="l">favourite won by more than the margin line</div></div>
       ${S.player_calls ? `<div class="kpi"><div class="v">${pct(S.player_calls.hit)}</div><div class="l">of ${S.player_calls.n.toLocaleString("en-GB")} player calls came true (average chance: ${pct(S.player_calls.p)}; ${S.player_calls.void.toLocaleString("en-GB")} void)</div></div>` : ""}</div>
+    ${S.player_calls && S.player_calls.safe ? `<div class="kpis" style="margin-top:12px"><div class="kpi"><div class="v">${pct(S.player_calls.safe.hit, 1)}</div><div class="l">⭐ safest player calls came true, of ${S.player_calls.safe.n.toLocaleString("en-GB")} (average chance ${pct(S.player_calls.safe.p, 1)})</div></div></div>` : ""}
     ${S.player_calls ? `<div class="tbl-wrap" style="margin-top:14px"><table class="t"><thead><tr><th class="l">Player calls</th><th>Calls</th><th>Hit rate</th><th>Avg chance</th></tr></thead><tbody>
       ${PSTATS.flatMap(k => ["over", "under"].map(d => [k, d])).map(([k, d]) => { const c = S.player_calls.by[`${k}|${d}`] || (d === "over" ? S.player_calls.by[k] : null); if (!c) return ""; return `<tr><td class="l">${SN[k]} · ${d === "over" ? "X+" : "X or fewer"}</td><td>${c.n.toLocaleString("en-GB")}</td><td>${pct(c.hit, 1)}</td><td>${pct(c.p, 1)}</td></tr>`; }).join("")}</tbody></table></div>` : ""}
     <div class="grid2" style="margin-top:14px"><div class="card"><h3>Win probability error</h3>${duel(S.brier, S.base_brier, "Home court only")}
