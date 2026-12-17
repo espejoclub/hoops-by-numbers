@@ -266,10 +266,11 @@ function playersSection(P, g, R) {
   const sides = ["home", "away"].filter(s => P.players && P.players[s] && P.players[s].length && P.players[s][0].stats);
   if (!sides.length) return "";
   const res = R && R.player_calls ? Object.fromEntries(R.player_calls.map(c => [c.pid + "|" + c.stat, c])) : {};
-  const tab = (s, k) => `<div class="tbl-wrap"><table class="t"><thead><tr><th class="l">${esc(g[s].short)}</th><th>Exp.</th><th class="l">Call (85%+)</th><th title="Games in his last 10 over the call line">L10 over</th><th>Min</th><th>Season</th><th>L10 avg</th></tr></thead><tbody>
+  const tab = (s, k) => `<div class="tbl-wrap"><table class="t"><thead><tr><th class="l">${esc(g[s].short)}</th><th>Exp.</th><th class="l">85%+ lines</th><th title="Games in his last 10 over the over line">L10 over</th><th>Min</th><th>Season</th><th>L10 avg</th></tr></thead><tbody>
     ${P.players[s].map(p => { const st = p.stats[k], c = st.call, l10 = p.last10.length ? p.last10.reduce((a, x) => a + x[k], 0) / p.last10.length : null;
       const r = res[p.id + "|" + k];
-      const callTxt = c ? `Over ${fx(c.line)} · ${pct(c.p)}${r ? (r.ok == null ? ' <span class="sub small">void</span>' : ` <span class="${r.ok ? "pos" : "neg"}">${r.ok ? "✓" : "✗"} ${r.actual}</span>`) : ""}` : '<span class="sub">—</span>';
+      const u = st.under;
+      const callTxt = (c ? `Over ${fx(c.line)} · ${pct(c.p)}` : "") + (c && u ? "<br>" : "") + (u ? `Under ${fx(u.line)} · ${pct(u.p)}` : "") || '<span class="sub">—</span>';
       return `<tr><td class="l">${esc(p.name)}</td><td class="num">${fx(st.mu)}</td><td class="l">${callTxt}</td><td>${c && st.call_hits != null ? `${st.call_hits}/${p.last10.length}` : ""}</td><td>${fx(p.min)}</td><td>${fx(p.season[k])}</td><td>${fx(l10)}</td></tr>`; }).join("")}</tbody></table></div>`;
   const opts = sides.flatMap(s => P.players[s].map((p, i) => `<option value="${s}|${i}">${esc(p.name)} (${esc(g[s].short)})</option>`)).join("");
   return `<section class="section"><h2>Player estimates</h2>
@@ -281,7 +282,33 @@ function playersSection(P, g, R) {
       </form><p data-co class="calc-out sub">Pick a player and a stat, then type the line.</p></div>
     <div class="tabs" role="tablist" data-ptabs>${STATS.map((k, i) => `<button role="tab" aria-selected="${i === 0}" data-k="${k}">${SN[k]}</button>`).join("")}</div>
     <div data-pbody>${STATS.map((k, i) => `<div data-k="${k}" ${i ? "hidden" : ""} class="stack">${sides.map(s => tab(s, k)).join("")}</div>`).join("")}</div>
-    <p class="sub small">Expected = his per-minute rate (recent games weigh more) × his expected minutes × how much this rival allows of that stat. A call is the highest line he goes over with at least an 85% chance. Players who don't play count as void, as at bookmakers. Players listed out in the NBA injury report are left off; in Europe there is no injury report, so check the line-ups before betting.</p></section>`;
+    <p class="sub small">Expected = his per-minute rate (recent games weigh more) × his expected minutes × how much this rival allows of that stat. Over = the highest line he beats with at least 85%; Under = the lowest he stays below with at least 85%. Players who don't play count as void, as at bookmakers. Players listed out in the NBA injury report are left off; in Europe there is no injury report, so check the line-ups before betting.</p></section>`;
+}
+function playerCallsSection(P, g, R) {
+  const list = P.player_calls || [];
+  if (!list.length) return "";
+  const res = R && R.player_calls ? Object.fromEntries(R.player_calls.map(c => [`${c.pid}|${c.stat}|${c.dir || "over"}`, c])) : {};
+  const hitsOf = c => { const pl = (P.players[c.side] || []).find(p => p.id === c.pid); const st = pl && pl.stats[c.stat];
+    return st ? ((c.dir || "over") === "under" ? st.under_hits : st.call_hits) : null; };
+  const order = ["pts", "reb", "ast", "fg3m"];
+  const team = side => {
+    const by = new Map();
+    for (const c of list.filter(c => c.side === side)) { if (!by.has(c.pid)) by.set(c.pid, []); by.get(c.pid).push(c); }
+    if (!by.size) return "";
+    const rows = [...by.values()].map(cs => {
+      cs.sort((a, b) => order.indexOf(a.stat) - order.indexOf(b.stat) || (a.dir === "under") - (b.dir === "under"));
+      return `<div class="pc-row"><b>${esc(cs[0].name)}</b><div>${cs.map(c => {
+        const r = res[`${c.pid}|${c.stat}|${c.dir || "over"}`], h = hitsOf(c);
+        const mark = r ? (r.ok == null ? ' <span class="sub">void</span>' : ` <span class="${r.ok ? "pos" : "neg"}">${r.ok ? "✓" : "✗"}&nbsp;${r.actual}</span>`) : "";
+        return `<span class="pc ${(c.dir || "over")}">${(c.dir || "over") === "under" ? "Under" : "Over"} ${fx(c.line)} ${SN1[c.stat]} · <b>${pct(c.p)}</b>${h != null ? ` <span class="sub">(${h}/10)</span>` : ""}${mark}</span>`;
+      }).join("")}</div></div>`;
+    }).join("");
+    return `<div class="card pct-t"><h3>${esc(g[side].short)}</h3>${rows}</div>`;
+  };
+  const hit = R && R.player_calls ? R.player_calls.filter(c => c.ok != null) : [];
+  return `<section class="section"><h2>Player calls ${hit.length ? callScore(hit.filter(c => c.ok).length, hit.length) : ""}</h2>
+    <div class="stack">${team("home")}${team("away")}</div>
+    <p class="sub small">Every player line with at least an 85% chance: "Over" is the highest line he should beat, "Under" the lowest he should stay below. In brackets, how many of his last 10 games met it. If he doesn't play, it's void. Check line-ups first, especially in Europe, where there is no injury report.</p></section>`;
 }
 function bindCalc(P) {
   const f = app.querySelector("[data-calc]"); if (!f) return;
@@ -358,6 +385,7 @@ async function renderMatch(id) {
     <div class="wrap">
     ${P ? `<p class="sub small" style="margin-top:14px">${P.frozen ? `Estimate frozen at tip-off (made ${ago(P.made_at)})` : `Estimate updated ${ago(P.made_at)}; it is redone on every update until tip-off`}.</p>` : `<p class="note" style="margin-top:20px">${fin ? "There was no estimate before this game." : "Estimates are made for games in the next 14 days."}</p>`}
     ${calls}
+    ${P ? playerCallsSection(P, g, R) : ""}
     ${P ? `<section class="section"><h2>Expected stats</h2><div class="tabs" role="tablist" data-stabs>${STATS.map((k, i) => `<button role="tab" aria-selected="${i === 0}" data-k="${k}">${SN[k]}</button>`).join("")}</div>
       <div data-sbody>${STATS.map((k, i) => `<div data-k="${k}" ${i ? "hidden" : ""}>${statPanel(k, P, g, R)}</div>`).join("")}</div></section>` : ""}
     ${P ? outSection(P, g) : ""}
@@ -391,12 +419,12 @@ async function renderProps(q) {
   const body = [...groups.values()].map(cs => { const c0 = cs[0];
     return `<div class="card" style="margin-bottom:12px"><div class="fx-top"><a href="#/partido/${encodeURIComponent(c0.game)}" style="color:inherit;font-weight:700;text-decoration:none">${esc(c0.home)} – ${esc(c0.away)}</a><span class="sub small">${lgPill(c0.league)} ${dFmt.format(new Date(c0.date))}${c0.time_tbc ? "" : ` · ${tFmt.format(new Date(c0.date))}`}</span></div>
       <div class="tbl-wrap"><table class="t"><thead><tr><th class="l">Player</th><th class="l">Call</th><th>Chance</th><th>Expected</th><th title="Games in his last 10 over the line">Last 10</th></tr></thead><tbody>
-      ${cs.map(c => `<tr><td class="l">${esc(c.player)} <span class="sub small">· ${esc(c.team)}</span></td><td class="l">Over ${fx(c.line)} ${SN1[c.stat]}</td><td class="num">${pct(c.p)}</td><td>${fx(c.mu)}</td><td>${c.hits != null ? `${c.hits}/10` : ""}</td></tr>`).join("")}</tbody></table></div></div>`; }).join("");
+      ${cs.map(c => `<tr><td class="l">${esc(c.player)} <span class="sub small">· ${esc(c.team)}</span></td><td class="l">${(c.dir || "over") === "under" ? "Under" : "Over"} ${fx(c.line)} ${SN1[c.stat]}</td><td class="num">${pct(c.p)}</td><td>${fx(c.mu)}</td><td>${c.hits != null ? `${c.hits}/10` : ""}</td></tr>`).join("")}</tbody></table></div></div>`; }).join("");
   app.innerHTML = `<div class="wrap"><section class="hero"><h1>Player calls</h1>
-    <p>Every player line with at least an 85% chance, for games in the next 3 days. Open a game to check any other line from your bookmaker.</p>
+    <p>Every player line with at least an 85% chance (over and under), for games in the next 3 days. Open a game to check any other line from your bookmaker.</p>
     <div class="chips">${chip("all", flg, "All leagues", fst, true)}${Object.entries(LEAGUES).map(([k, v]) => chip(k, flg, v, fst, true)).join("")}</div>
     <div class="chips">${chip("all", fst, "All stats", flg, false)}${STATS.map(k => chip(k, fst, SN[k], flg, false)).join("")}</div></section>
-    <p class="note">An 85% line is usually well below what the player is expected to do, so bookmakers pay little for it. These are statistical chances, not certainties: about 1 in 7 such calls still misses.</p>
+    <p class="note">An 85% line is usually far from what the player is expected to do (well below for overs, well above for unders), so bookmakers pay little for it. These are statistical chances, not certainties: about 1 in 7 such calls still misses.</p>
     <section class="section">${body || '<p class="empty">No player calls for these filters right now.</p>'}</section></div>`;
 }
 
@@ -421,7 +449,7 @@ function summaryBlock(S, label) {
       <div class="kpi"><div class="v">${pct(S.spread_acc)}</div><div class="l">favourite won by more than the margin line</div></div>
       ${S.player_calls ? `<div class="kpi"><div class="v">${pct(S.player_calls.hit)}</div><div class="l">of ${S.player_calls.n.toLocaleString("en-GB")} player calls came true (average chance: ${pct(S.player_calls.p)}; ${S.player_calls.void.toLocaleString("en-GB")} void)</div></div>` : ""}</div>
     ${S.player_calls ? `<div class="tbl-wrap" style="margin-top:14px"><table class="t"><thead><tr><th class="l">Player calls</th><th>Calls</th><th>Hit rate</th><th>Avg chance</th></tr></thead><tbody>
-      ${STATS.filter(k => S.player_calls.by[k]).map(k => { const c = S.player_calls.by[k]; return `<tr><td class="l">${SN[k]}</td><td>${c.n.toLocaleString("en-GB")}</td><td>${pct(c.hit, 1)}</td><td>${pct(c.p, 1)}</td></tr>`; }).join("")}</tbody></table></div>` : ""}
+      ${STATS.flatMap(k => ["over", "under"].map(d => [k, d])).map(([k, d]) => { const c = S.player_calls.by[`${k}|${d}`] || (d === "over" ? S.player_calls.by[k] : null); if (!c) return ""; return `<tr><td class="l">${SN[k]} · ${d}</td><td>${c.n.toLocaleString("en-GB")}</td><td>${pct(c.hit, 1)}</td><td>${pct(c.p, 1)}</td></tr>`; }).join("")}</tbody></table></div>` : ""}
     <div class="grid2" style="margin-top:14px"><div class="card"><h3>Win probability error</h3>${duel(S.brier, S.base_brier, "Home court only")}
       <p class="sub small" style="margin-top:8px">Brier score: lower is better. The baseline gives every home team the same chance (the league's home win rate).</p></div>
       <div class="card"><h3>Calibration</h3>${calibSvg(S.calib || [])}</div></div>

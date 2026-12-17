@@ -152,13 +152,13 @@ def build(stores: dict, league_state: dict, results: dict, backtests: dict) -> N
             p = preds.get(g["id"])
             if not p or g["status"] != "scheduled" or parse_iso(g["date"]) > now + timedelta(days=3):
                 continue
-            hits = {(pl["id"], k): st.get("call_hits") for sd in ("home", "away") for pl in p.get("players", {}).get(sd, [])
-                    for k, st in pl.get("stats", {}).items()}
+            hits = {(pl["id"], k, d): st.get("call_hits" if d == "over" else "under_hits") for sd in ("home", "away")
+                    for pl in p.get("players", {}).get(sd, []) for k, st in pl.get("stats", {}).items() for d in ("over", "under")}
             for c in p.get("player_calls", []):
                 props.append({"game": g["id"], "date": g["date"], "league": lg, "time_tbc": lg == "acb" and not g.get("time_known"),
                               "home": g["home"]["short"], "away": g["away"]["short"], "team": g[c["side"]]["short"],
-                              "player": c["name"], "stat": c["stat"], "line": c["line"], "p": c["p"], "mu": round(c["mu"], 1),
-                              "hits": hits.get((c["pid"], c["stat"]))})
+                              "player": c["name"], "stat": c["stat"], "dir": c.get("dir", "over"), "line": c["line"], "p": c["p"],
+                              "mu": round(c["mu"], 1), "hits": hits.get((c["pid"], c["stat"], c.get("dir", "over")))})
         home_res += [card(g, preds.get(g["id"]), res_by.get(g["id"])) for g in recent if parse_iso(g["date"]) >= now - timedelta(days=3)]
 
         # teams

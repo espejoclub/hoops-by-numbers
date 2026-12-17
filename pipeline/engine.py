@@ -101,7 +101,8 @@ def score(pred: dict, g: dict, baseline: dict) -> dict | None:
         if row is None or row.get("min", 0) <= 0:
             pcs.append({**c, "ok": None})  # did not play: void, as bookmakers do
             continue
-        pcs.append({**c, "actual": row[c["stat"]], "ok": row[c["stat"]] > c["line"]})
+        v = row[c["stat"]]
+        pcs.append({**c, "actual": v, "ok": v < c["line"] if c.get("dir") == "under" else v > c["line"]})
     out["player_calls"] = pcs
     return out
 
@@ -181,10 +182,11 @@ def summarize(results: list[dict]) -> dict | None:
                              "void": sum(1 for r in results for c in r.get("player_calls", []) if c.get("ok") is None),
                              "by": {}}
         for st in STATS:
-            cc = [c for c in pcs if c["stat"] == st]
-            if cc:
-                s["player_calls"]["by"][st] = {"n": len(cc), "hit": sum(c["ok"] for c in cc) / len(cc),
-                                               "p": sum(c["p"] for c in cc) / len(cc)}
+            for d in ("over", "under"):
+                cc = [c for c in pcs if c["stat"] == st and c.get("dir", "over") == d]
+                if cc:
+                    s["player_calls"]["by"][f"{st}|{d}"] = {"n": len(cc), "hit": sum(c["ok"] for c in cc) / len(cc),
+                                                           "p": sum(c["p"] for c in cc) / len(cc)}
     return s
 
 

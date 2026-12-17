@@ -217,3 +217,9 @@ table.t tr.hi td { background: var(--ball-soft); }
 .calc-out { margin-top: 10px; }
 .calc select[data-cp] { flex: 1 1 100%; }
 @media (max-width: 600px) { table.t th, table.t td { padding: 7px 7px; } table.t td.l { white-space: normal; min-width: 7.5em; } }
+.pc { display: inline-block; margin: 3px 6px 3px 0; padding: 4px 10px; border-radius: 999px; background: var(--ball-soft); white-space: nowrap; font-size: .92rem; }
+.pc.under { background: var(--bar-bg); }
+.pct-t td.l { white-space: normal; }
+.pc-row { padding: 10px 0; border-top: 1px solid var(--line); }
+.pc-row:first-of-type { border-top: 0; }
+.pc-row > b { display: block; margin-bottom: 4px; }

@@ -77,6 +77,17 @@ def call_line(mu: float, alpha: float, stat: str) -> dict | None:
     return best
 
 
+def under_line(mu: float, alpha: float, stat: str) -> dict | None:
+    """Lowest .5 line he stays under with at least CALL_MIN chance."""
+    line = max(MIN_LINE[stat], math.floor(mu) + 0.5)
+    for _ in range(200):
+        p = 1.0 - p_over(line, mu, alpha)
+        if p >= CALL_MIN:
+            return {"line": line, "p": round(p, 3)}
+        line += 1
+    return None
+
+
 def lines_for(mu: float, alpha: float, stat: str) -> list[dict]:
     step = LINE_STEP[stat]
     centre = math.floor(mu) + 0.5
@@ -205,8 +216,10 @@ def team_props(index: Index, league: str, fits: dict, tid: str, opp: str, date: 
             c = call_line(mu, a, k)
             if c:
                 hits = sum(1 for g in p["last10"] if g[k] > c["line"])
+            u = under_line(mu, a, k)
+            u_hits = sum(1 for g in p["last10"] if g[k] < u["line"]) if u else None
             stats[k] = {"mu": round(mu, 2), "alpha": a, "lines": lines_for(mu, a, k), "call": c,
-                        "call_hits": hits}
+                        "call_hits": hits, "under": u, "under_hits": u_hits}
         rows.append({"id": pid, "name": p["name"], "min": p["min"], "gp": p["gp"], "season": p["season_avg"],
                      "last10": p["last10"], "stats": stats})
     rows.sort(key=lambda r: -r["min"])
