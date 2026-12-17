@@ -6,7 +6,7 @@ on:
   workflow_dispatch: {}
   push:
     branches: [main]
-    paths: ["site/**", "pipeline/**", "model/**"]
+    paths: ["site/**", "pipeline/**", "model/**", ".github/workflows/**"]
 
 permissions:
   contents: write
@@ -23,7 +23,7 @@ jobs:
     timeout-minutes: 90
     environment:
       name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+      url: ${{ steps.deploy.outputs.page_url || steps.deploy_first.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -42,8 +42,15 @@ jobs:
           git diff --cached --quiet || git commit -m "Data $(date -u +'%Y-%m-%d %H:%M') UTC"
           git push
       - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v4
         with:
           path: site
+      - id: deploy_first
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+      - name: Wait before retrying the publish
+        if: steps.deploy_first.outcome == 'failure'
+        run: sleep 45
       - id: deploy
+        if: steps.deploy_first.outcome == 'failure'
         uses: actions/deploy-pages@v4
