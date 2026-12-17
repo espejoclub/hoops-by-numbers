@@ -258,3 +258,7 @@ section .statcard + details.box, [data-sbody] details.box { max-width: 760px; }
 .parlay { border-color: var(--ball); }
 .legs { margin: 8px 0; padding-left: 22px; }
 .legs li { margin-bottom: 5px; }
+.betform select, .betform input { min-width: 0; }
+.betform select[data-bg] { flex: 1 1 100%; }
+.btn { font: inherit; font-weight: 700; padding: 9px 16px; min-height: 44px; border-radius: 10px; border: 0; background: var(--ball); color: #fff; cursor: pointer; }
+.lnk { font: inherit; font-size: .85rem; background: none; border: 0; color: var(--bad); text-decoration: underline; cursor: pointer; padding: 4px; }

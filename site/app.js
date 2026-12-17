@@ -473,6 +473,174 @@ async function renderMatch(id) {
   if (P) { bindCalc(P); bindTotalCalc(P); }
 }
 
+/* ---------- my bet: build a bet, get its chance and what to remove ---------- */
+const BET_KEY = "hbn-bet-v1";
+const COMBO_PARTS = { pra: ["pts", "reb", "ast"], pr: ["pts", "reb"], pa: ["pts", "ast"], ra: ["reb", "ast"] };
+// measured on 2025-26 games (see "How it works"): same player's stats move together; player points with game total
+const RHO_P = { nba: { "pts|reb": 0.30, "pts|ast": 0.21, "reb|ast": 0.22, "pts|fg3m": 0.66, "reb|fg3m": 0.12, "ast|fg3m": 0.11 },
+  euroliga: { "pts|reb": 0.30, "pts|ast": 0.17, "reb|ast": 0.18, "pts|fg3m": 0.65, "reb|fg3m": 0.12, "ast|fg3m": 0.12 } };
+RHO_P.acb = RHO_P.euroliga;
+const RHO_TOTAL = { pts: 0.15, pra: 0.12, pr: 0.12, pa: 0.12, fg3m: 0.10, reb: 0.03, ast: 0.03, ra: 0.03 };
+let BET = [];
+try { BET = JSON.parse(localStorage.getItem(BET_KEY) || "[]"); } catch (e) { BET = []; }
+function saveBet() { try { localStorage.setItem(BET_KEY, JSON.stringify(BET)); } catch (e) { /* storage unavailable */ } }
+
+function statCorr(lg, k1, k2, st) {
+  const R = RHO_P[lg] || RHO_P.nba, base = ["pts", "reb", "ast", "fg3m"];
+  const v = Object.fromEntries(base.map(b => [b, st[b].mu + st[b].alpha * st[b].mu * st[b].mu]));
+  const cov = (a, b) => a === b ? v[a] : (R[`${a}|${b}`] ?? R[`${b}|${a}`] ?? 0) * Math.sqrt(v[a] * v[b]);
+  const A = COMBO_PARTS[k1] || [k1], B = COMBO_PARTS[k2] || [k2];
+  let c = 0, va = 0, vb = 0;
+  for (const a of A) for (const b of B) c += cov(a, b);
+  for (const a of A) for (const b of A) va += cov(a, b);
+  for (const a of B) for (const b of B) vb += cov(a, b);
+  return va > 0 && vb > 0 ? c / Math.sqrt(va * vb) : 0;
+}
+function legInfo(leg, M) {
+  const P = M.prediction, g = M.game;
+  if (!P) return null;
+  const line = leg.line;
+  if (leg.type === "player") {
+    const pl = ((P.players || {})[leg.side] || []).find(p => p.id === leg.pid);
+    if (!pl) return null;
+    const st = pl.stats[leg.stat];
+    const po = nbOver(line, st.mu, st.alpha);
+    return { p: leg.dir === "over" ? po : 1 - po, label: `${pl.name} · ${leg.dir === "over" ? `${Math.ceil(line)}+` : `${Math.floor(line)} or fewer`} ${SN1[leg.stat]}`, exp: st.mu, st: pl.stats };
+  }
+  if (leg.type === "total") { const s = P.stats.pts, po = normOver(line, s.total, s.sd_total);
+    return { p: leg.dir === "over" ? po : 1 - po, label: `Game total ${leg.dir} ${fx(line)} pts`, exp: s.total }; }
+  if (leg.type === "winner") return { p: P.win[leg.side], label: `${g[leg.side].short} to win` };
+  if (leg.type === "spread") { const m = leg.side === "home" ? P.margin.mean : -P.margin.mean, po = normOver(line, m, P.margin.sd);
+    return { p: po, label: `${g[leg.side].short} to win by more than ${fx(line)}` }; }
+  return null;
+}
+function legRho(a, b, ia, ib) {
+  if (a.game !== b.game) return 0;
+  const lg = a.league;
+  const sa = a.dir === "under" ? -1 : 1, sb = b.dir === "under" ? -1 : 1;
+  if (a.type === "player" && b.type === "player" && a.pid === b.pid) return sa * sb * statCorr(lg, a.stat, b.stat, ia.st);
+  const tp = a.type === "total" && b.type === "player" ? [a, b] : b.type === "total" && a.type === "player" ? [b, a] : null;
+  if (tp) return (tp[0].dir === "under" ? -1 : 1) * (tp[1].dir === "under" ? -1 : 1) * (RHO_TOTAL[tp[1].stat] || 0);
+  return 0;
+}
+function invPhi(p) { p = Math.min(Math.max(p, 1e-9), 1 - 1e-9); let lo = -9, hi = 9; for (let i = 0; i < 60; i++) { const m = (lo + hi) / 2; if (0.5 * (1 + erf(m / Math.SQRT2)) < p) lo = m; else hi = m; } return (lo + hi) / 2; }
+function jointChance(legs, infos, skip = -1) {
+  const idx = legs.map((_, i) => i).filter(i => i !== skip);
+  const n = idx.length;
+  if (!n) return 1;
+  // Gaussian copula: correlated normals, each leg wins when its normal is below its threshold
+  const R = idx.map(i => idx.map(j => i === j ? 1 : legRho(legs[i], legs[j], infos[i], infos[j])));
+  const L = R.map(r => r.map(() => 0));
+  for (let i = 0; i < n; i++) for (let j = 0; j <= i; j++) {
+    let s = R[i][j]; for (let k = 0; k < j; k++) s -= L[i][k] * L[j][k];
+    L[i][j] = i === j ? Math.sqrt(Math.max(s, 1e-6)) : s / L[j][j];
+  }
+  const thr = idx.map(i => invPhi(infos[i].p));
+  let seed = 12345; const rnd = () => (seed = (seed * 1103515245 + 12345) % 2147483648) / 2147483648;
+  const gauss = () => { let u = 0; while (u === 0) u = rnd(); return Math.sqrt(-2 * Math.log(u)) * Math.cos(2 * Math.PI * rnd()); };
+  const N = 20000; let win = 0;
+  for (let t = 0; t < N; t++) {
+    const z = idx.map(gauss); let ok = true;
+    for (let i = 0; i < n && ok; i++) { let x = 0; for (let k = 0; k <= i; k++) x += L[i][k] * z[k]; if (x > thr[i]) ok = false; }
+    if (ok) win++;
+  }
+  return win / N;
+}
+
+async function renderBet() {
+  setNav("bet"); title("My bet");
+  const H = await get("home.json");
+  const games = H.upcoming.filter(c => c.status !== "final");
+  const ms = {};
+  await Promise.all([...new Set(BET.map(l => l.game))].map(async id => { try { ms[id] = await get(`match/${encodeURIComponent(id)}.json`); } catch (e) { /* gone */ } }));
+  BET = BET.filter(l => ms[l.game] && ms[l.game].prediction && ms[l.game].game.status !== "final");
+  saveBet();
+  const infos = BET.map(l => legInfo(l, ms[l.game]));
+  const ok = infos.every(Boolean);
+  const total = BET.length && ok ? jointChance(BET, infos) : null;
+  const naive = BET.length && ok ? infos.reduce((a, x) => a * x.p, 1) : null;
+  // removal advice
+  let advice = "";
+  if (BET.length >= 2 && ok) {
+    const opts = BET.map((_, i) => ({ i, p: jointChance(BET, infos, i) })).sort((a, b) => b.p - a.p);
+    const best = opts[0];
+    const weak = infos.map((x, i) => ({ i, p: x.p })).filter(x => x.p < 0.7);
+    const conf = [];
+    for (let i = 0; i < BET.length; i++) for (let j = i + 1; j < BET.length; j++) {
+      const r = legRho(BET[i], BET[j], infos[i], infos[j]);
+      if (r < -0.05) conf.push([i, j]);
+    }
+    advice = `<div class="card" style="margin-top:12px"><h3>Recommendation</h3><ul class="cl">
+      <li>Remove <b>${esc(infos[best.i].label)}</b> (${pct(infos[best.i].p)} on its own): your bet goes from <b>${pct(total)}</b> to <b>${pct(best.p)}</b>.</li>
+      ${weak.length ? `<li>Weak legs (under 70%): ${weak.map(w => `<b>${esc(infos[w.i].label)}</b> ${pct(w.p)}`).join(", ")}. These are the ones most likely to sink the bet.</li>` : ""}
+      ${conf.length ? `<li>⚠️ These work against each other: ${conf.map(([i, j]) => `<b>${esc(infos[i].label)}</b> + <b>${esc(infos[j].label)}</b>`).join("; ")}. Keep only one.</li>` : ""}
+      ${opts.length > 2 ? `<li>If you remove two: <b>${esc(infos[opts[0].i].label)}</b> and <b>${esc(infos[opts[1].i].label)}</b> → ${pct(jointChance(BET.filter((_, k) => k !== opts[0].i && k !== opts[1].i), infos.filter((_, k) => k !== opts[0].i && k !== opts[1].i)))}.</li>` : ""}
+    </ul></div>`;
+  }
+  const oddsIn = (() => { try { return sessionStorage.getItem("hbn-odds") || ""; } catch (e) { return ""; } })();
+  app.innerHTML = `<div class="wrap"><section class="hero"><h1>My bet</h1>
+    <p>Build your bet leg by leg, from one or several games. You'll see the chance of each leg, of the whole bet (taking into account legs that work against each other), and what to remove to make it safer.</p></section>
+    <section class="section"><h2>Add a leg</h2><div class="card"><form class="calc betform" onsubmit="return false">
+      <select data-bg aria-label="Game"><option value="">Choose a game…</option>${games.map(c => `<option value="${esc(c.id)}">${esc(LEAGUES[c.league])} · ${esc(c.home.short)} – ${esc(c.away.short)} · ${sFmt.format(new Date(c.date))}</option>`).join("")}</select>
+      <div data-bf class="calc" style="margin:0"></div>
+    </form><p data-bmsg class="sub small"></p></div></section>
+    <section class="section"><h2>Your bet ${BET.length ? `<span class="sub small">${BET.length} legs</span>` : ""}</h2>
+    ${BET.length ? `<div class="card"><ol class="legs">${BET.map((l, i) => { const x = infos[i];
+        return `<li>${x ? `${esc(x.label)} <span class="sub">· ${esc(ms[l.game].game.home.short)} – ${esc(ms[l.game].game.away.short)}</span> · <b class="${x.p >= 0.85 ? "pos" : x.p < 0.7 ? "neg" : ""}">${pct(x.p)}</b>${x.exp != null ? ` <span class="sub small">(expected ${fx(x.exp)})</span>` : ""}` : "leg no longer available"} <button class="lnk" data-rm="${i}">remove</button></li>`; }).join("")}</ol>
+      <div class="kpis" style="margin-top:10px"><div class="kpi"><div class="v">${total != null ? pct(total) : "–"}</div><div class="l">chance the whole bet comes in${naive != null && Math.abs(naive - total) >= 0.01 ? ` (${pct(naive)} if the legs were unrelated)` : ""}</div></div>
+        <div class="kpi"><div class="v">${total ? fx(1 / total, 2) : "–"}</div><div class="l">minimum odds for it to be worth it</div></div></div>
+      <form class="mini" onsubmit="return false"><label for="bo">Your bookmaker's odds</label><input id="bo" data-bo type="text" inputmode="decimal" placeholder="e.g. 1.85" value="${esc(oddsIn)}"><span data-bov class="sub"></span></form>
+      <button class="lnk" data-clear style="margin-top:8px">Clear the bet</button></div>${advice}`
+    : `<p class="empty">No legs yet. Choose a game above to add one.</p>`}
+    <p class="sub small" style="margin-top:12px">Chances come from the site's model (player chances, game total, winner, margin). Legs from different games, and different players, are treated as unrelated (measured: team-mates barely affect each other). The same player's stats, and a player's points with the game total, are linked as measured on last season's games. In-progress games use the live update. Your bet is kept only in this browser.</p></section></div>`;
+  // events
+  const gsel = app.querySelector("[data-bg]"), bf = app.querySelector("[data-bf]"), msg = app.querySelector("[data-bmsg]");
+  gsel.addEventListener("change", async () => {
+    bf.innerHTML = ""; msg.textContent = "";
+    if (!gsel.value) return;
+    let M; try { M = await get(`match/${encodeURIComponent(gsel.value)}.json`); } catch (e) { msg.textContent = "This game has no estimate yet."; return; }
+    const P = M.prediction, g = M.game;
+    if (!P) { msg.textContent = "This game has no estimate yet."; return; }
+    const players = ["home", "away"].flatMap(s => ((P.players || {})[s] || []).map(p => ({ s, p })));
+    bf.innerHTML = `<select data-bt aria-label="Type"><option value="player">Player</option><option value="total">Game total points</option><option value="winner">Winner</option><option value="spread">Win by more than</option></select>
+      <span data-bx class="calc" style="margin:0"></span>`;
+    const bt = bf.querySelector("[data-bt]"), bx = bf.querySelector("[data-bx]");
+    const draw = () => {
+      const t = bt.value;
+      if (t === "player") bx.innerHTML = `<select data-bp aria-label="Player">${players.map(({ s, p }) => `<option value="${s}|${esc(p.id)}">${esc(p.name)} (${esc(g[s].short)})</option>`).join("")}</select>
+        <select data-bs aria-label="Stat">${PSTATS.map(k => `<option value="${k}">${SN[k]}</option>`).join("")}</select>
+        <select data-bd aria-label="Over or under"><option value="over">or more (X+)</option><option value="under">or fewer</option></select>
+        <input data-bl type="text" inputmode="decimal" placeholder="e.g. 20" aria-label="Number"><button class="btn" data-add>Add</button>`;
+      else if (t === "total") bx.innerHTML = `<select data-bd aria-label="Over or under"><option value="over">Over</option><option value="under">Under</option></select>
+        <input data-bl type="text" inputmode="decimal" placeholder="e.g. 224.5" aria-label="Line"><button class="btn" data-add>Add</button>`;
+      else bx.innerHTML = `<select data-bw aria-label="Team"><option value="home">${esc(g.home.short)}</option><option value="away">${esc(g.away.short)}</option></select>
+        ${t === "spread" ? `<input data-bl type="text" inputmode="decimal" placeholder="e.g. 5.5" aria-label="Points">` : ""}<button class="btn" data-add>Add</button>`;
+      bx.querySelector("[data-add]").addEventListener("click", () => {
+        const leg = { game: g.id, league: g.league, type: t };
+        const raw = bx.querySelector("[data-bl]") ? parseFloat(bx.querySelector("[data-bl]").value.replace(",", ".")) : null;
+        if (t !== "winner" && (raw == null || isNaN(raw))) { msg.textContent = "Type a number first."; return; }
+        if (t === "player") {
+          const [s, pid] = bx.querySelector("[data-bp]").value.split("|");
+          Object.assign(leg, { side: s, pid, stat: bx.querySelector("[data-bs]").value, dir: bx.querySelector("[data-bd]").value });
+          leg.line = Number.isInteger(raw) ? (leg.dir === "over" ? raw - 0.5 : raw + 0.5) : raw;
+        } else if (t === "total") { leg.dir = bx.querySelector("[data-bd]").value; leg.line = raw; }
+        else { leg.side = bx.querySelector("[data-bw]").value; if (t === "spread") leg.line = raw; }
+        BET.push(leg); saveBet(); renderBet();
+      });
+    };
+    bt.addEventListener("change", draw); draw();
+  });
+  app.querySelectorAll("[data-rm]").forEach(b => b.addEventListener("click", () => { BET.splice(+b.dataset.rm, 1); saveBet(); renderBet(); }));
+  const cl = app.querySelector("[data-clear]"); if (cl) cl.addEventListener("click", () => { BET = []; saveBet(); renderBet(); });
+  const bo = app.querySelector("[data-bo]");
+  if (bo) { const upd = () => { const o = parseFloat(bo.value.replace(",", ".")); const out = app.querySelector("[data-bov]");
+      try { sessionStorage.setItem("hbn-odds", bo.value); } catch (e) { /* ignore */ }
+      if (!o || !total) { out.textContent = ""; return; }
+      const ev = total * o - 1;
+      out.innerHTML = ev >= 0 ? `<b class="pos">Worth it</b>: on average you'd get back ${fx((1 + ev) * 100, 0)}% of what you stake` : `<b class="neg">Not worth it</b>: you'd need odds of at least ${fx(1 / total, 2)}; on average you'd lose ${fx(-ev * 100, 0)}% of what you stake`; };
+    bo.addEventListener("input", upd); upd(); }
+}
+
 /* ---------- player calls ---------- */
 async function renderProps(q) {
   setNav("props"); title("Player calls");
@@ -606,6 +774,7 @@ async function route() {
     else if (page === "partido") await renderMatch(arg);
     else if (page === "historial") await renderAccuracy();
     else if (page === "props") await renderProps(arg);
+    else if (page === "bet") await renderBet();
     else if (page === "como-funciona") renderAbout();
     else await renderHome();
   } catch (e) {
