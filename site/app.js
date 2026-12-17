@@ -305,7 +305,8 @@ function playerCallsSection(P, g, R) {
         return `<span class="pc ${(c.dir || "over")}${c.safe ? " safe" : ""}">${c.safe ? "⭐ " : ""}${(c.dir || "over") === "under" ? `${Math.floor(c.line)} or fewer` : `${Math.ceil(c.line)}+`} ${SN1[c.stat]} · <b>${pct(c.p)}</b>${h != null ? ` <span class="sub">(${h}/10)</span>` : ""}${mark}</span>`;
       }).join("")}</div></div>`;
     }).join("");
-    return `<div class="card pct-t"><h3>${esc(g[side].short)}</h3>${rows}</div>`;
+    const mine = list.filter(c => c.side === side), nsafe = mine.filter(c => c.safe).length;
+    return `<details class="card pct-t fold"><summary><b>${esc(g[side].short)}</b><span class="sub small">${mine.length} lines${nsafe ? ` · ⭐ ${nsafe}` : ""}</span></summary>${rows}</details>`;
   };
   const hit = R && R.player_calls ? R.player_calls.filter(c => c.ok != null) : [];
   return `<section class="section"><h2>Player calls ${hit.length ? callScore(hit.filter(c => c.ok).length, hit.length) : ""}</h2>

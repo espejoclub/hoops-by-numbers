@@ -233,3 +233,9 @@ table.mst td.lo { color: var(--muted); }
 table.mst td.l { position: sticky; left: 0; background: var(--paper); z-index: 1; }
 table.mst th.l { position: sticky; left: 0; z-index: 2; }
 .pc.safe { background: var(--good-soft); color: var(--good); font-weight: 600; }
+details.fold > summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 10px; min-height: 28px; }
+details.fold > summary::-webkit-details-marker { display: none; }
+details.fold > summary::after { content: "▾"; color: var(--muted); margin-left: 6px; transition: transform .15s; }
+details.fold[open] > summary::after { transform: rotate(180deg); }
+details.fold > summary b { flex: 1; font-size: 1.05rem; }
+details.fold[open] > summary { margin-bottom: 6px; }
