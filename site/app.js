@@ -293,6 +293,18 @@ function playersSection(P, g, R) {
       </form><p data-co class="calc-out sub">Pick a player and a stat, then type the line.</p></div>
     <p class="sub small">Expected = his per-minute rate (recent games weigh more) × his expected minutes × how much this rival allows, with measured adjustments for team-mates' absences and expected blowouts. The chances come from a distribution measured on real games for each league and stat (combined stats included), checked so that stated chances match how often they happened. Players listed out in the NBA injury report are left off; in Europe there is no injury report, so check the line-ups before betting.</p></section>`;
 }
+function playerStatsSection(P, g) {
+  const sides = ["home", "away"].filter(s => P.players && P.players[s] && P.players[s].length && P.players[s][0].stats);
+  if (!sides.length) return "";
+  const avg = (rows, k) => rows.length ? rows.reduce((a, x) => a + (PSTATS.indexOf(k) > 3 ? ({ pra: x.pts + x.reb + x.ast, pr: x.pts + x.reb, pa: x.pts + x.ast, ra: x.reb + x.ast })[k] : x[k]), 0) / rows.length : null;
+  const seasonOf = (p, k) => PSTATS.indexOf(k) > 3 ? ({ pra: ["pts", "reb", "ast"], pr: ["pts", "reb"], pa: ["pts", "ast"], ra: ["reb", "ast"] })[k].reduce((a, x) => a + (p.season[x] || 0), 0) : p.season[k];
+  const tab = (s, k) => `<div class="tbl-wrap"><table class="t"><thead><tr><th class="l">${esc(g[s].short)}</th>${P.live ? "<th>Now</th>" : ""}<th>Exp.</th><th>Season</th><th>Last 10</th><th>Min</th><th>GP</th></tr></thead><tbody>
+    ${P.players[s].map(p => `<tr><td class="l">${esc(p.name)}</td>${P.live ? `<td class="num">${p.now ? p.now[k] : 0}</td>` : ""}<td class="num">${fx(p.stats[k].mu)}</td><td>${fx(seasonOf(p, k))}</td><td>${fx(avg(p.last10 || [], k))}</td><td>${fx(p.min)}</td><td>${p.gp}</td></tr>`).join("")}</tbody></table></div>`;
+  return `<section class="section"><h2>Player stats</h2>
+    <div class="tabs" role="tablist" data-qtabs>${PSTATS.map((k, i) => `<button role="tab" aria-selected="${i === 0}" data-k="${k}">${SN[k]}</button>`).join("")}</div>
+    <div data-qbody>${PSTATS.map((k, i) => `<div data-k="${k}" ${i ? "hidden" : ""} class="stack">${sides.map(s => tab(s, k)).join("")}</div>`).join("")}</div>
+    <p class="sub small">Exp. = expected in this game · Season and Last 10 = his averages per game · Min = expected minutes · GP = games played this season.</p></section>`;
+}
 function playerCallsSection(P, g, R) {
   const list = P.player_calls || [];
   if (!list.length) return "";
@@ -417,13 +429,14 @@ async function renderMatch(id) {
     ${P ? `<section class="section"><h2>Expected stats</h2><div class="tabs" role="tablist" data-stabs>${STATS.map((k, i) => `<button role="tab" aria-selected="${i === 0}" data-k="${k}">${SN[k]}</button>`).join("")}</div>
       <div data-sbody>${STATS.map((k, i) => `<div data-k="${k}" ${i ? "hidden" : ""}>${statPanel(k, P, g, R)}</div>`).join("")}</div></section>` : ""}
     ${P ? playersSection(P, g, R) : ""}
+    ${P ? playerStatsSection(P, g) : ""}
     ${P ? outSection(P, g) : ""}
     ${boxSection(g)}
     ${form}
     ${compareSection(M)}
     ${M.h2h && M.h2h.length ? `<section class="section"><h2>Head to head this season</h2><div class="grid">${M.h2h.map(c => fixtureCard(c, false)).join("")}</div></section>` : ""}
     </div>`;
-  for (const [tabsSel, bodySel] of [["[data-stabs]", "[data-sbody]"], ["[data-ptabs]", "[data-pbody]"]]) {
+  for (const [tabsSel, bodySel] of [["[data-stabs]", "[data-sbody]"], ["[data-ptabs]", "[data-pbody]"], ["[data-qtabs]", "[data-qbody]"]]) {
     const tabs = app.querySelector(tabsSel), body = app.querySelector(bodySel);
     if (!tabs) continue;
     tabs.addEventListener("click", e => {
