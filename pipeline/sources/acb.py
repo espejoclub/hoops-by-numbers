@@ -248,3 +248,17 @@ def fetch_season(start_year: int, current: bool) -> list[dict]:
 
 def fetch_box(g: dict) -> dict:
     return parse_box(http_get(STATS.format(slug=g["slug"], id=g["src_id"]), as_json=False), g)
+
+
+def fetch_live(g: dict) -> dict | None:
+    tmp = {k: g[k] for k in ("home", "away")}
+    tmp["score"] = None
+    try:
+        parse_box(http_get(STATS.format(slug=g["slug"], id=g["src_id"]), as_json=False), tmp)
+    except Exception as e:
+        log("acb live", g["id"], "failed:", e)
+        return None
+    if not tmp.get("box"):
+        return None
+    return {"box": tmp["box"], "players": tmp.get("players"),
+            "score": {"home": tmp["box"]["home"].get("pts"), "away": tmp["box"]["away"].get("pts")}}

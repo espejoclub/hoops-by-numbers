@@ -5,6 +5,7 @@ from pipeline.common import http_get, log, minutes, parse_iso, iso, season_label
 
 GAMES = "https://api-live.euroleague.net/v2/competitions/E/seasons/E{y}/games"
 BOX = "https://live.euroleague.net/api/Boxscore?gamecode={code}&seasoncode=E{y}"
+HEADER = "https://live.euroleague.net/api/Header?gamecode={code}&seasoncode=E{y}"
 
 LEAGUE = "euroliga"
 
@@ -31,7 +32,7 @@ def parse_games(js: dict, start_year: int) -> list[dict]:
             continue  # playoff placeholders ("Winner of ...")
         played = bool(gm.get("played"))
         status_txt = str(gm.get("gameStatus") or "").lower()
-        status = "final" if played else ("live" if "live" in status_txt or "progress" in status_txt else "scheduled")
+        status = "final" if played else ("live" if any(w in status_txt for w in ("live", "progress", "playing", "inplay")) else "scheduled")
         if "postpon" in status_txt or "cancel" in status_txt:
             status = "postponed"
         when = gm.get("utcDate") or gm.get("date")
@@ -119,3 +120,23 @@ def fetch_season(start_year: int) -> list[dict]:
 
 def fetch_box(g: dict) -> dict:
     return parse_box(http_get(BOX.format(code=g["src_id"], y=g["season_year"])), g)
+
+
+def fetch_live(g: dict) -> dict | None:
+    tmp = {k: g[k] for k in ("home", "away")}
+    tmp["score"] = g.get("score") or {}
+    try:
+        parse_box(http_get(BOX.format(code=g["src_id"], y=g["season_year"])), tmp)
+    except Exception as e:
+        log("euroleague live", g["id"], "failed:", e)
+        return None
+    out = {"box": tmp.get("box"), "players": tmp.get("players")}
+    try:
+        h = http_get(HEADER.format(code=g["src_id"], y=g["season_year"]))
+        out["period"] = to_int(h.get("Quarter"))
+        out["clock"] = h.get("RemainingPartialTime")
+        if h.get("ScoreA") is not None:
+            out["score"] = {"home": to_int(h.get("ScoreA"), 0), "away": to_int(h.get("ScoreB"), 0)}
+    except Exception:
+        pass
+    return out

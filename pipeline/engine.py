@@ -5,6 +5,7 @@ import math
 from datetime import datetime, timedelta
 
 from model.predict import predict_game
+from model.live import apply_live
 from model.props import ALL as PROP_STATS, Index, value as prop_value
 from model.ratings import LEAGUES, fit_margin, fit_stat, game_spread, rest_flags
 from pipeline.common import DATA, STATS, iso, log, now_utc, parse_iso, read_json, season_label, current_season_start, write_json
@@ -20,6 +21,11 @@ def pred_path(league, gid):
 def live_path(league, gid):
     """Full estimate with every player's table: rebuilt on each update for the site, not committed."""
     return DATA / "live" / league / f"{gid}.json"
+
+
+def inplay_path(league, gid):
+    """In-game estimate for a game in progress: shown on the site, never committed or scored."""
+    return DATA / "live" / league / f"{gid}.inplay.json"
 
 
 def slim(pred: dict) -> dict:
@@ -72,6 +78,15 @@ def predict_upcoming(league: str, store: dict, ref: datetime | None = None) -> d
             old["frozen_at"] = iso(ref)
             write_json(p, old, compact=True)
             frozen += 1
+        if g["status"] == "live" and g.get("live"):
+            # rebuild the pre-game picture from data before tip-off, then add what has happened
+            try:
+                base = predict_game(g, games, fits, spreads, rest, season, out=g.get("out"),
+                                    ref=start, index=index)
+                if base:
+                    write_json(inplay_path(league, g["id"]), apply_live(base, g, ref), compact=True)
+            except Exception as e:
+                log(league, "in-game update", g["id"], "failed:", repr(e))
             continue
         if old and old.get("frozen"):
             continue

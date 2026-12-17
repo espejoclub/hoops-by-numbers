@@ -41,6 +41,7 @@ def save(league, store: dict) -> None:
     d = month_dir(league)
     d.mkdir(parents=True, exist_ok=True)
     for month, games in by.items():
+        games = {k: {kk: vv for kk, vv in g.items() if kk not in ("live", "live_clock")} for k, g in games.items()}
         f = d / f"{month}.json"
         txt = json.dumps(dict(sorted(games.items())), ensure_ascii=False, separators=(",", ":"), sort_keys=True)
         if not f.exists() or f.read_text(encoding="utf-8") != txt:
@@ -122,6 +123,20 @@ def collect(league: str, *, bootstrap_seasons: int = 2) -> dict:
     if todo:
         log(league, f"box scores: {done} new, {fail} failed, {max(0, len(todo) - MAX_BOX_PER_RUN)} pending")
 
+    # games in progress: box score so far (kept only for this run, never saved)
+    fetch_live = {"nba": espn_nba.fetch_live, "euroliga": euroleague.fetch_live, "acb": acb.fetch_live}[league]
+    for g in store.values():
+        if g["status"] == "final" or not g.get("date"):
+            continue
+        start = parse_iso(g["date"])
+        in_window = start <= today <= start + timedelta(hours=3)
+        if g["status"] == "live" or (league == "acb" and in_window):
+            lv = fetch_live(g)
+            if lv and lv.get("box"):
+                g["live"] = lv
+                g["status"] = "live"
+                if lv.get("score"):
+                    g["score"] = lv["score"]
     if league == "nba":  # betting lines (closing line) for finished games that have none yet, for measuring the blend
         back = [g for g in store.values() if g["status"] == "final" and g.get("box") and not g.get("odds_checked")]
         back.sort(key=lambda g: g.get("date") or "", reverse=True)

@@ -8,7 +8,7 @@ from datetime import timedelta
 from model.players import player_table, team_logs
 from model.ratings import LEAGUES
 from pipeline.common import (DATA, SITE_DATA, STATS, iso, now_utc, parse_iso, read_json, write_json)
-from pipeline.engine import live_path, pred_path, summarize
+from pipeline.engine import inplay_path, live_path, pred_path, summarize
 
 
 def team_ref(t: dict) -> dict:
@@ -25,6 +25,8 @@ def card(g: dict, pred: dict | None, res: dict | None) -> dict:
     if res:
         c["calls_hit"] = res["calls_hit"]
         c["ncalls"] = len(res["calls"])
+    if pred and pred.get("live"):
+        c["live"] = {k: pred["live"].get(k) for k in ("period", "clock", "share_played")}
     if g["league"] == "acb" and g["status"] == "scheduled" and not g.get("time_known"):
         c["time_tbc"] = True
     return c
@@ -117,6 +119,10 @@ def build(stores: dict, league_state: dict, results: dict, backtests: dict) -> N
             p = read_json(pred_path(lg, g["id"]))
             if p and not p.get("frozen"):
                 p = read_json(live_path(lg, g["id"])) or p
+            if g["status"] == "live":
+                ip = read_json(inplay_path(lg, g["id"]))
+                if ip:
+                    p = ip
             if p:
                 preds[g["id"]] = p
         table = standings(games, season)
@@ -131,8 +137,9 @@ def build(stores: dict, league_state: dict, results: dict, backtests: dict) -> N
                 ratings.append({"team": t["team"], "att": round(f.att.get(tid, 0), 1), "def": round(f.dfn.get(tid, 0), 1),
                                 "net": round(M.r.get(tid, 0), 1) if M else round(f.att.get(tid, 0) - f.dfn.get(tid, 0), 1)})
             ratings.sort(key=lambda r: -r["net"])
-        upcoming = [g for g in games if g["status"] in ("scheduled", "live") and parse_iso(g["date"]) >= now - timedelta(hours=4)
-                    and parse_iso(g["date"]) <= now + timedelta(days=14)]
+        upcoming = [g for g in games if (g["status"] == "live" and parse_iso(g["date"]) >= now - timedelta(hours=6))
+                    or (g["status"] == "scheduled" and parse_iso(g["date"]) >= now - timedelta(hours=4)
+                        and parse_iso(g["date"]) <= now + timedelta(days=14))]
         recent = [g for g in games if g["status"] == "final" and parse_iso(g["date"]) >= now - timedelta(days=30)]
         lname = LEAGUES[lg]["name"]
         meta["leagues"][lg] = {"name": lname, "season": season, "games": sum(1 for g in games if g["status"] == "final" and g.get("season") == season),
@@ -150,6 +157,7 @@ def build(stores: dict, league_state: dict, results: dict, backtests: dict) -> N
             "leaders": leaders(games, season), "accuracy": summarize(results.get(lg, [])),
         }, compact=True)
         home_up += [card(g, preds.get(g["id"]), None) for g in upcoming if parse_iso(g["date"]) <= now + timedelta(days=3)]
+        # in-play live info for cards
         for g in upcoming:
             p = preds.get(g["id"])
             if not p or g["status"] != "scheduled" or parse_iso(g["date"]) > now + timedelta(days=3):

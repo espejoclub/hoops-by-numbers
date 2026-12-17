@@ -79,11 +79,13 @@ function title(t) { document.title = t ? `${t} — Hoops by Numbers` : "Hoops by
 function fixtureCard(c, showLg = true) {
   const fin = c.status === "final" && c.score;
   const when = fin ? sFmt.format(new Date(c.date)) : (c.time_tbc ? "time TBC" : tFmt.format(new Date(c.date)));
-  const live = c.status === "live" ? '<span class="pill" style="background:var(--bad);color:#fff">live</span>' : "";
+  const lq = c.live && c.live.period ? ` · Q${c.live.period > 4 ? "OT" : c.live.period}${c.live.clock ? " " + esc(c.live.clock) : ""}` : "";
+  const live = c.status === "live" ? `<span class="pill" style="background:var(--bad);color:#fff">live${lq}</span>` : "";
   const row = side => {
     const t = c[side];
     let v = "";
     if (fin) { const w = c.score[side] > c.score[side === "home" ? "away" : "home"]; v = `<span class="fx-val ${w ? "win" : "lose"}">${c.score[side]}</span>`; }
+    else if (c.status === "live" && c.score) v = `<span class="fx-val win">${c.score[side]}</span>`;
     else if (c.exp) v = `<span class="fx-val lose" title="Expected points">${c.exp[side]}</span>`;
     return `<div class="fx-row"><span class="fx-team">${disc(t)}<span class="n">${esc(t.short || t.name)}</span></span>${v}</div>`;
   };
@@ -124,7 +126,7 @@ async function renderHome(flt) {
   }
   app.innerHTML = `<div class="wrap">
     <section class="hero"><h1>Basketball, by the numbers</h1>
-      <p>Game stats for the NBA, the EuroLeague and Liga ACB, and estimates for upcoming games: who is more likely to win, how many points, rebounds, assists and threes to expect, and why. Every estimate is frozen at tip-off and scored afterwards.</p>
+      <p>Game stats for the NBA, the EuroLeague and Liga ACB, and estimates for upcoming games: who is more likely to win, how many points, rebounds, assists and threes to expect, and why. Every estimate is frozen at tip-off and scored afterwards; games in progress stay on the page with chances updated to the live score.</p>
       ${filt}</section>
     ${record ? `<section class="section">${record}</section>` : ""}
     <section class="section"><h2>Upcoming games</h2>${byDay(H.upcoming)}</section>
@@ -277,7 +279,7 @@ function playersSection(P, g, R) {
   const tab = (s, k) => { const ps = P.players[s].filter(p => p.stats[k] && p.stats[k].ms); if (!ps.length) return "";
     const xs = ps[0].stats[k].ms.map(m => m.x);
     return `<div class="tbl-wrap"><table class="t mst"><thead><tr><th class="l">${esc(g[s].short)}</th><th>Exp.</th>${xs.map(x => `<th>${x}+</th>`).join("")}</tr></thead><tbody>
-    ${ps.map(p => `<tr><td class="l">${esc(p.name)}<span class="sub small"> · ${fx(p.min, 0)} min</span></td><td class="num">${fx(p.stats[k].mu)}</td>${p.stats[k].ms.map(m => cell(m.p)).join("")}</tr>`).join("")}</tbody></table></div>`; };
+    ${ps.map(p => `<tr><td class="l">${esc(p.name)}<span class="sub small"> · ${p.now ? `now ${p.now[k]} in ${fx(p.now.min, 0)} min` : `${fx(p.min, 0)} min`}</span></td><td class="num">${fx(p.stats[k].mu)}</td>${p.stats[k].ms.map(m => cell(m.p)).join("")}</tr>`).join("")}</tbody></table></div>`; };
   const opts = sides.flatMap(s => P.players[s].map((p, i) => `<option value="${s}|${i}">${esc(p.name)} (${esc(g[s].short)})</option>`)).join("");
   return `<section class="section"><h2>Player chances</h2>
     <p class="sub">Chance of each player reaching each figure: e.g. "20+" under Points = 20 or more points. Green = 85% or more.</p>
@@ -372,7 +374,8 @@ async function renderMatch(id) {
   const when = new Date(g.date);
   const side = s => `<div class="side">${disc(g[s], "lg")}${teamLink(g[s])}<span class="rec">${M.records[s] ? `${M.records[s]}${M.pos[s] ? ` · ${ord(M.pos[s])}` : ""}` : ""}${P && P.rest && P.rest[s] ? " · back-to-back" : ""}</span></div>`;
   let mid;
-  if (fin) mid = `<div class="lab">Final</div><div class="big">${g.score.home}<span style="opacity:.5"> - </span>${g.score.away}</div>${P ? `<div class="lab">expected ${P.score.home}-${P.score.away}</div>` : ""}`;
+  if (P && P.live && g.status === "live") mid = `<div class="lab">Live${P.live.period ? ` · ${P.live.period > 4 ? "OT" : "Q" + P.live.period}${P.live.clock ? " " + esc(P.live.clock) : ""}` : ""}</div><div class="big">${P.live.score.home}<span style="opacity:.5"> - </span>${P.live.score.away}</div><div class="lab">projected final ${P.score.home}-${P.score.away}</div>`;
+  else if (fin) mid = `<div class="lab">Final</div><div class="big">${g.score.home}<span style="opacity:.5"> - </span>${g.score.away}</div>${P ? `<div class="lab">expected ${P.score.home}-${P.score.away}</div>` : ""}`;
   else if (P) mid = `<div class="lab">Expected score</div><div class="big exp">${P.score.home}<span style="opacity:.5"> - </span>${P.score.away}</div>`;
   else mid = `<div class="big exp">vs</div>`;
   const heroBg = `linear-gradient(100deg, ${ch} 0%, var(--court) 42%, var(--court) 58%, ${ca} 100%)`;
@@ -394,7 +397,7 @@ async function renderMatch(id) {
   if (P) {
     const tiles = [tile("Expected margin", by(P.margin.mean)),
       tile(`${esc(g[P.spread.fav].short)} wins by ${Math.ceil(P.spread.line)}+`, `${pct(P.spread.p)}${R ? (R.spread_ok ? " · ✓ it did" : " · ✗ it didn't") : ""}`)];
-    if (P.market) {
+    if (P.market && !P.live) {
       if (P.market.margin != null) tiles.push(tile(`Betting line${P.market.provider ? ` · ${esc(P.market.provider)}` : ""}`, `${by(P.market.margin)}${P.market.total != null ? ` · total ${fx(P.market.total)}` : ""}`));
       tiles.push(tile("Our model alone", `${by(P.market.model_margin)} · total ${fx(P.market.model_total)}`));
       tiles.push(tile("Weight of our model", `${fx(P.market.w_margin * 100, 0)}% margin · ${fx(P.market.w_total * 100, 0)}% total`));
@@ -407,7 +410,8 @@ async function renderMatch(id) {
       ${P ? `<div style="max-width:560px;margin:0 auto">${strip(g.home, g.away, P.win, true)}<p style="text-align:center;margin:4px auto 0;font-size:.85rem;color:rgba(233,237,246,.8)">Win probability</p></div>${info}` : ""}
     </div></div>
     <div class="wrap">
-    ${P ? `<p class="sub small" style="margin-top:14px">${P.frozen ? `Estimate frozen at tip-off (made ${ago(P.made_at)})` : `Estimate updated ${ago(P.made_at)}; it is redone on every update until tip-off`}.</p>` : `<p class="note" style="margin-top:20px">${fin ? "There was no estimate before this game." : "Estimates are made for games in the next 14 days."}</p>`}
+    ${P && P.live ? `<p class="note" style="margin-top:14px"><b>Live update</b> (${ago(P.live.at)}, ${fx(P.live.share_played * 100, 0)}% of the game played): chances below add what has already happened to the pre-game expectation for the time left. The track record will judge the estimate frozen before tip-off, not this one. Updates arrive once an hour, so check the live score before betting.</p>` : ""}
+    ${P && P.live ? "" : P ? `<p class="sub small" style="margin-top:14px">${P.frozen ? `Estimate frozen at tip-off (made ${ago(P.made_at)})` : `Estimate updated ${ago(P.made_at)}; it is redone on every update until tip-off`}.</p>` : `<p class="note" style="margin-top:20px">${fin ? "There was no estimate before this game." : "Estimates are made for games in the next 14 days."}</p>`}
     ${calls}
     ${P ? `<section class="section"><h2>Expected stats</h2><div class="tabs" role="tablist" data-stabs>${STATS.map((k, i) => `<button role="tab" aria-selected="${i === 0}" data-k="${k}">${SN[k]}</button>`).join("")}</div>
       <div data-sbody>${STATS.map((k, i) => `<div data-k="${k}" ${i ? "hidden" : ""}>${statPanel(k, P, g, R)}</div>`).join("")}</div></section>` : ""}
@@ -516,6 +520,8 @@ function renderAbout() {
   <section class="section"><h2>Absences and players</h2>
     <p>For NBA games in the next two days the injury report is read. What a missing player costs was measured on real NBA games: per point he averages, his team's expected margin drops about 0.13, because team-mates absorb most of his scoring. Those team-mates get more minutes and shots in their own estimates, also by measured amounts. A player who already missed most of the last 10 games counts for nothing, because the rating has already seen the team without him. In expected blowouts (12+ points) NBA bench players get about 14% more, as measured; starters' points barely change.</p>
     <p>For <b>players</b>, the expected number is his per-minute rate (recent games weigh more, last season counts half) × his expected minutes (mostly his last few games) × how much the rival allows of that stat. The chance of going over each line comes from a count distribution whose spread was measured on real games for each league and stat, and checked so that calls said to be about 88% landed about 88% of the time (NBA 2025-26: 31,906 calls, 88.5% said, 89.2% hit). A player call is the highest line he goes over with at least 85%. Player calls are frozen and scored like the rest; if the player doesn't play, the call is void, as at bookmakers. Things the model can't see: late scratches in Europe (there is no injury report), minutes limits and coaching decisions.</p></section>
+  <section class="section"><h2>Games in progress</h2>
+    <p>Games stay on the site while they are being played. If an hourly update catches a game in progress, the chances are recalculated with what has already happened: the live score and each player's numbers so far, plus the pre-game expectation for the share of the game that is left (with a spread that narrows as time runs out). A player who already has 20 points shows 100% for 20+. These in-game numbers are only for following the game: the track record always judges the estimate frozen just before tip-off.</p></section>
   <section class="section"><h2>Honesty</h2>
     <p>Estimates are redone on every update until tip-off; then they are <b>frozen</b> and never touched again. Afterwards they are compared with the result and summarised in the <a href="#/historial">track record</a>, next to a simple baseline (the league average and home court) to show whether the model adds anything. The GitHub repository's history keeps every version, so anyone can check they existed before the game.</p>
     <p>These are statistical estimates to understand games, not betting advice.</p></section></div>`;

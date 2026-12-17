@@ -121,6 +121,9 @@ def parse_scoreboard(js: dict) -> list[dict]:
             g["date"] = g["date"][:-1] + ":00Z"
         if status in ("final", "live"):
             g["score"] = {"home": to_int(home.get("score"), 0), "away": to_int(away.get("score"), 0)}
+        if status == "live":
+            st = ev.get("status") or {}
+            g["live_clock"] = {"period": to_int(st.get("period")), "clock": st.get("displayClock")}
         odds = parse_odds(comp.get("odds"), g["home"]["abbr"], g["away"]["abbr"])
         if odds:
             g["odds"] = odds
@@ -277,3 +280,14 @@ def fetch_out_and_odds(g: dict) -> tuple[dict, dict | None]:
     except Exception as e:
         log("nba injuries", g["id"], "failed:", e)
         return {"home": [], "away": []}, None
+
+
+def fetch_live(g: dict) -> dict | None:
+    """Box score so far for a game in progress (kept apart from final stats)."""
+    tmp = {k: g[k] for k in ("home", "away", "score")}
+    try:
+        parse_summary(http_get(SUMMARY.format(id=g["src_id"])), tmp)
+    except Exception as e:
+        log("nba live", g["id"], "failed:", e)
+        return None
+    return {"box": tmp.get("box"), "players": tmp.get("players"), **(g.get("live_clock") or {})}
