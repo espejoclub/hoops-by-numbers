@@ -255,3 +255,6 @@ section .statcard + details.box, [data-sbody] details.box { max-width: 760px; }
 .conflict { border-color: #e9b949; }
 .cl { padding-left: 18px; margin: 6px 0; }
 .cl li { margin-bottom: 8px; }
+.parlay { border-color: var(--ball); }
+.legs { margin: 8px 0; padding-left: 22px; }
+.legs li { margin-bottom: 5px; }

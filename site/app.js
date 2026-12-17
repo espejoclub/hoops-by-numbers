@@ -316,6 +316,18 @@ function conflictsBox(P, g) {
     <ul class="cl">${cs.map(item).join("")}</ul>
     <p class="sub small">Pairs that pull in opposite directions: the same player's numbers rise and fall together (points–threes +0.66, points–rebounds +0.30), and a player's points go with the game total (+0.15), as measured on last season's games. Betting both wins less often than it seems; the green one is the better bet on its own. Team-mates barely affect each other, so they aren't listed.</p></details>`;
 }
+function parlaySection(P, g, R) {
+  const ps = P.parlays || [];
+  if (!ps.length) return "";
+  const res = R && R.parlays ? Object.fromEntries(R.parlays.map(x => [x.n, x])) : {};
+  const one = x => { const r = res[x.n];
+    return `<details class="card fold parlay" ${x.n === 4 ? "open" : ""}><summary><b>${x.n}-leg combo</b><span class="num" style="font-size:1.1rem">${pct(x.p)}${r ? ` <span class="${r.ok ? "pos" : "neg"}">${r.ok ? "✓" : "✗"}</span>` : ""}</span></summary>
+      <ol class="legs">${x.legs.map(l => `<li><b>${esc(l.name)}</b> <span class="sub">(${esc(g[l.side].short)})</span> · ${Math.ceil(l.line)}+ ${SN1[l.stat]} · ${pct(l.p)}${l.safe ? " ⭐" : ""}</li>`).join("")}</ol>
+      <p class="sub small">Whole combo comes in ${pct(x.p)} of the time. Only worth it if your bookmaker pays more than <b>${fx(x.fair_odds, 2)}</b> for it.</p></details>`; };
+  return `<section class="section"><h2>Suggested combo</h2>
+    <div class="stack">${ps.map(one).join("")}</div>
+    <p class="sub small">Usual bookmaker milestones (NBA: points 10+, rebounds 4+, assists 4+, threes 2+, combined 15+; one lower in Europe) with an 85%+ chance, one per player, ⭐ first, at most 3 per team, so no two legs work against each other. On last season's games these combos came in at least as often as stated: NBA 84% (4 legs) and 79% (5 legs), EuroLeague 80% and 77%. A leg whose player doesn't play is usually void at bookmakers.</p></section>`;
+}
 function playerCallsSection(P, g, R) {
   const list = P.player_calls || [];
   if (!list.length) return "";
@@ -438,6 +450,7 @@ async function renderMatch(id) {
     ${P && P.live ? "" : P ? `<p class="sub small" style="margin-top:14px">${P.frozen ? `Estimate frozen at tip-off (made ${ago(P.made_at)})` : `Estimate updated ${ago(P.made_at)}; it is redone on every update until tip-off`}.</p>` : `<p class="note" style="margin-top:20px">${fin ? "There was no estimate before this game." : "Estimates are made for games in the next 14 days."}</p>`}
     ${calls}
     ${P ? playerCallsSection(P, g, R) : ""}
+    ${P ? parlaySection(P, g, R) : ""}
     ${P ? `<section class="section"><h2>Expected stats</h2><div class="tabs" role="tablist" data-stabs>${STATS.map((k, i) => `<button role="tab" aria-selected="${i === 0}" data-k="${k}">${SN[k]}</button>`).join("")}</div>
       <div data-sbody>${STATS.map((k, i) => `<div data-k="${k}" ${i ? "hidden" : ""}>${statPanel(k, P, g, R)}</div>`).join("")}</div></section>` : ""}
     ${P ? playersSection(P, g, R) : ""}
@@ -503,6 +516,7 @@ function summaryBlock(S, label) {
       ${S.calls ? `<div class="kpi"><div class="v">${pct(S.calls.hit)}</div><div class="l">of ${S.calls.n} calls came true (average chance: ${pct(S.calls.p)})</div></div>` : ""}
       <div class="kpi"><div class="v">${pct(S.spread_acc)}</div><div class="l">favourite won by more than the margin line</div></div>
       ${S.player_calls ? `<div class="kpi"><div class="v">${pct(S.player_calls.hit)}</div><div class="l">of ${S.player_calls.n.toLocaleString("en-GB")} player calls came true (average chance: ${pct(S.player_calls.p)}; ${S.player_calls.void.toLocaleString("en-GB")} void)</div></div>` : ""}</div>
+    ${S.parlays ? `<div class="kpis" style="margin-top:12px">${["4", "5"].filter(n => S.parlays[n]).map(n => `<div class="kpi"><div class="v">${pct(S.parlays[n].hit, 1)}</div><div class="l">${n}-leg suggested combos came in, of ${S.parlays[n].n} (average chance ${pct(S.parlays[n].p, 1)})</div></div>`).join("")}</div>` : ""}
     ${S.player_calls && S.player_calls.safe ? `<div class="kpis" style="margin-top:12px"><div class="kpi"><div class="v">${pct(S.player_calls.safe.hit, 1)}</div><div class="l">⭐ safest player calls came true, of ${S.player_calls.safe.n.toLocaleString("en-GB")} (average chance ${pct(S.player_calls.safe.p, 1)})</div></div></div>` : ""}
     ${S.player_calls ? `<div class="tbl-wrap" style="margin-top:14px"><table class="t"><thead><tr><th class="l">Player calls</th><th>Calls</th><th>Hit rate</th><th>Avg chance</th></tr></thead><tbody>
       ${PSTATS.flatMap(k => ["over", "under"].map(d => [k, d])).map(([k, d]) => { const c = S.player_calls.by[`${k}|${d}`] || (d === "over" ? S.player_calls.by[k] : null); if (!c) return ""; return `<tr><td class="l">${SN[k]} · ${d === "over" ? "X+" : "X or fewer"}</td><td>${c.n.toLocaleString("en-GB")}</td><td>${pct(c.hit, 1)}</td><td>${pct(c.p, 1)}</td></tr>`; }).join("")}</tbody></table></div>` : ""}

@@ -149,6 +149,21 @@ def score(pred: dict, g: dict, baseline: dict) -> dict | None:
         v = prop_value(row, c["stat"])
         pcs.append({**c, "actual": v, "ok": v < c["line"] if c.get("dir") == "under" else v > c["line"]})
     out["player_calls"] = pcs
+    rows = {p["id"]: p for sd in ("home", "away") for p in (g.get("players") or {}).get(sd, [])}
+    pls = []
+    for combo in pred.get("parlays") or []:
+        res = []
+        for leg in combo["legs"]:
+            r = rows.get(leg["pid"])
+            if r is None or r.get("min", 0) <= 0:
+                continue  # leg void: player didn't play
+            res.append((prop_value(r, leg["stat"]) > leg["line"], leg["p"]))
+        if res:
+            pp = 1.0
+            for _, q in res:
+                pp *= q
+            pls.append({"n": combo["n"], "ok": all(x for x, _ in res), "p": round(pp, 3), "legs_live": len(res)})
+    out["parlays"] = pls
     return out
 
 
@@ -220,6 +235,11 @@ def summarize(results: list[dict]) -> dict | None:
             bins.append({"lo": lo, "n": len(rr), "p": sum(r["p_pick"] for r in rr) / len(rr),
                          "hit": sum(r["win_ok"] for r in rr) / len(rr)})
     s["calib"] = bins
+    for n in (4, 5):
+        pl = [x for r in results for x in r.get("parlays", []) if x["n"] == n]
+        if pl:
+            s.setdefault("parlays", {})[str(n)] = {"n": len(pl), "hit": sum(x["ok"] for x in pl) / len(pl),
+                                                  "p": sum(x["p"] for x in pl) / len(pl)}
     pcs = [c for r in results for c in r.get("player_calls", []) if c.get("ok") is not None]
     # compact form used by the season test: per game, {stat|dir|safe: [calls, void, hits, sum of chances]}
     for r in results:

@@ -7,10 +7,11 @@ from datetime import datetime
 from model.players import player_table, team_logs
 from model.props import team_props
 from model.conflicts import find as find_conflicts
+from model.parlay import build as build_parlays
 from model.ratings import LEAGUES, Fit
 from pipeline.common import STAT_NAMES, STATS, iso, now_utc
 
-MODEL_VERSION = "2.0"
+MODEL_VERSION = "2.1"
 LINE_STEP = {"pts": 5, "reb": 3, "ast": 3, "fg3m": 2}
 CALL_MIN = 0.85  # a call is only shown when its chance is at least 85%
 # rule of thumb for a missing player (part of his production is replaced by team-mates)
@@ -292,4 +293,5 @@ def predict_game(g: dict, games: list[dict], fits: dict, spreads: dict, rest: di
         "calls": calls,
     }
     result["conflicts"] = find_conflicts(result, lg) if index is not None else []
+    result["parlays"] = build_parlays(result) if index is not None else []
     return result

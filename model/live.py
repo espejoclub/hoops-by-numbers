@@ -138,6 +138,8 @@ def apply_live(pre: dict, g: dict, now: datetime) -> dict:
     try:
         from model.conflicts import find
         out["conflicts"] = find(out, g["league"])
+        from model.parlay import build
+        out["parlays"] = build(out)
     except Exception:
         out["conflicts"] = []
     out["frozen"] = False
