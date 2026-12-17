@@ -1,4 +1,4 @@
-"""Download new games and box scores into data/games/<league>.json (an id -> game store)."""
+"""Download new games and box scores into data/games/<league>/<YYYY-MM>.json (an id -> game store)."""
 from __future__ import annotations
 
 from datetime import timedelta
@@ -11,11 +11,45 @@ MAX_BOX_PER_RUN = 2500
 
 
 def store_path(league):
+    """Legacy single-file store (read once, then split by month)."""
     return DATA / "games" / f"{league}.json"
 
 
+def month_dir(league):
+    return DATA / "games" / league
+
+
 def load(league) -> dict:
-    return read_json(store_path(league), {}) or {}
+    store = {}
+    d = month_dir(league)
+    if d.exists():
+        for f in sorted(d.glob("*.json")):
+            store.update(read_json(f, {}) or {})
+    legacy = read_json(store_path(league), None)
+    if legacy:
+        for k, g in legacy.items():
+            store.setdefault(k, g)
+    return store
+
+
+def save(league, store: dict) -> None:
+    """One file per month, rewritten only when its content changed, so each update stores only what's new."""
+    import json
+    by = {}
+    for k, g in store.items():
+        by.setdefault((g.get("date") or "nodate")[:7], {})[k] = g
+    d = month_dir(league)
+    d.mkdir(parents=True, exist_ok=True)
+    for month, games in by.items():
+        f = d / f"{month}.json"
+        txt = json.dumps(dict(sorted(games.items())), ensure_ascii=False, separators=(",", ":"), sort_keys=True)
+        if not f.exists() or f.read_text(encoding="utf-8") != txt:
+            f.write_text(txt, encoding="utf-8")
+    for f in d.glob("*.json"):
+        if f.stem not in by:
+            f.unlink()
+    if store_path(league).exists():
+        store_path(league).unlink()
 
 
 def merge(store: dict, fresh: list[dict]) -> int:
@@ -107,5 +141,5 @@ def collect(league: str, *, bootstrap_seasons: int = 2) -> dict:
             g["out"], odds = espn_nba.fetch_out_and_odds(g)
             if odds:
                 g["odds"] = odds
-    write_json(store_path(league), store, compact=True)
+    save(league, store)
     return store

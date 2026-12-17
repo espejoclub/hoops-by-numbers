@@ -9,7 +9,7 @@ from model.props import team_props
 from model.ratings import LEAGUES, Fit
 from pipeline.common import STAT_NAMES, STATS, iso, now_utc
 
-MODEL_VERSION = "1.7"
+MODEL_VERSION = "1.9"
 LINE_STEP = {"pts": 5, "reb": 3, "ast": 3, "fg3m": 2}
 CALL_MIN = 0.85  # a call is only shown when its chance is at least 85%
 # rule of thumb for a missing player (part of his production is replaced by team-mates)

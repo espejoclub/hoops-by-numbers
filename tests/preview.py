@@ -3,6 +3,7 @@ BN_DATA=/tmp/bn/data BN_SITE_DATA=/tmp/bn/site/data python -m tests.preview
 """
 from datetime import timedelta
 
+from pipeline import collect as C
 from pipeline import engine as E
 from pipeline import site_data
 from pipeline.common import DATA, now_utc, write_json
@@ -14,7 +15,7 @@ def main():
     now = now_utc()
     for lg in ("nba", "euroliga", "acb"):
         store = make(lg)
-        write_json(DATA / "games" / f"{lg}.json", store, compact=True)
+        C.save(lg, store)
         # as the store looked 6 days ago: the last 6 days' games not played yet
         past = now - timedelta(days=6)
         then = {k: ({**g, "status": "scheduled", "score": None, "box": None, "players": None}

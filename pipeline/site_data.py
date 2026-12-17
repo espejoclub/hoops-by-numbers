@@ -8,7 +8,7 @@ from datetime import timedelta
 from model.players import player_table, team_logs
 from model.ratings import LEAGUES
 from pipeline.common import (DATA, SITE_DATA, STATS, iso, now_utc, parse_iso, read_json, write_json)
-from pipeline.engine import pred_path, summarize
+from pipeline.engine import live_path, pred_path, summarize
 
 
 def team_ref(t: dict) -> dict:
@@ -115,6 +115,8 @@ def build(stores: dict, league_state: dict, results: dict, backtests: dict) -> N
         preds = {}
         for g in games:
             p = read_json(pred_path(lg, g["id"]))
+            if p and not p.get("frozen"):
+                p = read_json(live_path(lg, g["id"])) or p
             if p:
                 preds[g["id"]] = p
         table = standings(games, season)

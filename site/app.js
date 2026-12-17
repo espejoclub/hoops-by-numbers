@@ -290,7 +290,7 @@ function playerCallsSection(P, g, R) {
   const list = P.player_calls || [];
   if (!list.length) return "";
   const res = R && R.player_calls ? Object.fromEntries(R.player_calls.map(c => [`${c.pid}|${c.stat}|${c.dir || "over"}`, c])) : {};
-  const hitsOf = c => { const pl = (P.players[c.side] || []).find(p => p.id === c.pid); const st = pl && pl.stats[c.stat];
+  const hitsOf = c => { const pl = ((P.players || {})[c.side] || []).find(p => p.id === c.pid); const st = pl && pl.stats[c.stat];
     return st ? ((c.dir || "over") === "under" ? st.under_hits : st.call_hits) : null; };
   const order = PSTATS;
   const team = side => {

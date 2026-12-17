@@ -13,7 +13,32 @@ PREDICT_DAYS = 14
 
 
 def pred_path(league, gid):
+    """Committed estimate (team numbers and calls): the record that proves it existed before the game."""
     return DATA / "predictions" / league / f"{gid}.json"
+
+
+def live_path(league, gid):
+    """Full estimate with every player's table: rebuilt on each update for the site, not committed."""
+    return DATA / "live" / league / f"{gid}.json"
+
+
+def slim(pred: dict) -> dict:
+    return {k: v for k, v in pred.items() if k != "players"}
+
+
+def write_pred(league: str, pred: dict) -> bool:
+    """Write the committed version only when something other than the time stamp changed."""
+    import json
+    write_json(live_path(league, pred["id"]), pred, compact=True)
+    new = slim(pred)
+    old = read_json(pred_path(league, pred["id"]))
+    if old and not old.get("frozen"):
+        a = {k: v for k, v in old.items() if k != "made_at"}
+        b = {k: v for k, v in new.items() if k != "made_at"}
+        if json.dumps(a, sort_keys=True) == json.dumps(b, sort_keys=True):
+            return False
+    write_json(pred_path(league, pred["id"]), new, compact=True)
+    return True
 
 
 def fit_league(games: list[dict], league: str, ref: datetime, season: str):
@@ -39,10 +64,13 @@ def predict_upcoming(league: str, store: dict, ref: datetime | None = None) -> d
         p = pred_path(league, g["id"])
         old = read_json(p)
         start = parse_iso(g["date"])
+        if old and "players" in old:  # older, larger format: keep only what the record needs
+            old = slim(old)
+            write_json(p, old, compact=True)
         if old and not old.get("frozen") and (start <= ref or g["status"] != "scheduled"):
             old["frozen"] = True
             old["frozen_at"] = iso(ref)
-            write_json(p, old)
+            write_json(p, old, compact=True)
             frozen += 1
             continue
         if old and old.get("frozen"):
@@ -53,9 +81,8 @@ def predict_upcoming(league: str, store: dict, ref: datetime | None = None) -> d
             pass  # still estimated; the page notes that the tip-off time is not confirmed
         pred = predict_game(g, games, fits, spreads, rest, season, out=g.get("out"), ref=ref, index=index)
         if pred:
-            write_json(p, pred)
-            made += 1
-    log(league, f"estimates: {made} updated, {frozen} frozen")
+            made += write_pred(league, pred)
+    log(league, f"estimates: {made} changed, {frozen} frozen")
     return {"fits": fits, "spreads": spreads, "rest": rest, "season": season}
 
 
@@ -179,10 +206,17 @@ def summarize(results: list[dict]) -> dict | None:
                          "hit": sum(r["win_ok"] for r in rr) / len(rr)})
     s["calib"] = bins
     pcs = [c for r in results for c in r.get("player_calls", []) if c.get("ok") is not None]
+    # compact form used by the season test: per game, {stat|dir|safe: [calls, void, hits, sum of chances]}
+    for r in results:
+        for key, (n, void, hits, sp) in (r.get("pc_agg") or {}).items():
+            st, d, sf = key.split("|")
+            for i in range(n):
+                pcs.append({"stat": st, "dir": d, "safe": sf == "1", "ok": i < hits, "p": sp / n})
     if pcs:
         s["player_calls"] = {"n": len(pcs), "hit": sum(c["ok"] for c in pcs) / len(pcs),
                              "p": sum(c["p"] for c in pcs) / len(pcs),
-                             "void": sum(1 for r in results for c in r.get("player_calls", []) if c.get("ok") is None),
+                             "void": sum(1 for r in results for c in r.get("player_calls", []) if c.get("ok") is None)
+                             + sum(v[1] for r in results for v in (r.get("pc_agg") or {}).values()),
                              "by": {}}
         safe = [c for c in pcs if c.get("safe")]
         if safe:
@@ -219,6 +253,18 @@ def backtest(league: str, store: dict, step_days: int = 7) -> list[dict] | None:
                 if pred:
                     r = score(pred, g, baseline_at(games, g["date"], season))
                     if r:
+                        agg = {}
+                        for c in r.pop("player_calls", []):
+                            key = f'{c["stat"]}|{c.get("dir", "over")}|{int(bool(c.get("safe")))}'
+                            a = agg.setdefault(key, [0, 0, 0, 0.0])  # calls, void, hits, sum of chances
+                            if c["ok"] is None:
+                                a[1] += 1
+                            else:
+                                a[0] += 1
+                                a[2] += int(c["ok"])
+                                a[3] = round(a[3] + c["p"], 3)
+                        r["pc_agg"] = agg
+
                         out.append(r)
         t += timedelta(days=step_days)
     log(league, f"backtest on {season}: {len(out)} games")
