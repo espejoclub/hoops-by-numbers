@@ -105,9 +105,12 @@ function byDay(list, showLg = true) {
 }
 
 /* ---------- home ---------- */
-async function renderHome() {
+async function renderHome(flt) {
   setNav("home"); title("");
-  const [H, A] = await Promise.all([get("home.json"), get("accuracy.json").catch(() => null)]);
+  const [H0, A] = await Promise.all([get("home.json"), get("accuracy.json").catch(() => null)]);
+  const lg = LEAGUES[flt] ? flt : "all";
+  const H = { upcoming: H0.upcoming.filter(c => lg === "all" || c.league === lg), results: H0.results.filter(c => lg === "all" || c.league === lg) };
+  const filt = `<div class="chips" role="group" aria-label="League">${[["all", "All leagues"], ...Object.entries(LEAGUES)].map(([k, v]) => `<a href="#/${k === "all" ? "" : "home/" + k}" ${k === lg ? 'aria-current="page"' : ""}>${v}</a>`).join("")}</div>`;
   const ov = A && (A.overall || null);
   const bt = A && A.backtest ? Object.entries(A.backtest) : [];
   let record = "";
@@ -122,7 +125,7 @@ async function renderHome() {
   app.innerHTML = `<div class="wrap">
     <section class="hero"><h1>Basketball, by the numbers</h1>
       <p>Game stats for the NBA, the EuroLeague and Liga ACB, and estimates for upcoming games: who is more likely to win, how many points, rebounds, assists and threes to expect, and why. Every estimate is frozen at tip-off and scored afterwards.</p>
-      <div class="chips">${Object.entries(LEAGUES).map(([k, v]) => `<a href="#/liga/${k}">${v}</a>`).join("")}</div></section>
+      ${filt}</section>
     ${record ? `<section class="section">${record}</section>` : ""}
     <section class="section"><h2>Upcoming games</h2>${byDay(H.upcoming)}</section>
     <section class="section"><h2>Recent results</h2>${byDay(H.results)}</section></div>`;
@@ -235,14 +238,16 @@ function statPanel(k, P, g, R) {
       ${callOk ? `<br><span class="${callOk.ok ? "pos" : "neg"}"><b>${callOk.ok ? "✓ Hit" : "✗ Miss"}</b> (actual: ${actual})</span>` : ""}</div>`
     : `<div class="callbox none">No line reaches an 85% chance: no call.</div>`;
   const [ch, ca] = pairColors(g.home, g.away);
-  return `<div class="statgrid"><div class="card">
+  return `<div class="card statcard">
       <div class="expect"><div><div class="v" style="color:${ch}">${fx(s.home)}</div><div class="sub small">${esc(g.home.short)}</div></div>
         <div><div class="t">${fx(s.total)}</div><div class="sub small">expected total</div></div>
         <div><div class="v" style="color:${ca}">${fx(s.away)}</div><div class="sub small">${esc(g.away.short)}</div></div></div>
-      ${actual != null ? `<p class="sub" style="text-align:center">Actual: <b>${R.stats[k].actual}</b> (error ${sgn(R.stats[k].err)})</p>` : ""}
-      <p class="sub small" style="text-align:center">League average: ${fx(s.league_total)} per game · typical error on the total: ±${fx(s.sd_total)}</p>
-    <form class="mini" data-tcalc="${k}" onsubmit="return false"><label for="tl-${k}">Your line</label><input id="tl-${k}" type="text" inputmode="decimal" placeholder="${fx(Math.floor(s.total) + 0.5)}"><span data-tco class="sub"></span></form>
-    </div><div>${callBox}${linesTable(k, s, actual)}</div></div>
+      ${actual != null ? `<p class="sub" style="text-align:center;margin:0 auto 6px">Actual: <b>${R.stats[k].actual}</b> (error ${sgn(R.stats[k].err)})</p>` : ""}
+      <p class="sub small" style="text-align:center;margin:0 auto 10px">League average ${fx(s.league_total)} · typical error ±${fx(s.sd_total)}</p>
+      ${callBox}
+      <form class="mini" data-tcalc="${k}" onsubmit="return false"><label for="tl-${k}">Your line</label><input id="tl-${k}" type="text" inputmode="decimal" placeholder="${fx(Math.floor(s.total) + 0.5)}"><span data-tco class="sub"></span></form>
+      ${linesTable(k, s, actual)}
+    </div>
     <details class="box"><summary>Why</summary><ul class="why">${s.why.map(w => `<li>${esc(w)}</li>`).join("")}</ul>${partsTable(s, g)}</details>`;
 }
 /* negative binomial (mean mu, variance mu + alpha·mu²): P(Y > line) for a .5 line */
@@ -383,20 +388,31 @@ async function renderMatch(id) {
   const form = P && P.form ? `<section class="section"><h2>Form</h2><div class="grid2">${["home", "away"].map(s => `<div class="card"><h3>${esc(g[s].short)}</h3><span class="form">${[...P.form[s].str].map(x => `<i class="${x}">${x}</i>`).join("")}</span>
     <p class="sub small" style="margin-top:6px">${P.form[s].games.map(x => `${x.r === "W" ? "Won" : "Lost"} ${sgn(x.diff, 0)} ${x.home ? "vs" : "at"} ${esc(x.opp)}`).join(" · ") || "No games"}</p></div>`).join("")}</div>
     <p class="sub small">For information only: the rating already weights recent games more, so form is not added on top.</p></section>` : "";
-  const mk = P && P.market ? `<p style="text-align:center;margin:6px 0 0;font-size:.85rem;color:rgba(233,237,246,.8)">Betting line${P.market.provider ? ` (${esc(P.market.provider)})` : ""}: ${P.market.margin != null ? `${esc(g[P.market.margin >= 0 ? "home" : "away"].short)} by ${fx(Math.abs(P.market.margin))}` : ""}${P.market.total != null ? ` · total ${fx(P.market.total)}` : ""} · our model alone: ${esc(g[P.market.model_margin >= 0 ? "home" : "away"].short)} by ${fx(Math.abs(P.market.model_margin))}, total ${fx(P.market.model_total)} · blended ${fx(P.market.w_margin * 100, 0)}% / ${fx(P.market.w_total * 100, 0)}% model</p>` : "";
-  const spread = P ? `<p style="text-align:center;margin:10px 0 0;color:rgba(233,237,246,.9)">Expected margin: ${esc(g[P.spread.fav].short)} by ${fx(Math.abs(P.margin.mean))} · ${pct(P.spread.p)} chance to win by more than ${fx(P.spread.line)}${R ? ` · <b>${R.spread_ok ? "it did" : "it did not"}</b>` : ""}</p>` : "";
+  const tile = (label, value) => `<div class="tile"><span>${label}</span><b>${value}</b></div>`;
+  const by = (m, side) => `${esc(g[m >= 0 ? "home" : "away"].short)} by ${fx(Math.abs(m))}`;
+  let info = "";
+  if (P) {
+    const tiles = [tile("Expected margin", by(P.margin.mean)),
+      tile(`${esc(g[P.spread.fav].short)} wins by ${Math.ceil(P.spread.line)}+`, `${pct(P.spread.p)}${R ? (R.spread_ok ? " · ✓ it did" : " · ✗ it didn't") : ""}`)];
+    if (P.market) {
+      if (P.market.margin != null) tiles.push(tile(`Betting line${P.market.provider ? ` · ${esc(P.market.provider)}` : ""}`, `${by(P.market.margin)}${P.market.total != null ? ` · total ${fx(P.market.total)}` : ""}`));
+      tiles.push(tile("Our model alone", `${by(P.market.model_margin)} · total ${fx(P.market.model_total)}`));
+      tiles.push(tile("Weight of our model", `${fx(P.market.w_margin * 100, 0)}% margin · ${fx(P.market.w_total * 100, 0)}% total`));
+    }
+    info = `<div class="tiles">${tiles.join("")}</div>`;
+  }
   app.innerHTML = `<div class="mhero" style="background:${heroBg}"><div class="wrap">
       <div class="crumbs">${lgPill(g.league)} <a href="#/liga/${g.league}">${esc(M.league_name)}</a>${g.round ? ` · ${esc(g.round)}` : ""} · ${dFmt.format(when)}${g.league === "acb" && !g.time_known && !fin ? " · time TBC" : ` · ${tFmt.format(when)}`}${g.venue ? ` · ${esc(g.venue)}` : ""}</div>
       <div class="vs">${side("home")}<div class="mid">${mid}</div>${side("away")}</div>
-      ${P ? `<div style="max-width:560px;margin:0 auto">${strip(g.home, g.away, P.win, true)}<p style="text-align:center;margin:4px 0 0;font-size:.85rem;color:rgba(233,237,246,.8)">Win probability</p></div>${spread}${mk}` : ""}
+      ${P ? `<div style="max-width:560px;margin:0 auto">${strip(g.home, g.away, P.win, true)}<p style="text-align:center;margin:4px auto 0;font-size:.85rem;color:rgba(233,237,246,.8)">Win probability</p></div>${info}` : ""}
     </div></div>
     <div class="wrap">
     ${P ? `<p class="sub small" style="margin-top:14px">${P.frozen ? `Estimate frozen at tip-off (made ${ago(P.made_at)})` : `Estimate updated ${ago(P.made_at)}; it is redone on every update until tip-off`}.</p>` : `<p class="note" style="margin-top:20px">${fin ? "There was no estimate before this game." : "Estimates are made for games in the next 14 days."}</p>`}
     ${calls}
-    ${P ? playerCallsSection(P, g, R) : ""}
-    ${P ? playersSection(P, g, R) : ""}
     ${P ? `<section class="section"><h2>Expected stats</h2><div class="tabs" role="tablist" data-stabs>${STATS.map((k, i) => `<button role="tab" aria-selected="${i === 0}" data-k="${k}">${SN[k]}</button>`).join("")}</div>
       <div data-sbody>${STATS.map((k, i) => `<div data-k="${k}" ${i ? "hidden" : ""}>${statPanel(k, P, g, R)}</div>`).join("")}</div></section>` : ""}
+    ${P ? playerCallsSection(P, g, R) : ""}
+    ${P ? playersSection(P, g, R) : ""}
     ${P ? outSection(P, g) : ""}
     ${boxSection(g)}
     ${form}
@@ -538,6 +554,7 @@ async function route() {
   app.innerHTML = `<div class="wrap"><p class="loading">Loading…</p></div>`;
   try {
     if (!page) await renderHome();
+    else if (page === "home") await renderHome(arg);
     else if (page === "liga") await renderLeague(arg);
     else if (page === "equipos") await renderTeams();
     else if (page === "equipo") await renderTeam(arg);
