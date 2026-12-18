@@ -25,7 +25,7 @@ LAST = ["Ruiz", "Mora", "Vidal", "Soler", "Prat", "Gil", "Navas", "Ortiz", "Cano
 
 
 def make(league: str, seasons=(2025, 2026), today: datetime | None = None, seed: int = 7) -> dict:
-    rnd = random.Random(seed + hash(league) % 1000)
+    rnd = random.Random(seed + sum(map(ord, league)))  # same data on every run (hash() changes per process)
     c = CFG[league]
     today = today or datetime.now(timezone.utc)
     nT = c["teams"]
